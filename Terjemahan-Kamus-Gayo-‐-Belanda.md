@@ -1,15 +1,28 @@
-**GAYO-BELADA**
-**KAMUS**
-**dengan**
-**Register Belanda - Gayo**
-**oleh**
-**Dr. G.A.J. HAZEU**
-**DITERBITKAN ATAS PERINTAH**
-**KANTOR PERCETAKAN NEGARA**
-**BATAVIA**
-**1907**
+**KAMUS GAYO-BELADA**
+dengan
+Register Belanda - Gayo
+oleh
+Dr. G.A.J. HAZEU
+DITERBITKAN ATAS PERINTAH
+KANTOR PERCETAKAN NEGARA
+BATAVIA
+1907
 
 ----------------------------------------------------------------------------
+Catatan; ini adalah terjemhan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhny amengikuti standar EYD (Ejaan bahasa Indonesia yang di sempurnakan).
+Beberapa kata saat ini sudah sangat jarang atau sama sekali tidak pernah digunakan lagi (punah).
+Ada pula kata yang telah berubah dari aslinya, seperti 'bedne' saat ini hampor tidak pernah lagi terdengar jecuali beberapa orang tua yang telah berusia diatas 70 tahun yang masih menggunakan (terdengar) menyebut kata tersebut yang berarti "semua" saat ini kata bedne lebih lazim terdengar dengan "bewen e" atau "bewene". Dalam penerjemahan kamus ini ada kemungkinan akan digunakan keduanya, kata Gayo zaman dahulu dan yang lazim digunakan sekarang dengan maksud jika ada yang melakukan penelitian atau penelusuran dokumen tetap dapat digunakan, meski sebagian besar akan dilakukan penyesuaian penulisan dengan EYD agar dapat dipelajri lebih lanjut dan dapat difahami oleh generasi yang lebih baru.
+sebagian terjemhan akan saya tambahkan komentar, jika menurut saya itu diperlukan. jika komentar yang saya berikan menimbulkan paradoks silahkan rujuk tulisan asli dari kamus ini. 
+Kamus ini juga saya maksudkan sebagai salah satu sumber untuk kelengkapan korpus bahasa Gayo.
+
+Seluruh atau sebagian isi kamus ini dapat dimanfaatkan oleh siapa saja dengan atau tanpa izin dari saya, terutama untuk tujuan ilmiah dan penelitian yang berhubungan dengan Gayo.
+
+Semoga Bermanfaat : Zulfikar Ahmad - Aman Dio   
+
+
+
+
+
 
 **KATA PENGANTAR**
 ---
