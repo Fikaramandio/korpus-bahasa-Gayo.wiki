@@ -12,6 +12,7 @@
 ----------------------------------------------------------------------------
 
 **KATA PENGANTAR**
+---
 
 Orang-orang Gayo, tanah mereka, dan bahasa mereka hampir tidak diperhatikan sampai beberapa waktu yang lalu: sedikit sekali yang diketahui tentang tanah mereka, dan informasi itu masih sangat tidak dapat diandalkan; bahasa mereka benar-benar tidak dikenal. Namun, pada tahun-tahun pertama abad ini, tiba-tiba terjadi perubahan dalam keadaan tersebut, dan ini terutama disebabkan oleh inisiatif serta kerja keras perintis dari Dr. Snouck Hurgronje.
 
@@ -33,9 +34,10 @@ Merupakan suatu kebutuhan bagi saya untuk menyampaikan rasa terima kasih yang me
 Weltevreden (Jakarta Pusat), 20 November 1907.
 
 G.A.J. HAZEU.
-----------------------------------------
+
 
 PENJELASAN
+---
 Kajian tata bahasa Gayo belum tersedia, sehingga dirasa perlu untuk menyusun penjelasan singkat tentang beberapa aspek penting dari struktur bahasa Gayo. Hal ini bertujuan untuk membantu pengguna kamus memahami cara kerja bahasa Gayo, seperti aturan pembentukan kata, susunan kalimat, dan elemen-elemen dasar lainnya. Informasi ini dianggap esensial agar kamus dapat digunakan secara efektif.
 
 Ditemukan dua dialek utama dalam bahasa Gayo, dialek Laut (Gayo Deret) dan dialek Gayo Lues (yang juga mencakup, hingga batas tertentu, wilayah Lokop- Serbejadi). Kedua dialek utama ini di dalam kamus diberi tanda masing-masing dengan L (untuk Laut) dan GL (untuk Gayo Lues).
@@ -47,6 +49,7 @@ Di Lokop Serbejadi (Aceh Timur), bahasa yang digunakan adalah bentuk campuran de
 Bunyi dan Ejaan. Sistem bunyi bahasa Gayo mencakup bunyi-bunyi berikut: (belum dilakukan penyesuaian dengan EYD - untuk menjaga ketelusuran informasi dari buku asli)
 
 Konsonan:
+---
 - k, ء (hamzah), g, ng  
 - tj, dj, nj  
 - t, d, n  
@@ -56,7 +59,7 @@ Konsonan:
 - s dan h
 
 Vokal: - a, ö, i, é, è, oe, ō, ò, dan ĕ
-
+---
 Diftong: - ai atau (lebih sering) öi, dan au
 
 1. Bunyi "k" dalam dialek Laut (L):
