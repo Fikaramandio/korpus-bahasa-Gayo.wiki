@@ -1,3 +1,18 @@
+### 📖 Kamus Gayo - Belanda Terjemahan
+- [Kata Pengantar](Kata-Pengantar)
+- [Penjelasan](Penjelasan)
+  - **Konsonan**  
+  - **Vokal**  
+  - **Diftong**  
+    - [Pengucapan S dan H](Pengucapan-S-H)
+    - [Vokal A](Vokal-A)
+    - [Vokal E](Vokal-E)
+- **Perubahan Bunyi**  
+  - [1. Pelafalan Bunyi "ë"](Pelafalan-Bunyi-ë)
+  - [2. Perubahan Bunyi "ë"](Perubahan-Bunyi-ë)
+
+
+
 # **KAMUS GAYO-BELANDA**
 
 dengan
