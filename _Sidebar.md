@@ -1,0 +1,11 @@
+### 📖 Kamus Bahasa Gayo - Indonesia
+- [Kata Pengantar](./Kata-Pengantar)
+- [Penjelasan Kamus](./Penjelasan-Kamus)
+- **Abjad**  
+  - [A](./A)  
+  - [B](./B)  
+  - [C](./C)  
+  - [D](./D)  
+  - [E](./E)  
+  - ...  
+  - [Z](./Z)
