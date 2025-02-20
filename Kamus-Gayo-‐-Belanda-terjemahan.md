@@ -1,32 +1,9 @@
-### **KAMUS GAYO-BELANDA**
+# KAMUS GAYO-BELANDA
+dengan Register Belanda - Gayo oleh Dr. G.A.J. HAZEU
+DITERBITKAN ATAS PERINTAH KANTOR PERCETAKAN NEGARA BATAVIA - 1907
 
-dengan
-Register Belanda - Gayo
-oleh
-Dr. G.A.J. HAZEU
-DITERBITKAN ATAS PERINTAH
-KANTOR PERCETAKAN NEGARA
-BATAVIA
-1907
----
-# Pengantar Redaksi 
-- [Kata Pengantar](Kata-Pengantar)
-- [Penjelasan](Penjelasan)
-  - **Konsonan**  
-  - **Vokal**  
-  - **Diftong**  
-    - [Pengucapan S dan H](Pengucapan-S-H)
-    - [Vokal A](Vokal-A)
-    - [Vokal E](Vokal-E)
-- **Perubahan Bunyi**  
-  - [1. Pelafalan Bunyi "ë"](Pelafalan-Bunyi-ë)
-  - [2. Perubahan Bunyi "ë"](Perubahan-Bunyi-ë)
-
-
-
-
-----------------------------------------------------------------------------
-Catatan; ini adalah terjemahan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhnya mengikuti standar EYD (Ejaan bahasa Indonesia yang disempurnakan).
+### Pengantar Redaksi
+ini adalah terjemahan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhnya mengikuti standar EYD (Ejaan bahasa Indonesia yang disempurnakan).
 Beberapa kata saat ini sudah sangat jarang atau sama sekali tidak pernah digunakan lagi (punah).
 Ada pula kata yang telah berubah dari aslinya, seperti 'bedne' saat ini hampir tidak pernah lagi terdengar kecuali beberapa orang tua yang telah berusia diatas 70 tahun yang masih menggunakan (terdengar) menyebut kata tersebut yang berarti "semua" saat ini kata bedne lebih lazim terdengar dengan "bewen e" atau "bewene". Dalam penerjemahan kamus ini ada kemungkinan akan digunakan keduanya, kata Gayo zaman dahulu dan yang lazim digunakan sekarang dengan maksud jika ada yang melakukan penelitian atau penelusuran dokumen tetap dapat digunakan, meski sebagian besar akan dilakukan penyesuaian penulisan dengan EYD agar dapat dipelajri lebih lanjut dan dapat difahami oleh generasi yang lebih baru.
 sebagian terjemhan akan saya tambahkan komentar, jika menurut saya itu diperlukan. jika komentar yang saya berikan menimbulkan paradoks silahkan rujuk tulisan asli dari kamus ini. 
@@ -34,26 +11,9 @@ Kamus ini juga saya maksudkan sebagai salah satu sumber untuk kelengkapan korpus
 
 Seluruh atau sebagian isi kamus ini dapat dimanfaatkan oleh siapa saja dengan atau tanpa izin dari saya, terutama untuk tujuan ilmiah dan penelitian yang berhubungan dengan Gayo.
 
-Semoga Bermanfaat : Zulfikar Ahmad - Aman Dio   
-
-
+Semoga Bermanfaat : Zulfikar Ahmad - Aman Dio    
 ***
-
-<details>
-  <summary style="cursor: pointer; font-weight: bold;">Terjemahan Kamus Gayo ‐ Belanda</summary>
-  <ul>
-    <li><a href="#kata-pengantar">Kata Pengantar</a></li>
-    <li><a href="#penjelasan">Penjelasan</a></li>
-    <li><a href="#a">A</a></li>
-    <li><a href="#b">B</a></li>
-    <li><a href="#c">C</a></li>
-  </ul>
-</details>
-
----
-
-## <a id="kata-pengantar"></a>Kata Pengantar
----
+### [Kata Pengantar](Kata-Pengantar) - penulis
 
 Orang-orang Gayo, tanah mereka, dan bahasa mereka hampir tidak diperhatikan sampai beberapa waktu yang lalu: sedikit sekali yang diketahui tentang tanah mereka, dan informasi itu masih sangat tidak dapat diandalkan; bahasa mereka benar-benar tidak dikenal. Namun, pada tahun-tahun pertama abad ini, tiba-tiba terjadi perubahan dalam keadaan tersebut, dan ini terutama disebabkan oleh inisiatif serta kerja keras perintis dari Dr. Snouck Hurgronje.
 
@@ -75,6 +35,18 @@ Merupakan suatu kebutuhan bagi saya untuk menyampaikan rasa terima kasih yang me
 Weltevreden (Jakarta Pusat), 20 November 1907.
 
 G.A.J. HAZEU.
+***
+- [Penjelasan](Penjelasan)
+  - **Konsonan**  
+  - **Vokal**  
+  - **Diftong**  
+    - [Pengucapan S dan H](Pengucapan-S-H)
+    - [Vokal A](Vokal-A)
+    - [Vokal E](Vokal-E)
+- **Perubahan Bunyi**  
+  - [1. Pelafalan Bunyi "ë"](Pelafalan-Bunyi-ë)
+  - [2. Perubahan Bunyi "ë"](Perubahan-Bunyi-ë)
+
 
 ## <a id="penjelasan"></a>Penjelasan
 ---
