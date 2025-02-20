@@ -10,9 +10,9 @@ BATAVIA
 1907
 
 ----------------------------------------------------------------------------
-Catatan; ini adalah terjemahan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhny amengikuti standar EYD (Ejaan bahasa Indonesia yang di sempurnakan).
+Catatan; ini adalah terjemahan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhnya mengikuti standar EYD (Ejaan bahasa Indonesia yang disempurnakan).
 Beberapa kata saat ini sudah sangat jarang atau sama sekali tidak pernah digunakan lagi (punah).
-Ada pula kata yang telah berubah dari aslinya, seperti 'bedne' saat ini hampor tidak pernah lagi terdengar jecuali beberapa orang tua yang telah berusia diatas 70 tahun yang masih menggunakan (terdengar) menyebut kata tersebut yang berarti "semua" saat ini kata bedne lebih lazim terdengar dengan "bewen e" atau "bewene". Dalam penerjemahan kamus ini ada kemungkinan akan digunakan keduanya, kata Gayo zaman dahulu dan yang lazim digunakan sekarang dengan maksud jika ada yang melakukan penelitian atau penelusuran dokumen tetap dapat digunakan, meski sebagian besar akan dilakukan penyesuaian penulisan dengan EYD agar dapat dipelajri lebih lanjut dan dapat difahami oleh generasi yang lebih baru.
+Ada pula kata yang telah berubah dari aslinya, seperti 'bedne' saat ini hampir tidak pernah lagi terdengar kecuali beberapa orang tua yang telah berusia diatas 70 tahun yang masih menggunakan (terdengar) menyebut kata tersebut yang berarti "semua" saat ini kata bedne lebih lazim terdengar dengan "bewen e" atau "bewene". Dalam penerjemahan kamus ini ada kemungkinan akan digunakan keduanya, kata Gayo zaman dahulu dan yang lazim digunakan sekarang dengan maksud jika ada yang melakukan penelitian atau penelusuran dokumen tetap dapat digunakan, meski sebagian besar akan dilakukan penyesuaian penulisan dengan EYD agar dapat dipelajri lebih lanjut dan dapat difahami oleh generasi yang lebih baru.
 sebagian terjemhan akan saya tambahkan komentar, jika menurut saya itu diperlukan. jika komentar yang saya berikan menimbulkan paradoks silahkan rujuk tulisan asli dari kamus ini. 
 Kamus ini juga saya maksudkan sebagai salah satu sumber untuk kelengkapan korpus bahasa Gayo.
 
@@ -660,4 +660,38 @@ Dalam bahasa Gayo, perbandingan dapat dinyatakan dengan cara-cara berikut:
    - **diri**: Diri sendiri (digunakan dalam konteks timbal balik).
 
 - **Intonasi**: Seperti yang disebutkan sebelumnya, intonasi sangat penting dalam bahasa Gayo untuk menentukan makna dan nada suatu kalimat.
+
+## A
+
+A. 
+1. Penggunaan "e" sebagai interjeksi
+---
+"e" dalam bahasa Gayo digunakan sebagai kata seru (interjeksi) yang mengindikasikan persetujuan, konfirmasi, atau penegasan. Penggunaannya mirip dengan kata "bòh", "nòh", dan "nō" dalam bahasa sehari-hari. Contoh kalimatnya adalah sebagai berikut:
+    • beta **ke**? — A, beta le "apakah seperti ini - ya, seperti itu"
+    • ku ini **ke** kam? — "Apakah kamu datang ke sini?"
+    • bloh **pe** ko ku so kase. — "Pergilah kamu ke sana nanti."
+
+Selain itu, "A" digunakan untuk menyatakan persetujuan terhadap suatu hal atau untuk menegaskan suatu pernyataan yang sudah disepakati, mirip dengan penggunaan "ei" yang juga menunjukkan persetujuan.
+
+2. Penggunaan "a" dan "e" sebagai kata tunjuk atau penanda
+---
+Kedua kata ini berfungsi sebagai enklitika demonstratif yang dapat digunakan bergantian, tetapi pilihan antara "a" dan "e" terkadang dipengaruhi oleh alasan eufonik (suara). Secara umum, baik "a" maupun "e" digunakan sebagai bentuk pengganti kata tunjuk dalam bahasa sehari-hari, meskipun dalam beberapa kasus mereka bertindak sebagai kata sandang yang lemah. Misalnya:
+    • Jema si nebang **a** (atau o) — "Orang yang sedang menebang kayu di sana."
+    • Gere i pengedne pri ku **a** — "Dia tidak mengindahkan apa yang saya katakan."
+    • **[Cěmul]_(#cemul)** oya i was **a** sanahen? — "cemul yang itu disebelah mana" 
+    • Sisihen, si lah **a** ke atawa si iwih e ke? — "yang mana. yang ditengahkah atau yang ditepinyakah" 
+    • Ku ukedne bloh **é**, — "Dia pergi ke hulu." - saat ini lebih lazim ditulis dengan uken
+Pada contoh kalimat tersebut, "a" dan "e" digunakan untuk menunjuk kepada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia.
+
+3. Penggunaan "a" sebagai pengganti sufiks -é
+---
+Dalam beberapa dialek, "a" menggantikan sufiks "-é" pada kata-kata yang diakhiri dengan vokal "é". Hal ini terlihat pada contoh-contoh kalimat berikut:
+    • Sakit até **a** — "Dia merasa kesal, terganggu."
+    • Hingge kedik reje, sebep penge *e* ling ni kambing o — Reje sampai tertawa mendengar suara kambing itu
+    • Wih kol ini male ilipei **e** — Dia ingin menyeberangi sungai besar ini
+  Dalam kalimat-kalimat ini, **"a"** digunakan untuk menggantikan sufiks "-e" yang biasa muncul dalam kata kerja atau bentuk tertentu.
+  
+  
+  <a id-'cemuk'></a>
+  ###CEMUL atau cembul: Kotak bundar yang terbuat dari kayu (biasanya kayu nangka) atau tanduk, dengan tutup yang pas menutupinya, digunakan untuk menyimpan benda berharga, terutama perhiasan. Cemul ini kemudian disimpan lagi di dalam peti kul (peti besar)
 
