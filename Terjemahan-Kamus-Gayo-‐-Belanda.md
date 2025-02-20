@@ -320,14 +320,14 @@ Fenomena ini menunjukkan fleksibilitas dalam sistem fonologi bahasa Gayo, yang m
        **taan** di samping **tan** (bandingkan dengan **tahan**);  
        **saah** di samping **sah** (bandingkan dengan **sawah**).
 
-#### **Vokal Ö**
+#### **Vokal E**
 
 1. **E:** Bunyi **e** dalam bahasa Gayo mirip dengan **e** dalam bahasa Jerman (seperti dalam kata **heren** atau **gettlich**), tetapi cenderung sedikit condong ke arah bunyi **a**.
    - Cara paling murni untuk mengucapkan **e** adalah dengan menutup mulut seolah-olah ingin mengucapkan **e** dalam bahasa Jerman, lalu mencoba menghasilkan bunyi **a**.
    - Bunyi **e** tampaknya selalu berasal dari **a**, baik dalam suku kata terbuka maupun tertutup, dan sering kali bergantian dengan **a** dalam banyak kata, baik secara dialektal maupun individual.
    - Hal ini berlaku untuk suku kata terakhir dari sebuah kata dasar, baik terbuka maupun tertutup, serta untuk suku kata kedua terakhir jika suku kata terakhir juga memiliki bunyi **e**.
 
-2. **Kata dengan Ö vs. A:**
+2. **Kata dengan E vs. A:**
    - Ada beberapa kata di mana **a** tidak pernah diucapkan sebagai **e**:
      - Contoh: **ama**, **awal**, **rawan**, **mata**, **nyanya**, **gĕral**.
    - Namun, ada banyak kata lain di mana **e** selalu terdengar:
@@ -514,4 +514,150 @@ Berikut adalah contoh penggunaan kata kerja turunan dengan prefiks dan sufiks te
    - **nge kutĕkaren**: "sudah kubuang."
    - **i pĕtumpit é anaké**: "Dia terus-menerus memangku anaknya."
    - **i pĕkĕmèlè aku**: "Dia membuatku malu."
+
+### 1. **Bentuk Kata Kerja Tidak Terkonjugasi**
+   - Selain kata kerja yang dapat dikonjugasi (**vervugde werkwoorden**), ada juga bentuk kata kerja tidak terkonjugasi (**onvervugde transitieve werkwoordsvorm**) yang dibuat dengan menambahkan **neusklank (nasal awalan)**, kadang-kadang diawali oleh prefiks **mĕ-**, sebelum kata kerja.
+   - Bentuk ini sering disebut sebagai **bentuk aktif-transitif** dalam tata bahasa lama.
+   - Penggunaan bentuk ini:
+     1. Ketika ada penekanan khusus pada subjek.
+     2. Ketika objek dipahami secara samar, umum, atau tidak spesifik.
+   - Dalam kamus bahasa Gayo, setiap kata dasar yang berfungsi sebagai kata kerja terkonjugasi juga mencantumkan bentuk tidak terkonjugasinya.
+
+   Contoh:
+   - Kata kerja terkonjugasi: **kubli** ("aku membeli").
+   - Bentuk tidak terkonjugasi: **mĕ-bli** atau **ng-bli** ("membeli sesuatu secara umum").
+
+### 2. **Penyataan Waktu (Tenses)**
+Dalam bahasa Gayo, waktu (tenses) dinyatakan dengan menggunakan **kata bantu (hulpwoorden)**:
+   - **Nge** (atau **ngge**): Untuk waktu lampau (verleden tijd).
+     - Contoh: **Nge kubli** ("Aku telah membeli").
+   - **Tĕngah**: Untuk waktu sekarang (tegenwoordigen tijd).
+     - Contoh: **Tĕngah kubli** ("Aku sedang membeli").
+   - **Malé**: Untuk waktu mendatang (tukomenden tijd).
+     - Contoh: **Malé kubli** ("Aku akan membeli").
+
+---
+
+### 3. **Modus (Cara Pengungkapan Perintah, Permintaan, atau Keharusan)**
+Bahasa Gayo memiliki berbagai cara untuk menyatakan modus, seperti perintah langsung, permintaan halus, atau keharusan. Berikut adalah contoh-contohnya:
+
+#### a. **Perintah Langsung**
+   - **Blōh!**: "Pergilah!"
+   - **Blōh kòné!**: "Pergilah ke sana!"
+
+#### b. **Perintah Kurang Tegas**
+   - **Blōh kō k'óné.**: "Pergilah kamu ke sana." (Lebih lembut daripada "Blōh kòné!")
+
+#### c. **Permintaan Halus**
+   - **Blōh pé kō k'oné kĕdjep.**: "Cobalah pergi ke sana sebentar." (Sikap ramah)
+   - **Cube pé blōh k'óné kō kĕdjep.**: "Ayo, cobalah pergi ke sana sebentar." (Lebih halus lagi)
+
+#### d. **Permintaan Sangat Sopan**
+   - **Kutirō langkah mè blōh ku sō kĕdjep.**: "Saya memohon dengan hormat agar Anda bersedia pergi ke sana sebentar." (Sangat sopan)
+
+#### e. **Keharusan**
+   - **Blōh le kō pé.**: "Kamu juga harus pergi."
+
+#### f. **Izin atau Penawaran**
+   - **Blōh mi.**: "Kalau begitu, pergilah."
+   - **Aku padi blōh, nti mi kō (atau: gere dalih kō).**: "Biarkan aku saja yang pergi, kamu tidak perlu pergi."
+
+
+### 4. **Peran Intonasi**
+Dalam bahasa Gayo, **intonasi** (cara mengucapkan kalimat) sangat penting dalam menyampaikan makna, terutama dalam konteks perintah atau permintaan. Misalnya:
+   - Perintah keras: **Blōh kòné!** ("Pergilah ke sana!")
+   - Permintaan halus: **Cube pé blōh k'óné kō kĕdjep.** ("Ayo, cobalah pergi ke sana sebentar.")
+
+Intonasi dapat membuat perintah terdengar lebih tegas atau lebih lembut, tergantung pada situasi.
+
+### 1. **Perintah, Permintaan, dan Larangan**
+Bahasa Gayo memiliki berbagai cara untuk menyampaikan perintah, permintaan, atau larangan, dengan tingkat kelembutan yang bervariasi. Berikut adalah contoh-contohnya:
+
+#### a. **Perintah**
+   - **Unuhen (atau iunuhen)!**: "Bunuh lah!"
+   - **[i]unuhen kō!**: "kamu Bunuhlah!" (Lebih lembut daripada versi pertama).
+   - **Kuunuhen mi!**: "kubunuh saja."
+   - **Iunuhen ama!**: "dibunuh ayah!"
+
+#### b. **Permintaan Halus**
+   - **Osankō pé ku anak ku ini!**: "Tolong, berikan ini kepada anakku."
+   - **Ayònkō pé luju ini ku wan sarungé a!**: "Masukkanlah pisau ini ke dalam sarungnya."
+
+#### c. **Larangan**
+   - **Nti blōh!**: "Jangan pergi!"
+   - **Nti blōh kō!**: "Jangan kamu pergi!" (Lebih lembut daripada versi pertama).
+   - **Nti (i)unuhen [ke]!**: "Jangan bunuh dia!"
+   - **Nti mi blōh kō!**: "tidak udah pergi kamu."
+   - **Nti mòkòt-mòkòt!**: "Jangan terlalu lama!"
+   - **Nti pé bĕta buet mu lang-lang!**: "Jangan seperti itu kamu lakukan lain kali!"
+
+#### d. **Ungkapan Harapan**
+   - **Buge-buge jeger tir kō!**: "Semoga kamu cepat sembuh."
+   - **Kaya kire aku, kati kubli kude si jĕròh-djĕròh hé!**: "Semoga aku kaya, agar dapat kubeli kuda yang paling bagus."
+
+#### e. **Permintaan untuk Bertindak**
+   - **Itòskō pé sarung n lujung ku, glah djĕròh bes!**: "Buatkan sarung pisauku sebaik mungkin"
+   - **Glah aku blōh sĕrĕlō 'ni, nti mi lang!**: "Biarkan aku pergi saja hari, jangan besok!"
+
+#### f. **Instruksi atau Nasihat**
+   - **Nti tir-tir kō rĕmalan, glah arih-arih póra!**: "Jangan terlalu cepat kamu berjalan, lebih baik pelan-pelan saja."
+   - **Nti geip-geip kō blōh!**: "Jangan pergi terlalu jauh!"
+   - **Nti geib tu blōh kō!**: "Jangan terlalu jauh kamu pergi (melebihi batas yang diizinkan)!"
+
+### 2. **Cara Menyatakan Perbandingan**
+Dalam bahasa Gayo, perbandingan dapat dinyatakan dengan cara-cara berikut:
+
+#### a. **Sama Besar/Sama Tinggi**
+   - **Anak ku urum anak mu dés kōlé.**  : anak saya dengan anak mu sama besarnya
+     Atau: **Anak ku dés kōl é urum anak mu.** : Anak ku sama besar dengan anak mu 
+
+#### b. **Lebih Besar/Lebih Tinggi**
+   - **Wé kōlen ari aku.**  dia lebih besar dari saya
+ 
+#### c. **Paling Besar/Paling Tinggi**
+   - **I wan kawan óya, wé si pĕkōl.** - Dalam kelompok itu dia terbesar 
+     Atau: **wé si pĕkōl né (dia paling besar), kōl pĕdih (besar sekali), mbèh kelé (habis kal-nya ; kal alat ukur).**  , 
+     
+#### d. **Terlalu Besar/Terlalu Jauh**
+   - **Kōl tu.**: "Terlalu besar."
+   - **Geip tu.**: "Terlalu jauh."
+   - **Nti geip-geip kō blōh!**: "Jangan jauh-jauh kamu pergih!"
+   - **Nti geib tu blōh kō!**: "Jangan terlalu jauh kamu pergi."
+
+### 3. **Pronomina (Kata Ganti)**
+
+#### a. **Kata Ganti Penunjuk**
+   - **ini**: Ini.
+   - **òya, a, e**: Itu.
+   - **sō**: Ini (lebih dekat).
+   - **sé**: Itu (lebih jauh).
+   - **si, sie, sine**: Kata ganti penunjuk lainnya.
+
+#### b. **Kata Ganti Pribadi**
+   - **aku**: Aku (sebagai subjek).
+   - **kami**: Kami (aku dan orang lain, tidak termasuk pendengar).
+   - **kite**: Kami (aku dan pendengar).
+   - **ke, kam**: Kamu (kalian).
+   - **wé**: Dia (subjek).
+
+#### c. **Kata Ganti Kepemilikan**
+   - **-ku**: Milikku.
+   - **[ni] kami, te**: Milik kami.
+   - **-mu**: Milikmu.
+   - **-mè**: Milikmu (untuk bentuk formal).
+   - **-é**: Miliknya.
+
+#### d. **Kata Ganti Tanya**
+   - **sa, sana, si**: Apa, siapa, mana.
+
+#### e. **Kata Ganti Relatif**
+   - **si**: Yang (digunakan untuk merujuk pada subjek atau objek tertentu).
+
+#### f. **Kata Ganti Tak Tentu**
+   - **barang**: Sesuatu (tidak spesifik).
+
+#### g. **Kata Ganti Resiprokal**
+   - **diri**: Diri sendiri (digunakan dalam konteks timbal balik).
+
+- **Intonasi**: Seperti yang disebutkan sebelumnya, intonasi sangat penting dalam bahasa Gayo untuk menentukan makna dan nada suatu kalimat.
 
