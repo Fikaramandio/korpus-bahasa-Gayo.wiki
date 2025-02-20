@@ -23,11 +23,20 @@ Semoga Bermanfaat : Zulfikar Ahmad - Aman Dio
 
 ***
 
+<details>
+  <summary style="cursor: pointer; font-weight: bold;">Terjemahan Kamus Gayo ‐ Belanda</summary>
+  <ul>
+    <li><a href="#kata-pengantar">Kata Pengantar</a></li>
+    <li><a href="#penjelasan">Penjelasan</a></li>
+    <li><a href="#a">A</a></li>
+    <li><a href="#b">B</a></li>
+    <li><a href="#c">C</a></li>
+  </ul>
+</details>
 
+---
 
-
-
-## **KATA PENGANTAR**
+## <a id="kata-pengantar"></a>Kata Pengantar
 ---
 
 Orang-orang Gayo, tanah mereka, dan bahasa mereka hampir tidak diperhatikan sampai beberapa waktu yang lalu: sedikit sekali yang diketahui tentang tanah mereka, dan informasi itu masih sangat tidak dapat diandalkan; bahasa mereka benar-benar tidak dikenal. Namun, pada tahun-tahun pertama abad ini, tiba-tiba terjadi perubahan dalam keadaan tersebut, dan ini terutama disebabkan oleh inisiatif serta kerja keras perintis dari Dr. Snouck Hurgronje.
@@ -51,8 +60,7 @@ Weltevreden (Jakarta Pusat), 20 November 1907.
 
 G.A.J. HAZEU.
 
-
-## PENJELASAN
+## <a id="penjelasan"></a>Penjelasan
 ---
 Kajian tata bahasa Gayo belum tersedia, sehingga dirasa perlu untuk menyusun penjelasan singkat tentang beberapa aspek penting dari struktur bahasa Gayo. Hal ini bertujuan untuk membantu pengguna kamus memahami cara kerja bahasa Gayo, seperti aturan pembentukan kata, susunan kalimat, dan elemen-elemen dasar lainnya. Informasi ini dianggap esensial agar kamus dapat digunakan secara efektif.
 
@@ -661,11 +669,12 @@ Dalam bahasa Gayo, perbandingan dapat dinyatakan dengan cara-cara berikut:
 
 - **Intonasi**: Seperti yang disebutkan sebelumnya, intonasi sangat penting dalam bahasa Gayo untuk menentukan makna dan nada suatu kalimat.
 
-## A
 
-A. 
-1. Penggunaan "e" sebagai interjeksi
+## <a id="a"></a>A
 ---
+-**A.**
+**1. Penggunaan "e" sebagai interjeksi**
+
 "e" dalam bahasa Gayo digunakan sebagai kata seru (interjeksi) yang mengindikasikan persetujuan, konfirmasi, atau penegasan. Penggunaannya mirip dengan kata "bòh", "nòh", dan "nō" dalam bahasa sehari-hari. Contoh kalimatnya adalah sebagai berikut:
     • beta **ke**? — A, beta le "apakah seperti ini - ya, seperti itu"
     • ku ini **ke** kam? — "Apakah kamu datang ke sini?"
@@ -673,18 +682,17 @@ A.
 
 Selain itu, "A" digunakan untuk menyatakan persetujuan terhadap suatu hal atau untuk menegaskan suatu pernyataan yang sudah disepakati, mirip dengan penggunaan "ei" yang juga menunjukkan persetujuan.
 
-2. Penggunaan "a" dan "e" sebagai kata tunjuk atau penanda
----
+**2. Penggunaan "a" dan "e" sebagai kata tunjuk atau penanda**
+
 Kedua kata ini berfungsi sebagai enklitika demonstratif yang dapat digunakan bergantian, tetapi pilihan antara "a" dan "e" terkadang dipengaruhi oleh alasan eufonik (suara). Secara umum, baik "a" maupun "e" digunakan sebagai bentuk pengganti kata tunjuk dalam bahasa sehari-hari, meskipun dalam beberapa kasus mereka bertindak sebagai kata sandang yang lemah. Misalnya:
     • Jema si nebang **a** (atau o) — "Orang yang sedang menebang kayu di sana."
     • Gere i pengedne pri ku **a** — "Dia tidak mengindahkan apa yang saya katakan."
-    • **[Cěmul]_(#cemul)** oya i was **a** sanahen? — "cemul yang itu disebelah mana" 
+    • <a href="#cemul">cemul</a> oya i was **a** sanahen? — "cemul yang itu disebelah mana" 
     • Sisihen, si lah **a** ke atawa si iwih e ke? — "yang mana. yang ditengahkah atau yang ditepinyakah" 
     • Ku ukedne bloh **é**, — "Dia pergi ke hulu." - saat ini lebih lazim ditulis dengan uken
 Pada contoh kalimat tersebut, "a" dan "e" digunakan untuk menunjuk kepada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia.
 
-3. Penggunaan "a" sebagai pengganti sufiks -é
----
+**3. Penggunaan "a" sebagai pengganti sufiks -é**
 Dalam beberapa dialek, "a" menggantikan sufiks "-é" pada kata-kata yang diakhiri dengan vokal "é". Hal ini terlihat pada contoh-contoh kalimat berikut:
     • Sakit até **a** — "Dia merasa kesal, terganggu."
     • Hingge kedik reje, sebep penge *e* ling ni kambing o — Reje sampai tertawa mendengar suara kambing itu
@@ -692,6 +700,13 @@ Dalam beberapa dialek, "a" menggantikan sufiks "-é" pada kata-kata yang diakhir
   Dalam kalimat-kalimat ini, **"a"** digunakan untuk menggantikan sufiks "-e" yang biasa muncul dalam kata kerja atau bentuk tertentu.
   
   
-  <a id-'cemuk'></a>
-  ###CEMUL atau cembul: Kotak bundar yang terbuat dari kayu (biasanya kayu nangka) atau tanduk, dengan tutup yang pas menutupinya, digunakan untuk menyimpan benda berharga, terutama perhiasan. Cemul ini kemudian disimpan lagi di dalam peti kul (peti besar)
+
+
+## <a id="b"></a>B
+---
+
+## <a id="c"></a>C
+---
+<a id="cemul"></a>
+**CEMUL** atau cembul: Kotak bundar yang terbuat dari kayu (biasanya kayu nangka) atau tanduk, dengan tutup yang pas menutupinya, digunakan untuk menyimpan benda berharga, terutama perhiasan. Cemul ini kemudian disimpan lagi di dalam peti kul (peti besar)
 
