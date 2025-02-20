@@ -74,11 +74,11 @@ Bunyi dan Ejaan. Sistem bunyi bahasa Gayo mencakup bunyi-bunyi berikut: (belum d
 - j, w  
 - s dan h
 
-Vokal: 
+### Vokal: 
 ---
 - a, ö, i, é, è, oe, ō, ò, dan ĕ
 
-Diftong: 
+### Diftong: 
 ---
 - ai atau (lebih sering) öi, dan au
 
@@ -102,36 +102,36 @@ Dalam kamus ini, penandaan hamzah hanya dilakukan jika bunyi tersebut ada dalam 
 Bunyi ini adalah variasi khusus dari hamzah yang memiliki elemen nasal (mirip dengan pengucapan "n" atau "ng" yang terhubung dengan hamzah).
 Karena jarang muncul, ia diberi lambang khusus (ع) untuk membedakannya dari hamzah biasa. Contohnya adalah kata paعè, di mana bunyi nasal-hamzah ini menjadi ciri khas pengucapannya.
 
-A. Bahasa Gayo memiliki variasi bunyi konsonan yang khas, dengan beberapa perbedaan halus dibandingkan bahasa Belanda atau Indonesia. Misalnya, g, tj, dj, dan d memiliki keunikan tersendiri dalam pengucapannya. Sementara itu, bunyi hidung (ng, nj, n, m) menunjukkan karakteristik nasal yang menjadi ciri penting dalam sistem bunyi bahasa Gayo.
+A. Bahasa Gayo memiliki variasi bunyi konsonan yang khas, dengan beberapa perbedaan halus dibandingkan bahasa Belanda atau Indonesia. Misalnya, g, tj, dj, dan d memiliki keunikan tersendiri dalam pengucapannya. Sementara itu, bunyi hidung (ng, ny, n, m) menunjukkan karakteristik nasal yang menjadi ciri penting dalam sistem bunyi bahasa Gayo.
 1. g: Diucapkan seperti huruf g dalam bahasa Prancis, yang memiliki bunyi "lembut" atau mirip dengan gh dalam beberapa dialek Arab. Bunyi ini berbeda dari g keras dalam bahasa Indonesia (seperti dalam kata "gigi").
-2. tj dan dj: Kedua bunyi ini diucapkan seperti dalam bahasa Melayu:  
-- tj mirip dengan ch dalam bahasa Inggris ("church").  
-- dj mirip dengan j dalam bahasa Inggris ("judge").  
+2. c dan j : Kedua bunyi ini diucapkan seperti dalam bahasa Melayu:  
+- c mirip dengan ch dalam bahasa Inggris ("church").  
+- j mirip dengan j dalam bahasa Inggris ("judge").  
 3. t: Diucapkan seperti t dalam bahasa Belanda atau Indonesia, yaitu dengan bunyi yang jelas dan tajam.
 4. d: Bunyinya sedikit lebih halus dan lembut dibandingkan dengan d dalam bahasa Belanda atau Indonesia. Ada nuansa yang lebih "tipis" dalam pengucapannya.
 5. p: Diucapkan seperti p dalam bahasa Belanda atau Indonesia, yaitu dengan bunyi yang tegas dan tidak lemah.
 6. b: Bunyinya lebih lembut dibandingkan dengan b dalam bahasa Belanda atau Indonesia. Ada kesan yang lebih ringan dalam pengucapannya.
 7. Bunyi hidung (neusklanken): ng, nj, n, dan m: Keempat bunyi ini memiliki beberapa sifat yang sama karena semuanya melibatkan getaran di rongga hidung (resonansi nasal).  
 - ng: Mirip dengan bunyi ng dalam kata "singer" (bahasa Inggris) atau "nganu" (bahasa Jawa).  
-- nj: Mirip dengan ny dalam kata "canyon" (bahasa Inggris) atau "nyanyi" (bahasa Indonesia).  
+- ny: Mirip dengan ny dalam kata "canyon" (bahasa Inggris) atau "nyanyi" (bahasa Indonesia).  
 - n dan m: Diucapkan seperti biasa dalam bahasa Belanda atau Indonesia, tetapi dengan resonansi nasal yang lebih terasa.
 
 Bunyi hidung tidak hanya memengaruhi cara pengucapan konsonan itu sendiri, tetapi juga dapat "mewarnai" vokal berikutnya dengan resonansi nasal. Fenomena ini adalah salah satu ciri khas fonetik dalam bahasa Gayo, di mana vokal yang muncul setelah konsonan nasal dapat terdengar lebih "bernasal" dibandingkan jika tidak dipengaruhi oleh konsonan tersebut.
 Contoh lain yang serupa bisa ditemukan dalam pola pembentukan kata lainnya, di mana vokal beradaptasi dengan kehadiran konsonan nasal untuk menciptakan variasi bunyi yang khas dalam bahasa ini.
 
-Bunyi hidung (neusklanken) seperti ng, nj, n, dan m terkadang memberikan pengaruh nasal (hidung) pada vokal yang mengikuti setelahnya. Sebagai contoh: Dalam kata majó (saat ini ditulis mayo) dan najö (nayo), kedua kata ini berasal dari akar kata ajō (ayo = masuk), tetapi karena pengaruh nasal dari konsonan sebelumnya (m dalam majó dan n dalam najö), vokal a menjadi lebih bernasal.
+Bunyi hidung (neusklanken) seperti ng, ny, n, dan m terkadang memberikan pengaruh nasal (hidung) pada vokal yang mengikuti setelahnya. Sebagai contoh: Dalam kata mayó dan nayo, kedua kata ini berasal dari akar kata ayo (= masuk), tetapi karena pengaruh nasal dari konsonan sebelumnya (m dalam mayó dan n dalam nayö), vokal a menjadi lebih bernasal.
 
 B. Kombinasi antara konsonan nasal (m, n, ng) dengan konsonan lainnya sangat lazim dalam bahasa Gayo dan diucapkan sebagai satu kesatuan bunyi. Untuk memudahkan pengucapan, terkadang ditambahkan vokal pendek ĕ di awal kata, terutama jika kombinasi tersebut muncul setelah imbuhan yang berakhir dengan konsonan. Fenomena ini mencerminkan fleksibilitas fonetik dan morfologis dalam bahasa Gayo, serta menunjukkan bagaimana sistem bunyi dalam bahasa ini beradaptasi untuk menjaga kelancaran pengucapan.
 Kombinasi antara sebuah konsonan nasal (seperti n, m, atau ng) dengan konsonan lain yang keras atau lembut, termasuk s, sangat umum dalam bahasa Gayo. Kombinasi ini diucapkan sebagai satu kesatuan bunyi (kluster konsonan). Berikut adalah beberapa karakteristik dan contohnya:
-1. Pengucapan sebagai satu kesatuan bunyi: Kombinasi seperti mp, ntj, nt, mb, nd, dan sebagainya diucapkan secara cepat dan mulus, tanpa jeda di antara konsonan-konsonan tersebut.
+1. Pengucapan sebagai satu kesatuan bunyi: Kombinasi seperti mp, nc, nt, mb, nd, dan sebagainya diucapkan secara cepat dan mulus, tanpa jeda di antara konsonan-konsonan tersebut.
    - Contoh:
-     - mpoes diucapkan sebagai satu suku kata: mp-oes.
-     - ntjara diucapkan sebagai ntj-ara.
+     - mpus diucapkan sebagai satu suku kata: mp-us.
+     - ncara diucapkan sebagai nc-ara.
      - bingki diucapkan sebagai bi-ngki.
 2. Penambahan vokal ĕ (voorslag): Pada awal kata, terutama setelah imbuhan yang berakhir dengan konsonan, kombinasi kluster konsonan ini kadang-kadang disisipi oleh vokal pendek ĕ untuk memudahkan pengucapan.
    - Contoh:
-     - mpoes bisa diucapkan sebagai ĕmpoes.
-     - ntjara bisa diucapkan sebagai ĕntjara.
+     - mpus bisa diucapkan sebagai ĕmpus.
+     - ncara bisa diucapkan sebagai ĕncara.
      - ntóng bisa diucapkan sebagai ĕntóng.
 3. Contoh dalam konteks morfologi:Dalam pembentukan kata melalui proses afiksasi (penambahan awalan, sisipan, atau akhiran), kombinasi nasal + konsonan tetap dipertahankan sebagai satu kesatuan bunyi.
      - mĕnĕmbah berasal dari mën+mbah, tetapi diucapkan sebagai mĕ-nĕm-bah.
@@ -139,15 +139,16 @@ Kombinasi antara sebuah konsonan nasal (seperti n, m, atau ng) dengan konsonan l
 4. Pengucapan kluster konsonan dalam kata: Kluster konsonan ini sering kali diucapkan dengan cara "memendekkan" atau "menyederhanakan" pengucapan untuk menghindari kesulitan.
      - nsèn bisa diucapkan sebagai ĕnsèn.
      - bingki diucapkan sebagai bi-ngki.
-     - kantjit diucapkan sebagai ka-ntjit.
+     - kancit diucapkan sebagai ka-ncit.
      - bĕntat diucapkan sebagai bĕ-ntat.
      - èmpèt diucapkan sebagai è-mpèt.
+
 Fenomena ini menunjukkan bahwa dalam bahasa Gayo, pengucapan konsonan lembut dalam kombinasi nasal sering kali sangat lunak, hingga sulit dibedakan apakah konsonan tersebut ada atau tidak. Namun, dalam beberapa kasus, perbedaan kecil ini dapat memengaruhi makna kata, terutama dalam bentuk turunan atau variasi kata tertentu.
 Contoh-contoh seperti nge/ngge, menye/menje, atau kunde/kune (pelafalan bahasa Gayo zaman dulu antara huruf n dan d, bunyi huruf di dibaca samar kunde -- huruf d hampr tidak terdengar-red)  menunjukkan fleksibilitas fonetik dalam bahasa ini, di mana variasi bunyi dapat memiliki implikasi semantis (makna) yang penting. Hal ini juga mencerminkan kompleksitas dan kekayaan sistem bunyi dalam bahasa Gayo.
 
-C. Dalam kombinasi antara konsonan nasal (seperti n, m, atau ng) dengan konsonan lembut (g, dj, d, b), sering kali konsonan kedua diucapkan dengan sangat lembut, hingga sulit dibedakan apakah konsonan tersebut benar-benar ada atau tidak. Fenomena ini menciptakan variasi dalam pengucapan kata-kata tertentu. 
+C. Dalam kombinasi antara konsonan nasal (seperti n, m, atau ng) dengan konsonan lembut (g, j, d, b), sering kali konsonan kedua diucapkan dengan sangat lembut, hingga sulit dibedakan apakah konsonan tersebut benar-benar ada atau tidak. Fenomena ini menciptakan variasi dalam pengucapan kata-kata tertentu. 
 
-1. Kombinasi Nasal + Konsonan Lembut: Dalam kombinasi seperti ngg, ndj, nd, dan mb, konsonan lembut (g, dj, d, b) sering kali diucapkan sangat samar atau "lunak", sehingga sulit untuk menentukan apakah konsonan tersebut benar-benar ada dalam pengucapan.
+1. Kombinasi Nasal + Konsonan Lembut: Dalam kombinasi seperti ngg, nj, nd, dan mb, konsonan lembut (g, d, d, b) sering kali diucapkan sangat samar atau "lunak", sehingga sulit untuk menentukan apakah konsonan tersebut benar-benar ada dalam pengucapan.
    - Contoh:
      - nge vs. ngge: Sulit dibedakan apakah ada g atau tidak.
      - ngi vs. nggi: Pengucapan bisa terdengar sama.
@@ -171,7 +172,7 @@ Pengucapan Konsonan L dan R
 1. L: Bunyi l dalam bahasa Gayo lebih halus dibandingkan dengan l dalam bahasa Belanda ; Cara pembentukan bunyi ini adalah dengan menekan ujung lidah ke akar gigi atas.
 2. R: Bunyi r adalah linguaal, artinya dihasilkan oleh getaran lidah (bukan dari tenggorokan seperti dalam beberapa bahasa lain).
 3. Kombinasi Konsonan dengan L dan R: L dan R mudah bergabung dengan konsonan lain untuk membentuk kombinasi suara (klankcombinatie). Kombinasi yang paling sering ditemui adalah: kl, gl, pl, bl, kr, pr, gr, br, tr, dr.
-   - Selain itu, kombinasi seperti tjl, djl, tl, dl, sl, sr, djr juga ada, tetapi lebih jarang.
+   - Selain itu, kombinasi seperti cl, jl, tl, dl, sl, sr, djr juga ada, tetapi lebih jarang.
    - Dalam banyak kasus, antara dua konsonan dalam kombinasi ini, terkadang muncul vokal pendek ĕ. Namun, tidak ada aturan pasti kapan ĕ muncul atau tidak.
      - Contoh tanpa ĕ: glang.
      - Contoh dengan ĕ: bĕrus.
@@ -191,15 +192,15 @@ J dan W sebagai Semi-Vokal
    - J dan W dalam bahasa Gayo adalah semi-vokal, mirip dengan j dan w dalam bahasa Jawa.
    - Saat digunakan sebagai transisi suara di tengah kata, mereka sering kali tidak ditulis secara eksplisit.
      - Contoh:  
-       - tōa (diucapkan tōwa).  
-       - iung (diucapkan iyung).
+       - tōa (diucapkan tōwa). - hilir  
+       - iung (diucapkan iyung). - hidug
 
 2. Ketidakpastian dalam Penulisan J dan W:
    - Dalam beberapa kasus, ada ketidakpastian apakah j atau w merupakan bagian dari kata atau hanya transisi suara. Untuk mengatasi hal ini, kedua bentuk penulisan dimasukkan ke dalam kamus.
      - Contoh:  
-       - iòk dan yòk,  
-       - iup dan yup,  
-       - ōé atau ōwé dan wé.
+       - iòk dan yòk, - ulat
+       - iup dan yup, - tiup 
+       - ōé atau ōwé dan wé. - rotan
 
 2. Perbedaan Makna Berdasarkan Variasi Bunyi:Dalam beberapa kasus, bahasa Gayo membedakan makna berdasarkan keberadaan atau ketiadaan konsonan lembut dalam kombinasi nasal. 
 Misalnya: Kata kunde (atau kune) memiliki variasi bentuk yang dapat menghasilkan perbedaan makna tergantung pada konteks atau turunan katanya.
@@ -256,7 +257,7 @@ Pengucapan Konsonan L dan R
 1. L: Bunyi l dalam bahasa Gayo lebih halus dibandingkan dengan l dalam bahasa Belanda ; Cara pembentukan bunyi ini adalah dengan menekan ujung lidah ke akar gigi atas.
 2. R: Bunyi r adalah linguaal, artinya dihasilkan oleh getaran lidah (bukan dari tenggorokan seperti dalam beberapa bahasa lain).
 3. Kombinasi Konsonan dengan L dan R: L dan R mudah bergabung dengan konsonan lain untuk membentuk kombinasi suara (klankcombinatie). Kombinasi yang paling sering ditemui adalah: kl, gl, pl, bl, kr, pr, gr, br, tr, dr.
-   - Selain itu, kombinasi seperti tjl, djl, tl, dl, sl, sr, djr juga ada, tetapi lebih jarang.
+   - Selain itu, kombinasi seperti cl, jl, tl, dl, sl, sr, djr juga ada, tetapi lebih jarang.
    - Dalam banyak kasus, antara dua konsonan dalam kombinasi ini, terkadang muncul vokal pendek ĕ. Namun, tidak ada aturan pasti kapan ĕ muncul atau tidak.
      - Contoh tanpa ĕ: glang.
      - Contoh dengan ĕ: bĕrus.
@@ -286,11 +287,11 @@ J dan W sebagai Semi-Vokal
        - iup dan yup,  
        - ōé atau ōwé dan wé.
 
-Bahasa Gayo memiliki karakteristik fonetik yang unik, terutama dalam pengucapan **s**, **h**, **a**, dan **ö**:
+Bahasa Gayo memiliki karakteristik fonetik yang unik, terutama dalam pengucapan **s**, **h**, **a**, dan **e**:
 - **S** diucapkan dengan nada lispelend.
 - **H** lebih jelas terdengar dibandingkan dalam bahasa lain, dan kadang-kadang bergantian dengan **hamzah** atau hilang di antara vokal.
 - **A** dapat diperpanjang menjadi **aa** karena penghilangan konsonan tertentu.
-- **Ö** memiliki nuansa yang mendekati **a**, tetapi dengan kualitas yang lebih dekat ke **ö** dalam bahasa Jerman. Penggunaannya sering kali bergantung pada konteks dialek atau individu, tanpa aturan yang tetap.
+- **E** memiliki nuansa yang mendekati **a**, tetapi dengan kualitas yang lebih dekat ke **e** dalam bahasa Jerman. Penggunaannya sering kali bergantung pada konteks dialek atau individu, tanpa aturan yang tetap.
 
 Fenomena ini menunjukkan fleksibilitas dalam sistem fonologi bahasa Gayo, yang memungkinkan variasi dalam pengucapan tanpa kehilangan makna.
 
@@ -307,7 +308,7 @@ Fenomena ini menunjukkan fleksibilitas dalam sistem fonologi bahasa Gayo, yang m
        **mbèn** dari **mbèh + ön**;  (sekarang lebih sering di tulis meh - habis)
        **sunggu(d)né** dari **sungguh + (e)n + é**.
    - Dalam beberapa kasus, **h** berasal dari atau bergantian dengan **s**:
-     - Contoh: **sō** dan **hō**, **asal** dan **ahal**.
+     - Contoh: **so** dan **ho**, **asal** dan **ahal**.
    - Bunyi **h** juga dapat bersifat nasal dalam beberapa kata yang meniru suara (klanknabootsende woorden).
 
 #### **Vokal A**
@@ -321,17 +322,196 @@ Fenomena ini menunjukkan fleksibilitas dalam sistem fonologi bahasa Gayo, yang m
 
 #### **Vokal Ö**
 
-1. **Ö:** Bunyi **ö** dalam bahasa Gayo mirip dengan **ö** dalam bahasa Jerman (seperti dalam kata **hören** atau **göttlich**), tetapi cenderung sedikit condong ke arah bunyi **a**.
-   - Cara paling murni untuk mengucapkan **ö** adalah dengan menutup mulut seolah-olah ingin mengucapkan **ö** dalam bahasa Jerman, lalu mencoba menghasilkan bunyi **a**.
-   - Bunyi **ö** tampaknya selalu berasal dari **a**, baik dalam suku kata terbuka maupun tertutup, dan sering kali bergantian dengan **a** dalam banyak kata, baik secara dialektal maupun individual.
-   - Hal ini berlaku untuk suku kata terakhir dari sebuah kata dasar, baik terbuka maupun tertutup, serta untuk suku kata kedua terakhir jika suku kata terakhir juga memiliki bunyi **ö**.
+1. **E:** Bunyi **e** dalam bahasa Gayo mirip dengan **e** dalam bahasa Jerman (seperti dalam kata **heren** atau **gettlich**), tetapi cenderung sedikit condong ke arah bunyi **a**.
+   - Cara paling murni untuk mengucapkan **e** adalah dengan menutup mulut seolah-olah ingin mengucapkan **e** dalam bahasa Jerman, lalu mencoba menghasilkan bunyi **a**.
+   - Bunyi **e** tampaknya selalu berasal dari **a**, baik dalam suku kata terbuka maupun tertutup, dan sering kali bergantian dengan **a** dalam banyak kata, baik secara dialektal maupun individual.
+   - Hal ini berlaku untuk suku kata terakhir dari sebuah kata dasar, baik terbuka maupun tertutup, serta untuk suku kata kedua terakhir jika suku kata terakhir juga memiliki bunyi **e**.
 
 2. **Kata dengan Ö vs. A:**
-   - Ada beberapa kata di mana **a** tidak pernah diucapkan sebagai **ö**:
+   - Ada beberapa kata di mana **a** tidak pernah diucapkan sebagai **e**:
      - Contoh: **ama**, **awal**, **rawan**, **mata**, **nyanya**, **gĕral**.
-   - Namun, ada banyak kata lain di mana **ö** selalu terdengar:
+   - Namun, ada banyak kata lain di mana **e** selalu terdengar:
      - Contoh: **ine**, **sebep**, **wet**, **edep**.
    - Beberapa kata dapat diucapkan baik dengan **a** maupun **e**:
      - Contoh: **benen** dan **banan**, **bĕrat** dan **bĕret**.
    - Tidak ada aturan pasti untuk hal ini, tetapi dapat dicatat bahwa **e** tidak pernah terdengar sebelum konsonan **p** dan **k**.
+
+Bunyi vokal lainnya dalam bahasa Gayo:
+- **i** diucapkan seperti **ie** dalam bahasa Belanda (contoh: *zie, ziet*). --> ibu, kita, sikat
+- **é** diucapkan seperti dalam kata *zee* atau *meet*. --> es, meja, teh 
+- **è** diucapkan seperti dalam kata *père* (bahasa Prancis) atau *pet* (bahasa Belanda). --> - beli:/bɛ-li/ ; sepeda:/sɛ-pɛ-da/ ; Merah: /mɛ-ra/
+- **u** diucapkan seperti dalam kata *ku* atau *bur*.--> untung, surabaya, buku
+- **ō** diucapkan seperti dalam kata *zoo* atau *boot*. --> kota
+- **ò** diucapkan seperti dalam kata *vôler* (bahasa Prancis) atau *zot* (bahasa Belanda).--> botol, topi, kotor
+
+Dalam suku kata tertutup atau suku kata terbuka, bunyi asli **u** dan **i** sering diucapkan sedemikian rupa sehingga terdengar seperti **ō** dan **é**, atau seperti bunyi antara **i** dan **é** atau **u** dan **ō**. Hal ini menciptakan variasi pengucapan yang kadang-kadang sulit ditentukan secara pasti.
+
+Tulisan ini juga menyebutkan bahwa tidak ada aturan tetap untuk variasi bunyi ini, dan perbedaan pengucapan sering kali bersifat individual. Namun, penulis memilih untuk menulis **i** dan **u** sebagai bunyi asli, kecuali dalam kasus di mana bunyi **é** dan **ō** jelas terbentuk dari kombinasi **i + a(e)** atau **u + a (e)**, terutama dalam kata turunan dengan sufiks **-en (-an)**.
+
+Contoh penulisan yang diberikan:
+- **apit, bĕtih, pikir, icing, sundil, i1upen, dabuh, ulung, tujuh, ulih, timpuh**, meskipun penulisan seperti **apét, bĕtéh, pékér, écéng, sōndél, élōpen, dayo Lues daripada Laut. Contohnya: **béké** atau **bèkè**, **mané** dan **manè**, **béwédné** dan **bèwèdné**, **kóró** dan **kōrō**, **jege** dan **jogo**, serta **nayó** dan **mayó** yang berasal dari **ayō**.
+
+### 1. **Pelafalan Bunyi "ĕ"**
+   - Bunyi **ĕ** dalam bahasa Gayo mirip dengan bunyi **e pepet** dalam bahasa Jawa, yaitu seperti bunyi **e** dalam kata Belanda *"begin"*.
+   - Suku kata dengan **ĕ** tidak pernah mendapat tekanan (akson/klemtoon).
+   - **Penggunaan ĕ sebagai voorslag (bunyi awal tambahan):**
+     - Sebelum kata yang dimulai dengan konsonan nasal (**m, n**) atau **s**, bunyi **ĕ** sering digunakan untuk mempermudah pelafalan kombinasi konsonan tersebut. Contoh:
+       - **ĕmpus** (dibandingkan dengan **mpus**).
+     - Dalam kata satu suku kata, **ĕ** dapat membuat kata menjadi dua suku kata sebelum menerima prefiks nasal. Contoh:
+       - **mĕnĕsah** dari **sah**.
+     - Sebelum huruf **w**, **ĕ** berubah menjadi **u**, dan sebelum huruf **j**, **ĕ** berubah menjadi **i**. Contoh:
+       - **mĕnuwet** dari **wet**.
+       - **mĕniyup** dari **yup**.
+
+### 2. **Perubahan Bunyi "ĕ" dalam Prefiks**
+   - Dalam prefiks **mĕ-** dan **pĕ-**, bunyi **ĕ** biasanya menghilang jika bertemu kata yang dimulai dengan vokal. Namun, terkadang **ĕ** tetap ada atau berubah menjadi **u**. Contoh:
+     - **mĕ + akal** bisa menjadi:
+       - **maka1** (tanpa ĕ),
+       - **muakal** (ĕ berubah menjadi u),
+       - **mĕakal** (tetap dengan ĕ, kadang disertai hamzah: **më'akal**).
+
+### 3. **Kombinasi Konsonan dalam Bahasa Gayo**
+   - Dalam bahasa Gayo, sering kali ditemukan dua konsonan yang berurutan tanpa vokal di antaranya. Misalnya:
+     - **kĕbĕta** berasal dari **(i) ke bĕta**.
+   - Fenomena ini juga ditemukan dalam bahasa Jawa, di mana kedua konsonan dipisahkan oleh **ĕ**.
+
+
+### 4. **Diftong (Dua Vokal Berturut-turut)**
+   - Diftong seperti **ai** (sering dilafalkan sebagai **ei**) dan **au** diucapkan dengan sangat pendek dan tajam. Contoh:
+     - **neik**, **tei**, **bau**, **saut**.
+   - Bahasa Gayo memiliki kemampuan luar biasa untuk melafalkan dua hingga empat vokal berturut-turut dengan mudah. Contoh:
+     - **irōaié** (dari **rōa**),
+     - **itirōié** (dari **tirō**).
+
+### 5. **Klemtoon (Tekanan pada Suku Kata)**
+   - Secara umum, klemtoon dalam kata-kata lebih dari satu suku kata jatuh pada **suku kata kedua terakhir** (sebelum terakhir), kecuali jika suku kata tersebut mengandung **ĕ**. Contoh:
+     - **anak**, **abang**, **ine**, **kōrō**, **pantak** → Klemtoon pada suku kata kedua terakhir.
+     - **bĕnjèt**, **bĕrndung**, **sĕluk**, **tĕduh** → Klemtoon tidak jatuh pada suku kata dengan **ĕ**.
+   - Jika suku kata ketiga dari belakang juga mengandung **ĕ**, maka suku kata tersebut mendapat **tekanan sekunder (bijaccent)**. Contoh:
+     - **sĕdĕkah** → Tekanan utama pada **kah**, tetapi **sĕ** mendapat tekanan sekunder.
+     - **sĕlĕnsung** → Tekanan utama pada **nsung**, tetapi **sĕ** mendapat tekanan sekunder.
+   - Dalam kata turunan, kata dasar tetap mempertahankan pola klemtoon aslinya. Contoh:
+     - **kĕbajakan**, **rĕringkelen**, **ianggódné**, **pĕmarén**, **itirōié**, **ikĕlandjangié**.
+
+### 6. **Pembentukan Kata**
+   - Dalam kamus bahasa Gayo, hanya kata dasar yang dimasukkan, selama kata dasar tersebut masih dapat dikenali dalam bahasa modern. Jika kata dasar tidak dapat dikenali lagi, maka bentuk turunan yang dimasukkan.
+   - Urutan pengaturan kata dalam kamus mengikuti urutan alfabet Belanda, yaitu:
+     - **a, b, c, d, j, e (é, è, ĕ), g, h, i, j, k, l, m, n, ng, ny, e, o (ō, ó), u, p, r, s, t, , w**.
+   - Di bawah setiap kata dasar, turunan kata yang paling umum dicantumkan dalam urutan yang sistematis dan ditulis miring.
+
+### 1. **Pembentukan Kata dalam Bahasa Gayo**
+Dalam bahasa Gayo, seperti halnya dalam bahasa-bahasa serumpun lainnya, kata turunan dibentuk dari kata dasar melalui empat cara utama:
+1. **Kata majemuk (samaan)**: Penggabungan dua kata atau lebih untuk membentuk satu kata baru.
+2. **Penggandaan kata**: Mengulang kata secara keseluruhan atau sebagian dengan modifikasi tertentu.
+3. **Reduplikasi**: Mengulang kata dengan atau tanpa perubahan bunyi.
+4. **Penambahan formatif**: Penambahan awalan (prefiks), sisipan (infiks), atau akhiran (sufiks) pada kata dasar.
+
+### 2. **Kata Majemuk dan Reduplikasi**
+- **Kata majemuk** dan **reduplikasi** tidak memerlukan penjelasan lebih lanjut dalam tulisan ini karena dianggap cukup jelas.
+- **Penggandaan kata** memiliki karakteristik unik dalam bahasa Gayo:
+  - Dalam banyak kasus, konsonan akhir pada suku kata pertama dari kata yang digandakan sering kali tidak terdengar. Contoh:
+    - **ie-iesi** dari **ies**.
+  - Selain itu, **penggandaan kata dengan perubahan bunyi (klankverwisseling)** sangat umum, terutama dalam kata-kata yang meniru suara (onomatope) atau kata refleksif. Contoh:
+    - **pras-prus**, **gëtèng-gĕtóng**, **lebe-libé**, **sa1ah-silah**, **kal-kul**, **ungak-angik**, **pelan-pulin**, dll.
+
+### 3. **Formatif (Afiksasi)**
+Bahasa Gayo memiliki berbagai macam **formatif** (afiks) yang digunakan untuk membentuk kata turunan. Berikut adalah penjelasan rinci:
+
+#### a. **Prefiks (Awalan)**
+   - Prefiks adalah afiks yang ditambahkan di awal kata dasar. Dalam bahasa Gayo, prefiks yang dikenal antara lain:
+     1. **Nasal awalan (neusklank)**: Misalnya **mĕ-** yang kadang disertai dengan nasal (**n-**).
+     2. **i-**
+     3. **pĕ-** (kadang hanya **p-**)
+     4. **pu-** dan **pĕr-**
+     5. **pĕti-** (kadang **pĕt-**) atau **tĕ-** (kadang **t-**)
+     6. **tĕr-** atau **tĕ-**
+     7. **bĕr-** (kadang **bĕ-**)
+     8. **bĕrsi-**
+     9. **mĕ-** (kadang **m-**) atau **mu-**
+     10. **kĕ-**
+     11. **sĕ**
+     12. **n-** (kadang menggantikan **-ĕn-**)
+
+#### b. **Infiks (Sisipan)**
+   - Infiks adalah afiks yang disisipkan ke dalam kata dasar. Dalam bahasa Gayo, infiks yang dikenal antara lain:
+     1. **-ĕm-**
+     2. **-ĕn-** (kadang hanya **n-**)
+
+#### c. **Sufiks (Akhiran)**
+   - Sufiks adalah afiks yang ditambahkan di akhir kata dasar. Dalam bahasa Gayo, sufiks yang dikenal antara lain:
+     1. **-i**
+     2. **-en** atau **-an**
+
+#### d. **Formatif Pronominal**
+   - Formatif pronominal adalah afiks yang berkaitan dengan kata ganti. Dalam bahasa Gayo, formatif pronominal mencakup:
+     1. **Prefiks pronominal**: **ku-**
+     2. **Sufiks pronominal**: **-ku** (kadang **ngku**), **-mu**, **-te** (kadang **-nte**), **-mè**, dan **-é**
+
+### 4. **Pembahasan dalam Kamus**
+Dalam kamus bahasa Gayo:
+- Semua formatif tersebut dibahas secara singkat tetapi cukup untuk keperluan praktis.
+- Pembahasan mencakup:
+  1. **Cara menempelkan formatif pada kata dasar**.
+  2. **Berbagai makna yang dihasilkan oleh formatif tersebut**.
+  3. **Kombinasi dua atau lebih formatif** yang digunakan bersama-sama.
+
+### 1. **Perbedaan Antara Kata Kerja Vervugd dan Onvervugd**
+   - **Kata kerja vervugd**:
+     - Dapat dikonjugasi, artinya kata kerja tersebut dapat dihubungkan dengan eksponen pribadi (persoonsexponent), seperti subjek "aku", "kamu", atau "dia".
+     - Secara formal, kata kerja ini mirip dengan apa yang kita sebut sebagai kata kerja dalam bahasa lain.
+     - Contoh: Kata dasar yang dapat dikonjugasi menjadi bentuk seperti **kubli** ("aku membeli") atau **ibliko** ("kamu membeli").
+   
+   - **Kata kerja onvervugd**:
+     - Tidak dapat dikonjugasi, artinya kata kerja ini tidak dapat dihubungkan dengan eksponen pribadi.
+     - Meskipun demikian, kata-kata ini tetap disebut "kata kerja" karena maknanya dan fungsinya dalam kalimat.
+     - Secara formal, kata kerja ini lebih mirip dengan partisip (deelwoorden).
+     - Contoh: Kata yang hanya berfungsi sebagai deskripsi tindakan tanpa hubungan langsung dengan subjek tertentu.
+
+### 2. **Kata Dasar dan Kata Turunan**
+   - **Kata dasar**:
+     - Beberapa kata dasar dapat berfungsi sebagai kata kerja vervugd dan dapat dikonjugasi.
+     - Contoh: Kata dasar **bli** ("membeli") dapat dikonjugasi menjadi **kubli** ("aku membeli").
+
+   - **Kata turunan**:
+     - Kata kerja turunan dengan sufiks tertentu dapat dikonjugasi jika memenuhi syarat tertentu:
+       1. Sufiks **-i**,
+       2. Sufiks **-ön**,
+       3. Prefiks **pĕ-** (atau **pu-**) atau **pĕr-**,
+       4. Prefiks **pĕti-** (atau **te-**).
+
+     - Kata kerja dengan prefiks **tĕr-** hanya dapat digabungkan dengan sufiks **-é** (untuk orang ketiga, misalnya "ia membeli").
+     - Semua kata turunan lainnya secara formal adalah kata benda atau partisip dan tidak dapat dikonjugasi.
+
+### 3. **Konjugasi Kata Kerja**
+Dalam bahasa Gayo, subjek (agens) dinyatakan dengan cara berikut:
+
+#### a. **Orang Pertama (Aku/Kami)**
+   - **Aku**: Ditambahkan prefiks **ku-** sebelum kata kerja.
+     - Contoh: **kubli** ("aku membeli").
+   - **Kami (aku dan dia/aku dan mereka)**: Ditambahkan **kami** sebelum kata kerja.
+     - Contoh: **kamibli** ("kami membeli").
+   - **Kami (aku dan kamu)**: Ditambahkan **kite** sebelum kata kerja.
+     - Contoh: **kitebli** ("kami [aku dan kamu] membeli").
+
+#### b. **Orang Kedua (Kamu)**
+   - Ditambahkan sufiks **-ko** atau **-kam** setelah kata kerja.
+   - Biasanya kata kerja juga memiliki prefiks **i-**.
+     - Contoh: **(i)bliko** ("kamu membeli").
+     - Contoh: **(i)blikam** ("kalian membeli").
+
+#### c. **Orang Ketiga (Dia/Mereka)**
+   - Jika subjek adalah kata ganti pribadi (misalnya "dia"), ditambahkan sufiks **-ĕ** setelah kata kerja.
+     - Contoh: **(i)blié** ("dia membeli").
+   - Jika subjek adalah kata benda (misalnya "ayah"), kata benda tersebut ditempatkan langsung setelah kata kerja.
+     - Contoh: **(i)bliama** ("ayah membeli").
+   - Kadang-kadang, subjek orang ketiga tidak dinyatakan secara eksplisit.
+     - Contoh: **ibli** ("seseorang membeli").
+
+### 4. **Contoh Lain dengan Kata Kerja Turunan**
+Berikut adalah contoh penggunaan kata kerja turunan dengan prefiks dan sufiks tertentu:
+
+   - **(i)baruliko**: "Kamu meransel dia."
+   - **nge kutĕkaren**: "sudah kubuang."
+   - **i pĕtumpit é anaké**: "Dia terus-menerus memangku anaknya."
+   - **i pĕkĕmèlè aku**: "Dia membuatku malu."
 
