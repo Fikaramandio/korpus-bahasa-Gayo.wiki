@@ -1,4 +1,16 @@
-### 📖 Kamus Gayo - Belanda Terjemahan
+### Kamus Gayo - Belanda Terjemahan
+**KAMUS GAYO-BELANDA**
+
+dengan
+Register Belanda - Gayo
+oleh
+Dr. G.A.J. HAZEU
+DITERBITKAN ATAS PERINTAH
+KANTOR PERCETAKAN NEGARA
+BATAVIA
+1907
+---
+# Pengantar Redaksi 
 - [Kata Pengantar](Kata-Pengantar)
 - [Penjelasan](Penjelasan)
   - **Konsonan**  
@@ -13,16 +25,6 @@
 
 
 
-# **KAMUS GAYO-BELANDA**
-
-dengan
-Register Belanda - Gayo
-oleh
-Dr. G.A.J. HAZEU
-DITERBITKAN ATAS PERINTAH
-KANTOR PERCETAKAN NEGARA
-BATAVIA
-1907
 
 ----------------------------------------------------------------------------
 Catatan; ini adalah terjemahan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhnya mengikuti standar EYD (Ejaan bahasa Indonesia yang disempurnakan).
