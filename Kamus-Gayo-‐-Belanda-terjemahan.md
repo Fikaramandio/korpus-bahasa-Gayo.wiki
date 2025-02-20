@@ -1,5 +1,4 @@
-### Kamus Gayo - Belanda Terjemahan
-**KAMUS GAYO-BELANDA**
+### **KAMUS GAYO-BELANDA**
 
 dengan
 Register Belanda - Gayo
