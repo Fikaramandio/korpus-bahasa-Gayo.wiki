@@ -1,4 +1,5 @@
-**KAMUS GAYO-BELADA**
+# **KAMUS GAYO-BELADA**
+
 dengan
 Register Belanda - Gayo
 oleh
@@ -9,7 +10,7 @@ BATAVIA
 1907
 
 ----------------------------------------------------------------------------
-Catatan; ini adalah terjemhan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhny amengikuti standar EYD (Ejaan bahasa Indonesia yang di sempurnakan).
+Catatan; ini adalah terjemahan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhny amengikuti standar EYD (Ejaan bahasa Indonesia yang di sempurnakan).
 Beberapa kata saat ini sudah sangat jarang atau sama sekali tidak pernah digunakan lagi (punah).
 Ada pula kata yang telah berubah dari aslinya, seperti 'bedne' saat ini hampor tidak pernah lagi terdengar jecuali beberapa orang tua yang telah berusia diatas 70 tahun yang masih menggunakan (terdengar) menyebut kata tersebut yang berarti "semua" saat ini kata bedne lebih lazim terdengar dengan "bewen e" atau "bewene". Dalam penerjemahan kamus ini ada kemungkinan akan digunakan keduanya, kata Gayo zaman dahulu dan yang lazim digunakan sekarang dengan maksud jika ada yang melakukan penelitian atau penelusuran dokumen tetap dapat digunakan, meski sebagian besar akan dilakukan penyesuaian penulisan dengan EYD agar dapat dipelajri lebih lanjut dan dapat difahami oleh generasi yang lebih baru.
 sebagian terjemhan akan saya tambahkan komentar, jika menurut saya itu diperlukan. jika komentar yang saya berikan menimbulkan paradoks silahkan rujuk tulisan asli dari kamus ini. 
@@ -20,11 +21,13 @@ Seluruh atau sebagian isi kamus ini dapat dimanfaatkan oleh siapa saja dengan at
 Semoga Bermanfaat : Zulfikar Ahmad - Aman Dio   
 
 
+***
 
 
 
 
-**KATA PENGANTAR**
+
+## **KATA PENGANTAR**
 ---
 
 Orang-orang Gayo, tanah mereka, dan bahasa mereka hampir tidak diperhatikan sampai beberapa waktu yang lalu: sedikit sekali yang diketahui tentang tanah mereka, dan informasi itu masih sangat tidak dapat diandalkan; bahasa mereka benar-benar tidak dikenal. Namun, pada tahun-tahun pertama abad ini, tiba-tiba terjadi perubahan dalam keadaan tersebut, dan ini terutama disebabkan oleh inisiatif serta kerja keras perintis dari Dr. Snouck Hurgronje.
@@ -49,7 +52,7 @@ Weltevreden (Jakarta Pusat), 20 November 1907.
 G.A.J. HAZEU.
 
 
-PENJELASAN
+## PENJELASAN
 ---
 Kajian tata bahasa Gayo belum tersedia, sehingga dirasa perlu untuk menyusun penjelasan singkat tentang beberapa aspek penting dari struktur bahasa Gayo. Hal ini bertujuan untuk membantu pengguna kamus memahami cara kerja bahasa Gayo, seperti aturan pembentukan kata, susunan kalimat, dan elemen-elemen dasar lainnya. Informasi ini dianggap esensial agar kamus dapat digunakan secara efektif.
 
@@ -61,7 +64,7 @@ Di Lokop Serbejadi (Aceh Timur), bahasa yang digunakan adalah bentuk campuran de
 
 Bunyi dan Ejaan. Sistem bunyi bahasa Gayo mencakup bunyi-bunyi berikut: (belum dilakukan penyesuaian dengan EYD - untuk menjaga ketelusuran informasi dari buku asli)
 
-Konsonan:
+### Konsonan:
 ---
 - k, ء (hamzah), g, ng  
 - tj, dj, nj  
@@ -71,25 +74,31 @@ Konsonan:
 - j, w  
 - s dan h
 
-Vokal: - a, ö, i, é, è, oe, ō, ò, dan ĕ
+Vokal: 
 ---
-Diftong: - ai atau (lebih sering) öi, dan au
+- a, ö, i, é, è, oe, ō, ò, dan ĕ
+
+Diftong: 
+---
+- ai atau (lebih sering) öi, dan au
 
 1. Bunyi "k" dalam dialek Laut (L):
+---
 Dalam dialek Laut, bunyi penutup "k" sering kali tidak diucapkan secara sempurna (dianggap "tertelan"). Bunyi ini kadang-kadang dilambangkan dengan huruf q untuk menunjukkan ketidak sempurnaan pengucapan tersebut. Namun, dalam kamus ini, hal itu tidak dilakukan. Sebagai contoh: Kata anak tetap ditulis sebagai anak, meskipun dalam dialek Laut diucapkan sebagai anaq.
 
 2. Bunyi "k" dalam dialek Gayo Lues (GL):
+---
 Dalam dialek Gayo Lues, bunyi penutup "k" berubah menjadi hamzah (ء). Hamzah ini tetap ada jika diikuti oleh sufiks atau kata enklitik yang dimulai dengan vokal. Meskipun demikian, untuk kemudahan penulisan, dalam kamus ini tetap digunakan huruf k, seperti: anak dan anaké, meskipun dalam dialek Gayo Lues diucapkan sebagai anaء dan anaءé.
 
 catatan penerjemah 
 Sistem bunyi bahasa Gayo memiliki variasi antara dialek Laut (L) dan Gayo Lues (GL), terutama dalam pengucapan konsonan penutup "k". Dialek Laut cenderung "menelan" bunyi k, sementara dialek Gayo Lues menggantinya dengan hamzah (ء). Namun, untuk keseragaman penulisan dalam kamus, perubahan ini tidak selalu tercermin, dan tetap digunakan huruf k demi kemudahan pembaca.
 
 Penandaan hamzah (ء) dan genasaleerde hamzah (ع) dalam kamus ini dibuat berdasarkan keberadaannya dalam kedua dialek serta tingkat kemunculannya. Hal ini bertujuan untuk menyederhanakan penulisan sambil tetap mempertahankan akurasi dalam merepresentasikan bunyi-bunyi khas bahasa Gayo.
-1. Hamzah (ء):
+**1. Hamzah (ء)**:
 Hamzah digunakan untuk menandai suara "potong" atau "henti napas" dalam bahasa Gayo.
 Dalam kamus ini, penandaan hamzah hanya dilakukan jika bunyi tersebut ada dalam kedua dialek utama (Laut dan Gayo Lues). Ini dilakukan demi konsistensi dan menghindari kerancuan.
 
-2. hamzah yang dilengkapi dengan nasal (Genasaleerde Hamzah (ع)):
+**2. hamzah yang dilengkapi dengan nasal** (Genasaleerde Hamzah (ع)):
 Bunyi ini adalah variasi khusus dari hamzah yang memiliki elemen nasal (mirip dengan pengucapan "n" atau "ng" yang terhubung dengan hamzah).
 Karena jarang muncul, ia diberi lambang khusus (ع) untuk membedakannya dari hamzah biasa. Contohnya adalah kata paعè, di mana bunyi nasal-hamzah ini menjadi ciri khas pengucapannya.
 
