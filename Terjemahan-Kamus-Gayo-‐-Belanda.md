@@ -1,4 +1,4 @@
-# **KAMUS GAYO-BELADA**
+# **KAMUS GAYO-BELANDA**
 
 dengan
 Register Belanda - Gayo
