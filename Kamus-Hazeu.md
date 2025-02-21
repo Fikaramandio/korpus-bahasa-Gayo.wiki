@@ -1,6 +1,6 @@
 KAMUS GAYO-BELANDA dengan Register Belanda - Gayo oleh Dr. G.A.J. HAZEU, diterbitkan atas perintah kantor percetakan negara Batavia - 1907
 
-### Pengantar Redaksi
+## Pengantar Redaksi
 ini adalah terjemahan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhnya mengikuti standar EYD (Ejaan bahasa Indonesia yang disempurnakan).
 Beberapa kata saat ini sudah sangat jarang atau sama sekali tidak pernah digunakan lagi (punah).
 Ada pula kata yang telah berubah dari aslinya, seperti 'bedne' saat ini hampir tidak pernah lagi terdengar kecuali beberapa orang tua yang telah berusia diatas 70 tahun yang masih menggunakan (terdengar) menyebut kata tersebut yang berarti "semua" saat ini kata bedne lebih lazim terdengar dengan "bewen e" atau "bewene". Dalam penerjemahan kamus ini ada kemungkinan akan digunakan keduanya, kata Gayo zaman dahulu dan yang lazim digunakan sekarang dengan maksud jika ada yang melakukan penelitian atau penelusuran dokumen tetap dapat digunakan, meski sebagian besar akan dilakukan penyesuaian penulisan dengan EYD agar dapat dipelajri lebih lanjut dan dapat difahami oleh generasi yang lebih baru.
@@ -55,21 +55,17 @@ Bunyi dan Ejaan. Sistem bunyi bahasa Gayo mencakup bunyi-bunyi berikut: (belum d
 - r, l  
 - j, w  
 - s dan h
+### <a id="Vokal"></a>Vokal
 
-### Vokal: 
----
-- a, ö, i, é, è, oe, ō, ò, dan ĕ
+- a, e, i, é, è, oe, ō, ò, dan ĕ
 
-### Diftong: 
----
-- ai atau (lebih sering) öi, dan au
+### <a id="Diftong"></a>Diftong
+- ai atau (lebih sering) ei, dan au
 
 1. Bunyi "k" dalam dialek Laut (L):
----
 Dalam dialek Laut, bunyi penutup "k" sering kali tidak diucapkan secara sempurna (dianggap "tertelan"). Bunyi ini kadang-kadang dilambangkan dengan huruf q untuk menunjukkan ketidak sempurnaan pengucapan tersebut. Namun, dalam kamus ini, hal itu tidak dilakukan. Sebagai contoh: Kata anak tetap ditulis sebagai anak, meskipun dalam dialek Laut diucapkan sebagai anaq.
 
 2. Bunyi "k" dalam dialek Gayo Lues (GL):
----
 Dalam dialek Gayo Lues, bunyi penutup "k" berubah menjadi hamzah (ء). Hamzah ini tetap ada jika diikuti oleh sufiks atau kata enklitik yang dimulai dengan vokal. Meskipun demikian, untuk kemudahan penulisan, dalam kamus ini tetap digunakan huruf k, seperti: anak dan anaké, meskipun dalam dialek Gayo Lues diucapkan sebagai anaء dan anaءé.
 
 catatan penerjemah 
