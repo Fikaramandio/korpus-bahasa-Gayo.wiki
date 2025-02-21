@@ -90,16 +90,30 @@ G.A.J. HAZEU.
 </details>
 
 # Penjelasan
-... (isi dari bagian "Penjelasan")
+Kajian tata bahasa Gayo belum tersedia, sehingga dirasa perlu untuk menyusun penjelasan singkat tentang beberapa aspek penting dari struktur bahasa Gayo. Hal ini bertujuan untuk membantu pengguna kamus memahami cara kerja bahasa Gayo, seperti aturan pembentukan kata, susunan kalimat, dan elemen-elemen dasar lainnya. Informasi ini dianggap esensial agar kamus dapat digunakan secara efektif.
 
-# Bunyi dan Ejaan
-... (isi dari bagian "Bunyi dan Ejaan")
+Ditemukan dua dialek utama dalam bahasa Gayo, dialek Laut (Gayo Deret) dan dialek Gayo Lues (yang juga mencakup, hingga batas tertentu, wilayah Lokop- Serbejadi). Kedua dialek utama ini di dalam kamus diberi tanda masing-masing dengan L (untuk Laut) dan GL (untuk Gayo Lues).
 
-## Konsonan
-... (isi dari bagian "Konsonan")
+Di wilayah Danau, terdapat pembedaan unik yang disebit Basa Bebesen (pada masa itu di tulis bebasan), yaitu dialek yang digunakan oleh penduduk desa Bebesen — yang kemungkinan berasal dari migrasi suku Karo-Batak — serta pemukiman-pemukiman yang berasal dari daerah tersebut di sebelah barat Danau. Selain itu, kompleks desa yang disebut Tampur (saat ini masuk wilayah Kabupaten Aceh Tamiang), yang secara etnografis termasuk dalam wilayah Gayo Lues, memiliki beberapa kekhasan bahasa yang menyebabkan orang sering berbicara tentang Basa Tampur sebagai sebuah varian tersendiri.
 
-## Vokal
-... (isi dari bagian "Vokal")
+Di Lokop Serbejadi (Aceh Timur), bahasa yang digunakan adalah bentuk campuran dengan banyak kata-kata Melayu yang masuk ke dalamnya. Bahasa yang digunakan di Serbejadi dan Tampur sering kali dianggap oleh masyarakat Gayo lainnya dengan nada merendahkan sebagai "dusun" (bahasa kampung), lebih kasar.
+
+## Bunyi dan Ejaan
+
+Bunyi dan Ejaan. Sistem bunyi bahasa Gayo mencakup bunyi-bunyi berikut: (belum dilakukan penyesuaian dengan EYD - untuk menjaga ketelusuran informasi dari buku asli)
+
+### Konsonan
+
+k, ء (hamzah), g, ng, tj (c), dj (j), nj (ny), t, d, n, p, b, m, r, l, j, w, s dan h
+
+### Vokal
+
+- a, e, i, é, è, oe, ō, ò, dan ĕ
+
+### <a id="Diftong"></a>Diftong
+ai atau (lebih sering) ei, dan au
+
+
 
 ## Diftong
 ... (isi dari bagian "Diftong")
@@ -197,31 +211,6 @@ G.A.J. HAZEU.
 ## Penggunaan "a" sebagai Pengganti Sufiks -é
 ... (isi dari bagian "Penggunaan "a" sebagai Pengganti Sufiks -é")
 
-
-
-
-
-
-Kajian tata bahasa Gayo belum tersedia, sehingga dirasa perlu untuk menyusun penjelasan singkat tentang beberapa aspek penting dari struktur bahasa Gayo. Hal ini bertujuan untuk membantu pengguna kamus memahami cara kerja bahasa Gayo, seperti aturan pembentukan kata, susunan kalimat, dan elemen-elemen dasar lainnya. Informasi ini dianggap esensial agar kamus dapat digunakan secara efektif.
-
-Ditemukan dua dialek utama dalam bahasa Gayo, dialek Laut (Gayo Deret) dan dialek Gayo Lues (yang juga mencakup, hingga batas tertentu, wilayah Lokop- Serbejadi). Kedua dialek utama ini di dalam kamus diberi tanda masing-masing dengan L (untuk Laut) dan GL (untuk Gayo Lues).
-
-Di wilayah Danau, terdapat pembedaan unik yang disebit Basa Bebesen (pada masa itu di tulis bebasan), yaitu dialek yang digunakan oleh penduduk desa Bebesen — yang kemungkinan berasal dari migrasi suku Karo-Batak — serta pemukiman-pemukiman yang berasal dari daerah tersebut di sebelah barat Danau. Selain itu, kompleks desa yang disebut Tampur (saat ini masuk wilayah Kabupaten Aceh Tamiang), yang secara etnografis termasuk dalam wilayah Gayo Lues, memiliki beberapa kekhasan bahasa yang menyebabkan orang sering berbicara tentang Basa Tampur sebagai sebuah varian tersendiri.
-
-Di Lokop Serbejadi (Aceh Timur), bahasa yang digunakan adalah bentuk campuran dengan banyak kata-kata Melayu yang masuk ke dalamnya. Bahasa yang digunakan di Serbejadi dan Tampur sering kali dianggap oleh masyarakat Gayo lainnya dengan nada merendahkan sebagai "dusun" (bahasa kampung), lebih kasar.
-
-Bunyi dan Ejaan. Sistem bunyi bahasa Gayo mencakup bunyi-bunyi berikut: (belum dilakukan penyesuaian dengan EYD - untuk menjaga ketelusuran informasi dari buku asli)
-
-### <a id="Konsonan"></a>Konsonan
-
-k, ء (hamzah), g, ng, tj (c), dj (j), nj (ny), t, d, n, p, b, m, r, l, j, w, s dan h
-
-### <a id="Vokal"></a>Vokal
-
-- a, e, i, é, è, oe, ō, ò, dan ĕ
-
-### <a id="Diftong"></a>Diftong
-ai atau (lebih sering) ei, dan au
 
 **1. Bunyi "k" dalam dialek Laut (L):**
 Dalam dialek Laut, bunyi penutup "k" sering kali tidak diucapkan secara sempurna (dianggap "tertelan"). Bunyi ini kadang-kadang dilambangkan dengan huruf q untuk menunjukkan ketidak sempurnaan pengucapan tersebut. Namun, dalam kamus ini, hal itu tidak dilakukan. Sebagai contoh: Kata anak tetap ditulis sebagai anak, meskipun dalam dialek Laut diucapkan sebagai anaq.
