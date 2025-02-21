@@ -34,7 +34,7 @@ Weltevreden (Jakarta Pusat), 20 November 1907.
 
 G.A.J. HAZEU.
 ***
-## <a id="Penjelasan"></a>Penjelasan
+
 <details>
   <summary>Penjelasan</summary>
   <ol>
