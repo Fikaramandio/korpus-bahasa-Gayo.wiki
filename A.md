@@ -1,14 +1,22 @@
-<details>
-  <summary>A</summary>
-  <ol>
-    <li><a href="#A">A</a></li>
-    <li><a href="#Abang">Abang</a>
-      <ul>
-        <li><a href="#Arti dasar">Arti dasar</a></li></details>
-      <ul>
-        <li><a href="#Variasi dan Istilah Khusus">Variasi dan Istilah Khusus</a></li>
-
-</details>
+*   [A](A)
+    <details>
+    <summary>Definisi kata A</summary>
+        *   [1](1)
+        *   [2](2)
+    </details>
+*   [Abang](Abang)
+    <details>
+    <summary>Definisi kata Abang</summary>
+        *   [Arti Dasar](Arti-Dasar)
+        *   [Variasi dan Istilah Khusus](Variasi-dan-Istilah-Khusus)
+    </details>
+*   [Aku](Aku)
+    <details>
+    <summary>Definisi kata Aku</summary>
+        *   [sub penjelasan 1](sub-penjelasan-1)
+         *   [sub penjelasan 2](sub-penjelasan-2)
+    </details>   
+*   ...
 
 
 ## A
