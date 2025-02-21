@@ -34,18 +34,6 @@ Weltevreden (Jakarta Pusat), 20 November 1907.
 
 G.A.J. HAZEU.
 ***
-- [Penjelasan](Penjelasan)
-  - **Konsonan**  
-  - **Vokal**  
-  - **Diftong**  
-    - [Pengucapan S dan H](Pengucapan-S-H)
-    - [Vokal A](Vokal-A)
-    - [Vokal E](Vokal-E)
-- **Perubahan Bunyi**  
-  - [1. Pelafalan Bunyi "ë"](Pelafalan-Bunyi-ë)
-  - [2. Perubahan Bunyi "ë"](Perubahan-Bunyi-ë)
-
-
 ## <a id="penjelasan"></a>Penjelasan
 ---
 Kajian tata bahasa Gayo belum tersedia, sehingga dirasa perlu untuk menyusun penjelasan singkat tentang beberapa aspek penting dari struktur bahasa Gayo. Hal ini bertujuan untuk membantu pengguna kamus memahami cara kerja bahasa Gayo, seperti aturan pembentukan kata, susunan kalimat, dan elemen-elemen dasar lainnya. Informasi ini dianggap esensial agar kamus dapat digunakan secara efektif.
