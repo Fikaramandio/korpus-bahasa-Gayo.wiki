@@ -298,7 +298,7 @@ Fenomena ini menunjukkan fleksibilitas dalam sistem fonologi bahasa Gayo, yang m
        **taan** di samping **tan** (bandingkan dengan **tahan**);  
        **saah** di samping **sah** (bandingkan dengan **sawah**).
 
-#### **Vokal E**
+**Vokal E**
 
 1. **E:** Bunyi **e** dalam bahasa Gayo mirip dengan **e** dalam bahasa Jerman (seperti dalam kata **heren** atau **gettlich**), tetapi cenderung sedikit condong ke arah bunyi **a**.
    - Cara paling murni untuk mengucapkan **e** adalah dengan menutup mulut seolah-olah ingin mengucapkan **e** dalam bahasa Jerman, lalu mencoba menghasilkan bunyi **a**.
@@ -329,7 +329,7 @@ Tulisan ini juga menyebutkan bahwa tidak ada aturan tetap untuk variasi bunyi in
 Contoh penulisan yang diberikan:
 - **apit, bĕtih, pikir, icing, sundil, i1upen, dabuh, ulung, tujuh, ulih, timpuh**, meskipun penulisan seperti **apét, bĕtéh, pékér, écéng, sōndél, élōpen, dayo Lues daripada Laut. Contohnya: **béké** atau **bèkè**, **mané** dan **manè**, **béwédné** dan **bèwèdné**, **kóró** dan **kōrō**, **jege** dan **jogo**, serta **nayó** dan **mayó** yang berasal dari **ayō**.
 
-### 1. **Pelafalan Bunyi "ĕ"**
+1. **Pelafalan Bunyi "ĕ"**
    - Bunyi **ĕ** dalam bahasa Gayo mirip dengan bunyi **e pepet** dalam bahasa Jawa, yaitu seperti bunyi **e** dalam kata Belanda *"begin"*.
    - Suku kata dengan **ĕ** tidak pernah mendapat tekanan (akson/klemtoon).
    - **Penggunaan ĕ sebagai voorslag (bunyi awal tambahan):**
@@ -341,27 +341,27 @@ Contoh penulisan yang diberikan:
        - **mĕnuwet** dari **wet**.
        - **mĕniyup** dari **yup**.
 
-### 2. **Perubahan Bunyi "ĕ" dalam Prefiks**
+2. **Perubahan Bunyi "ĕ" dalam Prefiks**
    - Dalam prefiks **mĕ-** dan **pĕ-**, bunyi **ĕ** biasanya menghilang jika bertemu kata yang dimulai dengan vokal. Namun, terkadang **ĕ** tetap ada atau berubah menjadi **u**. Contoh:
      - **mĕ + akal** bisa menjadi:
        - **maka1** (tanpa ĕ),
        - **muakal** (ĕ berubah menjadi u),
        - **mĕakal** (tetap dengan ĕ, kadang disertai hamzah: **më'akal**).
 
-### 3. **Kombinasi Konsonan dalam Bahasa Gayo**
+3. **Kombinasi Konsonan dalam Bahasa Gayo**
    - Dalam bahasa Gayo, sering kali ditemukan dua konsonan yang berurutan tanpa vokal di antaranya. Misalnya:
      - **kĕbĕta** berasal dari **(i) ke bĕta**.
    - Fenomena ini juga ditemukan dalam bahasa Jawa, di mana kedua konsonan dipisahkan oleh **ĕ**.
 
 
-### 4. **Diftong (Dua Vokal Berturut-turut)**
+4. **Diftong (Dua Vokal Berturut-turut)**
    - Diftong seperti **ai** (sering dilafalkan sebagai **ei**) dan **au** diucapkan dengan sangat pendek dan tajam. Contoh:
      - **neik**, **tei**, **bau**, **saut**.
    - Bahasa Gayo memiliki kemampuan luar biasa untuk melafalkan dua hingga empat vokal berturut-turut dengan mudah. Contoh:
      - **irōaié** (dari **rōa**),
      - **itirōié** (dari **tirō**).
 
-### 5. **Klemtoon (Tekanan pada Suku Kata)**
+5. **Klemtoon (Tekanan pada Suku Kata)**
    - Secara umum, klemtoon dalam kata-kata lebih dari satu suku kata jatuh pada **suku kata kedua terakhir** (sebelum terakhir), kecuali jika suku kata tersebut mengandung **ĕ**. Contoh:
      - **anak**, **abang**, **ine**, **kōrō**, **pantak** → Klemtoon pada suku kata kedua terakhir.
      - **bĕnjèt**, **bĕrndung**, **sĕluk**, **tĕduh** → Klemtoon tidak jatuh pada suku kata dengan **ĕ**.
@@ -371,20 +371,20 @@ Contoh penulisan yang diberikan:
    - Dalam kata turunan, kata dasar tetap mempertahankan pola klemtoon aslinya. Contoh:
      - **kĕbajakan**, **rĕringkelen**, **ianggódné**, **pĕmarén**, **itirōié**, **ikĕlandjangié**.
 
-### 6. **Pembentukan Kata**
+6. **Pembentukan Kata**
    - Dalam kamus bahasa Gayo, hanya kata dasar yang dimasukkan, selama kata dasar tersebut masih dapat dikenali dalam bahasa modern. Jika kata dasar tidak dapat dikenali lagi, maka bentuk turunan yang dimasukkan.
    - Urutan pengaturan kata dalam kamus mengikuti urutan alfabet Belanda, yaitu:
      - **a, b, c, d, j, e (é, è, ĕ), g, h, i, j, k, l, m, n, ng, ny, e, o (ō, ó), u, p, r, s, t, , w**.
    - Di bawah setiap kata dasar, turunan kata yang paling umum dicantumkan dalam urutan yang sistematis dan ditulis miring.
 
-### 1. **Pembentukan Kata dalam Bahasa Gayo**
+1. **Pembentukan Kata dalam Bahasa Gayo**
 Dalam bahasa Gayo, seperti halnya dalam bahasa-bahasa serumpun lainnya, kata turunan dibentuk dari kata dasar melalui empat cara utama:
 1. **Kata majemuk (samaan)**: Penggabungan dua kata atau lebih untuk membentuk satu kata baru.
 2. **Penggandaan kata**: Mengulang kata secara keseluruhan atau sebagian dengan modifikasi tertentu.
 3. **Reduplikasi**: Mengulang kata dengan atau tanpa perubahan bunyi.
 4. **Penambahan formatif**: Penambahan awalan (prefiks), sisipan (infiks), atau akhiran (sufiks) pada kata dasar.
 
-### 2. **Kata Majemuk dan Reduplikasi**
+2. **Kata Majemuk dan Reduplikasi**
 - **Kata majemuk** dan **reduplikasi** tidak memerlukan penjelasan lebih lanjut dalam tulisan ini karena dianggap cukup jelas.
 - **Penggandaan kata** memiliki karakteristik unik dalam bahasa Gayo:
   - Dalam banyak kasus, konsonan akhir pada suku kata pertama dari kata yang digandakan sering kali tidak terdengar. Contoh:
@@ -392,10 +392,10 @@ Dalam bahasa Gayo, seperti halnya dalam bahasa-bahasa serumpun lainnya, kata tur
   - Selain itu, **penggandaan kata dengan perubahan bunyi (klankverwisseling)** sangat umum, terutama dalam kata-kata yang meniru suara (onomatope) atau kata refleksif. Contoh:
     - **pras-prus**, **gëtèng-gĕtóng**, **lebe-libé**, **sa1ah-silah**, **kal-kul**, **ungak-angik**, **pelan-pulin**, dll.
 
-### 3. **Formatif (Afiksasi)**
+3. **Formatif (Afiksasi)**
 Bahasa Gayo memiliki berbagai macam **formatif** (afiks) yang digunakan untuk membentuk kata turunan. Berikut adalah penjelasan rinci:
 
-#### a. **Prefiks (Awalan)**
+a. **Prefiks (Awalan)**
    - Prefiks adalah afiks yang ditambahkan di awal kata dasar. Dalam bahasa Gayo, prefiks yang dikenal antara lain:
      1. **Nasal awalan (neusklank)**: Misalnya **mĕ-** yang kadang disertai dengan nasal (**n-**).
      2. **i-**
@@ -410,22 +410,22 @@ Bahasa Gayo memiliki berbagai macam **formatif** (afiks) yang digunakan untuk me
      11. **sĕ**
      12. **n-** (kadang menggantikan **-ĕn-**)
 
-#### b. **Infiks (Sisipan)**
+b. **Infiks (Sisipan)**
    - Infiks adalah afiks yang disisipkan ke dalam kata dasar. Dalam bahasa Gayo, infiks yang dikenal antara lain:
      1. **-ĕm-**
      2. **-ĕn-** (kadang hanya **n-**)
 
-#### c. **Sufiks (Akhiran)**
+c. **Sufiks (Akhiran)**
    - Sufiks adalah afiks yang ditambahkan di akhir kata dasar. Dalam bahasa Gayo, sufiks yang dikenal antara lain:
      1. **-i**
      2. **-en** atau **-an**
 
-#### d. **Formatif Pronominal**
+d. **Formatif Pronominal**
    - Formatif pronominal adalah afiks yang berkaitan dengan kata ganti. Dalam bahasa Gayo, formatif pronominal mencakup:
      1. **Prefiks pronominal**: **ku-**
      2. **Sufiks pronominal**: **-ku** (kadang **ngku**), **-mu**, **-te** (kadang **-nte**), **-mè**, dan **-é**
 
-### 4. **Pembahasan dalam Kamus**
+4. **Pembahasan dalam Kamus**
 Dalam kamus bahasa Gayo:
 - Semua formatif tersebut dibahas secara singkat tetapi cukup untuk keperluan praktis.
 - Pembahasan mencakup:
@@ -433,7 +433,7 @@ Dalam kamus bahasa Gayo:
   2. **Berbagai makna yang dihasilkan oleh formatif tersebut**.
   3. **Kombinasi dua atau lebih formatif** yang digunakan bersama-sama.
 
-### 1. **Perbedaan Antara Kata Kerja Vervugd dan Onvervugd**
+1. **Perbedaan Antara Kata Kerja Vervugd dan Onvervugd**
    - **Kata kerja vervugd**:
      - Dapat dikonjugasi, artinya kata kerja tersebut dapat dihubungkan dengan eksponen pribadi (persoonsexponent), seperti subjek "aku", "kamu", atau "dia".
      - Secara formal, kata kerja ini mirip dengan apa yang kita sebut sebagai kata kerja dalam bahasa lain.
@@ -445,7 +445,7 @@ Dalam kamus bahasa Gayo:
      - Secara formal, kata kerja ini lebih mirip dengan partisip (deelwoorden).
      - Contoh: Kata yang hanya berfungsi sebagai deskripsi tindakan tanpa hubungan langsung dengan subjek tertentu.
 
-### 2. **Kata Dasar dan Kata Turunan**
+2. **Kata Dasar dan Kata Turunan**
    - **Kata dasar**:
      - Beberapa kata dasar dapat berfungsi sebagai kata kerja vervugd dan dapat dikonjugasi.
      - Contoh: Kata dasar **bli** ("membeli") dapat dikonjugasi menjadi **kubli** ("aku membeli").
@@ -460,10 +460,10 @@ Dalam kamus bahasa Gayo:
      - Kata kerja dengan prefiks **tĕr-** hanya dapat digabungkan dengan sufiks **-é** (untuk orang ketiga, misalnya "ia membeli").
      - Semua kata turunan lainnya secara formal adalah kata benda atau partisip dan tidak dapat dikonjugasi.
 
-### 3. **Konjugasi Kata Kerja**
+3. **Konjugasi Kata Kerja**
 Dalam bahasa Gayo, subjek (agens) dinyatakan dengan cara berikut:
 
-#### a. **Orang Pertama (Aku/Kami)**
+a. **Orang Pertama (Aku/Kami)**
    - **Aku**: Ditambahkan prefiks **ku-** sebelum kata kerja.
      - Contoh: **kubli** ("aku membeli").
    - **Kami (aku dan dia/aku dan mereka)**: Ditambahkan **kami** sebelum kata kerja.
@@ -471,13 +471,13 @@ Dalam bahasa Gayo, subjek (agens) dinyatakan dengan cara berikut:
    - **Kami (aku dan kamu)**: Ditambahkan **kite** sebelum kata kerja.
      - Contoh: **kitebli** ("kami [aku dan kamu] membeli").
 
-#### b. **Orang Kedua (Kamu)**
+b. **Orang Kedua (Kamu)**
    - Ditambahkan sufiks **-ko** atau **-kam** setelah kata kerja.
    - Biasanya kata kerja juga memiliki prefiks **i-**.
      - Contoh: **(i)bliko** ("kamu membeli").
      - Contoh: **(i)blikam** ("kalian membeli").
 
-#### c. **Orang Ketiga (Dia/Mereka)**
+c. **Orang Ketiga (Dia/Mereka)**
    - Jika subjek adalah kata ganti pribadi (misalnya "dia"), ditambahkan sufiks **-ĕ** setelah kata kerja.
      - Contoh: **(i)blié** ("dia membeli").
    - Jika subjek adalah kata benda (misalnya "ayah"), kata benda tersebut ditempatkan langsung setelah kata kerja.
@@ -485,7 +485,7 @@ Dalam bahasa Gayo, subjek (agens) dinyatakan dengan cara berikut:
    - Kadang-kadang, subjek orang ketiga tidak dinyatakan secara eksplisit.
      - Contoh: **ibli** ("seseorang membeli").
 
-### 4. **Contoh Lain dengan Kata Kerja Turunan**
+4. **Contoh Lain dengan Kata Kerja Turunan**
 Berikut adalah contoh penggunaan kata kerja turunan dengan prefiks dan sufiks tertentu:
 
    - **(i)baruliko**: "Kamu meransel dia."
@@ -493,7 +493,7 @@ Berikut adalah contoh penggunaan kata kerja turunan dengan prefiks dan sufiks te
    - **i pĕtumpit é anaké**: "Dia terus-menerus memangku anaknya."
    - **i pĕkĕmèlè aku**: "Dia membuatku malu."
 
-### 1. **Bentuk Kata Kerja Tidak Terkonjugasi**
+1. **Bentuk Kata Kerja Tidak Terkonjugasi**
    - Selain kata kerja yang dapat dikonjugasi (**vervugde werkwoorden**), ada juga bentuk kata kerja tidak terkonjugasi (**onvervugde transitieve werkwoordsvorm**) yang dibuat dengan menambahkan **neusklank (nasal awalan)**, kadang-kadang diawali oleh prefiks **mĕ-**, sebelum kata kerja.
    - Bentuk ini sering disebut sebagai **bentuk aktif-transitif** dalam tata bahasa lama.
    - Penggunaan bentuk ini:
@@ -505,7 +505,7 @@ Berikut adalah contoh penggunaan kata kerja turunan dengan prefiks dan sufiks te
    - Kata kerja terkonjugasi: **kubli** ("aku membeli").
    - Bentuk tidak terkonjugasi: **mĕ-bli** atau **ng-bli** ("membeli sesuatu secara umum").
 
-### 2. **Penyataan Waktu (Tenses)**
+2. **Penyataan Waktu (Tenses)**
 Dalam bahasa Gayo, waktu (tenses) dinyatakan dengan menggunakan **kata bantu (hulpwoorden)**:
    - **Nge** (atau **ngge**): Untuk waktu lampau (verleden tijd).
      - Contoh: **Nge kubli** ("Aku telah membeli").
@@ -514,54 +514,52 @@ Dalam bahasa Gayo, waktu (tenses) dinyatakan dengan menggunakan **kata bantu (hu
    - **Malé**: Untuk waktu mendatang (tukomenden tijd).
      - Contoh: **Malé kubli** ("Aku akan membeli").
 
----
-
-### 3. **Modus (Cara Pengungkapan Perintah, Permintaan, atau Keharusan)**
+3. **Modus (Cara Pengungkapan Perintah, Permintaan, atau Keharusan)**
 Bahasa Gayo memiliki berbagai cara untuk menyatakan modus, seperti perintah langsung, permintaan halus, atau keharusan. Berikut adalah contoh-contohnya:
 
-#### a. **Perintah Langsung**
+a. **Perintah Langsung**
    - **Blōh!**: "Pergilah!"
    - **Blōh kòné!**: "Pergilah ke sana!"
 
-#### b. **Perintah Kurang Tegas**
+b. **Perintah Kurang Tegas**
    - **Blōh kō k'óné.**: "Pergilah kamu ke sana." (Lebih lembut daripada "Blōh kòné!")
 
-#### c. **Permintaan Halus**
+c. **Permintaan Halus**
    - **Blōh pé kō k'oné kĕdjep.**: "Cobalah pergi ke sana sebentar." (Sikap ramah)
    - **Cube pé blōh k'óné kō kĕdjep.**: "Ayo, cobalah pergi ke sana sebentar." (Lebih halus lagi)
 
-#### d. **Permintaan Sangat Sopan**
+d. **Permintaan Sangat Sopan**
    - **Kutirō langkah mè blōh ku sō kĕdjep.**: "Saya memohon dengan hormat agar Anda bersedia pergi ke sana sebentar." (Sangat sopan)
 
-#### e. **Keharusan**
+e. **Keharusan**
    - **Blōh le kō pé.**: "Kamu juga harus pergi."
 
-#### f. **Izin atau Penawaran**
+f. **Izin atau Penawaran**
    - **Blōh mi.**: "Kalau begitu, pergilah."
    - **Aku padi blōh, nti mi kō (atau: gere dalih kō).**: "Biarkan aku saja yang pergi, kamu tidak perlu pergi."
 
 
-### 4. **Peran Intonasi**
+4. **Peran Intonasi**
 Dalam bahasa Gayo, **intonasi** (cara mengucapkan kalimat) sangat penting dalam menyampaikan makna, terutama dalam konteks perintah atau permintaan. Misalnya:
    - Perintah keras: **Blōh kòné!** ("Pergilah ke sana!")
    - Permintaan halus: **Cube pé blōh k'óné kō kĕdjep.** ("Ayo, cobalah pergi ke sana sebentar.")
 
 Intonasi dapat membuat perintah terdengar lebih tegas atau lebih lembut, tergantung pada situasi.
 
-### 1. **Perintah, Permintaan, dan Larangan**
+1. **Perintah, Permintaan, dan Larangan**
 Bahasa Gayo memiliki berbagai cara untuk menyampaikan perintah, permintaan, atau larangan, dengan tingkat kelembutan yang bervariasi. Berikut adalah contoh-contohnya:
 
-#### a. **Perintah**
+a. **Perintah**
    - **Unuhen (atau iunuhen)!**: "Bunuh lah!"
    - **[i]unuhen kō!**: "kamu Bunuhlah!" (Lebih lembut daripada versi pertama).
    - **Kuunuhen mi!**: "kubunuh saja."
    - **Iunuhen ama!**: "dibunuh ayah!"
 
-#### b. **Permintaan Halus**
+b. **Permintaan Halus**
    - **Osankō pé ku anak ku ini!**: "Tolong, berikan ini kepada anakku."
    - **Ayònkō pé luju ini ku wan sarungé a!**: "Masukkanlah pisau ini ke dalam sarungnya."
 
-#### c. **Larangan**
+c. **Larangan**
    - **Nti blōh!**: "Jangan pergi!"
    - **Nti blōh kō!**: "Jangan kamu pergi!" (Lebih lembut daripada versi pertama).
    - **Nti (i)unuhen [ke]!**: "Jangan bunuh dia!"
@@ -569,72 +567,72 @@ Bahasa Gayo memiliki berbagai cara untuk menyampaikan perintah, permintaan, atau
    - **Nti mòkòt-mòkòt!**: "Jangan terlalu lama!"
    - **Nti pé bĕta buet mu lang-lang!**: "Jangan seperti itu kamu lakukan lain kali!"
 
-#### d. **Ungkapan Harapan**
+d. **Ungkapan Harapan**
    - **Buge-buge jeger tir kō!**: "Semoga kamu cepat sembuh."
    - **Kaya kire aku, kati kubli kude si jĕròh-djĕròh hé!**: "Semoga aku kaya, agar dapat kubeli kuda yang paling bagus."
 
-#### e. **Permintaan untuk Bertindak**
+e. **Permintaan untuk Bertindak**
    - **Itòskō pé sarung n lujung ku, glah djĕròh bes!**: "Buatkan sarung pisauku sebaik mungkin"
    - **Glah aku blōh sĕrĕlō 'ni, nti mi lang!**: "Biarkan aku pergi saja hari, jangan besok!"
 
-#### f. **Instruksi atau Nasihat**
+f. **Instruksi atau Nasihat**
    - **Nti tir-tir kō rĕmalan, glah arih-arih póra!**: "Jangan terlalu cepat kamu berjalan, lebih baik pelan-pelan saja."
    - **Nti geip-geip kō blōh!**: "Jangan pergi terlalu jauh!"
    - **Nti geib tu blōh kō!**: "Jangan terlalu jauh kamu pergi (melebihi batas yang diizinkan)!"
 
-### 2. **Cara Menyatakan Perbandingan**
+2. **Cara Menyatakan Perbandingan**
 Dalam bahasa Gayo, perbandingan dapat dinyatakan dengan cara-cara berikut:
 
-#### a. **Sama Besar/Sama Tinggi**
+a. **Sama Besar/Sama Tinggi**
    - **Anak ku urum anak mu dés kōlé.**  : anak saya dengan anak mu sama besarnya
      Atau: **Anak ku dés kōl é urum anak mu.** : Anak ku sama besar dengan anak mu 
 
-#### b. **Lebih Besar/Lebih Tinggi**
+b. **Lebih Besar/Lebih Tinggi**
    - **Wé kōlen ari aku.**  dia lebih besar dari saya
  
-#### c. **Paling Besar/Paling Tinggi**
+c. **Paling Besar/Paling Tinggi**
    - **I wan kawan óya, wé si pĕkōl.** - Dalam kelompok itu dia terbesar 
      Atau: **wé si pĕkōl né (dia paling besar), kōl pĕdih (besar sekali), mbèh kelé (habis kal-nya ; kal alat ukur).**  , 
      
-#### d. **Terlalu Besar/Terlalu Jauh**
+d. **Terlalu Besar/Terlalu Jauh**
    - **Kōl tu.**: "Terlalu besar."
    - **Geip tu.**: "Terlalu jauh."
    - **Nti geip-geip kō blōh!**: "Jangan jauh-jauh kamu pergih!"
    - **Nti geib tu blōh kō!**: "Jangan terlalu jauh kamu pergi."
 
-### 3. **Pronomina (Kata Ganti)**
+3. **Pronomina (Kata Ganti)**
 
-#### a. **Kata Ganti Penunjuk**
+a. **Kata Ganti Penunjuk**
    - **ini**: Ini.
    - **òya, a, e**: Itu.
    - **sō**: Ini (lebih dekat).
    - **sé**: Itu (lebih jauh).
    - **si, sie, sine**: Kata ganti penunjuk lainnya.
 
-#### b. **Kata Ganti Pribadi**
+b. **Kata Ganti Pribadi**
    - **aku**: Aku (sebagai subjek).
    - **kami**: Kami (aku dan orang lain, tidak termasuk pendengar).
    - **kite**: Kami (aku dan pendengar).
    - **ke, kam**: Kamu (kalian).
    - **wé**: Dia (subjek).
 
-#### c. **Kata Ganti Kepemilikan**
+c. **Kata Ganti Kepemilikan**
    - **-ku**: Milikku.
    - **[ni] kami, te**: Milik kami.
    - **-mu**: Milikmu.
    - **-mè**: Milikmu (untuk bentuk formal).
    - **-é**: Miliknya.
 
-#### d. **Kata Ganti Tanya**
+d. **Kata Ganti Tanya**
    - **sa, sana, si**: Apa, siapa, mana.
 
-#### e. **Kata Ganti Relatif**
+e. **Kata Ganti Relatif**
    - **si**: Yang (digunakan untuk merujuk pada subjek atau objek tertentu).
 
-#### f. **Kata Ganti Tak Tentu**
+f. **Kata Ganti Tak Tentu**
    - **barang**: Sesuatu (tidak spesifik).
 
-#### g. **Kata Ganti Resiprokal**
+g. **Kata Ganti Resiprokal**
    - **diri**: Diri sendiri (digunakan dalam konteks timbal balik).
 
 - **Intonasi**: Seperti yang disebutkan sebelumnya, intonasi sangat penting dalam bahasa Gayo untuk menentukan makna dan nada suatu kalimat.
