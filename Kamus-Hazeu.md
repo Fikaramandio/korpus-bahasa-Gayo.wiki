@@ -35,7 +35,6 @@ Weltevreden (Jakarta Pusat), 20 November 1907.
 G.A.J. HAZEU.
 ***
 ## <a id="penjelasan"></a>Penjelasan
----
 Kajian tata bahasa Gayo belum tersedia, sehingga dirasa perlu untuk menyusun penjelasan singkat tentang beberapa aspek penting dari struktur bahasa Gayo. Hal ini bertujuan untuk membantu pengguna kamus memahami cara kerja bahasa Gayo, seperti aturan pembentukan kata, susunan kalimat, dan elemen-elemen dasar lainnya. Informasi ini dianggap esensial agar kamus dapat digunakan secara efektif.
 
 Ditemukan dua dialek utama dalam bahasa Gayo, dialek Laut (Gayo Deret) dan dialek Gayo Lues (yang juga mencakup, hingga batas tertentu, wilayah Lokop- Serbejadi). Kedua dialek utama ini di dalam kamus diberi tanda masing-masing dengan L (untuk Laut) dan GL (untuk Gayo Lues).
@@ -48,30 +47,26 @@ Bunyi dan Ejaan. Sistem bunyi bahasa Gayo mencakup bunyi-bunyi berikut: (belum d
 
 ### <a id="Konsonan"></a>Konsonan
 
-- k, ء (hamzah), g, ng  
-- tj, dj, nj  
-- t, d, n  
-- p, b, m  
-- r, l  
-- j, w  
-- s dan h
+k, ء (hamzah), g, ng, tj (c), dj (j), nj (ny), t, d, n, p, b, m, r, l, j, w, s dan h
+
 ### <a id="Vokal"></a>Vokal
 
 - a, e, i, é, è, oe, ō, ò, dan ĕ
 
 ### <a id="Diftong"></a>Diftong
-- ai atau (lebih sering) ei, dan au
+ai atau (lebih sering) ei, dan au
 
-1. Bunyi "k" dalam dialek Laut (L):
+**1. Bunyi "k" dalam dialek Laut (L):**
 Dalam dialek Laut, bunyi penutup "k" sering kali tidak diucapkan secara sempurna (dianggap "tertelan"). Bunyi ini kadang-kadang dilambangkan dengan huruf q untuk menunjukkan ketidak sempurnaan pengucapan tersebut. Namun, dalam kamus ini, hal itu tidak dilakukan. Sebagai contoh: Kata anak tetap ditulis sebagai anak, meskipun dalam dialek Laut diucapkan sebagai anaq.
 
-2. Bunyi "k" dalam dialek Gayo Lues (GL):
+**2. Bunyi "k" dalam dialek Gayo Lues (GL):**
 Dalam dialek Gayo Lues, bunyi penutup "k" berubah menjadi hamzah (ء). Hamzah ini tetap ada jika diikuti oleh sufiks atau kata enklitik yang dimulai dengan vokal. Meskipun demikian, untuk kemudahan penulisan, dalam kamus ini tetap digunakan huruf k, seperti: anak dan anaké, meskipun dalam dialek Gayo Lues diucapkan sebagai anaء dan anaءé.
 
-catatan penerjemah 
+catatan :
 Sistem bunyi bahasa Gayo memiliki variasi antara dialek Laut (L) dan Gayo Lues (GL), terutama dalam pengucapan konsonan penutup "k". Dialek Laut cenderung "menelan" bunyi k, sementara dialek Gayo Lues menggantinya dengan hamzah (ء). Namun, untuk keseragaman penulisan dalam kamus, perubahan ini tidak selalu tercermin, dan tetap digunakan huruf k demi kemudahan pembaca.
 
 Penandaan hamzah (ء) dan genasaleerde hamzah (ع) dalam kamus ini dibuat berdasarkan keberadaannya dalam kedua dialek serta tingkat kemunculannya. Hal ini bertujuan untuk menyederhanakan penulisan sambil tetap mempertahankan akurasi dalam merepresentasikan bunyi-bunyi khas bahasa Gayo.
+
 **1. Hamzah (ء)**:
 Hamzah digunakan untuk menandai suara "potong" atau "henti napas" dalam bahasa Gayo.
 Dalam kamus ini, penandaan hamzah hanya dilakukan jika bunyi tersebut ada dalam kedua dialek utama (Laut dan Gayo Lues). Ini dilakukan demi konsistensi dan menghindari kerancuan.
@@ -80,7 +75,7 @@ Dalam kamus ini, penandaan hamzah hanya dilakukan jika bunyi tersebut ada dalam 
 Bunyi ini adalah variasi khusus dari hamzah yang memiliki elemen nasal (mirip dengan pengucapan "n" atau "ng" yang terhubung dengan hamzah).
 Karena jarang muncul, ia diberi lambang khusus (ع) untuk membedakannya dari hamzah biasa. Contohnya adalah kata paعè, di mana bunyi nasal-hamzah ini menjadi ciri khas pengucapannya.
 
-A. Bahasa Gayo memiliki variasi bunyi konsonan yang khas, dengan beberapa perbedaan halus dibandingkan bahasa Belanda atau Indonesia. Misalnya, g, tj, dj, dan d memiliki keunikan tersendiri dalam pengucapannya. Sementara itu, bunyi hidung (ng, ny, n, m) menunjukkan karakteristik nasal yang menjadi ciri penting dalam sistem bunyi bahasa Gayo.
+**A.** Bahasa Gayo memiliki variasi bunyi konsonan yang khas, dengan beberapa perbedaan halus dibandingkan bahasa Belanda atau Indonesia. Misalnya, g, tj, dj, dan d memiliki keunikan tersendiri dalam pengucapannya. Sementara itu, bunyi hidung (ng, ny, n, m) menunjukkan karakteristik nasal yang menjadi ciri penting dalam sistem bunyi bahasa Gayo.
 1. g: Diucapkan seperti huruf g dalam bahasa Prancis, yang memiliki bunyi "lembut" atau mirip dengan gh dalam beberapa dialek Arab. Bunyi ini berbeda dari g keras dalam bahasa Indonesia (seperti dalam kata "gigi").
 2. c dan j : Kedua bunyi ini diucapkan seperti dalam bahasa Melayu:  
 - c mirip dengan ch dalam bahasa Inggris ("church").  
@@ -99,43 +94,48 @@ Contoh lain yang serupa bisa ditemukan dalam pola pembentukan kata lainnya, di m
 
 Bunyi hidung (neusklanken) seperti ng, ny, n, dan m terkadang memberikan pengaruh nasal (hidung) pada vokal yang mengikuti setelahnya. Sebagai contoh: Dalam kata mayó dan nayo, kedua kata ini berasal dari akar kata ayo (= masuk), tetapi karena pengaruh nasal dari konsonan sebelumnya (m dalam mayó dan n dalam nayö), vokal a menjadi lebih bernasal.
 
-B. Kombinasi antara konsonan nasal (m, n, ng) dengan konsonan lainnya sangat lazim dalam bahasa Gayo dan diucapkan sebagai satu kesatuan bunyi. Untuk memudahkan pengucapan, terkadang ditambahkan vokal pendek ĕ di awal kata, terutama jika kombinasi tersebut muncul setelah imbuhan yang berakhir dengan konsonan. Fenomena ini mencerminkan fleksibilitas fonetik dan morfologis dalam bahasa Gayo, serta menunjukkan bagaimana sistem bunyi dalam bahasa ini beradaptasi untuk menjaga kelancaran pengucapan.
+**B.** Kombinasi antara konsonan nasal (m, n, ng) dengan konsonan lainnya sangat lazim dalam bahasa Gayo dan diucapkan sebagai satu kesatuan bunyi. Untuk memudahkan pengucapan, terkadang ditambahkan vokal pendek ĕ di awal kata, terutama jika kombinasi tersebut muncul setelah imbuhan yang berakhir dengan konsonan. Fenomena ini mencerminkan fleksibilitas fonetik dan morfologis dalam bahasa Gayo, serta menunjukkan bagaimana sistem bunyi dalam bahasa ini beradaptasi untuk menjaga kelancaran pengucapan.
 Kombinasi antara sebuah konsonan nasal (seperti n, m, atau ng) dengan konsonan lain yang keras atau lembut, termasuk s, sangat umum dalam bahasa Gayo. Kombinasi ini diucapkan sebagai satu kesatuan bunyi (kluster konsonan). Berikut adalah beberapa karakteristik dan contohnya:
+
 1. Pengucapan sebagai satu kesatuan bunyi: Kombinasi seperti mp, nc, nt, mb, nd, dan sebagainya diucapkan secara cepat dan mulus, tanpa jeda di antara konsonan-konsonan tersebut.
-   - Contoh:
-     - mpus diucapkan sebagai satu suku kata: mp-us.
-     - ncara diucapkan sebagai nc-ara.
-     - bingki diucapkan sebagai bi-ngki.
+Contoh:
+* mpus diucapkan sebagai satu suku kata: mp-us.
+* ncara diucapkan sebagai nc-ara.
+* bingki diucapkan sebagai bi-ngki.
+
 2. Penambahan vokal ĕ (voorslag): Pada awal kata, terutama setelah imbuhan yang berakhir dengan konsonan, kombinasi kluster konsonan ini kadang-kadang disisipi oleh vokal pendek ĕ untuk memudahkan pengucapan.
-   - Contoh:
-     - mpus bisa diucapkan sebagai ĕmpus.
-     - ncara bisa diucapkan sebagai ĕncara.
-     - ntóng bisa diucapkan sebagai ĕntóng.
+Contoh:
+* mpus bisa diucapkan sebagai ĕmpus.
+* ncara bisa diucapkan sebagai ĕncara.
+* ntóng bisa diucapkan sebagai ĕntóng.
+
 3. Contoh dalam konteks morfologi:Dalam pembentukan kata melalui proses afiksasi (penambahan awalan, sisipan, atau akhiran), kombinasi nasal + konsonan tetap dipertahankan sebagai satu kesatuan bunyi.
-     - mĕnĕmbah berasal dari mën+mbah, tetapi diucapkan sebagai mĕ-nĕm-bah.
-     - mĕnĕndöp berasal dari mën+ndöp, tetapi diucapkan sebagai mĕ-nĕn-döp.
+* mĕnĕmbah berasal dari mën+mbah, tetapi diucapkan sebagai mĕ-nĕm-bah.
+* mĕnĕndöp berasal dari mën+ndöp, tetapi diucapkan sebagai mĕ-nĕn-döp.
+
 4. Pengucapan kluster konsonan dalam kata: Kluster konsonan ini sering kali diucapkan dengan cara "memendekkan" atau "menyederhanakan" pengucapan untuk menghindari kesulitan.
-     - nsèn bisa diucapkan sebagai ĕnsèn.
-     - bingki diucapkan sebagai bi-ngki.
-     - kancit diucapkan sebagai ka-ncit.
-     - bĕntat diucapkan sebagai bĕ-ntat.
-     - èmpèt diucapkan sebagai è-mpèt.
+* nsèn bisa diucapkan sebagai ĕnsèn.
+* bingki diucapkan sebagai bi-ngki.
+* kancit diucapkan sebagai ka-ncit.
+* bĕntat diucapkan sebagai bĕ-ntat.
+* èmpèt diucapkan sebagai è-mpèt.
 
 Fenomena ini menunjukkan bahwa dalam bahasa Gayo, pengucapan konsonan lembut dalam kombinasi nasal sering kali sangat lunak, hingga sulit dibedakan apakah konsonan tersebut ada atau tidak. Namun, dalam beberapa kasus, perbedaan kecil ini dapat memengaruhi makna kata, terutama dalam bentuk turunan atau variasi kata tertentu.
 Contoh-contoh seperti nge/ngge, menye/menje, atau kunde/kune (pelafalan bahasa Gayo zaman dulu antara huruf n dan d, bunyi huruf di dibaca samar kunde -- huruf d hampr tidak terdengar-red)  menunjukkan fleksibilitas fonetik dalam bahasa ini, di mana variasi bunyi dapat memiliki implikasi semantis (makna) yang penting. Hal ini juga mencerminkan kompleksitas dan kekayaan sistem bunyi dalam bahasa Gayo.
 
-C. Dalam kombinasi antara konsonan nasal (seperti n, m, atau ng) dengan konsonan lembut (g, j, d, b), sering kali konsonan kedua diucapkan dengan sangat lembut, hingga sulit dibedakan apakah konsonan tersebut benar-benar ada atau tidak. Fenomena ini menciptakan variasi dalam pengucapan kata-kata tertentu. 
+**C.** Dalam kombinasi antara konsonan nasal (seperti n, m, atau ng) dengan konsonan lembut (g, j, d, b), sering kali konsonan kedua diucapkan dengan sangat lembut, hingga sulit dibedakan apakah konsonan tersebut benar-benar ada atau tidak. Fenomena ini menciptakan variasi dalam pengucapan kata-kata tertentu. 
 
-1. Kombinasi Nasal + Konsonan Lembut: Dalam kombinasi seperti ngg, nj, nd, dan mb, konsonan lembut (g, d, d, b) sering kali diucapkan sangat samar atau "lunak", sehingga sulit untuk menentukan apakah konsonan tersebut benar-benar ada dalam pengucapan.
-   - Contoh:
-     - nge vs. ngge: Sulit dibedakan apakah ada g atau tidak.
-     - ngi vs. nggi: Pengucapan bisa terdengar sama.
-     - luni vs. lundi: Apakah ada d atau tidak?
-     - menye vs. menje: Apakah ada y atau hanya nj?
-     - kunyur vs. kunjur: Apakah ada y atau tidak?
-     - tĕnik vs. tĕndik: Apakah ada d atau tidak?
-     - mbis vs. mis: Apakah ada b atau tidak?
-     - temet vs. tembet: Apakah ada mb atau hanya m?
+*1.* Kombinasi Nasal + Konsonan Lembut: Dalam kombinasi seperti ngg, nj, nd, dan mb, konsonan lembut (g, d, d, b) sering kali diucapkan sangat samar atau "lunak", sehingga sulit untuk menentukan apakah konsonan tersebut benar-benar ada dalam pengucapan.
+Contoh:
+* nge vs. ngge: Sulit dibedakan apakah ada g atau tidak.
+* ngi vs. nggi: Pengucapan bisa terdengar sama.
+* luni vs. lundi: Apakah ada d atau tidak?
+* menye vs. menje: Apakah ada y atau hanya nj?
+* kunyur vs. kunjur: Apakah ada y atau tidak?
+* tĕnik vs. tĕndik: Apakah ada d atau tidak?
+* mbis vs. mis: Apakah ada b atau tidak?
+* temet vs. tembet: Apakah ada mb atau hanya m?
+***
 
 Bahasa Gayo memiliki karakteristik fonetik unik terkait penggunaan bunyi l, r, j, dan w:
 - L dan R sering membentuk kombinasi suara dengan konsonan lain, baik dengan atau tanpa vokal ĕ sebagai penyela.
@@ -273,7 +273,7 @@ Bahasa Gayo memiliki karakteristik fonetik yang unik, terutama dalam pengucapan 
 
 Fenomena ini menunjukkan fleksibilitas dalam sistem fonologi bahasa Gayo, yang memungkinkan variasi dalam pengucapan tanpa kehilangan makna.
 
-#### **Pengucapan S dan H**
+**Pengucapan S dan H**
 
 1. **S:** Bunyi **s** diucapkan sedikit melalui celah gigi, dengan nada yang agak "lispelend" (mirip orang yang sedang berbisik atau menggumam).
 
@@ -289,7 +289,7 @@ Fenomena ini menunjukkan fleksibilitas dalam sistem fonologi bahasa Gayo, yang m
      - Contoh: **so** dan **ho**, **asal** dan **ahal**.
    - Bunyi **h** juga dapat bersifat nasal dalam beberapa kata yang meniru suara (klanknabootsende woorden).
 
-#### **Vokal A**
+**Vokal A**
 
 1. **A:** Bunyi **a** dalam bahasa Gayo diucapkan sama seperti dalam bahasa Belanda, baik dalam suku kata terbuka maupun tertutup.
    - Dalam beberapa kata, terdengar bunyi **a** ganda atau diperpanjang, ditulis sebagai **aa**, yang berasal dari penghilangan konsonan (**h**, **w**, atau **ng**):
