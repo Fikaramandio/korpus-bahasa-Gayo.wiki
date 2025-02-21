@@ -46,8 +46,8 @@ Di Lokop Serbejadi (Aceh Timur), bahasa yang digunakan adalah bentuk campuran de
 
 Bunyi dan Ejaan. Sistem bunyi bahasa Gayo mencakup bunyi-bunyi berikut: (belum dilakukan penyesuaian dengan EYD - untuk menjaga ketelusuran informasi dari buku asli)
 
-### Konsonan:
----
+### <a id="Konsonan"></a>Konsonan
+
 - k, ء (hamzah), g, ng  
 - tj, dj, nj  
 - t, d, n  
