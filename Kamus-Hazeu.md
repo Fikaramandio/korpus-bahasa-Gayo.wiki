@@ -398,7 +398,7 @@ Dalam suku kata tertutup atau suku kata terbuka, bunyi asli **u** dan **i** seri
 Tulisan ini juga menyebutkan bahwa tidak ada aturan tetap untuk variasi bunyi ini, dan perbedaan pengucapan sering kali bersifat individual. Namun, penulis memilih untuk menulis **i** dan **u** sebagai bunyi asli, kecuali dalam kasus di mana bunyi **é** dan **ō** jelas terbentuk dari kombinasi **i + a(e)** atau **u + a (e)**, terutama dalam kata turunan dengan sufiks **-en (-an)**.
 
 Contoh penulisan yang diberikan:
-- **apit, bĕtih, pikir, icing, sundil, i1upen, dabuh, ulung, tujuh, ulih, timpuh**, meskipun penulisan seperti **apét, bĕtéh, pékér, écéng, sōndél, élōpen, dayo Lues daripada Laut. Contohnya: **béké** atau **bèkè**, **mané** dan **manè**, **béwédné** dan **bèwèdné**, **kóró** dan **kōrō**, **jege** dan **jogo**, serta **nayó** dan **mayó** yang berasal dari **ayō**.
+- **apit, bĕtih, pikir, icing, sundil, ilupen, dabuh, ulung, tujuh, ulih, timpuh**, meskipun penulisan seperti **apét, bĕtéh, pékér, écéng, sōndél, élōpen, dayo Lues daripada Laut. Contohnya: **béké** atau **bèkè**, **mané** dan **manè**, **béwédné** dan **bèwèdné**, **kóró** dan **kōrō**, **jege** dan **jogo**, serta **nayó** dan **mayó** yang berasal dari **ayō**.
 
 
 ### Pelafalan Bunyi "ě"
@@ -739,7 +739,33 @@ Dalam beberapa dialek, "a" menggantikan sufiks "-é" pada kata-kata yang diakhir
     • Hingge kedik reje, sebep penge *e* ling ni kambing o — Reje sampai tertawa mendengar suara kambing itu
     • Wih kol ini male ilipei **e** — Dia ingin menyeberangi sungai besar ini
   Dalam kalimat-kalimat ini, **"a"** digunakan untuk menggantikan sufiks "-e" yang biasa muncul dalam kata kerja atau bentuk tertentu.
-  
+***
+**ABANG**
+Dalam bahasa Gayo, istilah "ABANG" merujuk pada saudara laki-laki yang lebih tua, tetapi dengan nuansa yang lebih luas daripada sekadar saudara kandung. Berikut adalah penjelasan lengkapnya:
+
+**Arti Dasar:**
+
+*   **abang**: saudara laki-laki yang lebih tua, tidak hanya saudara kandung (abang sar' ama of a. pědih), tetapi juga semua putra dari saudara laki-laki ayah (a. sara mpu), cucu dari saudara laki-laki kakek (a. sara datu), dan seterusnya.
+*   Digunakan juga dalam orang kedua: ari si abang, dari mana kamu (saudara laki-laki yang lebih tua) berasal?
+*   Lawan dari abang pědih adalah a. toetur (yang dipanggil a.), yang mencakup sepupu yang disebutkan dan orang asing yang dengan sopan disebut kerabat.
+
+**Variasi dan Istilah Khusus:**
+
+*   **Abang kōl**: abang tertua (a. si ulubere), baik saudara kandung tertua maupun anak sulung (tertua) dari kelompok abang tidak langsung (a. tutur). Seseorang dapat memiliki beberapa abang kōl.
+    *   Seorang abang yang sangat besar dan gemuk kadang-kadang disebut abang kōl sebagai lelucon.
+    *   Contoh: ója abang kōl ku, dia adalah abang k tertua saya; ari si abang kōl, dari mana kamu (saudara laki-laki tertua) berasal?
+*   **Abang ere**: (hanya di GL) = abang kōl; ója abang-ere ku, dia adalah saudara laki-laki tertua saya; dalam sapaan: abang ere, jika orang yang dipanggil adalah sar' ine sar' ama dengan pembicara, dan ere, jika keduanya lebih jauh (sěrinen sara mpu dll.); abang tue = a . kōl = a. ere, juga dalam sapaan.
+*   Untuk membedakan berbagai jenis abang, istilah yang sama digunakan seperti untuk ama (lihat ama), yaitu abang lah atau a. ngah, abang ntju atau (di GL) a. bangsu, abang unggel, dan abang we (GL = a. kel, a. ere, dan a. tue).
+
+**Penggunaan sebagai Kata Kerja:**
+
+*   **Abangi (nabangi)**: memanggil seseorang dengan sebutan abang; pěraballg pědih we, bédné jěma suara 'ni iabangié, dia sangat suka memanggil abang, semua orang di sini dia panggil abang.
+*   **Aku běrabang ku wé**: saya memanggilnya abang.
+*   **Běrabangen bédné jěma ku aku**: mereka semua memanggil saya abang.
+*   **Běrsiabang(-abang)en**: saling memanggil a. (misalnya, saat bertemu dua orang yang tidak saling kenal, dan kira-kira seusia).
+*   **Pěrabangen of tutur—**: orang yang dipanggil abang: lihat s. tutur.
+
+Dengan demikian, "ABANG" dalam bahasa Gayo memiliki makna yang kaya dan mencakup berbagai hubungan kekerabatan, serta digunakan dalam berbagai konteks sapaan dan percakapan.  
   
 
 
