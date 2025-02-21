@@ -1,6 +1,4 @@
-# KAMUS GAYO-BELANDA
-dengan Register Belanda - Gayo oleh Dr. G.A.J. HAZEU
-DITERBITKAN ATAS PERINTAH KANTOR PERCETAKAN NEGARA BATAVIA - 1907
+KAMUS GAYO-BELANDA dengan Register Belanda - Gayo oleh Dr. G.A.J. HAZEU, diterbitkan atas perintah kantor percetakan negara Batavia - 1907
 
 ### Pengantar Redaksi
 ini adalah terjemahan kamus Gayo - Belanda yang disusun oleh Hazeu dan diterbitkan tahun 1907, terjeman ini belum sepenuhnya mengikuti standar EYD (Ejaan bahasa Indonesia yang disempurnakan).
@@ -13,7 +11,7 @@ Seluruh atau sebagian isi kamus ini dapat dimanfaatkan oleh siapa saja dengan at
 
 Semoga Bermanfaat : Zulfikar Ahmad - Aman Dio    
 ***
-### [Kata Pengantar](Kata-Pengantar) - penulis
+### [Kata Pengantar](Kata-Pengantar) - Hazeu
 
 Orang-orang Gayo, tanah mereka, dan bahasa mereka hampir tidak diperhatikan sampai beberapa waktu yang lalu: sedikit sekali yang diketahui tentang tanah mereka, dan informasi itu masih sangat tidak dapat diandalkan; bahasa mereka benar-benar tidak dikenal. Namun, pada tahun-tahun pertama abad ini, tiba-tiba terjadi perubahan dalam keadaan tersebut, dan ini terutama disebabkan oleh inisiatif serta kerja keras perintis dari Dr. Snouck Hurgronje.
 
