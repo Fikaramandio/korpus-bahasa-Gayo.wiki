@@ -5,6 +5,11 @@
     <li><a href="#Abang">Abang</a>
       <ul>
         <li><a href="#Arti dasar">Arti dasar</a></li></details>
+      <ul>
+        <li><a href="#Variasi dan Istilah Khusus">Variasi dan Istilah Khusus</a></li>
+
+</details>
+
 
 ## A
 ### 1
@@ -43,5 +48,39 @@ _nge meta italu e anake a_: lalu dia memanggil anaknya.
 Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia.
 
 
-#Abang
-## Arti dasar
+## Abang
+ABANG : merujuk pada saudara laki-laki yang lebih tua, tetapi dengan nuansa yang lebih luas daripada sekadar saudara kandung. Berikut adalah penjelasan lengkapnya:
+
+### Arti Dasar:
+
+**_abang_**: saudara laki-laki yang lebih tua
+
+**_abang sara ama_**: abang se-ayah, kadang-kadang juga disebut dengan **_abang pedih_** 
+
+**_abang pědih_**: abang kandung
+
+**_abang sara mpu_**: Sepupu satu mpu (ayahnya kakek)
+
+**_abang sara datu_**; sepupu se-kakek
+
+*   Digunakan juga dalam orang kedua untuk menghormati: **__ari si abang_**, dari mana abang (meski tidak memiliki hubungan kekerabatan) 
+
+**_abang tutur_**: sebutan abang untuk sepupu langsung atau tidak langsung meski belum tentu lebih tua, atau kadang-kadang bahkan tidak memiliki hubungan kekerabatan.
+
+### Variasi dan Istilah Khusus:
+
+*   **Abang kōl**: abang tertua (a. si ulubere), baik saudara kandung tertua maupun anak sulung (tertua) dari kelompok abang tidak langsung (a. tutur). Seseorang dapat memiliki beberapa abang kōl.
+    *   Seorang abang yang sangat besar dan gemuk kadang-kadang disebut abang kōl sebagai lelucon.
+    *   Contoh: ója abang kōl ku, dia adalah abang k tertua saya; ari si abang kōl, dari mana kamu (saudara laki-laki tertua) berasal?
+*   **Abang ere**: (hanya di GL) = abang kōl; ója abang-ere ku, dia adalah saudara laki-laki tertua saya; dalam sapaan: abang ere, jika orang yang dipanggil adalah sar' ine sar' ama dengan pembicara, dan ere, jika keduanya lebih jauh (sěrinen sara mpu dll.); abang tue = a . kōl = a. ere, juga dalam sapaan.
+*   Untuk membedakan berbagai jenis abang, istilah yang sama digunakan seperti untuk ama (lihat ama), yaitu abang lah atau a. ngah, abang ntju atau (di GL) a. bangsu, abang unggel, dan abang we (GL = a. kel, a. ere, dan a. tue).
+
+**Penggunaan sebagai Kata Kerja:**
+
+*   **Abangi (nabangi)**: memanggil seseorang dengan sebutan abang; pěraballg pědih we, bédné jěma suara 'ni iabangié, dia sangat suka memanggil abang, semua orang di sini dia panggil abang.
+*   **Aku běrabang ku wé**: saya memanggilnya abang.
+*   **Běrabangen bédné jěma ku aku**: mereka semua memanggil saya abang.
+*   **Běrsiabang(-abang)en**: saling memanggil a. (misalnya, saat bertemu dua orang yang tidak saling kenal, dan kira-kira seusia).
+*   **Pěrabangen of tutur—**: orang yang dipanggil abang: lihat s. tutur.
+
+Dengan demikian, "ABANG" dalam bahasa Gayo memiliki makna yang kaya dan mencakup berbagai hubungan kekerabatan, serta digunakan dalam berbagai konteks sapaan dan percakapan.
