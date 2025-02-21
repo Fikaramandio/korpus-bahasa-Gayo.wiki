@@ -1,26 +1,8 @@
 *   [A](A)
     <details>
-    <summary>Definisi kata A</summary>
+    <summary>A</summary>
+
         *   [1](1)
-        *   [2](2)
-    </details>
-*   [Abang](Abang)
-    <details>
-    <summary>Definisi kata Abang</summary>
-        *   [Arti Dasar](Arti-Dasar)
-        *   [Variasi dan Istilah Khusus](Variasi-dan-Istilah-Khusus)
-    </details>
-*   [Aku](Aku)
-    <details>
-    <summary>Definisi kata Aku</summary>
-        *   [sub penjelasan 1](sub-penjelasan-1)
-         *   [sub penjelasan 2](sub-penjelasan-2)
-    </details>   
-*   ...
-
-
-## A
-### 1
 "A" atau kadang-kadang "e" berfungsi sebagai kata seru (interjeksi) yang digunakan untuk menyatakan persetujuan, kesepakatan, atau penegasan. Penggunaannya mirip dengan kata-kata seperti "e", "bòh", "nòh", dan "nō" dalam percakapan sehari-hari.
 contoh:
 
@@ -30,7 +12,7 @@ contoh:
 
 Dengan kata lain, "A" atau "e" digunakan sebagai respons afirmatif atau tanda persetujuan dalam bahasa Gayo.
 
-### 2
+        *   [2](2)
 Dalam bahasa Gayo, "a" dan "e" berfungsi sebagai enklitik demonstratif yang dapat digunakan secara bergantian. Meskipun keduanya terkait dengan kata ganti penunjuk orang kedua "oya" (itu), ada kalanya penggunaan "a" atau "e" dipilih karena alasan eufoni (keindahan bunyi), dan pilihan ini tidak selalu konsisten antara dialek Gayo Lues dan dialek lainnya.
 
 Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
@@ -54,6 +36,23 @@ _nge idemu e luju ni ama e a, renjel i mei e ku umah_: ketika dia menemukan pisa
 _nge meta italu e anake a_: lalu dia memanggil anaknya.
 
 Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia.
+
+    </details>
+*   [Abang](Abang)
+    <details>
+    <summary>Definisi kata Abang</summary>
+        *   [Arti Dasar](Arti-Dasar)
+        *   [Variasi dan Istilah Khusus](Variasi-dan-Istilah-Khusus)
+    </details>
+*   [Aku](Aku)
+    <details>
+    <summary>Definisi kata Aku</summary>
+        *   [sub penjelasan 1](sub-penjelasan-1)
+         *   [sub penjelasan 2](sub-penjelasan-2)
+    </details>   
+*   ...
+
+
 
 
 ## Abang
