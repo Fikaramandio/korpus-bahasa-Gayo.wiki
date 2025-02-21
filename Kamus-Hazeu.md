@@ -34,7 +34,174 @@ Weltevreden (Jakarta Pusat), 20 November 1907.
 
 G.A.J. HAZEU.
 ***
-## <a id="penjelasan"></a>Penjelasan
+## <a id="Penjelasan"></a>Penjelasan
+<details>
+  <summary>Penjelasan</summary>
+  <ol>
+    <li><a href="#pendahuluan">Pendahuluan</a></li>
+    <li><a href="#bunyi-dan-ejaan">Bunyi dan Ejaan</a>
+      <ul>
+        <li><a href="#konsonan">Konsonan</a></li>
+        <li><a href="#vokal">Vokal</a></li>
+        <li><a href="#diftong">Diftong</a></li>
+        <li><a href="#hamzah-dan-genasaleerde-hamzah">Hamzah dan Genasaleerde Hamzah</a></li>
+        <li><a href="#konsonan-khas-bahasa-gayo">Konsonan Khas Bahasa Gayo</a></li>
+        <li><a href="#kombinasi-konsonan-nasal">Kombinasi Konsonan Nasal</a></li>
+        <li><a href="#konsonan-lunak">Konsonan Lunak</a></li>
+      </ul>
+    </li>
+    <li><a href="#huruf-penghubung">Huruf Penghubung</a>
+      <ul>
+        <li><a href="#konsonan-l-dan-r">Konsonan L dan R</a></li>
+        <li><a href="#semi-vokal-j-dan-w">Semi-Vokal J dan W</a></li>
+      </ul>
+    </li>
+    <li><a href="#variasi-bunyi">Variasi Bunyi</a>
+      <ul>
+        <li><a href="#pengucapan-s-dan-h">Pengucapan S dan H</a></li>
+        <li><a href="#vokal-a">Vokal A</a></li>
+        <li><a href="#vokal-e">Vokal E</a></li>
+        <li><a href="#vokal-lainnya">Vokal Lainnya</a></li>
+        <li><a href="#pelafalan-bunyi-ě">Pelafalan Bunyi "ě"</a></li>
+        <li><a href="#perubahan-bunyi-ě-dalam-prefiks">Perubahan Bunyi "ě" dalam Prefiks</a></li>
+        <li><a href="#kombinasi-konsonan">Kombinasi Konsonan</a></li>
+        <li><a href="#diftong-dua-vokal-berturut-turut">Diftong (Dua Vokal Berturut-turut)</a></li>
+        <li><a href="#klemtoon-tekanan-pada-suku-kata">Klemtoon (Tekanan pada Suku Kata)</a></li>
+      </ul>
+    </li>
+    <li><a href="#pembentukan-kata">Pembentukan Kata</a>
+      <ul>
+        <li><a href="#kata-majemuk-dan-reduplikasi">Kata Majemuk dan Reduplikasi</a></li>
+        <li><a href="#formatif-afiksasi">Formatif (Afiksasi)</a></li>
+        <li><a href="#perbedaan-kata-kerja">Perbedaan Kata Kerja</a></li>
+        <li><a href="#konjugasi-kata-kerja">Konjugasi Kata Kerja</a></li>
+        <li><a href="#bentuk-kata-kerja-tidak-terkonjugasi">Bentuk Kata Kerja Tidak Terkonjugasi</a></li>
+        <li><a href="#penyataan-waktu-tenses">Penyataan Waktu (Tenses)</a></li>
+        <li><a href="#modus">Modus</a></li>
+        <li><a href="#perintah-permintaan-dan-larangan">Perintah, Permintaan, dan Larangan</a></li>
+        <li><a href="#cara-menyatakan-perbandingan">Cara Menyatakan Perbandingan</a></li>
+        <li><a href="#pronomina-kata-ganti">Pronomina (Kata Ganti)</a></li>
+        <li><a href="#penggunaan-e-sebagai-interjeksi">Penggunaan "e" sebagai Interjeksi</a></li>
+        <li><a href="#penggunaan-a-dan-e-sebagai-kata-tunjuk">Penggunaan "a" dan "e" sebagai Kata Tunjuk</a></li>
+        <li><a href="#penggunaan-a-sebagai-pengganti-sufiks-é">Penggunaan "a" sebagai Pengganti Sufiks -é</a></li>
+      </ul>
+    </li>
+  </ol>
+</details>
+
+# Penjelasan
+... (isi dari bagian "Penjelasan")
+
+# Bunyi dan Ejaan
+... (isi dari bagian "Bunyi dan Ejaan")
+
+## Konsonan
+... (isi dari bagian "Konsonan")
+
+## Vokal
+... (isi dari bagian "Vokal")
+
+## Diftong
+... (isi dari bagian "Diftong")
+
+## Hamzah dan Genasaleerde Hamzah
+... (isi dari bagian "Hamzah dan Genasaleerde Hamzah")
+
+## Konsonan Khas Bahasa Gayo
+... (isi dari bagian "Konsonan Khas Bahasa Gayo")
+
+## Kombinasi Konsonan Nasal
+... (isi dari bagian "Kombinasi Konsonan Nasal")
+
+## Konsonan Lunak
+... (isi dari bagian "Konsonan Lunak")
+
+# Huruf Penghubung
+... (isi dari bagian "Huruf Penghubung")
+
+## Konsonan L dan R
+... (isi dari bagian "Konsonan L dan R")
+
+## Semi-Vokal J dan W
+... (isi dari bagian "Semi-Vokal J dan W")
+
+# Variasi Bunyi
+... (isi dari bagian "Variasi Bunyi")
+
+## Pengucapan S dan H
+... (isi dari bagian "Pengucapan S dan H")
+
+## Vokal A
+... (isi dari bagian "Vokal A")
+
+## Vokal E
+... (isi dari bagian "Vokal E")
+
+## Vokal Lainnya
+... (isi dari bagian "Vokal Lainnya")
+
+## Pelafalan Bunyi "ě"
+... (isi dari bagian "Pelafalan Bunyi "ě"")
+
+## Perubahan Bunyi "ě" dalam Prefiks
+... (isi dari bagian "Perubahan Bunyi "ě" dalam Prefiks")
+
+## Kombinasi Konsonan
+... (isi dari bagian "Kombinasi Konsonan")
+
+## Diftong (Dua Vokal Berturut-turut)
+... (isi dari bagian "Diftong (Dua Vokal Berturut-turut)")
+
+## Klemtoon (Tekanan pada Suku Kata)
+... (isi dari bagian "Klemtoon (Tekanan pada Suku Kata)")
+
+# Pembentukan Kata
+... (isi dari bagian "Pembentukan Kata")
+
+## Kata Majemuk dan Reduplikasi
+... (isi dari bagian "Kata Majemuk dan Reduplikasi")
+
+## Formatif (Afiksasi)
+... (isi dari bagian "Formatif (Afiksasi)")
+
+## Perbedaan Kata Kerja
+... (isi dari bagian "Perbedaan Kata Kerja")
+
+## Konjugasi Kata Kerja
+... (isi dari bagian "Konjugasi Kata Kerja")
+
+## Bentuk Kata Kerja Tidak Terkonjugasi
+... (isi dari bagian "Bentuk Kata Kerja Tidak Terkonjugasi")
+
+## Penyataan Waktu (Tenses)
+... (isi dari bagian "Penyataan Waktu (Tenses)")
+
+## Modus
+... (isi dari bagian "Modus")
+
+## Perintah, Permintaan, dan Larangan
+... (isi dari bagian "Perintah, Permintaan, dan Larangan")
+
+## Cara Menyatakan Perbandingan
+... (isi dari bagian "Cara Menyatakan Perbandingan")
+
+## Pronomina (Kata Ganti)
+... (isi dari bagian "Pronomina (Kata Ganti)")
+
+## Penggunaan "e" sebagai Interjeksi
+... (isi dari bagian "Penggunaan "e" sebagai Interjeksi")
+
+## Penggunaan "a" dan "e" sebagai Kata Tunjuk
+... (isi dari bagian "Penggunaan "a" dan "e" sebagai Kata Tunjuk")
+
+## Penggunaan "a" sebagai Pengganti Sufiks -é
+... (isi dari bagian "Penggunaan "a" sebagai Pengganti Sufiks -é")
+
+
+
+
+
+
 Kajian tata bahasa Gayo belum tersedia, sehingga dirasa perlu untuk menyusun penjelasan singkat tentang beberapa aspek penting dari struktur bahasa Gayo. Hal ini bertujuan untuk membantu pengguna kamus memahami cara kerja bahasa Gayo, seperti aturan pembentukan kata, susunan kalimat, dan elemen-elemen dasar lainnya. Informasi ini dianggap esensial agar kamus dapat digunakan secara efektif.
 
 Ditemukan dua dialek utama dalam bahasa Gayo, dialek Laut (Gayo Deret) dan dialek Gayo Lues (yang juga mencakup, hingga batas tertentu, wilayah Lokop- Serbejadi). Kedua dialek utama ini di dalam kamus diberi tanda masing-masing dengan L (untuk Laut) dan GL (untuk Gayo Lues).
