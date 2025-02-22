@@ -1,4 +1,5 @@
-* [A](A)
+* [A](A
+)
     <details>
     <summary>A</summary>
 
@@ -31,25 +32,21 @@
 
     **_gere ipengedne pri ku o_**: tidak diindahkan apa yang saya katakan. ; variasi yang lazim digunakan saat ini untuk kata 
   
-    **_ipengedne_** adalah **_ipengene_** atau **_ipengen e_**
+    **_ipengedne_** adalah **_ipengene_** atau **_ipengen e_**, _pengen_ = dengar
 
-    **_cemul oya i semelah si? — Sisihen, si lah a ke atawa si iwih e ke_**: ``apa yang ada di dalam kotak itu? — Kotak yang mana, yang di tengah atau yang di samping?
+    **_cemul oya i semelah si? — Sisihen, si lah a ke atawa si iwih e ke_**: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
 
-   **_ku uken ne bloh e_**: dia telah pergi ke hulu (di pihakmu, di pihakmu). (Orang yang diajak bicara tinggal atau berada di hulu dari pembicara).
-_nge idemu e luju ni ama e a, renjel i mei e ku umah_: ketika dia menemukan pisau ayahnya, dia membawanya pulang.
-_nge meta italu e anake a_: lalu dia memanggil anaknya.
+   **_ku uken ne bloh e_**: Ke hulu sana perginya.
 
-Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia.
+   **_nge idemu e luju ni ama e a, renjel i mei e ku umah_**: sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
 
-* [A](A)
-    <details>
-    <summary>A</summary>
+   **_nge meta italu e anake a_**: setelah itu dia memangil anaknya; **_beta_** (begitu) adalah dialek lain dari **_meta_**
+   Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia.
 
-
-    </details>
-*   [ABANG](ABANG): saudara laki-laki yang lebih tua, dapat pula dengan nuansa yang lebih luas dari saudara kandung
-    <details>
-    <summary>Definisi kata Abang</summary>
+*   [Abang](Abang)
+    <detil>
+    <summary>saudara laki-laki yang lebih tua, dapat pula dengan nuansa yang lebih luas dari saudara kandung</summary>
+     saudara laki-laki yang lebih tua, dapat pula dengan nuansa yang lebih luas dari saudara kandung
         *   [Arti Dasar](Arti-Dasar)
         *   [Variasi dan Istilah Khusus](Variasi-dan-Istilah-Khusus)
     </details>
