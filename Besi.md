@@ -26,12 +26,3 @@
 5. **Běsi ku ini kuèngön blohé sat n ini** → "Sepertinya saya melihatnya pergi ke sini kemarin."  
 6. **Lo'ni běsi uren tósé kasé** → "Sepertinya sebentar lagi akan turun hujan."  
 7. **Pěrkahra ini běsi ara i wan suret a** → "Masalah ini mungkin disebutkan dalam buku itu."  
-
----
-
-### **Kesimpulan:**  
-- **BĚSI** dalam **arti pertama** berarti **besi (logam)**.  
-- **BĚSI** dalam **arti kedua** digunakan sebagai kata yang menyatakan **dugaan, kemungkinan, atau sedikit keterkaitan** dengan sesuatu yang disebutkan.  
-- Bentuk lain: **bětsi** memiliki fungsi serupa, digunakan dalam konteks yang sama.  
-
-Terjemahan ini bisa dimasukkan dalam kamus bahasa Gayo dengan contoh penggunaan agar lebih mudah dipahami oleh pengguna. 🚀
