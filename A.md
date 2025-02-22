@@ -1,21 +1,8 @@
-# A
- 
-  - [A](A)  
-  - [Abang](Abang)  
-  - [Ama](Ama)  
-  - [Ac....](Ac)  
-  - [Ad....](Ad)  
+## A
+**A** dalam bahasa Gayo dapat berfungsi sebagai kata seru dan engklitik demonstratif
+### A sebagai kata seru:
 
-
-
-
-
-* [A](A
-)
-    <details>
-    <summary>A</summary>
-
-    1. "A" atau kadang-kadang "e" berfungsi sebagai kata seru (interjeksi) yang digunakan untuk menyatakan persetujuan, kesepakatan, atau penegasan. Penggunaannya mirip dengan kata-kata seperti "e", "bòh", "nòh", dan "nō" dalam percakapan sehari-hari.
+"A" atau kadang-kadang "e" berfungsi sebagai kata seru (interjeksi) yang digunakan untuk menyatakan persetujuan, kesepakatan, atau penegasan. Penggunaannya mirip dengan kata-kata seperti "e", "bòh", "nòh", dan "nō" dalam percakapan sehari-hari.
         contoh:
 
         - beta ke? — A, beta le: "Bukankah begitu? — Ya, tentu saja, begitu."
@@ -24,9 +11,11 @@
 
         Dengan kata lain, "A" atau "e" digunakan sebagai respons afirmatif atau tanda persetujuan dalam bahasa Gayo.
         
-    2. Dalam bahasa Gayo, "a" dan "e" berfungsi sebagai enklitik demonstratif yang dapat digunakan secara bergantian. Meskipun keduanya terkait dengan kata ganti penunjuk orang kedua "oya" (itu), ada kalanya penggunaan "a" atau "e" dipilih karena alasan eufoni (keindahan bunyi), dan pilihan ini tidak selalu konsisten antara dialek Gayo Lues dan dialek lainnya.
+### A Sebagai enklitik demonstratif:
 
-    Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
+Dalam bahasa Gayo, "a" dan "e" berfungsi sebagai enklitik demonstratif yang dapat digunakan secara bergantian. Meskipun keduanya terkait dengan kata ganti penunjuk orang kedua "oya" (itu), ada kalanya penggunaan "a" atau "e" dipilih karena alasan eufoni (keindahan bunyi), dan pilihan ini tidak selalu konsisten antara dialek Gayo Lues dan dialek lainnya.
+
+** Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":**
 
     **Fungsi sebagai Kata Sandang Lemah**:
 
@@ -53,7 +42,23 @@
    **_nge idemu e luju ni ama e a, renjel i mei e ku umah_**: sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
 
    **_nge meta italu e anake a_**: setelah itu dia memangil anaknya; **_beta_** (begitu) adalah dialek lain dari **_meta_**
-   Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia.
+   Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia. 
+  - [A](A)  
+  - [Abang](Abang)  
+  - [Ama](Ama)  
+  - [Ac....](Ac)  
+  - [Ad....](Ad)  
+
+
+
+
+
+* [A](A
+)
+    <details>
+    <summary>A</summary>
+
+
 
 *   [Abang](Abang)
     <detil>
