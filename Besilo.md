@@ -14,4 +14,3 @@
 2. **_Bĕsilo musim kěmaro_** → "Sekarang musim kemarau." *(_běsilo_ menandakan musim yang sedang berlangsung.)*  
 
 3. **_Bĕsilo reje Měrěsa 'ni ara roa anaké_** → "Sekarang Reje Meresa memiliki dua anak." *(_běsilo_ menegaskan perubahan kondisi dari sebelimnya.)*  
-an ini bisa dimasukkan ke dalam kamus bahasa Gayo dengan contoh penggunaan agar lebih mudah dipahami oleh pengguna. 🚀**
