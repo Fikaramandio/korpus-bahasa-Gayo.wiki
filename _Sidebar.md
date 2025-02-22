@@ -17,10 +17,10 @@
   <ul>
     <li><a href="Besi">Besi</a></li>
   </ul>
-  </ul>
+  <ul>
     <li><a href="Bet">Bet</a></li>
   <ul>
-  </ul>
-    <li><a href="Beta">Beta</a></li>
   <ul>
+    <li><a href="Beta">Beta</a></li>
+  </ul>
 </details>
