@@ -1,6 +1,6 @@
-# Kamus Gayo  
-## A  
-- [A](A)  
+# A
+ 
+  - [A](A)  
   - [Abang](Abang)  
   - [Ama](Ama)  
   - [Ac....](Ac)  
