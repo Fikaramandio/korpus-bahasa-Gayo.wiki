@@ -10,11 +10,10 @@
 </details>
 
 <details>
-  <summary>Bese</summary>
+  <summary>B</summary>
   <ul>
     <li><a href="Bese">Bese</a></li>
   </ul>
-  <summary>Bet</summary>
   </ul>
     <li><a href="Bet">Bet</a></li>
   <ul>
