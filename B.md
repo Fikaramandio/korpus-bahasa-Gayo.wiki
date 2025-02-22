@@ -2,6 +2,7 @@
 "demikian", "begitu", atau "seperti itu", dan digunakan untuk merujuk pada sesuatu yang telah disebutkan atau terjadi sebelumnya. Kata ini memiliki sinonim dengan běta, tetapi lebih menegaskan bahwa sesuatu sudah terjadi.
 
 _BĚSĚ_ (berasal dari _bětsé_)
+
 **Makna & Definisi**
 * _Bĕsĕ_ = "demikian", "begitu", atau "seperti itu", dan digunakan untuk merujuk pada sesuatu yang telah disebut sebelumnya dalam percakapan, **bukan sesuatu yang akan datang**. 
 * Kata ini memiliki arti yang sama dengan _běta_, tetapi lebih menekankan pada sesuatu yang sudah terjadi atau sudah dibahas sebelumnya. 
