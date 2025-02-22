@@ -90,10 +90,10 @@
    <details>
         <summary><a href="si">Si</a></summary>
         <ul>
-          <li><a href="si#1-sebagai-kata-tanya">Si - Definisi 1</a></li>
-          <li><a href="si#2-sebagai-kata-keterangan-tempat">Si - Definisi 2</a></li>
-          <li><a href="si#3-sebagai-kata-ganti-tak-tentu">Si - Definisi 3</a></li>
-          <li><a href="si#4-sebagai-kata-hubung">Si - Definisi 4</a></li>
+          <li><a href="#1">1</a></li>
+          <li><a href="#2">2</a></li>
+          <li><a href="#3">3</a></li>
+          <li><a href="#4">4</a></li>
         </ul>
       </details>
   <ul>
