@@ -1,4 +1,4 @@
-### BĚSĚ
+# BĚSĚ
 "demikian", "begitu", atau "seperti itu", dan digunakan untuk merujuk pada sesuatu yang telah disebutkan atau terjadi sebelumnya. Kata ini memiliki sinonim dengan běta, tetapi lebih menegaskan bahwa sesuatu sudah terjadi.
 
 _BĚSĚ_ (berasal dari _bětsé_)
