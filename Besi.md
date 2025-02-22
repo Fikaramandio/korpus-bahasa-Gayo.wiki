@@ -11,7 +11,7 @@
 
 ---
 
-### **2. _Besi_: "Seperti", "Tampaknya", atau "Sedikit"**
+### Betsi **2. _Besi_: "Seperti", "Tampaknya", atau "Sedikit"**
 - **Běsi** atau **bětsi** (dari *bět* + *si*) memiliki makna yang berbeda dari "besi" sebagai logam.  
 - Dalam konteks ini, **běsi** digunakan untuk menyatakan **perkiraan, dugaan, atau sesuatu yang terlihat mirip dengan yang disebutkan**.  
 - Kata ini sering berfungsi sebagai **kata pengurang intensitas** pada kata sifat atau kata keterangan yang mengikutinya.  
