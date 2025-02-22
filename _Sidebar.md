@@ -40,3 +40,63 @@
 <details>
   <summary>F</summary>
 </details>
+<details>
+  <summary>G</summary>
+</details>
+<details>
+  <summary>H</summary>
+</details>
+<details>
+  <summary>I</summary>
+</details>
+<details>
+  <summary>J</summary>
+</details>
+<details>
+  <summary>K</summary>
+</details>
+<details>
+  <summary>L</summary>
+</details>
+<details>
+  <summary>M</summary>
+</details>
+<details>
+  <summary>N</summary>
+</details>
+<details>
+  <summary>O</summary>
+</details>
+<details>
+  <summary>P</summary>
+</details>
+<details>
+  <summary>Q</summary>
+</details>
+<details>
+  <summary>R</summary>
+</details>
+<details>
+  <summary>S</summary>
+</details>
+<details>
+  <summary>T</summary>
+</details>
+<details>
+  <summary>U</summary>
+</details>
+<details>
+  <summary>V</summary>
+</details>
+<details>
+  <summary>W</summary>
+</details>
+<details>
+  <summary>X</summary>
+</details>
+<details>
+  <summary>Y</summary>
+</details>
+<details>
+  <summary>Z</summary>
+</details>
