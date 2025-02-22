@@ -1,3 +1,15 @@
+# Kamus Gayo  
+## A  
+- [A](A)  
+  - [Abang](Abang)  
+  - [Ama](Ama)  
+  - [Ac....](Ac)  
+  - [Ad....](Ad)  
+
+
+
+
+
 * [A](A
 )
     <details>
