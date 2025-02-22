@@ -1,5 +1,6 @@
  #### **BĚSILO** 
-*(berasal dari "bět" + "si" 3 + "lo")*  
+*(berasal dari "bět" + [si](./si#3) + "lo")*  
+
 
 ### **Makna & Definisi:**  
 - **_Bĕsilo_**: "sekarang", "saat ini", atau "pada zaman sekarang".  
