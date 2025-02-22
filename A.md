@@ -1,6 +1,6 @@
 ## A
 **A** dalam bahasa Gayo dapat berfungsi sebagai kata seru dan engklitik demonstratif
-### A sebagai kata seru:
+### A sebagai kata seru
 
 "A" atau kadang-kadang "e" berfungsi sebagai kata seru (interjeksi) yang digunakan untuk menyatakan persetujuan, kesepakatan, atau penegasan. Penggunaannya mirip dengan kata-kata seperti "e", "bòh", "nòh", dan "nō" dalam percakapan sehari-hari.
         contoh:
@@ -11,7 +11,7 @@
 
 Dengan kata lain, "A" atau "e" digunakan sebagai respons afirmatif atau tanda persetujuan dalam bahasa Gayo.
         
-### A Sebagai enklitik demonstratif:
+### A Sebagai enklitik demonstratif
 
 Dalam bahasa Gayo, "a" dan "e" berfungsi sebagai enklitik demonstratif yang dapat digunakan secara bergantian. Meskipun keduanya terkait dengan kata ganti penunjuk orang kedua "oya" (itu), ada kalanya penggunaan "a" atau "e" dipilih karena alasan eufoni (keindahan bunyi), dan pilihan ini tidak selalu konsisten antara dialek Gayo Lues dan dialek lainnya.
 
@@ -27,7 +27,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 - Mereka juga dapat merujuk kembali secara lemah ke orang atau benda yang telah disebutkan sebelumnya, mirip dengan versi lemah dari "si".
 
- ### Contoh Penggunaan:
+ ### Contoh Penggunaan
 
 * _si nge jema si nebang a (atau e)_: mana orang yang akan menebang kayu itu.
 
@@ -49,7 +49,7 @@ Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau or
 2. sebutan kekerabatan 
 3. sebutan penghormatan.
 
-### Arti Dasar:
+### Arti Dasar
 
 * _abang_: saudara laki-laki yang lebih tua
 * _abang sara ama_: abang se-ayah, kadang-kadang juga disebut dengan **_abang pedih_** 
@@ -61,7 +61,7 @@ Digunakan juga dalam orang kedua untuk menghormati: **_ari si abang_**, dari man
 
 _abang tutur_: sebutan abang untuk sepupu langsung atau tidak langsung meski belum tentu lebih tua, atau kadang-kadang bahkan tidak memiliki hubungan kekerabatan.
 
-### Variasi dan Istilah Khusus:
+### Variasi dan Istilah Khusus
 
 * _Abang kul_ atau abang si ulubere: abang tertua (sulung) dalam hirarki keluarga inti.
    _oya abang kul ku_: itu abang sulung saya
@@ -75,7 +75,7 @@ _abang tutur_: sebutan abang untuk sepupu langsung atau tidak langsung meski bel
 * _abang bungsu_: dialek Gayo Lues
 * _abang ungel_: abang tunggal
 
-### Penggunaan sebagai Kata Kerja:
+### Penggunaan sebagai Kata Kerja
 
 *_Abangi_ (_nabangi_): memanggil seseorang dengan sebutan abang; **_pěrabang pědih we, bédné jěma siara ni iabangié_**: dia sangat suka memanggil abang, semua orang di panggilnya abang.
 *_Aku běrabang ku wé_: saya memanggilnya abang.
