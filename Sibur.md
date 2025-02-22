@@ -13,38 +13,25 @@
 - **_Nyibur_** → "Menyiram seseorang dengan air yang diambil menggunakan tangan."  
   - **_Isiburié aku_** → "Dia menyiramku dengan air."  
 
-- **_Bĕsibur_**  → "Mandi dengan cara disiram air yang diambil menggunakan tangan."  
-  - Contoh: **Bĕsibur atawa niri bĕsibur.**  
-    → "Mandi dengan cara disiram air, biasanya dilakukan oleh orang lain atau sendiri di bawah [tajuren](./ (tempat penampungan air)."  
-
+- **_Bĕsibur_**  → "Mandi dengan cara disiram air yang diambil menggunakan tangan."  *menguyur*
+  - Contoh: **_Bĕsibur atawa niri bĕsibur_**  
+    → "Mandi dengan cara meguyur air, biasanya dilakukan oleh orang lain atau sendiri di bawah [tajuren](./tajuren) (air pancuran atau dari tempat penampungan air)."
+  
 #### **2. Sebagai Aktivitas Budaya**
-- **Bĕrsisiburen**  
-  → "Saling menyiram satu sama lain dengan air."  
-  - Contoh: **Anak-anak bĕrsisiburen di sungai.**  
-    → "Anak-anak saling menyiram satu sama lain dengan air di sungai."  
+- **_Bĕrsisiburen_**  → "Saling menyiram satu sama lain dengan air."  
+  - **_kekanak bĕrsisiburen niri i weih kul** → "Anak-anak saling menyiram satu sama lain dengan air di sungai."  
 
-- **Niri bĕsibur**  
-  → "Mandi dengan cara disiram air, sering dilakukan untuk menyegarkan diri setelah bekerja keras."  
-  - Contoh: **Setelah bekerja di ladang, mereka melakukan niri bĕsibur untuk menyegarkan tubuh.**  
+- **_Niri bĕsibur_** → "Mandi dengan cara disiram air, sering dilakukan untuk menyegarkan diri setelah bekerja keras."  
+  - Contoh: **Setelah bekerja di ladang, mereka melakukan _niri bĕsibur_ untuk menyegarkan tubuh.**  
 
 #### **3. Sebagai Metafora**
-- **Atu musibur ku so ku ini.**  
-  → "Hujan batu dari kedua arah."  
+- **_Atu musibur ku so ku ini_**  → "Hujan batu dari dari segala arah"  
   - Penjelasan: Ungkapan ini digunakan untuk menggambarkan situasi ketika dua pihak yang bertikai saling melempar batu dari sisi berlawanan, seperti di balik pagar.  
 
 ---
 
 ### **Catatan Tambahan:**
-- **SIBUR** mengacu pada cara mandi atau menyegarkan diri yang tidak biasa, berbeda dari mandi pada umumnya (**niri**).  
+- **_SIBUR_** mengacu pada cara mandi atau menyegarkan diri yang tidak biasa, berbeda dari mandi pada umumnya (**_niri_**).  
 - Aktivitas ini biasanya dilakukan siang hari untuk menyegarkan tubuh setelah bekerja keras, dengan air yang diambil menggunakan tangan dan disiramkan ke tubuh.  
-- Dalam beberapa kasus, aktivitas ini juga bisa dilakukan secara mandiri tanpa bantuan orang lain, misalnya di bawah **tajuren** (tempat penampungan air).  
-- Istilah ini juga memiliki makna kiasan, seperti dalam ungkapan **"Atu musibur ku so ku ini"**, yang menggambarkan konflik fisik antara dua pihak.  
-
----
-
-### **Kesimpulan:**
-- **SIBUR** dalam bahasa Gayo merujuk pada tindakan menyiram seseorang dengan air yang diambil menggunakan tangan, baik sebagai aktivitas budaya untuk menyegarkan diri maupun sebagai metafora dalam konteks tertentu.  
-- Bentuk ini mencakup variasi seperti **njibur**, **bĕsibur**, **niri bĕsibur**, dan **bĕrsisiburen**, masing-masing dengan konteks penggunaan yang spesifik.  
-- Aktivitas ini mencerminkan kebiasaan masyarakat Gayo dalam menjaga kesegaran tubuh, terutama setelah bekerja keras di siang hari.  
-
-Dengan format ini, informasi tentang **SIBUR** akan lebih mudah dipahami oleh pembaca, baik dalam konteks linguistik maupun praktis. Jika ada tambahan atau modifikasi yang ingin Anda buat, silakan beri tahu saya! 😊
+- Dalam beberapa kasus, aktivitas ini juga bisa dilakukan secara mandiri tanpa bantuan orang lain, misalnya di bawah **_tajuren_**.  
+- Istilah ini juga memiliki makna kiasan, seperti dalam ungkapan **"_Atu musibur ku so ku ini_"**, yang menggambarkan konflik fisik antara dua pihak.  
