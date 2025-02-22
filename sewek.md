@@ -15,10 +15,10 @@
 
 2. **_Isèwèkné bajué_** → "Dirobeknya bajunya" *(Kalimat ini dapat memiliki makna harfiah atau kiasan seperti tindakan kekerasan.)*  
 
-3. **_Bĕsisèwèken_**→ "Saling mencakar" *(Biasanya menggambarkan pertengkaran antara perempuan yang menggunakan kuku sebagai senjata.)*  
+3. **_Bĕsisèwèken_** → "Saling mencakar" *(Biasanya menggambarkan pertengkaran antara perempuan yang menggunakan kuku sebagai senjata.)*  
 
-4. **_Musèwèk upuhku kóna ruwi_**→ "Pakaianku tersobek oleh duri" *(Konteks benda yang tersobek oleh sesuatu.)*  
+4. **_Musèwèk upuhku kóna ruwi_** → "Pakaianku tersobek oleh duri" *(Konteks benda yang tersobek oleh sesuatu.)*  
 
-5. **_Musèwèk awahku nalui ko, gere isautiko_**→"Robek mulutku memangil kamu, kamu tidak menjawab."  *(Makna kiasan—mulut robek akibat teriakan terus-menerus.)*  
+5. **_Musèwèk awahku nalui ko, gere isautiko_** →"Robek mulutku memangil kamu, kamu tidak menjawab."  *(Makna kiasan—mulut robek akibat teriakan terus-menerus.)*  
 
-6. **_Nĕgĕri Pasé musèwèk matante mĕnèngón, dum luesé_**→ "Mata kami serasa robek saat melihat negeri Pasé, begitu luasnya" *(Makna kiasan—melihat sesuatu yang begitu luas hingga mata terbelalak lebar-lebar)*  
+6. **_Nĕgĕri Pasé musèwèk matante mĕnèngón, dum luesé_** → "Mata kami serasa robek saat melihat negeri Pasé, begitu luasnya" *(Makna kiasan—melihat sesuatu yang begitu luas hingga mata terbelalak lebar-lebar)*  
