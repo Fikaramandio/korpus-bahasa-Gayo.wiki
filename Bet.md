@@ -23,5 +23,5 @@ Kata **_bět_** digunakan untuk menunjukkan **kesetaraan, perbandingan, atau per
 
 #### **Variasi & Bentuk Singkat:**  
 - _Běsé_: Bentuk singkat dari _bět sé_, memiliki arti yang sama.  
-- [Betsi](./Besi#betsi)
+- [Betsi](./Besi#betsi) : *lihat definisi di halaman [Besi](./#besi)
  
