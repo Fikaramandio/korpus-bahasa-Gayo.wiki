@@ -10,7 +10,6 @@
 3. **Sebagai kata ganti tak tentu** – Menyatakan **"barang siapa", "di mana saja", atau "siapa saja"** dalam suatu kalimat.  
 4. **Sebagai kata hubung** – Digunakan untuk membuat perbandingan atau pertanyaan tentang pilihan dari beberapa hal.  
 
----
 
 ### **Penggunaan dalam Kalimat:**  
 
@@ -45,7 +44,6 @@ Bentuk lain: **_sė_,_s'_**
 2. **Sebagai kata penunjuk** – Menggantikan kata sandang tertentu untuk menegaskan suatu objek atau subjek.  
 3. **Sebagai kata hubung** – Menghubungkan klausa dalam suatu kalimat, sering kali menekankan perbandingan antara dua hal.  
 
----
 
 ### **Penggunaan dalam Kalimat:**  
 
@@ -78,7 +76,6 @@ Bentuk lain: **_sė_,_s'_**
 4. **Sebagai partikel demonstratif** – Digunakan dalam ungkapan untuk menunjukkan sesuatu yang berada dekat dengan pembicara.  
 5. **Sebagai kata keterangan tempat** – Berhubungan dengan posisi atau lokasi yang dekat dengan pembicara.  
 
----
 
 ### **Penggunaan dalam Kalimat:**  
 
@@ -110,9 +107,6 @@ Bentuk lain: **_sė_,_s'_**
 - **_Ntang si děné ku was?_** → "Lewat mana jalan ke dalam (bisa masuk)?"  
 
 ---
-Berikut adalah penjelasan dan terjemahan untuk **SI IV** dalam bahasa Indonesia, dengan gaya yang sesuai untuk dimasukkan ke dalam kamus bahasa Gayo:
-
----
 
 ### **4**
   
@@ -123,7 +117,6 @@ Berikut adalah penjelasan dan terjemahan untuk **SI IV** dalam bahasa Indonesia,
 2. **Sebagai kata penegas jumlah tunggal** – Digunakan untuk menunjukkan bahwa sesuatu hanya berjumlah satu atau dalam bentuk tunggal.  
 3. **Sebagai kata keterangan waktu atau durasi** – Dalam konteks waktu, **_Si_** dapat digunakan untuk menunjukkan keseluruhan periode atau jangka waktu tertentu.
 
----
 
 ### **Penggunaan dalam Kalimat:**
 
@@ -182,7 +175,7 @@ Berikut adalah tabel perbandingan dan perbedaan antara **S1 1**, **Si 2**, **Si 
 ---
 
 ### **Kesimpulan:**
-- **SI I** digunakan untuk menanyakan pilihan dari kelompok terbatas, sering kali dalam konteks tanya-jawab.  
-- **SI II** lebih deskriptif dan informatif, digunakan dalam kalimat kompleks untuk memberikan detail tambahan.  
-- **SI III** bersifat demonstratif dan imperatif, digunakan untuk menunjukkan sesuatu yang dekat dengan pembicara dalam situasi langsung.  
-- **SI IV** berfungsi sebagai pengganti kata bilangan untuk menunjukkan jumlah tunggal atau keseluruhan durasi waktu.  
+- **SI 1** digunakan untuk menanyakan pilihan dari kelompok terbatas, sering kali dalam konteks tanya-jawab.  
+- **SI 2** lebih deskriptif dan informatif, digunakan dalam kalimat kompleks untuk memberikan detail tambahan.  
+- **SI 3** bersifat demonstratif dan imperatif, digunakan untuk menunjukkan sesuatu yang dekat dengan pembicara dalam situasi langsung.  
+- **SI 4** berfungsi sebagai pengganti kata bilangan untuk menunjukkan jumlah tunggal atau keseluruhan durasi waktu.  
