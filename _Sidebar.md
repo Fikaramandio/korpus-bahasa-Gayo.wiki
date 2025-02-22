@@ -78,7 +78,6 @@
 </details>
 <details>
   <summary>S</summary>
-</details>
   <ul>
     <li><a href="sara">sara</a></li>
   </ul>
@@ -97,7 +96,7 @@
   <ul>
     <li><a href="Sihen">Sihen</a></li>
   </ul>
-<ul>
+  <ul>
     <li><a href="So">So</a></li>
   </ul>
 </details>
