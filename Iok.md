@@ -16,7 +16,7 @@
 
 3. **_Iók banyak_** (di Gayo Lues disebut **_iok bute_**)  
    - **Deskripsi:** Sejenis ulat bulu (mirip dengan **_ulĕr bulu_**).  
-   - **Catatan:** Bandingkan dengan **_[tĕmpaus](./tĕmpaus#tĕmpaus)_**.
+   - **Catatan:** Bandingkan dengan **_[tĕmpaus](./tĕmpaus#Tĕmpaus)_**.
      → "Ulat ini memiliki bulu-bulu halus dan sering ditemukan di area tertentu di Gayo Lues."  
 
 4. **_(Iók) glung masak atau glam masak_**  
