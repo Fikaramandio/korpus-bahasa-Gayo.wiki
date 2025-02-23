@@ -4,8 +4,8 @@
 
 "A" atau kadang-kadang "e" berfungsi sebagai kata seru (interjeksi) yang digunakan untuk menyatakan persetujuan, kesepakatan, atau penegasan. Penggunaannya mirip dengan kata-kata seperti "e", "bòh", "nòh", dan "nō" dalam percakapan sehari-hari.
         contoh:
-
-- _beta ke? — A, beta le_: "Bukankah begitu? — Ya, benar begitu."
+[Betsi](./Besi#betsi)
+- _[beta](./Beta#beta) ke? — A, beta le_: "Bukankah begitu? — Ya, benar begitu."
 - _ku ini ke kam? — A (atau ee)_: "Apakah kamu datang ke sini? — Ya."
 - _bloh pe ko ku so kase. — A (atau ee)_: "Pergilah kamu ke sana nanti. — Ya, baiklah."
 
