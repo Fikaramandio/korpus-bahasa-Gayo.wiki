@@ -21,7 +21,7 @@
 
 #### **2. Sebagai Kata Keterangan Tempat**
 - **_I si anakmu?_** → "Di mana anakmu?"  
-- **_Ku si ko bloh?_** → "Ke mana kamu pergi?"  
+- **_Ku si ko [bloh](./Bloh#Bloh)?_** → "Ke mana kamu pergi?"  
 - **_Ari si kam?_** → "Dari mana kamu?"  
 - **_Ntang si děné ku was?_** → "Lewat mana bisa masuk?"  
 
