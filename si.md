@@ -17,7 +17,7 @@
 - **_Ini urum oya sesi si jěróh?_** → "ini dengan itu mana yang lebih bagus?"  
 - **_Jěma tulu ini, sěsi si kaya pědih?_** → "Dari tiga orang ini, siapa yang paling kaya?"  
 - **_Sěsihen si rami, něgěri Acéh urum něgěri Pětawi?_** → "Mana yang lebih ramai, negeri Aceh atau Batawi (Batavia)?"  
-- **_Bět si kol e?_** → "Seberapa besarnya? - bertanya untuk membandingkan sesuatu"  
+- **_[Betsi](./Besi#betsi) kol e?_** → "Seberapa besarnya? - bertanya untuk membandingkan sesuatu"  
 
 #### **2. Sebagai Kata Keterangan Tempat**
 - **_I si anakmu?_** → "Di mana anakmu?"  
