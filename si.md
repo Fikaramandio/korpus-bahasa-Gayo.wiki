@@ -59,7 +59,7 @@ Bentuk lain: **_sė_,_s'_**
 
 #### **3. Sebagai Kata Hubung (Menegaskan Perbandingan atau Pilihan)**  
 - **_Ara si maté, ara si murip ilón_** → "Ada yang sudah meninggal, ada yang masih hidup"  
-- **_Si jadi kēn kējurun bēsi lo Bidin_** → "Yang menjadi kejurun (pimpinan wilayah) Sekarang Bidin - Bidin sudah menjadi Kejurun"  
+- **_Si jadi kēn kējurun [bēsilo](Besilo#Besilo) Bidin_** → "Yang menjadi kejurun (pimpinan wilayah) Sekarang Bidin - Bidin sudah menjadi Kejurun"  
 - **_Gere ara si mēnèngodnē_** → "Tidak ada yang melihatnya"  
 - **_Si [bloh](./Bloh#Bloh) roa paké, si taring sara paké_** → "Yang pergi dua orang, yang tinggal satu orang"  
 
@@ -91,7 +91,7 @@ Bentuk lain: **_sė_,_s'_**
 
 #### **3. Sebagai Kata Hubung (Menegaskan Perbandingan atau Pilihan)**  
 - **_Ara si maté, ara si murip ilón_** → "Ada yang sudah meninggal, ada yang masih hidup"  
-- **_Si jadi kēn kējurun bēsi lo Bidin_** → "Yang menjadi kejurun (pimpinan wilayah) Sekarang Bidin - Bidin sudah menjadi Kejurun"  
+- **_Si jadi kēn kējurun [bēsilo](Besilo#Besilo) Bidin_** → "Yang menjadi kejurun (pimpinan wilayah) Sekarang Bidin - Bidin sudah menjadi Kejurun"  
 - **_Gere ara si mēnèngodnē_** → "Tidak ada yang melihatnya"  
 - **_Si [bloh](./Bloh#Bloh) roa paké, si taring sara paké_** → "Yang pergi dua orang, yang tinggal satu orang"
 
