@@ -31,7 +31,7 @@
 - **_Barang i sihen pé těmas we kurasa_** → "Di mana pun, aku merasa nyaman."  
 - **_Ku si dodohé k'oné rěbahé_**  → "Kemana condongnya, kesitu jatuhnya."  
 
-Kata **SI** dalam bahasa Gayo memiliki beberapa fungsi sebagai kata ganti relatif, kata penunjuk, dan kata hubung. Berikut adalah penjelasan yang dapat dimasukkan dalam kamus bahasa Gayo:
+Kata **_SI_** dalam bahasa Gayo memiliki beberapa fungsi sebagai kata ganti relatif, kata penunjuk, dan kata hubung. Berikut adalah penjelasan yang dapat dimasukkan dalam kamus bahasa Gayo:
 
 ---
 
@@ -48,7 +48,7 @@ Bentuk lain: **_sė_,_s'_**
 ### **Penggunaan dalam Kalimat:**  
 
 #### **1. Sebagai Kata Ganti Relatif ("yang", "orang yang", "benda yang")**  
-- **_Jėma si bloh manè nge ulak_** → "Orang yang pergi kemarin sudah kembali."  
+- **_Jėma si [bloh](./Bloh#Bloh) manè nge ulak_** → "Orang yang pergi kemarin sudah kembali."  
 - **_Jėma si gēh k'umahku manè nge maté_** → "Orang yang kemarin datang ke rumahku sudah meninggal."  
 - **_Primu si manè gere nè kuinget_** → "Kata-kata kamu yang kemarin sudah terlupakan (tidak kuingat lagi)"  
 
@@ -61,7 +61,7 @@ Bentuk lain: **_sė_,_s'_**
 - **_Ara si maté, ara si murip ilón_** → "Ada yang sudah meninggal, ada yang masih hidup"  
 - **_Si jadi kēn kējurun bēsi lo Bidin_** → "Yang menjadi kejurun (pimpinan wilayah) Sekarang Bidin - Bidin sudah menjadi Kejurun"  
 - **_Gere ara si mēnèngodnē_** → "Tidak ada yang melihatnya"  
-- **_Si bloh roa paké, si taring sara paké_** → "Yang pergi dua orang, yang tinggal satu orang"  
+- **_Si [bloh](./Bloh#Bloh) roa paké, si taring sara paké_** → "Yang pergi dua orang, yang tinggal satu orang"  
 
 ---
 
@@ -80,7 +80,7 @@ Bentuk lain: **_sė_,_s'_**
 ### **Penggunaan dalam Kalimat:**  
 
 #### **1. Sebagai Kata Ganti Relatif ("yang", "orang yang", "benda yang")**  
-- **_Jėma si bloh manè nge ulak_** → "Orang yang pergi kemarin sudah kembali."  
+- **_Jėma si [bloh](./Bloh#Bloh) manè nge ulak_** → "Orang yang pergi kemarin sudah kembali."  
 - **_Jėma si gēh k'umahku manè nge maté_** → "Orang yang kemarin datang ke rumahku sudah meninggal."  
 - **_Primu si manè gere nè kuinget_** → "Kata-kata kamu yang kemarin sudah terlupakan (tidak kuingat lagi)"  
 
@@ -93,7 +93,7 @@ Bentuk lain: **_sė_,_s'_**
 - **_Ara si maté, ara si murip ilón_** → "Ada yang sudah meninggal, ada yang masih hidup"  
 - **_Si jadi kēn kējurun bēsi lo Bidin_** → "Yang menjadi kejurun (pimpinan wilayah) Sekarang Bidin - Bidin sudah menjadi Kejurun"  
 - **_Gere ara si mēnèngodnē_** → "Tidak ada yang melihatnya"  
-- **_Si bloh roa paké, si taring sara paké_** → "Yang pergi dua orang, yang tinggal satu orang"
+- **_Si [bloh](./Bloh#Bloh) roa paké, si taring sara paké_** → "Yang pergi dua orang, yang tinggal satu orang"
 
 #### **4. Sebagai Partikel Demonstratif (Menunjukkan Sesuatu yang Dekat dengan Pembicara)**  
 - **_Si pé lujumu e kějep_** → "Pinjamkan pisaumu sebentar."  
@@ -102,7 +102,7 @@ Bentuk lain: **_sė_,_s'_**
 
 #### **5. Sebagai Kata Keterangan Tempat ("di sini", "ke sini")**  
 - **_I si anakmu?_** → "Di mana anakmu?"  
-- **_Ku si ko bloh?_** → "Ke mana kamu pergi?"  
+- **_Ku si ko [bloh](./Bloh#Bloh)?_** → "Ke mana kamu pergi?"  
 - **_Ari si kam?_** → "Dari mana kalian?"  
 - **_Ntang si děné ku was?_** → "Lewat mana jalan ke dalam (bisa masuk)?"  
 
@@ -148,7 +148,7 @@ Berikut adalah tabel perbandingan dan perbedaan antara **S1 1**, **Si 2**, **Si 
 | **Fungsi Utama**       | Kata tanya ("yang mana"), menanyakan pilihan dari kelompok terbatas.                         | Kata ganti relatif, kata penunjuk, penghubung klausa.                                       | Partikel demonstratif, digunakan secara mandiri tanpa sufiks.                              | Pengganti kata bilangan ("satu", "sebuah") atau penegas jumlah tunggal.                    |
 | **Konteks Penggunaan** | - Menanyakan orang/benda tertentu dalam kelompok terbatas.                                   | - Kalimat kompleks dengan klausa relatif.                                                  | - Ungkapan langsung, biasanya dalam konteks permintaan atau perintah.                       | - Menunjukkan jumlah tunggal atau keseluruhan periode waktu.                               |
 | **Sifat**              | - Demonstratif, fokus pada pilihan spesifik.                                                | - Relatif, deskriptif, informatif.                                                         | - Demonstratif, imperatif, dekat dengan pembicara.                                         | - Penegas jumlah tunggal atau keseluruhan durasi.                                          |
-| **Contoh Kalimat**     | - **Ini urum oya si?** → "Mana yang lebih baik, ini atau itu?"                              | - **Jěma si bloh manè nge ulak.** → "Orang yang kemarin pergi sudah kembali."              | - **Si pé lujumu e kějep.** → "Berikan aku pisaumu sebentar."                              | - **Upuh si kayu.** → "Satu blok [kain] putih."                                            |
+| **Contoh Kalimat**     | - **Ini urum oya si?** → "Mana yang lebih baik, ini atau itu?"                              | - **Jěma si [bloh](./Bloh#Bloh) manè nge ulak.** → "Orang yang kemarin pergi sudah kembali."              | - **Si pé lujumu e kějep.** → "Berikan aku pisaumu sebentar."                              | - **Upuh si kayu.** → "Satu blok [kain] putih."                                            |
 | **Kata Keterangan Tempat** | - Digabungkan dengan preposisi seperti **i**, **ku**, **ari**, **těr**, atau **ntang**.      | - Tidak digunakan sebagai kata keterangan tempat.                                           | - Tidak digunakan sebagai kata keterangan tempat.                                           | - Tidak digunakan sebagai kata keterangan tempat.                                           |
 | **Kata Ganti Tak Tentu** | - Dapat berfungsi sebagai kata ganti tak tentu atau relatif tak tentu.                      | - Tidak digunakan sebagai kata ganti tak tentu.                                             | - Tidak digunakan sebagai kata ganti tak tentu.                                             | - Tidak digunakan sebagai kata ganti tak tentu.                                             |
 | **Perbandingan**       | - Fokus pada pilihan spesifik dari kelompok terbatas.                                       | - Memberikan informasi tambahan tentang subjek/objek tertentu.                             | - Menunjukkan sesuatu yang dekat dengan pembicara dalam situasi percakapan langsung.        | - Menegaskan jumlah tunggal atau keseluruhan durasi waktu.                                 |
