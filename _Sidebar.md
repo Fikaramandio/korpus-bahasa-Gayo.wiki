@@ -118,6 +118,9 @@
 </details>
 <details>
   <summary>T</summary>
+  <ul>
+    <li><a href="Tempaus">Tempaus</a></li>
+  </ul>
 </details>
 <details>
   <summary>U</summary>
