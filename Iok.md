@@ -21,7 +21,7 @@
 
 4. **_(Iók) glung masak atau glam masak_**  
    - **Deskripsi:** Merujuk pada ulat yang belum matang atau dalam tahap perkembangan tertentu.  
-   - **Catatan:** Lihat juga **_[glam](./glam#glam)_** dan **_[glung](./glung#glung)_**.  
+   - **Catatan:** Lihat juga **_[glam](./glam#glam)_** 
      → "Ulat ini masih dalam tahap pertumbuhan dan belum sepenuhnya berkembang."  
 
 5. **_(Iók) rĕntalu_**  
