@@ -27,28 +27,20 @@
 ### **4. Sebagai Bagian dari Konteks Sosial atau Ekonomi**
 - **Konteks Keuangan atau Kontribusi:**  
   - **_Bĕrsiblohen pèng kěn pangkal prang těrsěratusen_** → "Mereka menyumbang untuk modal perang seratus per orang"  
-  - **_Pèngku mubloh tĕngah prang ara lime ratus_** → "uang ku selama perang habis sekitar 500"  
+  - **_Pèng ku bloh tĕngah prang ara lime ratus_** → "uang ku selama perang habis sekitar 500"  
 
 - **Konteks Perkawinan:**  
-  - **_Ike gere urum mas pĕmblohè, gere ruh kĕn kite anake a_** → "Kalau bukan dengan emas (mahar), tidak dapat putrinya untuk ita (sebagai istri)."  
+  - **_Ike gere urum mas pĕmblohè, gere ruh kĕn kite anake a_** → "Kalau bukan dengan emas (mahar), tidak dapat putrinya untuk kita (sebagai istri)."  
 
 ---
 
 ### **5. Sebagai Petunjuk Arah**
 - **Konteks Arah Perjalanan:**  
-  - **Ike malé ku Temiang, ku maata n lo blohen.**  
-    → "Jika ingin pergi ke Temiang, harus pergi ke arah timur."  
+  - **Ike malé ku Temiang, ku maata n lo blohen.** → "Jika ingin pergi ke Temiang, arahkan ke matahari perjalanan (ke arah timur)."  
 
 ---
 
 ### **Catatan Tambahan:**
-- **BLOH** adalah kata kerja yang sangat fleksibel dalam bahasa Gayo, digunakan untuk berbagai konteks seperti perjalanan fisik, metafora kematian, ketidakmampuan melakukan sesuatu, hingga kontribusi sosial atau ekonomi.  
-- Dalam beberapa kasus, **BLOH** juga digunakan untuk menunjukkan batasan atau kendala, baik secara harfiah maupun kiasan.  
+- **_BLOH_** adalah kata kerja yang sangat fleksibel dalam bahasa Gayo, digunakan untuk berbagai konteks seperti perjalanan fisik, metafora kematian, ketidakmampuan melakukan sesuatu, hingga kontribusi sosial atau ekonomi.  
+- Dalam beberapa kasus, **_BLOH_** juga digunakan untuk menunjukkan batasan atau kendala, baik secara harfiah maupun kiasan.  
 - Penggunaannya mencerminkan hubungan erat antara kehidupan sehari-hari, budaya, dan lingkungan alam dalam masyarakat Gayo.  
-
----
-
-### **Kesimpulan:**
-- **BLOH** dalam bahasa Gayo merujuk pada tindakan "pergi," "berangkat," atau "meninggalkan suatu tempat," tetapi juga memiliki makna metaforis seperti "meninggal" atau "tidak mampu melakukan sesuatu."  
-- Kata ini sering digunakan dalam berbagai konteks, termasuk perjalanan, kematian, ketidakmampuan, kontribusi sosial, dan petunjuk arah.  
-- Fleksibilitas **BLOH** mencerminkan kekayaan kosakata dalam bahasa Gayo untuk menggambarkan fenomena kehidupan sehari-hari.  
