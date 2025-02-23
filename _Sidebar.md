@@ -119,7 +119,7 @@
 <details>
   <summary>T</summary>
   <ul>
-    <li><a href="Tempaus">Tempaus</a></li>
+    <li><a href="Tĕmpaus">Tĕmpaus</a></li>
   </ul>
 </details>
 <details>
