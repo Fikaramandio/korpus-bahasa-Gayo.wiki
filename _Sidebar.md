@@ -94,6 +94,9 @@
 </details>
 <details>
   <summary>R</summary>
+  <ul>
+    <li><a href="Ringgit">Ringgit</a></li>
+  </ul>
 </details>
 <details>
   <summary>S</summary>
