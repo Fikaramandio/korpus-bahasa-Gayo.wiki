@@ -134,6 +134,9 @@
 <details>
   <summary>T</summary>
   <ul>
+    <li><a href="Tari">Tari</a></li>
+  </ul>
+  <ul>
     <li><a href="Tĕmpaus">Tĕmpaus</a></li>
   </ul>
 </details>
