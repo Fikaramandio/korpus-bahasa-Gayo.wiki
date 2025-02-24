@@ -170,8 +170,79 @@ Kata **bōh** dalam konteks ini berfungsi sebagai **partikel anjuran atau dorong
 4. Apakah hujan atau tidak, saya tetap akan pergi besok.  
 5. Baiklah, coba katakan, apa pendapatmu tentang ini?
 
----
 
 ### **Catatan Budaya:**
 - Penggunaan **bōh** sebagai partikel anjuran mencerminkan nilai-nilai keramahan dan kolaborasi dalam budaya Gayo. Kata ini sering digunakan untuk memotivasi orang lain, mengambil keputusan bersama, atau mengekspresikan fleksibilitas dalam situasi tertentu.  
-- Dalam konteks sosial, **bōh** juga menunjukkan sikap terbuka terhadap berbagai kemungkinan atau solusi, seperti dalam frasa **"bōh lang, bōh gere"** (baik hujan, baik tidak hujan).  
+- Dalam konteks sosial, **bōh** juga menunjukkan sikap terbuka terhadap berbagai kemungkinan atau solusi, seperti dalam frasa **"bōh lang, bōh gere"** (baik hujan, baik tidak hujan).
+
+---
+
+### **3**
+
+### **Arti Umum:**
+Kata **bòh** dalam konteks ini berfungsi sebagai **partikel persetujuan**, yang digunakan untuk menunjukkan kesepakatan atau persetujuan terhadap suatu pernyataan, permintaan, atau perintah. Artinya dapat diterjemahkan sebagai:
+- **"Baiklah!", "Setuju!", "Ya!", "Oke!"**
+
+
+### **Pengelompokan Berdasarkan Konteks:**
+
+#### **1. Persetujuan atas Perintah atau Permintaan:**
+- **_Blōh pé kō ku sō. — Bòh, kěné_** : Pergilah kamu kesana — Baiklah, katanya.  
+
+- **_Nti kō pěsěsinggah iděné. — Bòh, kěné_** : Jangan kamu singah-singah lagi dijalan menuju kesana, — Baiklah, katanya.  
+
+- **_Ulak mi aku. — Bòh, kené_** : Aku akan pulang  — Baiklah, katanya.  
+
+#### **2. Penggunaan dalam Ritual Sosial (Meminta Izin):**
+- **_Lang nti kō blōh-blōh win ari umah 'ni, bòh?_**: Besok jangan kemana-mana dirumah saja, ya nak?
+  - **_Bóh, kěné_** :  Baikla  katanya.  
+
+  **Catatan Budaya:**  
+  Ini adalah salah satu formula standar dalam budaya Gayo, di mana seseorang yang sedang berkunjung meminta izin kepada tuan rumah untuk pulang (**_běrsinen_**). Tuan rumah biasanya menjawab dengan **_bòh_**, atau lebih sopan dengan **_ngōk_** atau **_jěròh_**.
+
+---
+
+### **Format untuk Korpus:**
+
+#### **Kata Dasar:**  
+- **Bòh**.
+
+#### **Kategori:**  
+- Partikel persetujuan.
+
+#### **Arti Utama:**  
+- Menunjukkan persetujuan atau kesepakatan terhadap perintah, permintaan, atau situasi tertentu.  
+  - Terjemahan: "Baiklah!", "Setuju!", "Ya!", "Oke!"
+
+#### **Subkategori:**  
+1. **Persetujuan atas Perintah/Permintaan**: Digunakan untuk menyetujui perintah atau permintaan.  
+2. **Ritual Sosial (Meminta Izin)**: Digunakan dalam konteks sosial seperti meminta izin untuk meninggalkan rumah tuan rumah.
+
+#### **Contoh Kalimat dalam Bahasa Gayo:**  
+1. **Blōh pé kō ku sō. — Bòh, kěné, ga jij eens even daarheen. — Goed, zei (de ander)**:  
+   - Pergilah ke sana sebentar. — Baiklah, katanya.  
+
+2. **Nti kō pěsěsinggah iděné. — Bòh, kěné, ga niet overal aan, onderweg. — Goed, zei [de ander]**:  
+   - Jangan menyentuh sembarangan di jalan. — Baiklah, katanya.  
+
+3. **Ulak mi aku. — Bòh, kené, laat mij maar naar huis terugkeeren. — Goed. zei [de ander]**:  
+   - Biarkan aku pulang saja. — Baiklah, katanya.  
+
+4. **Lang nti kō blōh-blōh win ari umah 'ni, bòh?**:  
+   - Jangan pernah keluar dari rumah lagi, nak, apakah kamu berjanji?  
+   - **Bóh, kěné, loop nu nooit weer weg van huis, jongen, zul je (beloof je)? Goed (ik beloof het), zei hij.**:  
+     - Baiklah, saya berjanji, katanya.  
+
+#### **Terjemahan dalam Bahasa Indonesia:**  
+1. Pergilah ke sana sebentar. — Baiklah, katanya.  
+2. Jangan menyentuh sembarangan di jalan. — Baiklah, katanya.  
+3. Biarkan aku pulang saja. — Baiklah, katanya.  
+4. Jangan pernah keluar dari rumah lagi, nak, apakah kamu berjanji?  
+   - Baiklah, saya berjanji, katanya.  
+
+---
+
+### **Catatan Budaya:**
+- **Bòh** sebagai partikel persetujuan mencerminkan nilai-nilai keramahan dan kesopanan dalam budaya Gayo. Kata ini sering digunakan untuk menunjukkan rasa hormat terhadap perintah atau permintaan orang lain.  
+- Dalam konteks ritual sosial, seperti meminta izin untuk pulang (**běrsinen**), **bòh** menjadi bagian penting dari interaksi antara tamu dan tuan rumah. Jawaban ini menunjukkan bahwa tuan rumah menerima permintaan tamu dengan baik.  
+  
