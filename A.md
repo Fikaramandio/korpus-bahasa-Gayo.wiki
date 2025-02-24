@@ -41,3 +41,28 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 * _nge meta italu e anake a_: setelah itu dia memangil anaknya  **_beta_** (begitu) adalah dialek lain dari **_meta_**
 
 Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia. 
+
+
+**Perubahan Vokal A menjadi E dalam Bahasa Gayo**
+
+Dalam bahasa Gayo, huruf **a** diucapkan mirip dengan bahasa Indonesia, baik pada suku kata terbuka (misalnya *laba*) maupun tertutup (misalnya *panas*).
+
+**A Panjang (aa)**
+
+Beberapa kata memiliki **a panjang (aa)** akibat hilangnya konsonan **h, w, atau ng**. Contoh:
+
+* *paan* dari *pan* (mirip *pangan*)
+* *taan* dari *tan* (mirip *tahan*)
+* *saah* dari *sah* (mirip *sawah*)
+
+**Vokal E yang Berasal dari A**
+
+Bunyi **e** dalam bahasa Gayo berada di antara **a** dan **e** bahasa Indonesia, dan berasal dari perubahan bunyi **a**. Variasi ini terjadi secara dialek dan individual.
+
+* Ada kata yang selalu **a**: *ama, awal, rawan, mata*.
+* Ada kata yang selalu **e**: *ine, sebep, wet, edep*.
+* Ada kata yang bisa **a/e**: *benen/banan, berat/beret*.
+
+**Aturan Perubahan**
+
+* Tidak ada aturan pasti, tetapi **e** tidak muncul sebelum **p** dan **k**.
