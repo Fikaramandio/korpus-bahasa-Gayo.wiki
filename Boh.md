@@ -1,4 +1,4 @@
-### **Boh**
+### **1**
 
 - **Boh**, **buh**, **bōbōh**, **bubuh** (dalam dialek Bebesen: **bòh**, **bòbòh**).  
 - Dalam bentuk kata kerja yang sudah dikonjugasi menjadi **mbōh**, **mbōbōh** (Bebesen: **mbòh**, **mbòbòh**).
@@ -100,8 +100,78 @@ Kata **boh** memiliki arti yang luas, mencakup berbagai tindakan seperti:
 4. Nasinya sudah tersedia dalam piring sekarang.  
 5. Sudah habis perak (harta) ayah kamu yang lakukan.
 
----
-
 ### **Catatan Budaya:**
 - **Boh** mencerminkan nilai-nilai budaya Gayo, seperti keramahan (menyediakan makanan untuk tamu), tanggung jawab (memberikan sesuatu kepada orang lain), dan tradisi (ritual penamaan atau pengangkatan pemimpin).  
 - Penggunaan kata ini juga menunjukkan pentingnya hierarki sosial (misalnya, larangan menjadi pemimpin jika tidak memenuhi syarat).  
+
+---
+
+### **2**
+
+**"_Bōh_"** (dalam arti sebagai partikel **anjuran** atau **dorongan**) 
+
+### **Kata Dasar:**
+- **Bōh**, atau **buh** (2), (dalam dialek Bebesen: **bòh**) atau **bō**.
+
+### **Arti Umum:**
+Kata **bōh** dalam konteks ini berfungsi sebagai **partikel anjuran atau dorongan**, yang digunakan untuk mendorong seseorang melakukan sesuatu, memberikan motivasi, atau mengekspresikan keputusan dalam situasi tertentu. Artinya dapat diterjemahkan sebagai:
+- **"Ayo!", "Maju!", "Baiklah!", "Kalau begitu!"**
+
+### **Pengelompokan Berdasarkan Konteks:**
+
+#### **1. Anjuran atau Dorongan untuk Bertindak:**
+- **_Bōh kō bědidóng bĕsilō_**: Ayo, kamu sekarang yang berdidòng!  
+- **_Bōh kite blōh ku Acéh_**: Ayo kita pergi ke Aceh!  
+- **_Bōh mi, kĕné_ **: baiklah, katanya  
+- **_Bōh uren, bōh gere, aku blōh we lang_**: mau hujan atau tidak, saya tetap akan pergi besok.  
+
+#### **2. Ekspresi Keputusan atau Kesepakatan:**
+- **_Ike bèta we turah, bětangguh aku ku kam bōh, umur sěpuluh ari 'ni_**: Kalau memeng harus begitu, saya minta penundaan ya, selama sepuluh hari.  
+- **_Bōh lang, bōh suei kubèri_**: Entah besok, entah lusa kuberi.  
+- **_Bōh lang, bōh suei, nti nè běta lagumu_**: entah besok, entah lusa, jangan lagi seperti itu kelakuan mu  
+
+#### **3. Permintaan Pendapat atau Pertimbangan:**
+- **_Bōh ningkam kune_**: Baiklah, bagaimana menurut anda atau apa pendapatmu tentang ini?  
+
+#### **4. Ekspresi Alternatif (Hetzij… Hetzij…):**
+- **_Bōh ….. bōh ….._**: Iya...Iya, atau baiklah..... baiklah.... - persetujuan 
+
+---
+
+### **Format untuk Korpus:**
+
+#### **Kata Dasar:**  
+- **Bōh**, **buh**, **bòh**, **bō**.
+
+#### **Kategori:**  
+- Partikel anjuran/dorongan.
+
+#### **Arti Utama:**  
+- Partikel untuk mendorong tindakan, mengekspresikan keputusan, atau memberikan alternatif.  
+  - Terjemahan: "Ayo!", "Baiklah!", "Kalau begitu!", "Entah ini, entah itu."
+
+#### **Subkategori:**  
+1. **Anjuran/Dorongan untuk Bertindak**: Digunakan untuk mendorong seseorang melakukan sesuatu.  
+2. **Ekspresi Keputusan/Kesepakatan**: Menunjukkan persetujuan atau keputusan dalam situasi tertentu.  
+3. **Permintaan Pendapat/Pertimbangan**: Digunakan untuk meminta pendapat atau pertimbangan dari orang lain.  
+4. **Ekspresi Alternatif**: Digunakan untuk menyatakan dua kemungkinan atau pilihan.
+
+#### **Contoh Kalimat dalam Bahasa Gayo:**  
+1. **Bōh kō bědidóng bĕsilō**: Ayo, kamu sekarang pergi bermain didòng!  
+2. **Bōh kite blōh ku Acéh**: Ayo kita pergi ke Aceh!  
+3. **Ike bèta we turah, bětangguh aku ku kam bōh umur sěpuluh ari 'ni**: Jika sudah begitu, saya minta penundaan selama sepuluh hari.  
+4. **Bōh lang, bōh gere, aku blōh we lang**: Apakah hujan atau tidak, saya tetap akan pergi besok.  
+5. **Bōh ningkam kune**: Baiklah, coba katakan, apa pendapatmu tentang ini?
+
+#### **Terjemahan dalam Bahasa Indonesia:**  
+1. Ayo, kamu sekarang pergi bermain didòng!  
+2. Ayo kita pergi ke Aceh!  
+3. Jika sudah begitu, saya minta penundaan selama sepuluh hari.  
+4. Apakah hujan atau tidak, saya tetap akan pergi besok.  
+5. Baiklah, coba katakan, apa pendapatmu tentang ini?
+
+---
+
+### **Catatan Budaya:**
+- Penggunaan **bōh** sebagai partikel anjuran mencerminkan nilai-nilai keramahan dan kolaborasi dalam budaya Gayo. Kata ini sering digunakan untuk memotivasi orang lain, mengambil keputusan bersama, atau mengekspresikan fleksibilitas dalam situasi tertentu.  
+- Dalam konteks sosial, **bōh** juga menunjukkan sikap terbuka terhadap berbagai kemungkinan atau solusi, seperti dalam frasa **"bōh lang, bōh gere"** (baik hujan, baik tidak hujan).  
