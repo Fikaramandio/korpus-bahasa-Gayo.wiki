@@ -36,8 +36,15 @@
     <li><a href="Blum">Blum</a></li>
   </ul>
   <ul>
-    <li><a href="Boh">Boh</a></li>
-  </ul>
+   <details>
+        <summary><a href="Boh">Boh</a></summary>
+        <ul>
+          <li><a href="#1">1</a></li>
+          <li><a href="#2">2</a></li>
+          <li><a href="#3">3</a></li>
+          <li><a href="#4">4</a></li>
+        </ul>
+      </details>
 </details>
 
 <details>
