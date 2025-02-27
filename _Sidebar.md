@@ -119,6 +119,9 @@
 <details>
   <summary>K</summary>
   <ul>
+    <li><a href="Kala">Kala</a></li>
+  </ul>
+  <ul>
     <li><a href="Ke">Ke</a></li>
   </ul>
   <ul>
