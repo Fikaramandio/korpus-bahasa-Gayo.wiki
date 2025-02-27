@@ -5,9 +5,9 @@
 "A" atau kadang-kadang "e" berfungsi sebagai kata seru (interjeksi) yang digunakan untuk menyatakan persetujuan, kesepakatan, atau penegasan. Penggunaannya mirip dengan kata-kata seperti "e", "bòh", "nòh", dan "nō" dalam percakapan sehari-hari.
         contoh:
 [Betsi](./Besi#betsi)
-- _[beta](./Beta#beta) ke? — A, beta le_: "Bukankah begitu? — Ya, benar begitu."
+- _[beta](./Beta#beta) [ke](./Ke#Ke)? — A, beta le_: "Bukankah begitu? — Ya, benar begitu."
 - _ku [ini](./INI#INI) ke kam? — A (atau ee)_: "Apakah kamu datang ke sini? — Ya."
-- _[bloh](./Bloh#Bloh) pe ko ku so kase. — A (atau ee)_: "Pergilah kamu ke sana nanti. — Ya, baiklah."
+- _[bloh](./Bloh#Bloh) pe [ko](./Ko#Ko) ku so kase. — A (atau ee)_: "Pergilah kamu ke sana nanti. — Ya, baiklah."
 
 Dengan kata lain, "A" atau "e" digunakan sebagai respons afirmatif atau tanda persetujuan dalam bahasa Gayo.
         
@@ -33,7 +33,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 * _gere ipengedne pri ku o_: tidak diindahkan apa yang saya katakan. ; variasi yang lazim digunakan saat ini untuk kata **_ipengedne_** adalah **_ipengene_** atau **_ipengen e_**, _pengen_ = dengar
 
-* _[cemul](./Cemul#Cemul) oya i semelah si? — Sisihen, si lah a ke atawa si iwih e ke_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
+* _[cemul](./Cemul#Cemul) oya i semelah si? — Sisihen, si lah a [ke](./Ke#Ke) atawa si iwih e ke_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
 
 * _ku uken ne bloh e_: Ke hulu sana perginya.
 
