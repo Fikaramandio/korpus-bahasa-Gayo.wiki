@@ -33,7 +33,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 * _gere ipengedne pri ku o_: tidak diindahkan apa yang saya katakan. ; variasi yang lazim digunakan saat ini untuk kata **_ipengedne_** adalah **_ipengene_** atau **_ipengen e_**, _pengen_ = dengar
 
-* _cemul oya i semelah si? — Sisihen, si lah a ke atawa si iwih e ke_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
+* _[cemul](./Cemul#Cemul) oya i semelah si? — Sisihen, si lah a ke atawa si iwih e ke_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
 
 * _ku uken ne bloh e_: Ke hulu sana perginya.
 
