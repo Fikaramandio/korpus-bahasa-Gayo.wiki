@@ -6,7 +6,7 @@
         contoh:
 [Betsi](./Besi#betsi)
 - _[beta](./Beta#beta) ke? — A, beta le_: "Bukankah begitu? — Ya, benar begitu."
-- _ku ini ke kam? — A (atau ee)_: "Apakah kamu datang ke sini? — Ya."
+- _ku [ini](./Ini#ini) ke kam? — A (atau ee)_: "Apakah kamu datang ke sini? — Ya."
 - _[bloh](./Bloh#Bloh) pe ko ku so kase. — A (atau ee)_: "Pergilah kamu ke sana nanti. — Ya, baiklah."
 
 Dengan kata lain, "A" atau "e" digunakan sebagai respons afirmatif atau tanda persetujuan dalam bahasa Gayo.
@@ -29,7 +29,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
  ### Contoh Penggunaan
 
-* _si nge jema si nebang a (atau e)_: mana orang yang akan menebang kayu itu.
+* _[si](./Si#Si) nge jema si nebang a (atau e)_: mana orang yang akan menebang kayu itu.
 
 * _gere ipengedne pri ku o_: tidak diindahkan apa yang saya katakan. ; variasi yang lazim digunakan saat ini untuk kata **_ipengedne_** adalah **_ipengene_** atau **_ipengen e_**, _pengen_ = dengar
 
