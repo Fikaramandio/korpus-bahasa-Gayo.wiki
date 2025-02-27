@@ -56,7 +56,7 @@
 *Kata penghubung (konjungsi)*  
 
 1. **Fungsi Utama**:  
-   - Kata **"_ke_** dalam konteks ini merupakan singkatan atau bentuk tereduksi dari **_ike_**, yang berarti **"jika"** atau **"dalam hal"**.  
+   - Kata **"_ke_** dalam konteks ini merupakan singkatan atau bentuk tereduksi dari **_[ike](./Ike#Ike)_**, yang berarti **"jika"** atau **"dalam hal"**.  
    - Dalam pengucapan sehari-hari, **_ike_** sering kali melemah menjadi **_kĕ_** atau **_ke_**, terutama dalam percakapan informal.  
 
 2. **Penggunaan dalam Kalimat**:  
