@@ -1,5 +1,3 @@
-### **Si** 
-
 ### **1**  
 **_Si_** memiliki beberapa fungsi sebagai kata tanya, kata ganti tak tentu, dan kata hubung.
 **Bentuk lain:** **_sih, sihen_**  
