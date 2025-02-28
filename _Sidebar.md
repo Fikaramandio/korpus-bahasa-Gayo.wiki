@@ -199,6 +199,9 @@
   <ul>
     <li><a href="Tĕmpaus">Tĕmpaus</a></li>
   </ul>
+  <ul>
+    <li><a href="Tere">Tere</a></li>
+  </ul>
 </details>
 <details>
   <summary>U</summary>
