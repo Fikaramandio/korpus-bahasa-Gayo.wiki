@@ -133,6 +133,9 @@
   <ul>
     <li><a href="Ko">Ko</a></li>
   </ul>
+  <ul>
+    <li><a href="Ku">Ku</a></li>
+  </ul>
 </details>
 <details>
   <summary>L</summary>
