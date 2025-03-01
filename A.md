@@ -6,7 +6,7 @@
         contoh:
 [Betsi](./Besi#betsi)
 - _[beta](./Beta#beta) [ke](./Ke#Ke)? — A, beta le_: "Bukankah begitu? — Ya, benar begitu."
-- _ku [ini](./INI#INI) ke kam? — A (atau ee)_: "Apakah kamu datang ke sini? — Ya."
+- _[ku](./Ku#2) [ini](./INI#INI) ke kam? — A (atau ee)_: "Apakah kamu datang ke sini? — Ya."
 - _[bloh](./Bloh#Bloh) pe [ko](./Ko#Ko) ku so kase. — A (atau ee)_: "Pergilah kamu ke sana nanti. — Ya, baiklah."
 
 Dengan kata lain, "A" atau "e" digunakan sebagai respons afirmatif atau tanda persetujuan dalam bahasa Gayo.
