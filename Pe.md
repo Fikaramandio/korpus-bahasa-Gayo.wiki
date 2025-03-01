@@ -104,3 +104,57 @@ Kata **"pé"** dalam bahasa Gayo adalah **adverbia** dan **konjungsi** yang flek
 
 ---
 
+#### **2**
+
+**Prefiks Pě- dan Pu- dalam Bahasa Gayo**
+
+#### **1. Definisi dan Karakteristik**
+Prefiks *pě-* dan *pu-* (serta dalam beberapa kasus *pěr-*) digunakan dalam bahasa Gayo untuk membentuk kata kerja atau kata sifat. Beberapa ciri khas dari prefiks ini:
+- Digunakan untuk menyatakan keadaan yang terus-menerus, berulang, atau sudah lama terjadi.
+- Bisa membentuk kata sifat atau partisip.
+- Ketika muncul sebelum vokal, sering kali diikuti oleh bunyi nasal (*n* atau *m*), menghasilkan pelafalan dengan nasalasi.
+
+### **2. Klasifikasi Berdasarkan Fungsi dan Makna**
+
+#### **A. Pembentukan Kata Sifat atau Partisip**
+- **Makna:** Menunjukkan kondisi yang terus-menerus atau sudah lama terjadi.
+- **Contoh:**
+  - *Pulintang:* Terus-menerus melintang [di jalan].
+  - *Putèngkang:* Mengangkang - duduk dengan kaki terbuka lebar-lebar.
+  - *Pěròpa:* Berbaring telungkup di atas perut.
+  - *Péwé:* Terus-menerus menunggu.
+  - *Putěntang:* Mengarah lurus ke (sejajar).
+  - *Pěikot / Puikot:* Terikat [siap digunakan].
+  - *Pějěmur / Pujěmur:* Terus-menerus terjemur.
+  - *Pějěrang / Pujěrang:* Terus-menerus berada di atas api (misalnya periuk nasi).
+
+#### **B. Pembentukan Kata Kerja Berulang atau Intensif**
+- **Makna:** Menunjukkan tindakan yang dilakukan secara berulang-ulang atau terus-menerus.
+- **Contoh:**
+  - *Pěkěkede:* Berjalan-jalan santai, membuat perjalanan menyenangkan.
+  - *Purěralan:* Berjalan-jalan, berkeliling.
+  - *Pèsèsapu:* Terus-menerus menggosok.
+  - *Posop-osop:* Menghilang secara berulang-ulang.
+  - *Puama-ama:* Terus-menerus mengatakan "ayah!".
+  - *Pukěkěrès:* Bersuara gemerisik.
+  - *Pugěgělam:* Berjalan dengan langkah terseret-seret.
+  - *Puděděring:* Mendengung atau bergumam.
+  - *Pupěputer tukengku:* Berputar-putar perutku (mulas saat sakit perut).
+  - *Pupěputer gumisé:* Memutar-mutar kumisnya.
+
+#### **C. Pembentukan Kata Kerja Transitif**
+- **Makna:** Menunjukkan tindakan yang dilakukan secara terus-menerus terhadap objek atau membiarkan sesuatu dalam kondisi tertentu.
+- **Contoh:**
+  - *Ipějujungé němbahé:* Menjunjung bawaannya (beban).
+  - *Nge ipuèdangé (atau ipèdangé) kro n amaé:* Sudah disajikannya nasi (hidangan) untuk ayahnya.
+  - *Ipěgerelé lujué:* Dia memberikan nama pada pisaunya (dapat pula berarti digadaikan dengan pisau sebagai jaminannya).
+  - *Ipèsohé (atau ipusohé) kěbedné:* Dikosongkannya lumbung padinya.
+  - *Ipětumpit ineé anaké maté:* Ibu memangku anaknya yang sudah meninggal.
+
+### **3. Fonologi: Peran Nasalasi dalam Prefiks Pě- dan Pu-**
+Ketika prefiks *pě-* dan *pu-* muncul sebelum vokal, sering kali terjadi nasalasi dengan bunyi *n* atau *m*. Hal ini menciptakan variasi pelafalan yang khas dalam bahasa Gayo.
+- Contoh dengan nasalasi: *Pujěrang*, *Pějěmur*.
+- Contoh tanpa nasalasi: *Ipèsohé*, *Pèsèsapu*.
+
+Prefiks *pě-* dan *pu-* dalam bahasa Gayo berfungsi untuk membentuk kata sifat, kata kerja berulang, serta kata kerja transitif yang menunjukkan tindakan berkelanjutan atau intensif. Penggunaannya sering kali disertai dengan nasalasi, tergantung pada fonologi kata yang mengikutinya.
+
