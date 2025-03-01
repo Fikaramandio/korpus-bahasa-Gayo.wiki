@@ -1,5 +1,5 @@
 # 1  
-ku  
+## ku  
 
 ## Kategori  
 Kata depan (praeposisi)  
@@ -42,7 +42,7 @@ Kata depan (praeposisi)
 ---
 
 # **2**  
-ku  
+## ku  
 
 ## **Kategori**  
 Pronomina pronominal awalan/sisipan untuk orang pertama tunggal (berhubungan dengan **aku**, "saya").  
