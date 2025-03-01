@@ -23,7 +23,7 @@
   - Kam digunakan untuk orang dewasa atau mereka yang dihormati (bukan anak-anak, budak, atau *jěma rěndah* [orang rendahan]). Misalnya:
 *Habip, těngku, reje, tue, imem dapat dipanggil dengan kam*,  Namun, bentuk yang lebih sopan adalah dengan menambahkan gelar, seperti kam habip .
 
-**Perbedaan dengan [Ko](./Ko#Ko):**
+**Perbedaan dengan [ko](./Ko#Ko):**
 Ko adalah bentuk yang lebih akrab dan informal dibandingkan kam. Ko biasanya digunakan untuk kerabat dekat atau teman sebaya, sedangkan kam digunakan untuk menunjukkan rasa hormat.
 
 #### Frasa Terkait:
