@@ -175,6 +175,9 @@
      <ul>
        <li><a href="Pèdèr">Pèdèr</a></li>
      </ul>
+     <ul>
+       <li><a href="pèdèt">pèdèt</a></li>
+     </ul>
 </details>
 <details>
   <summary>Q</summary>
