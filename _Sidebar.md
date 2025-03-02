@@ -169,6 +169,9 @@
      <ul>
        <li><a href="Pédang">Pédang</a></li>
      </ul>
+     <ul>
+       <li><a href="Pédamun">Pédamun</a></li>
+     </ul>
 </details>
 <details>
   <summary>Q</summary>
