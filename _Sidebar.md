@@ -161,10 +161,10 @@
 <details>
   <summary>P</summary>
      <ul>
-       <summary><a href="Pé">Pé</a></summary>
-      </ul>
+       <li><a href="Pé">Pé</a></li>
+     </ul>
      <ul>
-       <summary><a href="Pĕ">Pĕ</a></summary>
+       <li><a href="Pĕ">Pĕ</a></li>
       </ul>
 <details>
   <summary>Q</summary>
