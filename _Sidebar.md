@@ -170,7 +170,7 @@
        <li><a href="Pédang">Pédang</a></li>
      </ul>
      <ul>
-       <li><a href="Pédamun">Pédamun</a></li>
+       <li><a href="Pédemun">Pédemun</a></li>
      </ul>
 </details>
 <details>
