@@ -166,6 +166,9 @@
      <ul>
        <li><a href="Pĕ">Pĕ</a></li>
       </ul>
+     <ul>
+       <li><a href="Pédang">Pédang</a></li>
+     </ul>
 </details>
 <details>
   <summary>Q</summary>
