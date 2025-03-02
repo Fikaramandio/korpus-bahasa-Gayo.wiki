@@ -166,6 +166,7 @@
      <ul>
        <li><a href="Pĕ">Pĕ</a></li>
       </ul>
+</details>
 <details>
   <summary>Q</summary>
 </details>
