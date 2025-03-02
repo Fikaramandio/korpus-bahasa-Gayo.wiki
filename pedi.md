@@ -1,9 +1,13 @@
 ### *Pědi* 
 
 **Pě.di**
-**Kata Benda**  
+
+**Kata Benda** 
+
+**(1)**
   *Pědi* berfungsi sebagai kata benda yang merujuk pada bundel atau tumpukan benda, terutama daun sirih. *Pědi* juga digunakan sebagai satuan pengukuran dalam perdagangan.
 
+**(2)** sinonim kata *padi*/*padih*
 
 ### **1. Definisi dan Karakteristik**
 Kata **Pědi** (dalam bahasa Aceh disebut *peudóë*) berarti "bundel" atau "tumpukan benda-benda yang disusun bersama," terutama digunakan untuk merujuk pada tumpukan daun, seperti daun sirih. Istilah ini sering digunakan dalam konteks pengelompokan barang-barang alami, khususnya untuk tujuan perdagangan atau penggunaan tradisional.
