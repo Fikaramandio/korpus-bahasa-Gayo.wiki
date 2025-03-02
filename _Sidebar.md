@@ -178,6 +178,9 @@
      <ul>
        <li><a href="pèdèt">pèdèt</a></li>
      </ul>
+     <ul>
+       <li><a href="pedi">pedi</a></li>
+     </ul>
 </details>
 <details>
   <summary>Q</summary>
