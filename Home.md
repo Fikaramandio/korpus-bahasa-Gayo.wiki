@@ -151,7 +151,7 @@ Bahasa Gayo membentuk kata turunan melalui empat cara utama:
 1. **Kata Majemuk:** Penggabungan dua kata atau lebih untuk membentuk kata baru.  
 2. **Reduplikasi:** Mengulang kata dengan atau tanpa perubahan bunyi.  
 3. **Formatif (Afiksasi):** Penambahan awalan (prefiks), sisipan (infiks), atau akhiran (sufiks).  
-   - **Prefiks:** *mĕ-, i-, pĕ-, pu-, pĕti-, tĕr-*  
+   - **Prefiks:** *mĕ-, i-, [pĕ-](./Pĕ#Pĕ), [pu](./Pĕ#Pĕ)-, pĕti-, tĕr-*  
    - **Infiks:** *-ĕm-, -ĕn-*  
    - **Sufiks:** *-i, -en, -an*  
 
