@@ -172,6 +172,9 @@
      <ul>
        <li><a href="Pédemun">Pédemun</a></li>
      </ul>
+     <ul>
+       <li><a href="Pèdèr">Pèdèr</a></li>
+     </ul>
 </details>
 <details>
   <summary>Q</summary>
