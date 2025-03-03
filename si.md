@@ -3,7 +3,7 @@
 **Bentuk lain:** **_sih, sihen_**  
 
 ### **Makna & Fungsi:**  
-1. **Sebagai kata tanya** – Menanyakan **orang atau benda tertentu** dari suatu kelompok atau pilihan yang terbatas.  
+1. **Sebagai kata tanya** – Menanyakan **orang** *([sa](./Sa#1))* atau **benda tertentu** ([sana](./Sana#sana))* dari suatu kelompok atau pilihan yang terbatas.  
 2. **Sebagai kata keterangan tempat** – Digabung dengan kata lain untuk membentuk kata tanya **di mana, ke mana, dari mana, atau melalui mana**.  
 3. **Sebagai kata ganti tak tentu** – Menyatakan **"barang siapa", "di mana saja", atau "siapa saja"** dalam suatu kalimat.  
 4. **Sebagai kata hubung** – Digunakan untuk membuat perbandingan atau pertanyaan tentang pilihan dari beberapa hal.  
