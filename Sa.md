@@ -46,3 +46,63 @@ Konteks budaya menunjukkan bahwa penggunaan *sa* mencerminkan nilai-nilai komuni
 2. *Sĕsa si gèh ku ini, mahat imbahé pĕnaan.* → Siapa saja yang datang ke sini harus membawa bekal.  
 
 Penggunaan *sa* dalam bahasa Gayo juga mencerminkan fleksibilitas linguistik, di mana kata ini dapat digunakan dalam berbagai konteks, baik formal maupun informal, serta dalam situasi sehari-hari maupun narasi tradisional.
+
+## 3
+
+**Perbandingan Sa dan Si**
+
+Untuk *sa* ("siapa"), yang merupakan **pronomina**, berikut adalah penjelasan lebih rinci mengenai karakteristiknya sebagai pronomina, serta bagaimana ia berbeda dari *si* dalam konteks yang sama:
+
+
+### **Analisis *sa* (Kata Tanya/Kata Ganti Tak Tentu) sebagai Pronomina**
+
+#### **1. Definisi dan Fungsi Utama**
+- ***sa*** sebagai pronomina digunakan untuk menanyakan identitas seseorang (*siapa?*) atau merujuk pada orang secara umum tanpa menyebutkan secara spesifik.
+
+- Fungsinya mencakup:
+  - **Kata tanya**: Menanyakan siapa pelaku suatu tindakan atau siapa yang dimaksud dalam suatu konteks.
+    - Contoh: *Sa i umah a?* → "Siapa di dalam rumah itu?"
+  - **Kata ganti tak tentu**: Merujuk pada orang atau kelompok secara kolektif tanpa menyebutkan nama atau identitas spesifik.
+    - Contoh: *Sĕsa si gèh ku ini* → "Siapa saja yang datang ke sini."
+
+#### **2. Perbedaan dengan *si***
+Meskipun *sa* dan *si* sama-sama termasuk dalam kategori pronomina, ada perbedaan mendasar dalam penggunaannya:
+
+| **Aspek**                | ***sa*** (Pronomina)                                                                 | ***si*** (Pronomina)                                                                 |
+|--------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| **Makna Utama**          | Menanyakan identitas (*siapa?*) atau merujuk pada orang secara umum/tak tentu.      | Menanyakan pilihan dari kelompok terbatas (*yang mana?*) atau lokasi (*di mana?*).  |
+| **Fokus Pertanyaan**     | Fokus pada **identitas individu/kelompok** (pelaku atau subjek).                   | Fokus pada **pilihan/posisi** dalam kelompok atau ruang.                            |
+| **Contoh Kalimat**       | *Sa i umah a?* → "Siapa di dalam rumah itu?"                                       | *Sěsi si jěróh?* → "Yang mana lebih baik?"                                          |
+| **Bentuk Turunan**       | *Sahan*, *sasa*, *sĕsahen* (untuk kolektivitas atau universalitas).                | *Sěsi*, *sisi*, *sési* (untuk pilihan atau lokasi).                                |
+| **Sinonim**              | Tidak ada sinonim langsung.                                                        | Sinonim: *mana* (bahasa Melayu), *ěndi* (bahasa Jawa).                             |
+
+#### **3. Karakteristik Khusus *sa* sebagai Pronomina**
+- **Universalitas**: Kata *sa* sering digunakan untuk merujuk pada "siapa saja" atau "semua orang" dalam konteks kolektif. Ini membuatnya lebih inklusif dibandingkan *si*, yang lebih spesifik.
+  - Contoh: *Sĕsa si sakit* → "Siapa saja yang sakit."
+- **Duplikasi**: Dalam beberapa kasus, *sa* dapat diduplikasi atau digabungkan dengan partikel lain untuk memperluas maknanya.
+  - Contoh: *Sahan-sahan si murip* → "Siapa saja yang masih hidup."
+- **Relasi dengan Konteks Sosial**: Penggunaan *sa* sering kali berkaitan dengan nilai-nilai sosial seperti akuntabilitas, tanggung jawab, atau klarifikasi identitas.
+  - Contoh: *Sahan si nusuhi lujungku?* → "Siapa yang mencuri pisaunya saya?"
+
+#### **4. Perbandingan dengan *si***
+Berikut adalah tabel perbandingan antara *sa* (sebagai pronomina) dan *si*:
+
+| **Aspek**                | ***sa*** (Pronomina)                                                                 | ***si*** (Pronomina)                                                                 |
+|--------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| **Salabisasi**           | *sa*                                                                               | *si*                                                                               |
+| **Kelas Kata**           | Pronomina (kata tanya/kata ganti tak tentu).                                       | Pronomina (kata tanya/kata ganti tak tentu).                                       |
+| **Makna Utama**          | Menanyakan identitas (*siapa?*) atau merujuk pada orang secara umum/tak tentu.      | Menanyakan pilihan (*yang mana?*) atau lokasi (*di mana?*).                        |
+| **Fokus Pertanyaan**     | Identitas individu/kelompok.                                                       | Pilihan/posisi dalam kelompok atau ruang.                                          |
+| **Contoh Kalimat**       | *Amamu sahan?* → "Siapa ayahmu?"                                                   | *Sěsi si kaya?* → "Yang mana lebih kaya?"                                          |
+| **Konteks Budaya**       | Digunakan untuk klarifikasi identitas atau akuntabilitas sosial.                   | Digunakan untuk menentukan pilihan atau lokasi dalam diskusi praktis.              |
+| **Bentuk Turunan**       | *Sahan*, *sasa*, *sĕsahen*.                                                       | *Sěsi*, *sisi*, *sési*.                                                           |
+
+---
+
+### **Kesimpulan**
+- ***sa*** sebagai pronomina memiliki fungsi utama untuk menanyakan identitas (*siapa?*) atau merujuk pada orang secara umum/tak tentu.  
+- ***si*** lebih fokus pada pertanyaan tentang pilihan (*yang mana?*) atau lokasi (*di mana?*).  
+- Meskipun keduanya termasuk dalam kategori pronomina, mereka memiliki peran yang berbeda dalam bahasa dan budaya Gayo.  
+- ***sa*** lebih inklusif dan sering digunakan dalam konteks sosial untuk menegaskan identitas atau tanggung jawab, sementara ***si*** lebih spesifik dan digunakan untuk menentukan pilihan atau posisi.
+
+Dengan demikian, meskipun ada kesamaan dalam struktur linguistik, penggunaan *sa* dan *si* sangat dipengaruhi oleh konteks dan tujuan komunikasi.
