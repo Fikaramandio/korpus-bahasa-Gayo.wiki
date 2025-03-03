@@ -194,7 +194,7 @@
 <details>
   <summary>S</summary>
   <ul>
-    <li><a href="s">s</a></li>
+    <li><a href="S">S</a></li>
   </ul>
   <ul>
     <li><a href="sara">sara</a></li>
