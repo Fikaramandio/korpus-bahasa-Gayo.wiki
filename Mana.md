@@ -1,6 +1,6 @@
 ## Mana 
-
 **ma.na**  
+
 **Kelas kata**: Pronomina (kata ganti penunjuk)  
 **Makna**: Kata yang digunakan untuk menunjuk sesuatu, serupa dengan "ini" atau "itu" dalam bahasa Indonesia. Biasanya digunakan setelah kata ganti penunjuk lainnya untuk memberikan penegasan atau klarifikasi terhadap objek yang sedang dibicarakan.  
 
