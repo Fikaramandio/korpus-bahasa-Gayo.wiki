@@ -161,7 +161,19 @@
 <details>
   <summary>N</summary>
   <ul>
+    <li><a href="Nge">Nge</a></li>
+  </ul>
+  <ul>
+    <li><a href="Ngga">Ngga</a></li>
+  </ul>
+  <ul>
     <li><a href="Ngkok">Ngkok</a></li>
+  </ul>
+  <ul>
+    <li><a href="Ngkong">Ngkong</a></li>
+  </ul>
+  <ul>
+    <li><a href="Ngkor">Ngkor</a></li>
   </ul>
 </details>
 <details>
