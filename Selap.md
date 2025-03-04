@@ -27,9 +27,10 @@
 - *Pěnyĕlap(en)*
   *merujuk pada daya kerja yang kuat, pengaruh sihir, atau efek racun/jin*
 
+### Ngkòng Bétapa
 - *Kótèk pědih pĕnjélap(n)é Ngkòng Bétapa*
-  "Penyakit *engkon betapa* kalau sudah kambuh efeknya sangat dasyat" 
-  *engkong betapa* nama salah satu daerah di Blang rakal 
+  "Penyakit *ngkong betapa* kalau sudah kambuh efeknya sangat dasyat" 
+  *ngkong betapa* nama salah satu daerah di Blang rakal 
 
 **Catatan Tambahan**:  
 - Kata *sělap* sering digunakan dalam konteks magis dan spiritual, merujuk pada pengaruh gaib atau sihir yang disebabkan oleh jin, mantra, atau benda bertuah. Contohnya, frasa *Isĕlapi jin* berarti "terkena pengaruh jin" atau "diganggu oleh roh jahat."  
