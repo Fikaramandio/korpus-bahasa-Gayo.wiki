@@ -8,7 +8,7 @@
 
 **Fungsi Utama**: Kata ini digunakan untuk menjelaskan kondisi atau pengaruh yang menyebabkan ketidakpekaan fisik atau mental, baik dalam konteks medis, magis, maupun budaya lokal. Dalam bentuk verba (*měnjělap*), kata ini menunjukkan tindakan memberikan pengaruh tersebut.  
 
-**Contoh **:  
+**Contoh**:  
 - *Sělang sěrělō sělap sějukku.*  
    "Selang sehari (per dua hari) dingin (*demam*) ku kambuh" 
  
