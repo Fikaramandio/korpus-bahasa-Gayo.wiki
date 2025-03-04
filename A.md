@@ -13,7 +13,7 @@ Dengan kata lain, "A" atau "e" digunakan sebagai respons afirmatif atau tanda pe
         
 ### A Sebagai enklitik demonstratif
 
-Dalam bahasa Gayo, "a" dan "e" berfungsi sebagai enklitik demonstratif yang dapat digunakan secara bergantian. Meskipun keduanya terkait dengan kata ganti penunjuk orang kedua "oya" (itu), ada kalanya penggunaan "a" atau "e" dipilih karena alasan eufoni (keindahan bunyi), dan pilihan ini tidak selalu konsisten antara dialek Gayo Lues dan dialek lainnya.
+Dalam bahasa Gayo, "a" dan "e" berfungsi sebagai enklitik demonstratif yang dapat digunakan secara bergantian. Meskipun keduanya terkait dengan kata ganti penunjuk orang kedua "[oya](./Oya#Oya)" (itu), ada kalanya penggunaan "a" atau "e" dipilih karena alasan eufoni (keindahan bunyi), dan pilihan ini tidak selalu konsisten antara dialek Gayo Lues dan dialek lainnya.
 
 Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
