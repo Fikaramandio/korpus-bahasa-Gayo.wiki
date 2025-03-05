@@ -35,6 +35,10 @@
   <ul>
     <li><a href="Blum">Blum</a></li>
   </ul>
+ <ul>
+   <li><a href="Bulang">Bulang</a></li>
+ </ul>
+
   <ul>
    <details>
         <summary><a href="Boh">Boh</a></summary>
@@ -44,10 +48,7 @@
           <li><a href="#3">3</a></li>
         </ul>
       </details>
-  <ul>
-    <li><a href="Bulang">Bulang</a></li>
-  </ul>
-</details>
+ </details>
 <details>
   <summary>C</summary>
   <ul>
