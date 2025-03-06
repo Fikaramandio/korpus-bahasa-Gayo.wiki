@@ -24,7 +24,7 @@
 ---
 ## Diskusi: 
 
-**hubungan antara *bĕrmělèngkan* (sebagai aktivitas atau tindakan) dan *jěmala* (sebagai simbol atau gaya bahasa)**
+**hubungan antara *[bĕrmělèngkan](./Melengkan#Melengkan)* (sebagai aktivitas atau tindakan) dan *jěmala* (sebagai simbol atau gaya bahasa)**
 
 ### **1. *Bĕrmělèngkan*: Menunjukkan Aktivitas atau Tindakan**
 - **Definisi**: *Bĕrmělèngkan* adalah bentuk aktif dari kata *mělèngkan*, yang berarti "memberikan pidato resmi" atau "berbicara dengan gaya anggun." Kata ini mengacu pada tindakan seseorang dalam menyampaikan pesan formal kepada audiens.
