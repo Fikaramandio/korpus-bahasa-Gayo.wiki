@@ -29,7 +29,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
  ### Contoh Penggunaan
 
-* _[si](./Si#1) [nge](./Nge#Nge) jema [si](./Si#2) nebang a (atau e)_: mana orang yang akan menebang kayu itu. *(dalam kalimat ini terdapat 2 buah "si", yang pertama "[si nge jema](./Si#1)" dan yang kedua "[si nebang](./Si#2)" meski sama-sama menanyakan orang namun memiliki seidikit perbedaan)*
+* _[si](./Si#1) [nge](./Nge#Nge) [jema](./Jema#Jema) [si](./Si#2) nebang a (atau e)_: mana orang yang akan menebang kayu itu. *(dalam kalimat ini terdapat 2 buah "si", yang pertama "[si nge jema](./Si#1)" dan yang kedua "[si nebang](./Si#2)" meski sama-sama menanyakan orang namun memiliki seidikit perbedaan)*
 
 * _gere ipengedne pri ku o_: tidak diindahkan apa yang saya katakan. ; variasi yang lazim digunakan saat ini untuk kata **_ipengedne_** adalah **_ipengene_** atau **_ipengen e_**, _pengen_ = dengar
 
