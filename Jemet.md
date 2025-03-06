@@ -1,4 +1,4 @@
-##*Jěmět*  
+## *Jěmět*  
 
 *jě-mět*  
 **Kelas kata**: Nomina  
