@@ -198,10 +198,11 @@
   </ul>
   <ul>
     <li><a href="Melengkan">Melengkan</a></li>
-  </ul></details>
+  </ul>
   <ul>
     <li><a href="Mungge">Mungge</a></li>
-  </ul></details>
+  </ul>
+</details>
 <details>
   <summary>N</summary>
   <ul>
