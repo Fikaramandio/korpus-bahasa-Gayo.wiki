@@ -1,4 +1,4 @@
-## *Mělèngkan atau malĕngkan***  
+## *Mělèngkan atau malĕngkan* 
 
 *mě-lèng-kan* atau *ma-lĕng-kan*  
 **Kelas kata**: Konjungsi / Kata penghubung  
@@ -22,7 +22,7 @@
 - **Variasi penggunaan**: Frasa *bĕrmělèngkan* (melakukan *mělèngkan*) telah menjadi ekspresi idiomatik yang berarti "memberikan pidato resmi" atau "berbicara dengan gaya anggun dan formal."  
 
 ---
-## DISKUSI *catatan*
+## DISKUSI; *catatan*
 
 Perbedaan antara **mělèngkan** dan **[jemala](./Jemala#Jemala)**
 
