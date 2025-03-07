@@ -320,6 +320,9 @@
     <li><a href="Tari">Tari</a></li>
   </ul>
   <ul>
+    <li><a href="Tebang">Tebang</a></li>
+  </ul>
+  <ul>
     <li><a href="Teik">Teik</a></li>
   </ul>
   <ul>
