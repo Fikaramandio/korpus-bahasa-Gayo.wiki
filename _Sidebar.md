@@ -320,7 +320,7 @@
     <li><a href="Tari">Tari</a></li>
   </ul>
   <ul>
-    <li><a href="Teik/tik)">Teik/tik)</a></li>
+    <li><a href="Teik/tik">Teik/tik</a></li>
   </ul>
   <ul>
     <li><a href="Tĕmpaus">Tĕmpaus</a></li>
