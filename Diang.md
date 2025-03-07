@@ -4,7 +4,7 @@
 **Kelas kata**: Nomina  
 **Makna**: Kekasih, pacar, atau pasangan dalam hubungan asmara. Biasanya, hubungan ini dirahasiakan dari orang tua dan keluarga dekat, tetapi sering kali mendapat dukungan diam-diam dari saudara perempuan atau kerabat perempuan lainnya.
 
-**Fungsi Utama**: Menunjukkan status hubungan asmara yang biasanya terjalin secara sembunyi-sembunyi, sering kali melibatkan pertemuan rahasia, pemberian hadiah, dan komunikasi terbatas. Hubungan ini dapat berkembang menjadi pernikahan atau berujung pada konsekuensi sosial seperti *[neik](./Teik (tik)#Neik)* atau *penyangkan*.  
+**Fungsi Utama**: Menunjukkan status hubungan asmara yang biasanya terjalin secara sembunyi-sembunyi, sering kali melibatkan pertemuan rahasia, pemberian hadiah, dan komunikasi terbatas. Hubungan ini dapat berkembang menjadi pernikahan atau berujung pada konsekuensi sosial seperti *[neik](./Teik#Neik)* atau *penyangkan*.  
 
 **Contoh Penggunaan**:  
 1. ***Òya diangku***: "Dia kekasihku."  
