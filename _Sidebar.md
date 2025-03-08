@@ -101,6 +101,9 @@
 <details>
   <summary>G</summary>
   <ul>
+    <li><a href="Gere">Gere</a></li>
+  </ul>
+  <ul>
     <li><a href="Glam">Glam</a></li>
   </ul>
 </details>
