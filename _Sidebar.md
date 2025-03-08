@@ -196,6 +196,9 @@
 </details>
 <details>
   <summary>L</summary>
+  <ul>
+    <li><a href="Legih">Legih</a></li>
+  </ul>
 </details>
 <details>
   <summary>M</summary>
