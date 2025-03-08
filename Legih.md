@@ -24,7 +24,7 @@
 - **Contoh**:  
   - ***Ilĕgihné pěnōsahte***: "Disangkalnya pemberian kita"  
   - ***Glāh kite lěgihen rejete ini***: "Mari kita copot reje ini dari jabatannya karena perbuatannya yang buruk."  
-  - *** Nge kukundei ilěgihné***: "Aku sudah bertanya, tapi dia menyangkalnya"
+  - ***Nge kukundei ilěgihné***: "Aku sudah bertanya, tapi dia menyangkalnya"
   - ***Něgihen nahma le buetmu ini***: "menghilangkan kewibawaan/marwah/jabatan apa yang kamu lakukan ini  – "Perbuatanmu ini akan menyebabkan aku kehilangan jabatanku"
 
   - **Konteks Budaya**:  
