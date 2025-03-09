@@ -29,7 +29,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
  ### Contoh Penggunaan
 
-* _[si](./Si#1) [nge](./Nge#Nge) [jema](./Jema#Jema) [si](./Si#2) [nebang](./Tebang#1) a (atau e)_: mana orang yang akan menebang kayu itu. 
+* _[si](./Si#1) [nge](./Nge#Nge) [jema](./Jema#Jema) [si](./Si#2) [nebang](./Tebang#1) a (atau [e](/E#2))_: mana orang yang akan menebang kayu itu. 
 
 *(dalam kalimat ini terdapat 2 buah "si", yang pertama "[si nge jema](./Si#1)" dan yang kedua "[si nebang](./Si#2)" meski sama-sama menanyakan orang namun memiliki seidikit perbedaan)*
 
