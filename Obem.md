@@ -1,4 +1,4 @@
-## *Obem* 
+## *Obem* (Ebem)
 
 1. **Salabisasi**: *O-bem*  
 2. **Kelas kata**: Nomina  
