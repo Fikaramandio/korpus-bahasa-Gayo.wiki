@@ -1,4 +1,4 @@
-## *Blah* atau *Bĕlah***  
+## *Blah* atau *Bĕlah*  
 
 1. **Salabisasi**:  
    - *Blah* → *Bl-ah*  
