@@ -19,7 +19,7 @@ Kata **"eje"** dan **"diang"** dalam bahasa Gayo memiliki fungsi yang berbeda me
 
 ---
 
-### **Perbandingan _eje_ dan _[Diang](./Diang#Diang)**
+### **Perbandingan _eje_ dan _[Diang](./Diang#Diang)_**
 
 | **Aspek**                | ***Eje***                                      | ***Diang***                                   |
 |--------------------------|------------------------------------------------|-----------------------------------------------|
