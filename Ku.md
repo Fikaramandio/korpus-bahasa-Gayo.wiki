@@ -1,7 +1,7 @@
 ## 1  
 ### ku  
 
-** Kelas Kata **: Kata depan (praeposisi)  
+**Kelas Kata**: Kata depan (praeposisi)  
 
 ### Fungsi Utama:  
 **_Ku_** adalah kata depan yang digunakan untuk menunjukkan arah, tujuan, atau hubungan tertentu. Artinya dapat bervariasi tergantung pada konteks, seperti **ke**, **menuju**, **sampai**, **pada**, atau **dalam arah**.  
@@ -43,10 +43,10 @@
 ## 2 
 ### ku  
 
-**** Kelas Kata **: Pronomina pronominal awalan/sisipan untuk orang pertama tunggal (berhubungan dengan **aku**, "saya").  
+**Kelas Kata**: Pronomina pronominal awalan/sisipan untuk orang pertama tunggal (berhubungan dengan **aku**, "saya").  
 
 ### **Fungsi Utama:**  
-Kata **Ku** digunakan sebagai penanda subjek atau pemilik dalam kalimat. Kata ini menunjukkan bahwa pelaku atau pemilik adalah orang pertama tunggal ("saya" atau "aku").  
+Kata **_Ku_** digunakan sebagai penanda subjek atau pemilik dalam kalimat. Kata ini menunjukkan bahwa pelaku atau pemilik adalah orang pertama tunggal ("saya" atau "aku").  
 
 ---
 
