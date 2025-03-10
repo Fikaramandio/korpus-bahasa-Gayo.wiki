@@ -37,7 +37,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 * _[cemul](./Cemul#Cemul) [oya](./Oya#Oya) [i](./I#1) [semelah](./Blah#sĕmĕlah) [si](./Si#2)? — [Sisihen](./Si#1), si lah a [ke](./Ke#Ke) [atawa](./Atawa#Atawa) si iwih e ke_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
 
-* _ku uken ne bloh e_: Ke hulu sana perginya.
+* _[ku](./Ku#1) uken ne bloh e_: Ke hulu sana perginya.
 
 * _nge idemu e luju ni ama e a, renjel i mei e ku umah_: sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
 * _nge meta italu e anake a_: setelah itu dia memangil anaknya  **_beta_** (begitu) adalah dialek lain dari **_meta_**
