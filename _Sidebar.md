@@ -24,7 +24,6 @@
     <li><a href="Ate">Ate</a></li>
     </ul>
 </details>
-
 <details>
   <summary>B</summary>
   <ul>
@@ -251,6 +250,9 @@
 </details>
 <details>
   <summary>N</summary>
+  <ul>
+    <li><a href="Ne">Ne</a></li>
+  </ul>
   <ul>
     <li><a href="Nge">Nge</a></li>
   </ul>
