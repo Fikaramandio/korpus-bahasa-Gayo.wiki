@@ -233,6 +233,12 @@
 <details>
   <summary>L</summary>
   <ul>
+    <li><a href="Lah">Lah</a></li>
+  </ul>
+  <ul>
+    <li><a href="Laya">Laya</a></li>
+  </ul>
+  <ul>
     <li><a href="Legih">Legih</a></li>
   </ul>
 </details>
