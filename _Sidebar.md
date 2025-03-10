@@ -9,9 +9,6 @@
     <li><a href="Abang">Abang</a></li>
     </ul>
   <ul>
-    <li><a href="Acam">Acam</a></li>
-    </ul>
-  <ul>
     <li><a href="Aceh">Aceh</a></li>
     </ul>
   <ul>
