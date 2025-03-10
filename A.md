@@ -35,12 +35,12 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 * _[gere](./Gere#Gere) [ipengedne](./Pénge#pĕngĕ) [pri](./Pri#pri) [ku](./Ku#2) o_: tidak diindahkan apa yang saya katakan. ; variasi yang lazim digunakan saat ini untuk kata **_ipengedne_** adalah **_ipengene_** atau **_ipengen e_**, _pengen_ = dengar
 
-* _[cemul](./Cemul#Cemul) [oya](./Oya#Oya) [i](./I#1) [semelah](./Blah#sĕmĕlah) [si](./Si#2)? — [Sisihen](./Si#1), si lah a [ke](./Ke#Ke) [atawa](./Atawa#Atawa) si iwih e ke_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
+* _[cemul](./Cemul#Cemul) [oya](./Oya#Oya) [i](./I#1) [semelah](./Blah#sĕmĕlah) [si](./Si#2)? — [Sisihen](./Si#1), si lah a [ke](./Ke#Ke) [atawa](./Atawa#Atawa) si iwih [e](./E#2) ke_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
 
-* _[ku](./Ku#1) [uken](./Uken#Uken) ne bloh e_: Ke hulu sana perginya.
+* _[ku](./Ku#1) [uken](./Uken#Uken) ne bloh [e](./E#2)_: Ke hulu sana perginya.
 
-* _nge idemu e luju ni ama e a, renjel i mei e ku umah_: sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
-* _nge meta italu e anake a_: setelah itu dia memangil anaknya  **_beta_** (begitu) adalah dialek lain dari **_meta_**
+* _nge idemu [e](./E#2) luju ni ama [e](./E#2) a, renjel i mei [e](./E#2) ku umah_: sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
+* _nge meta italu [e](./E#2) anake a_: setelah itu dia memangil anaknya  **_beta_** (begitu) adalah dialek lain dari **_meta_**
 
 Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia. 
 
