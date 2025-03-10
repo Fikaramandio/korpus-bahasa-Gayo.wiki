@@ -35,7 +35,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 * _[gere](./Gere#Gere) [ipengedne](./Pénge#pĕngĕ) [pri](./Pri#pri) [ku](./Ku#2) o_: tidak diindahkan apa yang saya katakan. ; variasi yang lazim digunakan saat ini untuk kata **_ipengedne_** adalah **_ipengene_** atau **_ipengen e_**, _pengen_ = dengar
 
-* _[cemul](./Cemul#Cemul) [oya](./Oya#Oya) [i](./I#1) [semelah](./Blah#sĕmĕlah) [si](./Si#2)? — [Sisihen](./Si#1), si lah a [ke](./Ke#Ke) [atawa](./Atawa#Atawa) si iwih [e](./E#2) ke_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
+* _[cemul](./Cemul#Cemul) [oya](./Oya#Oya) [i](./I#1) [semelah](./Blah#sĕmĕlah) [si](./Si#2)? — [Sisihen](./Si#1), [si lah](./Si#1) a [ke](./Ke#Ke) [atawa](./Atawa#Atawa) [si iwih](./Si#1) [e](./E#2) [ke](./Ke#1)_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
 
 * _[ku](./Ku#1) [uken](./Uken#Uken) ne bloh [e](./E#2)_: Ke hulu sana perginya.
 
