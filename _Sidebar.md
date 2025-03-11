@@ -268,7 +268,13 @@
   <ul>
     <li><a href="Legih">Legih</a></li>
   </ul>
-</details>
+  <ul>
+    <li><a href="Luang">Luang</a></li>
+  </ul>
+  <ul>
+    <li><a href="Luju">Luju</a></li>
+  </ul>
+  </details>
 <details>
   <summary>M</summary>
   <ul>
