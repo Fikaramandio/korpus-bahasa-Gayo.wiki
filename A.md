@@ -39,7 +39,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 * _[ku](./Ku#1) [uken](./Uken#Uken) [ne](./Ne#Ne) [bloh](./Bloh#Bloh) [e](./E#2)_: Ke hulu sana perginya.
 
-* _[nge](./Nge#Nge) [i](./I#2)demu [e](./E#2) luju ni ama [e](./E#2) a, renjel i mei [e](./E#2) ku umah_: sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
+* _[nge](./Nge#Nge) [i](./I#2)[demu](./Demu#demu) [e](./E#2) luju ni ama [e](./E#2) a, renjel i mei [e](./E#2) ku umah_: sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
 * _[nge](./Nge#Nge) meta italu [e](./E#2) anake a_: setelah itu dia memangil anaknya  **_beta_** (begitu) adalah dialek lain dari **_meta_**
 
 Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia. 
