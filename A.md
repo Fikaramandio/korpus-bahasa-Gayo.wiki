@@ -37,10 +37,10 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 * _[cemul](./Cemul#Cemul) [oya](./Oya#Oya) [i](./I#1) [semelah](./Blah#sĕmĕlah) [si](./Si#2)? — [Sisihen](./Si#1), [si](./Si#1) [lah](./Lah#1) a [ke](./Ke#Ke) [atawa](./Atawa#Atawa) [si](./Si#1) [iwih](./Iwih#Iwih) [e](./E#2) [ke](./Ke#1)_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
 
-* _[ku](./Ku#1) [uken](./Uken#Uken) ne bloh [e](./E#2)_: Ke hulu sana perginya.
+* _[ku](./Ku#1) [uken](./Uken#Uken) [ne](./Ne#Ne) [bloh](./Bloh#Bloh) [e](./E#2)_: Ke hulu sana perginya.
 
-* _nge idemu [e](./E#2) luju ni ama [e](./E#2) a, renjel i mei [e](./E#2) ku umah_: sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
-* _nge meta italu [e](./E#2) anake a_: setelah itu dia memangil anaknya  **_beta_** (begitu) adalah dialek lain dari **_meta_**
+* _[nge](./Nge#Nge) idemu [e](./E#2) luju ni ama [e](./E#2) a, renjel i mei [e](./E#2) ku umah_: sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
+* _[nge](./Nge#Nge) meta italu [e](./E#2) anake a_: setelah itu dia memangil anaknya  **_beta_** (begitu) adalah dialek lain dari **_meta_**
 
 Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia. 
 
