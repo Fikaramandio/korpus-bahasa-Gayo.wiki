@@ -110,69 +110,71 @@ Neusklank ***n*** adalah elemen fonetik dan morfologis yang penting dalam bahasa
 - Menunjukkan hubungan kepemilikan atau asal-usul.  
 - ***n*** digunakan setelah kata yang berakhir dengan vokal atau konsonan, tetapi dapat berubah menjadi ***ng*** sebelum ***k*** dan ***g***, serta menjadi ***m*** sebelum ***p*** dan ***b***.  
 - ***ni*** digunakan dalam konteks yang lebih umum dan fleksibel.  
-- Dalam beberapa kasus, *n* menunjukkan hubungan yang lebih erat atau langsung antara pemilik dan yang dimiliki, sedangkan ***ni*** lebih umum.  
+- Dalam beberapa kasus, ***n*** menunjukkan hubungan yang lebih erat atau langsung antara pemilik dan yang dimiliki, sedangkan ***ni*** lebih umum.  
 
 **Contoh Penggunaan**:  
-1. ***Gěral n(i) abangé***  
-   *Terjemahan*: "Nama kakak laki-lakinya."  
-   *Artinya*: "Nama dari kakak laki-lakinya."  
+- ***Gěral n(i) abangé*** : Nama kakak laki-lakinya
+  
+- ***Ulu n(i) (of ng) kule*** : Kepala harimau  
+  
+- ***Òya kōrō ni urang Rikit***  : Itu kerbau milik orang Rikit
 
-2. ***Gěral n (of ng) kakaé***  
-   *Terjemahan*: "Nama kakak perempuannya."  
-   *Artinya*: "Nama dari kakak perempuannya."  
+- ***Iwadn(i) umah***  : Di dalam rumah
 
-3. ***Ulu n(i) (of ng) kule***  
-   *Terjemahan*: "Kepala harimau."  
-   *Artinya*: "Kepala dari harimau."  
+- ***Amal n (of m) pětěri*** : "Mimpi sang putri
 
-4. ***Òya kōrō ni urang Rikit***  
-   *Terjemahan*: "Itu kerbau milik orang Rikit."  
-   *Artinya*: "Itu kerbau dari orang Rikit."  
-
-5. ***Iwadn(i) umah***  
-   *Terjemahan*: "Di dalam rumah."  
-   *Artinya*: "Di dalam dari rumah."  
-
-6. ***Amal n (of m) pětěri***  
-   *Terjemahan*: "Mimpi sang putri."  
-   *Artinya*: "Mimpi dari sang putri."  
-
-7. ***Ama n (of ni) pětěri***  
+- ***Ama n (of ni) pětěri***  
    *Terjemahan*: "Ayah sang putri."  
-   *Artinya*: "Ayah dari sang putri."  
-
-8. ***Rěta ng (of n) kakaé***  
-   *Terjemahan*: "Harta milik kakak perempuannya."  
-   *Artinya*: "Harta dari kakak perempuannya."  
-
-9. ***Asal ni (of ng) kě-keberen ni urang Gayo***  
-   *Terjemahan*: "Asal usul cerita orang Gayo."  
-   *Artinya*: "Asal usul dari cerita orang Gayo."  
-
-10. ***Bakal ni (of m) birahmani***  
-    *Terjemahan*: "Bentuk kasar dari birahmani."  
-    *Artinya*: "Bentuk kasar dari birahmani."  
-
-11. ***Tòdni (= tòn ni) ròm***  
-    *Terjemahan*: "Tempat untuk padi."  
-    *Artinya*: "Tempat dari padi."  
-
-12. ***I wadni (= i wah(en) ni) kěben***  
-    *Terjemahan*: "Di dalam lumbung padi."  
-    *Artinya*: "Di dalam dari lumbung padi."  
-
----
-
+ - ***I wadni (= i wah(en) ni) kěben***  : Di dalam lumbung padi
+ 
 **Catatan Tambahan**:  
-- Perbedaan antara *n* dan *ni* terletak pada tingkat keakraban hubungan kepemilikan. *n* menunjukkan hubungan yang lebih erat, sementara *ni* lebih umum.  
+- Perbedaan antara ***n*** dan ***ni*** terletak pada tingkat keakraban hubungan kepemilikan. ***n*** menunjukkan hubungan yang lebih erat, sementara ***ni*** lebih umum.  
 - Contoh:  
   - ***Ama n Umer***: "Ayah Umer" (sebagai pěraman, nama panggilan berdasarkan anak pertama).  
   - ***Ama ni Umer***: "Ayah dari Umer" (menunjukkan hubungan kepemilikan biasa).  
-- Variasi fonetik seperti *ng* dan *m* terjadi berdasarkan aturan fonetik bahasa Gayo.  
+- Variasi fonetik seperti ***ng*** dan ***m*** terjadi berdasarkan aturan fonetik bahasa Gayo.  
 - Konteks budaya yang terkait adalah sistem penamaan dan hubungan keluarga dalam masyarakat Gayo, yang menekankan hierarki dan keakraban.  
 
 ---
 
-Format ini dirancang untuk mendukung korpus NLP dan LLM dengan menyertakan variasi penggunaan, aturan fonetik, dan konteks budaya yang relevan.
-
 ## 4
+
+**_N_ 4_**  
+**Salabisasi**: *n*  
+**Kelas kata**: Afiks (akhiran yang disingkat)  
+**Makna**: Bentuk singkat dari akhiran **-en**, terutama digunakan sebelum sufiks yang dimulai dengan vokal.  
+**Fungsi Utama**:  
+- Menggantikan akhiran **-en** dalam bentuk singkat untuk memudahkan pengucapan.  
+- Digunakan dalam konteks morfologis tertentu untuk membentuk kata kerja atau kata benda.  
+
+**Contoh Penggunaan**:  
+- ***Ibětihné*** (bentuk singkat dari *ibětihené*) - dia tahu 
+ 
+- ***Juelné*** (bentuk singkat dari *juelené*) - dijualnya 
+
+
+**Catatan Tambahan**:  
+- Penggunaan ***n*** sebagai pengganti **-en** mencerminkan efisiensi fonetik dalam bahasa Gayo.  
+- Bentuk ini sering digunakan dalam percakapan sehari-hari untuk mempermudah pengucapan.  
+- Variasi ini tidak mengubah makna kata, hanya mempersingkat bentuknya.  
+
+---
+
+Berikut adalah rangkuman penggunaan kata **"n"** dalam bahasa Gayo yang disajikan dalam bentuk tabel untuk memudahkan pemahaman perbedaan dan penggunaannya:
+
+---
+
+| **Jenis** | **Fungsi Utama** | **Contoh Penggunaan** | **Variasi & Aturan Fonetik** | **Perbedaan dengan Variasi Lain** |
+|-----------|------------------|-----------------------|------------------------------|-----------------------------------|
+| **N 1**   | Membentuk kata kerja aktif (bentuk dasar). | - ***ntènèngèn*** (terdengan) <br> - ***ntěsalamen*** (menyalami) | - Digunakan sebelum kata dasar yang dimulai dengan vokal atau konsonan tertentu (**t, d, c, j, y, w, r, l, h**). <br> - **n** disisipkan sebelum sufiks **-te** (contoh: ***amante***). | - Fokus pada pembentukan kata kerja. |
+| **N 2**   | Menggantikan infiks **-ĕn-** sebelum kata dasar yang dimulai dengan vokal. | - ........ | - Hanya digunakan sebelum kata dasar yang dimulai dengan vokal. | - Lebih spesifik untuk menggantikan infiks **-ĕn-**. |
+| **N 3**   | Sebagai preposisi atau penanda kepemilikan ("untuk", "kepada", "milik"). | - ***n(i) aku*** (untukku) <br> - ***ni ngkam*** (untuk kami) <br> - ***m pětěri òya*** (untuk putri itu) | - **n** digunakan sebelum vokal, **ni** sebelum konsonan. <br> - **n** berubah menjadi **ng** sebelum **k** dan **g**, serta menjadi **m** sebelum **p** dan **b**. | - **n** menunjukkan hubungan lebih erat, **ni** lebih umum. |
+| **N 4**   | Singkatan dari sufiks **-en**, terutama sebelum sufiks yang dimulai dengan vokal. | - ***ibětihné*** (dia telah menikahinya) <br> - ***juelné*** (dia telah memanggilnya) | - Digunakan untuk mempersingkat kata dengan menggantikan **-en**. | - Fokus pada efisiensi pengucapan. |
+
+---
+
+### **Penjelasan Tambahan**:
+1. **N 1** dan **N 2** berkaitan dengan pembentukan kata kerja, sementara **N 3** dan **N 4** lebih fokus pada preposisi, kepemilikan, dan efisiensi bahasa.
+2. **N 3** memiliki variasi fonetik yang kompleks (**n → ng/m**) tergantung huruf berikutnya, sementara **N 4** hanya berupa singkatan.
+3. **N 3** juga mencerminkan nilai budaya seperti keadilan dalam pembagian dan hierarki keluarga.
+
