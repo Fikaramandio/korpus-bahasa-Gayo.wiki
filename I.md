@@ -38,7 +38,7 @@
 #### **4. I sebagai Penunjuk Pencarian atau Eksplorasi**  
 - **Makna**: Menunjukkan proses pencarian atau eksplorasi di berbagai tempat.  
 - **Contoh Kalimat**:  
-  - ***i atas, i tujuh. i was. i deret, nge mbèh kupèrahi, gere mudĕmu *** → "Di atas, di bawah, di dalam, di luar, saya sudah mencarinya, tetapi tidak menemukannya."  
+  - ***i atas, i tujuh. i was. i deret, nge mbèh kupèrahi, gere mudĕmu*** → "Di atas, di bawah, di dalam, di luar, saya sudah mencarinya, tetapi tidak menemukannya."  
 
 #### **5. I sebagai Penunjuk Lokasi Relatif**  
 - **Makna**: Menunjukkan lokasi relatif, seperti "sini," "sana," atau "mana."  
