@@ -1,76 +1,76 @@
-## 1  
-### ku  
+## 1
+### ku
 
-**Kelas Kata**: Kata depan (praeposisi)  
+**Kelas Kata**: Kata depan (praeposisi)
 
-### Fungsi Utama:  
-**_Ku_** adalah kata depan yang digunakan untuk menunjukkan arah, tujuan, atau hubungan tertentu. Artinya dapat bervariasi tergantung pada konteks, seperti **ke**, **menuju**, **sampai**, **pada**, atau **dalam arah**.  
+### Fungsi Utama:
+**_Ku_** adalah kata depan yang digunakan untuk menunjukkan arah, tujuan, atau hubungan tertentu. Artinya dapat bervariasi tergantung pada konteks, seperti **ke**, **menuju**, **sampai**, **pada**, atau **dalam arah**.
 
-### Penggunaan dalam Kalimat dan Konteks:  
+### Penggunaan dalam Kalimat dan Konteks:
 
-* Arah atau Tujuan    
-  -_Ulak ku umah_ → Pulang ke rumah.  
-  - _Ku sòné_ → Ke sana.  
-  - _Ku òné_ atau _K’ òné_ → Ke situ.  
-  - _Ku so_ → Ke sana (lebih jauh).  
-  - _Ku si_ → Ke mana.  
+* Arah atau Tujuan
+  -_Ulak ku umah_ → Pulang ke rumah.
+  - _Ku sòné_ → Ke sana.
+  - _Ku òné_ atau _K’ òné_ → Ke situ.
+  - _Ku so_ → Ke sana (lebih jauh).
+  - _Ku si_ → Ke mana.
 
-- **Hubungan dengan pemberian atau penyerahan:**  
-  - _Kuosah ku wé koro sara_ → Saya bemberikan seekor kerbau kepadanya.  
-  - _Tuker kite, ku aku pědang, ku kam upuh_ → Mari kita bertukar, untuk saya pedang, untuk kamu kain/pakaian  
+- **Hubungan dengan pemberian atau penyerahan:**
+  - _Kuosah ku wé koro sara_ → Saya bemberikan seekor kerbau kepadanya.
+  - _Tuker kite, ku aku pědang, ku kam upuh_ → Mari kita bertukar, untuk saya pedang, untuk kamu kain/pakaian
 
-* Posisi atau Lokasi Relatif  
-  - _Ku ini_ → Ke arah sini, dalam arah ini  
-  - _Ku Canè-uken ara lime belas jěma maté_ → Di pihak Canè-uken, lima belas orang gugur.  
+* Posisi atau Lokasi Relatif
+  - _Ku ini_ → Ke arah sini, dalam arah ini
+  - _Ku Canè-uken ara lime belas jěma maté_ → Di pihak Canè-uken, lima belas orang gugur.
 
-* Hubungan dengan Status atau Hak  
-  - _Ku aku reje, kěné_ → Kepada saya diberikan status sebagai reje (pemimpin), katanya.  
+* Hubungan dengan Status atau Hak
+  - _Ku aku reje, kěné_ → Kepada saya diberikan status sebagai reje (pemimpin), katanya.
 
-* Progresi atau Perubahan  
-  - _Kol ku kol_ → besar semakin besar  
+* Progresi atau Perubahan
+  - _Kol ku kol_ → besar semakin besar
 
-* Referensi atau Objek Tertentu  
-  - _Ike kělòng nguk ku tanóh nguk ku pinggen_ → _kělòng_ (cekungan) dapat merujuk tanah atau piring  
+* Referensi atau Objek Tertentu
+  - _Ike kělòng nguk ku tanóh nguk ku pinggen_ → _kělòng_ (cekungan) dapat merujuk tanah atau piring
 
-* Tindakan atau Proses  
-  - _Nge kupětièngednen ku guru so pěnyakit n anakku 'ni_ → Saya telah meminta guru itu untuk memeriksa penyakit anak saya.  
+* Tindakan atau Proses
+  - _Nge kupětièngednen ku guru so pěnyakit n anakku 'ni_ → Saya telah meminta guru itu untuk memeriksa penyakit anak saya.
 
-* Kontemplasi atau Refleksi  
-  - _Waktu ku sěnuep gere ingetié kite_ → saat ke menyuap (makan) tidak di ingatnya kita *(saat bekerja dia membutuhkan kita, tapi saat sudah memperoleh hasil dia melupakan kita) 
-
----
-
-## 2 
-### ku  
-
-**Kelas Kata**: Pronomina pronominal awalan/sisipan untuk orang pertama tunggal (berhubungan dengan **aku**, "saya").  
-
-### **Fungsi Utama:**  
-Kata **_Ku_** digunakan sebagai penanda subjek atau pemilik dalam kalimat. Kata ini menunjukkan bahwa pelaku atau pemilik adalah orang pertama tunggal ("saya" atau "aku").  
+* Kontemplasi atau Refleksi
+  - _Waktu ku sěnuep gere ingetié kite_ → saat ke menyuap (makan) tidak di ingatnya kita *(saat bekerja dia membutuhkan kita, tapi saat sudah memperoleh hasil dia melupakan kita)
 
 ---
 
-### **Penggunaan dalam Kalimat dan Konteks:**  
+## 2
+### ku
 
-#### A. **Sebagai Awalan (Prefix):**  
-- **Menunjukkan subjek (agens) dalam kata kerja:**  
-  - Digunakan untuk menandai orang pertama tunggal sebagai pelaku tindakan dalam kata kerja yang telah dikonjugasikan.  
-  - Contoh:  
-    - "Kuèngon" atau "K'èngon" → Saya melihat.  
-    - "K'ósah" → Saya memberi.  
-    - "Kukěrjen" → Saya menikahkan (anak perempuan saya).  
-    - "Gere kuiroi" → Saya tidak peduli.  
-    - "Kucube bang kusudi" → Saya akan mencoba dan melihat hasilnya.  
+**Kelas Kata**: Pronomina pronominal awalan/sisipan untuk orang pertama tunggal (berhubungan dengan **aku**, "saya").
 
-#### B. **Sebagai Akhiran (Suffix):**  
-- **Menunjukkan kepemilikan (possessif):**  
-  - Digunakan sebagai akhiran pada kata benda untuk menunjukkan kepemilikan oleh orang pertama tunggal ("milik saya").  
-  - Jika kata benda berakhiran vokal, di beberapa dialek (misalnya Gayo Laut), ditambahkan **ng** sebelum **ku**. Di Gayo Lues, penggunaan **ng** hanya dilakukan oleh generasi tua.  
-  - Contoh:  
-    - "Abangku" → Saudara laki-laki saya (lebih tua).  
-    - "Umahku" → Rumah saya.  
-    - "Ngiku" atau "Ngingku" → Adik laki-laki saya (lebih muda).  
-    - "Kude(ng)ku" → Kuda saya.  
+### **Fungsi Utama:**
+Kata **_Ku_** digunakan sebagai penanda subjek atau pemilik dalam kalimat. Kata ini menunjukkan bahwa pelaku atau pemilik adalah orang pertama tunggal ("saya" atau "aku").
+
+---
+
+### **Penggunaan dalam Kalimat dan Konteks:**
+
+#### A. **Sebagai Awalan (Prefix):**
+- **Menunjukkan subjek (agens) dalam kata kerja:**
+  - Digunakan untuk menandai orang pertama tunggal sebagai pelaku tindakan dalam kata kerja yang telah dikonjugasikan.
+  - Contoh:
+    - "Kuèngon" atau "K'èngon" → Saya melihat.
+    - "K'ósah" → Saya memberi.
+    - "Kukěrjen" → Saya menikahkan (anak perempuan saya).
+    - "Gere kuiroi" → Saya tidak peduli.
+    - "Kucube bang kusudi" → Saya akan mencoba dan melihat hasilnya.
+
+#### B. **Sebagai Akhiran (Suffix):**
+- **Menunjukkan kepemilikan (possessif):**
+  - Digunakan sebagai akhiran pada kata benda untuk menunjukkan kepemilikan oleh orang pertama tunggal ("milik saya").
+  - Jika kata benda berakhiran vokal, di beberapa dialek (misalnya Gayo Laut), ditambahkan **ng** sebelum **ku**. Di Gayo Lues, penggunaan **ng** hanya dilakukan oleh generasi tua.
+  - Contoh:
+    - "Abangku" → Saudara laki-laki saya (lebih tua).
+    - "Umahku" → Rumah saya.
+    - "Ngiku" atau "Ngingku" → Adik laki-laki saya (lebih muda).
+    - "Kude(ng)ku" → Kuda saya.
 
 ---
 # Perbedaan Penggunaan Ketiga Jenis Ku
