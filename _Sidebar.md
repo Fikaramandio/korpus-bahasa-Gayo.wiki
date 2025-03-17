@@ -384,9 +384,33 @@
 <details>
   <summary>R</summary>
   <ul>
+    <li><a href="Rembet">Rembet</a></li>
+  </ul>
+  <ul>
+    <li><a href="Reng">Reng</a></li>
+  </ul>
+   <ul>
+    <li><a href="Renggel">Renggel</a></li>
+  </ul>
+   <ul>
+    <li><a href="Rengka">Rengka</a></li>
+ </ul>
+ <ul>
+    <li><a href="Renyel">Renyel</a></li>
+  </ul> 
+   <ul>
     <li><a href="Ringgit">Ringgit</a></li>
   </ul>
-</details>
+  <ul>
+    <li><a href="Rondeng">Rondeng</a></li>
+  </ul>
+    <ul>
+    <li><a href="Rongok">Rongok</a></li>
+  </ul>
+  <ul>
+    <li><a href="Ropa">Ropa</a></li>
+  </ul>
+  </details>
 <details>
   <summary>S</summary>
   <ul>
