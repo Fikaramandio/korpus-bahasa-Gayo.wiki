@@ -6,8 +6,8 @@
 ### Arti Dasar
 
 * _abang_: saudara laki-laki yang lebih tua
-* _abang sara ama_: abang se-ayah, kadang-kadang juga disebut dengan **_abang pedih_** 
-* _abang pědih_: abang kandung
+* _abang sara [ama](./ama#a-ma-pĕdih)_: abang se-ayah, kadang-kadang juga disebut dengan **_abang [pedih](./Pedih#1)_** 
+* _abang [pědih](./Pedih#1)_: abang kandung
 * _abang sara mpu_: Sepupu satu mpu (ayahnya kakek)
 * _abang sara datu_; sepupu se-kakek
 
@@ -31,7 +31,7 @@ _abang tutur_: sebutan abang untuk sepupu langsung atau tidak langsung meski bel
 
 ### Penggunaan sebagai Kata Kerja
 
-*_Abangi_ (_nabangi_): memanggil seseorang dengan sebutan abang; **_pěrabang pědih we, bédné jěma siara ni iabangié_**: dia sangat suka memanggil abang, semua orang di panggilnya abang.
+*_Abangi_ (_nabangi_): memanggil seseorang dengan sebutan abang; **_pěrabang [pědih](./Pedih#1) we, bédné jěma siara ni iabangié_**: dia sangat suka memanggil abang, semua orang di panggilnya abang.
 *_Aku běrabang ku wé_: saya memanggilnya abang.
 *_Běrabangen bédné jěma ku aku_: mereka semua memanggil saya abang.
 *_Běrsiabang(-abang)en_: saling memanggil abang (misalnya, saat bertemu dua orang yang tidak saling kenal, meski yang disebut berusia lebih muda).

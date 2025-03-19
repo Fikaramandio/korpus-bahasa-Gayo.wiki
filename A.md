@@ -40,7 +40,9 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 * _[ku](./Ku#1) [uken](./Uken#Uken) [ne](./Ne#Ne) [bloh](./Bloh#Bloh) [e](./E#2)_: Ke hulu sana perginya.
 
 * [nge](./Nge#Nge) [i](./I#2)[demu](./Demu#demu) [e](./E#2) [luju](./Luju#luju) [ni](./N#3) [ama](./ama#ama) [e](./E#2) a, [renjel](./Renyel#Renyel) [i](./I#2) [mei](./Mei#Mei) [e](./E#2) [ku](./Ku#1) [umah](./Umah#umah): sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
-* _[nge](./Nge#Nge) meta italu [e](./E#2) anake a_: setelah itu dia memangil anaknya  **_beta_** (begitu) adalah dialek lain dari **_meta_**
+* _[nge](./Nge#Nge) [meta](./Meta#Meta) [italu](./Talu#1) [e](./E#2) [anak](./Anak.md)e a_: setelah itu dia memangil anaknya  
+
+*_[beta](./Beta#běta)_* dan *_[meta](./Meta#meta)_*
 
 Dalam contoh-contoh ini, "a" dan "e" digunakan untuk menunjuk pada objek atau orang yang telah disebutkan sebelumnya, dan kadang-kadang sebagai pengganti artikel atau kata sandang yang tidak diperlukan secara eksplisit dalam bahasa Indonesia. 
 
@@ -53,9 +55,9 @@ Dalam bahasa Gayo, huruf **a** diucapkan mirip dengan bahasa Indonesia, baik pad
 
 Beberapa kata memiliki **a panjang (aa)** akibat hilangnya konsonan **h, w, atau ng**. Contoh:
 
-* *paan* dari *pan* (mirip *pangan*)
-* *taan* dari *tan* (mirip *tahan*)
-* *saah* dari *sah* (mirip *sawah*)
+* *[paan](./Paan.md)* dari *pan* (mirip *pangan*)
+* *[taan](./Taan.md)* dari *tan* (mirip *tahan*)
+* *[saah](./Sawah.md)* dari *sah* (mirip *sawah*)
 
 **Vokal E yang Berasal dari A**
 

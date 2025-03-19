@@ -17,6 +17,12 @@
   <ul>
     <li><a href="Ama">Ama</a></li>
     </ul>
+  <ul>
+    <li><a href="Anak">Anak</a></li>
+    </ul>
+  <ul>
+    <li><a href="Anan">Anan</a></li>
+    </ul>
     <ul>
     <li><a href="Atas">Atas</a></li>
     </ul>
@@ -293,9 +299,6 @@
     <li><a href="Mesegit">Mesegit</a></li>
   </ul>
   <ul>
-    <li><a href="Meser">Meser</a></li>
-  </ul>
-  <ul>
     <li><a href="Meskin">Meskin</a></li>
   </ul>
   <ul>
@@ -385,11 +388,26 @@
 </details>
 <details>
   <summary>P</summary>
-     <ul>
+      <ul>
+       <li><a href="P">P</a></li>
+     </ul>
+    <ul>
+       <li><a href="Pa">Pa</a></li>
+     </ul>
+    <ul>
+       <li><a href="Paan">Paan</a></li>
+     </ul>
+    <ul>
+       <li><a href="Padang">Padang</a></li>
+     </ul>
+    <ul>
+       <li><a href="Pangan">Pangan</a></li>
+     </ul>
+    <ul>
        <li><a href="Pé">Pé</a></li>
      </ul>
      <ul>
-       <li><a href="Pĕ">Pĕ</a></li>
+       <li><a href="Pĕdih">Pĕdih</a></li>
       </ul>
      <ul>
        <li><a href="Pédang">Pédang</a></li>
@@ -471,6 +489,12 @@
     <li><a href="sara">sara</a></li>
   </ul>
   <ul>
+    <li><a href="saut">saut</a></li>
+  </ul>
+  <ul>
+    <li><a href="sawah">sawah</a></li>
+  </ul>
+  <ul>
     <li><a href="Selap">Selap</a></li>
   </ul>
   <ul>
@@ -504,6 +528,21 @@
 <details>
   <summary>T</summary>
   <ul>
+    <li><a href="T">T</a></li>
+  </ul>
+  <ul>
+   <li><a href="Ta">Ta</a></li>
+  </ul>
+  <ul>
+    <li><a href="Taan">Taan</a></li>
+  </ul>
+  <ul>
+    <li><a href="Talu">Talu</a></li>
+  </ul>
+   <ul>
+    <li><a href="Tabak">Tabak</a></li>
+  </ul>
+ <ul>
     <li><a href="Tari">Tari</a></li>
   </ul>
   <ul>
