@@ -55,9 +55,9 @@ Dalam bahasa Gayo, huruf **a** diucapkan mirip dengan bahasa Indonesia, baik pad
 
 Beberapa kata memiliki **a panjang (aa)** akibat hilangnya konsonan **h, w, atau ng**. Contoh:
 
-* *[paan](./Paan.md)* dari *pan* (mirip *pangan*)
-* *[taan](./Taan.md)* dari *tan* (mirip *tahan*)
-* *[saah](./Sawah.md)* dari *sah* (mirip *sawah*)
+* *[paan](./Paan#paan)* dari *pan* (mirip *pangan*)
+* *[taan](./Taan#taan)* dari *tan* (mirip *tahan*)
+* *[saah](./Sawah#sawah)* dari *sah* (mirip *sawah*)
 
 **Vokal E yang Berasal dari A**
 
