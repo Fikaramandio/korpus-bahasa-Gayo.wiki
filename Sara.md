@@ -29,18 +29,32 @@
 2. **Adjektiva**
 -  ***Umah sara*** : rumah tempat prosesi adat
 
-
-    **Terjemahan:** _Sara_ digunakan sebagai adjektiva untuk mendeskripsikan jenis rumah tertentu yang terkait dengan adat.  
-
-  - _Upuh_ ***sara*** _kayu_ – Kain se-kayu (ukuran panjang).  
-    **Terjemahan:** _Sara_ di sini berfungsi sebagai adjektiva untuk menunjukkan ukuran atau kesatuan tertentu (panjang satu kayu).  
+  - ***Upuh sara kayu***– Kain se-kayu ; yang dimaksud dengan kayu disini adalah ukuran panjang, dari ujung jari tengah sampai tengah dada dibawah leher
+  
 
 
+3. ***Kontekstual*** (numerik/penekanan)
 
-3. Kontekstual: *Sidah oetangmoe?* ***Sara*** *ringgit.*  
+- ***Ini ara sara mi*** – Di sini ada satu lagi.  
+
+: *Sidah oetangmoe?* ***Sara*** *ringgit.*  
    Terjemahan: Berapa utangmu? Satu dolar.  
+
+
 4. Idiomatik: *Sar' ulen.*  
    Terjemahan: Satu bulan.  
+
+ - 
+    **Terjemahan:** _Sara_ digunakan dalam konteks numerik untuk menambahkan penekanan pada jumlah "satu."  
+
+  - _Sara_ _sěta_ – Satu seta (tapi lebih umum digunakan bentuk _sěněta_). Dalam kasus seperti ini, _sara_ kadang digunakan sebagai pengganti _sĕ_ untuk memberi penekanan pada arti "satu."  
+    **Terjemahan:** Penggunaan _sara_ dalam konteks ini menunjukkan penekanan pada kesatuan atau keunikan.  
+
+  - _Sar' ulen_ – Satu bulan (selain _sĕbulen_).  
+    **Terjemahan:** Bentuk _sar'_ digunakan untuk menekankan kesatuan waktu (satu bulan).  
+
+  - _Sara_ _yòn_ (selain _sĕniyòn_) – Satu malam.  
+    **Terjemahan:** _Sara_ digunakan untuk menekankan durasi waktu tertentu (satu malam).  
 
 **Catatan Tambahan:**  
 - Dalam konteks numerik, ***sara*** sering digunakan bersama dengan angka lainnya seperti ***rōa*** ("dua") dan ***tulu*** ("tiga").  
@@ -74,23 +88,6 @@ Kata ***sara*** memiliki variasi fonetik, semantik, dan kontekstual yang kaya, s
 
 Berikut adalah pengelompokan kalimat berdasarkan fungsi kata **_sara_** untuk mempermudah pemahaman perbedaan penggunaannya:
 
----
-
----
-
-### **3. Kontekstual (Numerik/Penekanan)**
-- **Kalimat:**  
-  - _Ini ara_ ***sara*** _mi_ – Di sini ada satu lagi.  
-    **Terjemahan:** _Sara_ digunakan dalam konteks numerik untuk menambahkan penekanan pada jumlah "satu."  
-
-  - _Sara_ _sěta_ – Satu seta (tapi lebih umum digunakan bentuk _sěněta_). Dalam kasus seperti ini, _sara_ kadang digunakan sebagai pengganti _sĕ_ untuk memberi penekanan pada arti "satu."  
-    **Terjemahan:** Penggunaan _sara_ dalam konteks ini menunjukkan penekanan pada kesatuan atau keunikan.  
-
-  - _Sar' ulen_ – Satu bulan (selain _sĕbulen_).  
-    **Terjemahan:** Bentuk _sar'_ digunakan untuk menekankan kesatuan waktu (satu bulan).  
-
-  - _Sara_ _yòn_ (selain _sĕniyòn_) – Satu malam.  
-    **Terjemahan:** _Sara_ digunakan untuk menekankan durasi waktu tertentu (satu malam).  
 
 ---
 
