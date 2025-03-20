@@ -17,10 +17,26 @@
 
 **Contoh Penggunaan:**  
 1. **Nomina**
- -  *Iòné ara ringgit* ***sara***.  
-   Terjemahan: Ini uang satu dolar.  
-2. Adjektiva: *Umah* ***sara***.  
-   Terjemahan: Rumah satu (sebuah rumah).  
+ -  ***Iòné ara ringgit sara*** : Disitu ada uang satu ringgit
+
+  - ***Krō sara kuren*** – Nasi satu periuk.   
+
+  - ***Póngku sara paké maté imei kule*** – Seorang teman ku meninggal, dibawa oleh harimau
+  
+  - ***Ara sara jĕma, urang Pĕnosan*** – Ada seseorang dari Pĕnosan
+  
+
+2. **Adjektiva**
+-  ***Umah sara*** : rumah tempat prosesi adat
+
+
+    **Terjemahan:** _Sara_ digunakan sebagai adjektiva untuk mendeskripsikan jenis rumah tertentu yang terkait dengan adat.  
+
+  - _Upuh_ ***sara*** _kayu_ – Kain se-kayu (ukuran panjang).  
+    **Terjemahan:** _Sara_ di sini berfungsi sebagai adjektiva untuk menunjukkan ukuran atau kesatuan tertentu (panjang satu kayu).  
+
+
+
 3. Kontekstual: *Sidah oetangmoe?* ***Sara*** *ringgit.*  
    Terjemahan: Berapa utangmu? Satu dolar.  
 4. Idiomatik: *Sar' ulen.*  
@@ -59,33 +75,6 @@ Kata ***sara*** memiliki variasi fonetik, semantik, dan kontekstual yang kaya, s
 Berikut adalah pengelompokan kalimat berdasarkan fungsi kata **_sara_** untuk mempermudah pemahaman perbedaan penggunaannya:
 
 ---
-
-### **1. Nomina (Kata Benda)**
-- **Kalimat:**  
-  - _Iòné ara ringgit_ ***sara*** – Ini ada satu ringgit.  
-    **Terjemahan:** Satu digunakan sebagai nomina untuk menyatakan jumlah uang (ringgit).  
-
-  - _Sidah utangmu?_ ***Sara*** _ringgit (atau sĕr.)_ – Berapa hutangmu? Satu ringgit.  
-    **Terjemahan:** Kata _sara_ digunakan untuk menyatakan jumlah tunggal dalam konteks nominal.  
-
-  - _Krō_ ***sara*** _kuren_ – Nasi satu periuk.  
-    **Terjemahan:** _Sara_ menyatakan jumlah satu item (periuk nasi).  
-
-  - _Póngku_ ***sara*** _paké maté imei kule_ – Seorang teman ku meninggal, dibawa oleh harimau.  
-    **Terjemahan:** _Sara_ digunakan untuk menyatakan "seorang" sebagai nomina individu.  
-
-  - _Ara_ ***sara*** _jĕma, urang Pĕnosan_ – Ada seseorang dari Pĕnosan.  
-    **Terjemahan:** _Sara_ digunakan sebagai nomina untuk menunjukkan keberadaan satu individu.  
-
----
-
-### **2. Adjektiva (Kata Sifat)**
-- **Kalimat:**  
-  - _Umah_ ***sara*** – Sebutan tempat prosesi adat.  
-    **Terjemahan:** _Sara_ digunakan sebagai adjektiva untuk mendeskripsikan jenis rumah tertentu yang terkait dengan adat.  
-
-  - _Upuh_ ***sara*** _kayu_ – Kain se-kayu (ukuran panjang).  
-    **Terjemahan:** _Sara_ di sini berfungsi sebagai adjektiva untuk menunjukkan ukuran atau kesatuan tertentu (panjang satu kayu).  
 
 ---
 
