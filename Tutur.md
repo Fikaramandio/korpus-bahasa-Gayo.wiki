@@ -140,33 +140,21 @@ b. **Tutur Blang**
 
 **3. Penentuan Gelar dalam Adat Pernikahan**
 - Dalam prosesi pernikahan (*sěmbah itěntōn/mutěntu*), gelar kekerabatan untuk pengantin pria ditentukan oleh kerabat senior dari pihak pengantin wanita.  
-  - Contoh: *"Dat is uw mpurah"* (Itu adalah "mpurah"-mu).  
-  - Fungsi: Menegaskan hubungan kekerabatan baru yang terbentuk akibat pernikahan.  
 
----
-
-### **4. Perubahan Gelar (*Mindah Tutur*)**
+**4. Perubahan Gelar (*Mindah Tutur*)**
 - Perubahan gelar kekerabatan dapat terjadi akibat pernikahan atau perubahan status sosial.  
   - Contoh: Seseorang yang awalnya dipanggil *abang* mungkin harus dipanggil *ama* setelah menikah.  
   - Fungsi: Menyesuaikan gelar dengan perubahan struktur keluarga dan status sosial.  
 
----
-
-### **5. Gelar Tinggi (*Atas Tutur*)**
+**5. Gelar Tinggi (*Atas Tutur*)**
 - Gelar tinggi diberikan kepada individu yang memiliki kedudukan tinggi dalam silsilah keluarga atau masyarakat.  
   - Contoh: Dipanggil *ama*, *abang*, atau *mpu* oleh semua orang tanpa ada yang menggunakan gelar rendah seperti *ngi*.  
   - Fungsi: Menghormati generasi tua atau individu dengan otoritas spiritual atau sosial.  
 
----
-
-### **6. Penggunaan dalam Interaksi Sosial (*Bĕrtutur Ku Jěma*)**
+**6. Penggunaan dalam Interaksi Sosial (*Bĕrtutur Ku Jěma*)**
 - Praktik menggunakan gelar kekerabatan dalam komunikasi sehari-hari.  
-  - Contoh: Masyarakat berbicara dengan menggunakan gelar kekerabatan yang sesuai.  
-  - Fungsi: Menjaga harmoni sosial dan rasa hormat dalam interaksi.  
 
----
-
-### **7. Kesimpulan Akhir**
+**7. Kesimpulan**
 Kata ***tutur*** adalah elemen penting dalam budaya Gayo yang mencerminkan nilai-nilai penghormatan, identitas, dan harmoni sosial. Sistem ini memiliki beberapa fungsi utama:
 1. **Hubungan Darah**: Menegaskan hubungan kekerabatan sebenarnya (*tutur asal*).  
 2. **Kesopanan Sosial**: Digunakan untuk menghormati orang asing atau tidak dikenal (*tutur blang*).  

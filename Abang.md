@@ -13,7 +13,7 @@
 
 Digunakan juga dalam orang kedua untuk menghormati: **_[ari](./Ari#1) si abang_**, dari mana abang (meski tidak memiliki hubungan kekerabatan) 
 
-_abang tutur_: sebutan abang untuk sepupu langsung atau tidak langsung meski belum tentu lebih tua, atau kadang-kadang bahkan tidak memiliki hubungan kekerabatan.
+_abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak langsung meski belum tentu lebih tua, atau kadang-kadang bahkan tidak memiliki hubungan kekerabatan.
 
 ### Variasi dan Istilah Khusus
 
