@@ -70,7 +70,7 @@ konteks pertikaian keluarga
 
 **VARIANSI KATA SARA**
 
-
+### Saran
 **Kata:** ***saran***  
 **Salabisasi:** sa-ran  
 
@@ -88,3 +88,70 @@ konteks pertikaian keluarga
 
   - ***Wé isaradné dirié ku Pĕnòsan*** – Dia telah menyatukan dirinya dengan masyarakat Penosan.  
     **Terjemahan:** _Saran_ digunakan untuk menyatakan proses integrasi seseorang ke dalam suatu komunitas atau kelompok sosial.  
+
+### Pĕtisaran
+  
+**Salabisasi:** pĕ-ti-sa-ran  
+
+**Kelas kata:** Verba (kata kerja)  
+
+**Makna Utama:** Menyatukan, menggabungkan, atau berupaya menyatukan sesuatu. Kata ini sering digunakan dalam konteks upaya penyatuan yang sulit atau tidak berhasil.
+
+- ***Gèh kěné pětue: aku gere tĕrsaran aku běcara ni anakku wan kampung 'ni bédné, nge ncara tanduk iběrkas*** – Kata Petue: "Aku tak bisa menyatukan orang-orang di kampung ini, seperti halnya mencoba mengikat tanduk-tanduk kerbau menjadi satu."  
+- ***Kami nge le těrsaran iòsah ama kōrō*** –  Ayah telah memberikan kami  masing-masing seekor kerbau.  
+
+- ***Gere aku těrsaran urum kam*** – Aku tidak dapat menyatu dengan kalian 
+
+### Bĕrsara
+  
+**Salabisasi:** bĕr-sa-ra  
+
+**Kelas kata:** Adjektiva (kata sifat)  
+
+**Makna Utama:** Berbeda-beda, tidak sama, atau memiliki karakteristik yang berbeda satu sama lain. Kata ini digunakan untuk menunjukkan ketidaksesuaian atau perbedaan dalam atribut tertentu.
+
+---
+
+### **Pengelompokan Kalimat Berdasarkan Fungsi Kata _bĕrsara_**
+
+#### **1. Adjektiva (Menyatakan Perbedaan Atribut)**
+- **Kalimat:**  
+  - ***Běrsaranarōn*** – Berbeda panjangnya, tidak sama panjang.  
+    **Terjemahan:** _Bĕrsara_ digunakan sebagai adjektiva untuk menyatakan perbedaan dalam ukuran panjang.  
+
+  - ***Běrsarakōlen até n ama kěn kami*** – Ayah tidak mencintai kami berdua dengan sama rata, bersikap berat sebelah dalam kasih sayangnya kepada kami.  
+    **Terjemahan:** _Bĕrsara_ digunakan untuk menunjukkan ketidaksesuaian dalam tingkat kasih sayang.  
+
+  - ***Běrsaraběraten němbahte òsah ama*** – Beban yang diberikan ayah kepada kami tidak sama beratnya.  
+    **Terjemahan:** _Bĕrsara_ digunakan untuk menyatakan perbedaan dalam bobot beban fisik.  
+
+---
+
+#### **2. Kontekstual (Hubungan Sosial/Budaya)**
+- **Kalimat:**  
+  - ***Běrsarakōlen até n ama kěn kami*** – Ayah tidak mencintai kami berdua dengan sama rata.  
+    **Terjemahan:** _Bĕrsara_ digunakan untuk menggambarkan ketidakadilan dalam hubungan sosial, seperti perbedaan perlakuan orang tua terhadap anak-anaknya.  
+
+  - ***Běrsaraběraten němbahte òsah ama*** – Beban yang diberikan ayah kepada kami tidak sama beratnya.  
+    **Terjemahan:** _Bĕrsara_ digunakan untuk mencerminkan distribusi tanggung jawab yang tidak merata dalam keluarga.  
+
+
+### **Catatan Tambahan**
+1. **Nilai Budaya:**  
+   - Penggunaan _bĕrsara_ mencerminkan pentingnya nilai keadilan dan kesetaraan dalam masyarakat Gayo. Misalnya, frasa seperti _běrsarakōlen até n ama_ menunjukkan ketidakpuasan terhadap perlakuan yang tidak adil dari figur otoritas (seperti orang tua).  
+   - Frasa seperti _běrsaraběraten němbahte òsah ama_ juga mencerminkan kepekaan terhadap distribusi tanggung jawab dalam keluarga, yang sering kali menjadi topik sensitif dalam hubungan antaranggota keluarga.  
+
+2. **Variasi Fonologis:**  
+   - Bentuk dasar _bĕrsara_ dapat diikuti oleh imbuhan tambahan seperti _-narōn_ (berbeda panjangnya), _-kōlen_ (berbeda kasih sayang), atau _-běraten_ (berbeda beratnya).  
+
+
+
+### **Contoh Kalimat Tambahan**
+- ***Běrsaranarōn.***  
+  Terjemahan: Berbeda panjangnya, tidak sama panjang.  
+
+- ***Běrsarakōlen até n ama kěn kami.***  
+  Terjemahan: Ayah tidak mencintai kami berdua dengan sama rata, bersikap berat sebelah dalam kasih sayangnya kepada kami.  
+
+- ***Běrsaraběraten němbahte òsah ama, n abangku běrat, nakuringen òsahé.***  
+  Terjemahan: Beban yang diberikan ayah kepada kami tidak sama beratnya; yang diberikan kepada kakak laki-laki saya berat, sedangkan yang diberikan kepada saya ringan.  
