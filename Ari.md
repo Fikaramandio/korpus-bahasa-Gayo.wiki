@@ -120,11 +120,8 @@ b. **Pulang Ari**
 - **Kayu pělasari**: Istilah lain yang berkaitan dengan hari atau waktu, lihat entri terpisah untuk *pělasari*.  
 - **Kulit ari**: Lihat entri terpisah untuk *kulit ari*.  
 
----
 
 ### **Kesimpulan**
 Kata ***ari*** dalam konteks waktu memiliki fungsi penting untuk menyebutkan jumlah hari, terutama jika jumlahnya sepuluh atau lebih. Kata ini melengkapi penggunaan *lō*, yang lebih umum untuk jumlah hari di bawah sepuluh.  
 
 Dalam budaya Gayo, penggunaan *ari* mencerminkan sistem penanggalan tradisional yang masih relevan dalam kehidupan sehari-hari, seperti menghitung tanggal dalam bulan atau merencanakan perjalanan harian (*pulang ari*). Kata ini juga digunakan dalam konteks spiritual dan adat, seperti *ari raya*, yang menunjukkan pentingnya hari besar dalam masyarakat.  
-
-Dengan demikian, ***ari*** adalah kata yang esensial dalam sistem waktu dan budaya masyarakat Gayo.
