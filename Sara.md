@@ -25,21 +25,23 @@
   
   - ***Ara sara jĕma, urang Pĕnosan*** – Ada seseorang dari Pĕnosan
   
- - **Sara tanóh Gayo ara jěma òròp sĕpuluh ribu** – Di seluruh tanah Gayo penduduknya  ada sepuluh ribu orang.
-Terjemahan: Sara digunakan sebagai nomina untuk menyatakan jumlah total penduduk.
-Sara batang – Dari satu pohon yang sama.
-Terjemahan: Sara digunakan sebagai nomina untuk menunjukkan kesatuan asal (misalnya, pohon kelapa).
-Sara dapur – "Memiliki satu oven yang sama," yaitu anggota keluarga dalam arti sempit.
-Terjemahan: Sara digunakan untuk menyatakan kesatuan rumah tangga yang menggunakan satu oven bersama.
-Sara langit-bumi – "Memiliki satu langit dan bumi yang sama," yaitu tinggal di kampung yang sama.
-Terjemahan: Sara digunakan sebagai nomina untuk menunjukkan kesatuan tempat tinggal.
+ - **Sara tanóh Gayo ara jěma òròp sĕpuluh ribu** : Di seluruh tanah Gayo penduduknya sekitar sepuluh ribu orang.
+
+- ***Sara batang*** : Dari satu pohon yang sama.
+
+- ***Sara dapur*** : Satu Dapur, maksudnya masih satu rumah meski ada beberapa keluarga 
+
+- ***Sara langit-bumi*** : Satu langit, satu bumi - tinggal di kampung yang sama.
+
 
 2. **Adjektiva**
 -  ***Umah sara*** : rumah tempat prosesi adat
 
   - ***Upuh sara kayu***– Kain se-kayu ; yang dimaksud dengan kayu disini adalah ukuran panjang, dari ujung jari tengah sampai tengah dada dibawah leher
   
+- ***Sara ralik*** : satu garis keturunan dari keluarga istri
 
+- ***Sara mpu*** – satu nenek moyang (kakek) yang sama
 
 3. ***Kontekstual*** (numerik/penekanan)
 
@@ -60,5 +62,7 @@ Terjemahan: Sara digunakan sebagai nomina untuk menunjukkan kesatuan tempat ting
 
 -  ***Sara tangkus mi, gere ngkip aréa*** – Se-tangkus lagi, are akan penuh : satu area kurang satu tangkus
 
-- Isòné aku muděmu urum sara jĕma – Di sana aku bertemu dengan seseorang.  
+- ***Isòné aku muděmu urum sara jĕma*** – Di sana aku bertemu dengan seseorang.  
    
+- ***Nti mi naè aku urum kō sara (sě)sanah pé, nti mi naè sara langit-bumi pé*** : Jangan lagi kita memiliki hubungan apapun yang menyatukan, jangan satu langit dan satu bumi pun 
+konteks pertikaian keluarga
