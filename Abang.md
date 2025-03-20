@@ -6,7 +6,7 @@
 ### Arti Dasar
 
 * _abang_: saudara laki-laki yang lebih tua
-* _abang sara [ama](./ama#a-ma-pĕdih)_: abang se-ayah, kadang-kadang juga disebut dengan **_abang [pedih](./Pedih#1)_** 
+* _abang [sara](./Sara#sara) [ama](./ama#a-ma-pĕdih)_: abang se-ayah, kadang-kadang juga disebut dengan **_abang [pedih](./Pedih#1)_** 
 * _abang [pědih](./Pedih#1)_: abang kandung
 * _abang sara mpu_: Sepupu satu mpu (ayahnya kakek)
 * _abang sara datu_; sepupu se-kakek

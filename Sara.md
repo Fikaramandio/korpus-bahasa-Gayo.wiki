@@ -1,5 +1,7 @@
 ## _Sara_
 
+### 1
+
 **Salabisasi:** sa-ra  
 
 **Kelas kata:** Nomina (kata benda) / Adjektiva (kata sifat)  
@@ -70,7 +72,7 @@ konteks pertikaian keluarga
 
 **VARIANSI KATA SARA**
 
-### Saran
+#### Saran
 **Kata:** ***saran***  
 **Salabisasi:** sa-ran  
 
@@ -89,7 +91,7 @@ konteks pertikaian keluarga
   - ***Wé isaradné dirié ku Pĕnòsan*** – Dia telah menyatukan dirinya dengan masyarakat Penosan.  
     **Terjemahan:** _Saran_ digunakan untuk menyatakan proses integrasi seseorang ke dalam suatu komunitas atau kelompok sosial.  
 
-### Pĕtisaran
+#### Pĕtisaran
   
 **Salabisasi:** pĕ-ti-sa-ran  
 
@@ -102,7 +104,7 @@ konteks pertikaian keluarga
 
 - ***Gere aku těrsaran urum kam*** – Aku tidak dapat menyatu dengan kalian 
 
-### Musara
+#### Musara
    
 **Salabisasi:** mu-sa-ra  
 
@@ -121,7 +123,7 @@ konteks pertikaian keluarga
   
   - ***Ratip musara-anguk, nyawa musara-pluk, maté musara-uruk*** – Dalam _ratip_, satu gerakan yang sama (mengangguk), nyawa bersama dalam satu pelukan, mati bersama dalam satu lubang
   
-### Pusara-sara
+#### Pusara-sara
 
 **Salabisasi:** pu-sa-ra-sa-ra  
 
@@ -132,7 +134,7 @@ konteks pertikaian keluarga
 - ***Pusara-sara dirié ku póng*** – Dia selalu berusaha bergabung dengan orang lain, memaksakan diri (misalnya di perjalanan untuk bepergian bersama).  
 
 
-### Pĕsaran / pusaran / pĕnjaran
+#### Pĕsaran / pusaran / pĕnjaran
 
 **Salabisasi:** pĕ-sa-ran / pu-sa-ran / pĕ-nja-ran  
 
@@ -143,7 +145,7 @@ konteks pertikaian keluarga
 - ***Pusaranku urumkam pudah a lime teil*** – Penyatuan ku dengan kalian dahulu 5 teil - 
 Membayar 5 teil sebagain bagian dri kelompok, misal kongsi 
 
-### Mĕtisara
+#### Mĕtisara
 
 **Salabisasi:** mĕ-ti-sa-ra  
 
@@ -153,3 +155,121 @@ Membayar 5 teil sebagain bagian dri kelompok, misal kongsi
 
 - ***Mĕtisara*** – Masing-masing berdiri sendiri, masing-masing memiliki milik sendiri.  
  _Mĕtisara_ digunakan sebagai adjektiva untuk menunjukkan keadaan di mana individu atau kelompok tidak bersatu atau tidak bergabung.  
+
+
+#### Rangkuman 
+
+**1. Makna Dasar:**
+- **Arti Utama:**  
+  _Sara_ secara umum berarti "satu," baik sebagai nomina (menyatakan jumlah) maupun adjektiva (mendeskripsikan kesatuan atau keunikan).  
+
+**2. Fungsi Utama:**
+- **Nomina (Kata Benda):**  
+  - Digunakan untuk menyatakan jumlah eksplisit, seperti dalam perhitungan objek, orang, atau uang (_sara ringgit_, "satu ringgit").  
+
+- **Adjektiva (Kata Sifat):**  
+  - Digunakan untuk mendeskripsikan kesatuan atau hubungan antara entitas tertentu, seperti dalam frasa _sara batang_ ("dari satu pohon") atau _sara dapur_ ("memiliki satu oven").  
+  - Contoh: _Umah sara._ (Sebuah rumah.)
+
+- **Kontekstual (Budaya/Sosial):**  
+  - Digunakan dalam konteks budaya untuk menunjukkan kesatuan dalam keluarga, komunitas, atau keturunan. Misalnya, _sara kampung_ ("penduduk satu kampung") atau _sara reje_ ("memiliki satu kepala adat").  
+  - Contoh: _sara Ine._ (Ada seseorang.)
+
+- **Idiomatik (Ungkapan Tetap):**  
+  - Bagian dari ungkapan tetap yang memiliki makna spesifik, seperti _sara langit-bumi_ ("tinggal di tempat yang sama") atau _sara krō_ ("memiliki satu nasi yang sama").  
+  - Contoh: _Sara langit-bumi._ (Tinggal di bawah satu atap.)
+
+
+#### **3. Variasi Penggunaan:**
+- **Fonologis:**  
+  - Bentuk dasar _sara_ dapat mengalami variasi fonologis menjadi _sar'_ sebelum vokal (misalnya, _sar' ingi_, "satu hari satu malam") atau tereduksi menjadi _sĕr(ĕ)_ dalam beberapa dialek.  
+
+- **Kontekstual:**  
+  - Dalam beberapa kasus, _sara_ digunakan sebagai alternatif dari _sĕ_ untuk memberikan penekanan pada konsep "satu." Misalnya, _sara sěta_ lebih menekankan kesatuan dibandingkan _sĕněta_.  
+
+
+#### **4. Nilai Budaya:**
+- **Persatuan dan Kebersamaan:**  
+  - Penggunaan _sara_ mencerminkan nilai-nilai penting dalam masyarakat Gayo, seperti persatuan, kebersamaan, dan identitas kolektif. Misalnya, _sara dapur_ dan _sara langit-bumi_ menunjukkan pentingnya keluarga inti dan komunitas lokal dalam kehidupan sehari-hari.  
+
+- **Hubungan Kekerabatan:**  
+  - Frasa seperti _sara ralik_ ("dari satu keturunan") atau _sara mpu_ ("memiliki satu nenek moyang") mencerminkan struktur sosial tradisional yang masih memegang peranan penting dalam pengaturan hubungan sosial dan adat istiadat.  
+
+
+#### **5. Kata Turunan atau Terkait:**
+- **Musara:**  
+  - Berarti "menyatu" atau "membentuk satu kesatuan," sering digunakan dalam konteks harmoni atau integrasi sosial. Misalnya, _musara-pinggen_ ("makan dari satu piring").  
+
+- **Pusara-sara:**  
+  - Berarti "berusaha bergabung" dengan kelompok lain, sering kali dengan cara aktif atau memaksa diri.  
+
+- **Pusaran:**  
+  - Berarti "sarana penyatuan," seperti pembayaran untuk masuk ke dalam suku atau komunitas baru.  
+
+- **Bĕrsara:**  
+  - Berarti "berbeda-beda" atau "tidak sama," menunjukkan ketidaksesuaian dalam atribut tertentu.  
+
+- **Mĕtisara:**  
+  - Berarti "terpisah" atau "memiliki milik sendiri," menunjukkan keadaan di mana individu atau kelompok tidak bersatu.  
+
+
+**Kesimpulan Akhir:**
+Kata **_sara_** memiliki makna utama "satu," tetapi penggunaannya sangat luas, mencakup aspek numerik, deskriptif, budaya, dan idiomatik. Selain itu, kata ini juga memiliki variasi fonologis dan turunan yang menambah kekayaan semantisnya. Pemahaman yang mendalam tentang konteks budaya dan sosial sangat penting untuk menggunakan atau memproses kata ini dengan tepat.  
+
+---
+
+### 2
+
+### **Entri Kamus Tambahan:**
+
+---
+
+**Kata:** ***Sara òya***  
+**Salabisasi:** sa-ra ò-ya  
+
+**Kelas kata:** Konjungsi / Kata Keterangan (kata hubung atau penegasan)  
+
+**Makna Utama:** "Seperti itu," "demikianlah," atau "dengan cara seperti itu." Kata ini digunakan untuk menunjukkan cara, metode, atau pola tertentu dalam konteks percakapan atau narasi.  
+
+---
+
+### **Pengelompokan Kalimat Berdasarkan Fungsi Kata _Sara òya_**
+
+#### **1. Konjungsi (Kata Hubung):**
+- **Kalimat:**  
+  - ***Sara òya*** – Seperti itu, demikianlah.  
+    **Terjemahan:** _Sara òya_ digunakan sebagai konjungsi untuk menggambarkan suatu cara atau pola yang sedang dijelaskan.  
+
+  - ***Ncara òya*** – Dengan cara seperti itu.  
+    **Terjemahan:** Sinonim dari _Sara òya_, menunjukkan kesamaan dalam penggunaan untuk menjelaskan metode atau tindakan tertentu.  
+
+---
+
+### **Catatan Tambahan:**
+1. **Perbedaan Regional:**  
+   - Di **Gayo Laut**, _Sara òya_ sering digunakan dan dapat dianggap sebagai bentuk utama.  
+   - Di **Gayo Lues**, bentuk yang lebih umum adalah _Ncara òya_ atau _Cara òya_, yang memiliki makna yang identik dengan _Sara òya_.  
+
+2. **Hubungan dengan _Sara 1_:**  
+   - _Sara òya_ kemungkinan merupakan bentuk turunan atau variasi dari _Sara 1_ ("satu"), tetapi telah berkembang menjadi frase khusus untuk menunjukkan cara atau pola tertentu.  
+
+3. **Relevansi Budaya:**  
+   - Frasa ini sering digunakan dalam cerita rakyat, instruksi, atau deskripsi tindakan untuk menegaskan bahwa sesuatu dilakukan "seperti itu" atau "dengan cara tersebut."  
+
+4. **Relevansi untuk NLP/LLM:**  
+   - Model NLP harus memahami bahwa _Sara òya_ adalah frase khas yang memiliki fungsi spesifik dalam bahasa Gayo, yaitu untuk menggambarkan cara atau metode tertentu.  
+   - Variasi regional (_Ncara òya_ atau _Cara òya_) juga harus diperhatikan untuk memastikan pemrosesan yang akurat.  
+
+---
+
+### **Contoh Kalimat Tambahan:**
+- ***Sara òya ku jěma si blōh ku rantō e.***  
+  Terjemahan: Demikianlah mereka pergi ke pantai.  
+
+- ***Ncara òya ku urum ngěrje buetku.***  
+  Terjemahan: Dengan cara seperti itu mereka merayakan pesta saya.  
+
+---
+
+### **Kesimpulan Akhir:**
+_Sara òya_ adalah frase yang digunakan untuk menunjukkan cara atau pola tertentu, dengan makna "seperti itu" atau "demikianlah." Meskipun mungkin berasal dari _Sara 1_ ("satu"), frase ini telah berkembang menjadi alat linguistik yang unik untuk menggambarkan metode atau tindakan dalam konteks budaya dan percakapan sehari-hari.  
