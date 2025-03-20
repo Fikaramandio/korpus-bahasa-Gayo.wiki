@@ -140,70 +140,16 @@ konteks pertikaian keluarga
 
 **Makna Utama:** Sarana untuk penyatuan, khususnya dalam konteks pembayaran uang untuk diterima sebagai anggota suatu komunitas adat. Kata ini sering digunakan untuk merujuk pada biaya atau upeti yang dibayarkan untuk bergabung dengan suku atau komunitas baru.
 
-- ***Pusaranku urumkam pudah a lime teil*** – Penyatuan ku dengan kalian dahulu Saya telah membayar sepuluh dolar untuk diterima sebagai anggota komunitas adat Anda.  
-    **Terjemahan:** _Pusaran_ digunakan sebagai nomina untuk menyatakan alat atau sarana penyatuan, yaitu pembayaran uang untuk bergabung dengan suku tertentu.  
+- ***Pusaranku urumkam pudah a lime teil*** – Penyatuan ku dengan kalian dahulu 5 teil - 
+Membayar 5 teil sebagain bagian dri kelompok, misal kongsi 
 
----
+### Mĕtisara
 
-### **Entri Kamus:**
-
----
-
-**Kata:** ***mĕtisara***  
 **Salabisasi:** mĕ-ti-sa-ra  
 
 **Kelas kata:** Adjektiva (kata sifat)  
 
 **Makna Utama:** Masing-masing memiliki milik sendiri, tidak bergabung atau bersatu. Kata ini digunakan untuk menunjukkan keadaan di mana setiap individu atau kelompok memiliki atribut atau kepemilikan yang terpisah dan independen.
 
----
-
-#### **1. Adjektiva (Keadaan Terpisah/Tidak Bersatu)**
-- **Kalimat:**  
-  - ***Mĕtisara*** – Masing-masing berdiri sendiri, masing-masing memiliki milik sendiri.  
-    **Terjemahan:** _Mĕtisara_ digunakan sebagai adjektiva untuk menunjukkan keadaan di mana individu atau kelompok tidak bersatu atau tidak bergabung.  
-
----
-
-### **Ringkasan Fungsi dan Perbedaan Penggunaan**
-| **Kata**          | **Fungsi**       | **Contoh Kalimat**                                                                 | **Penjelasan**                                                                                     |
-|-------------------|------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| ***Pusara-sara*** | **Verba**        | _Pusara-sara dirié ku póng._                                                    | Menyatakan tindakan seseorang yang berusaha bergabung dengan kelompok lain, sering kali secara aktif. |
-| ***Pusaran***     | **Nomina**       | _Pusaranku urumkam pudah a lime teil._                                          | Menyatakan sarana atau alat untuk penyatuan, seperti pembayaran untuk bergabung dengan komunitas.   |
-| ***Mĕtisara***    | **Adjektiva**    | _Mĕtisara._                                                                     | Menyatakan keadaan di mana setiap individu atau kelompok memiliki atribut atau kepemilikan sendiri. |
-
----
-
-### **Catatan Tambahan**
-1. **Nilai Budaya:**  
-   - **_Pusara-sara_** mencerminkan nilai-nilai sosial tentang pentingnya integrasi dalam masyarakat, meskipun kadang-kadang melibatkan usaha yang terlihat "memaksa."  
-   - **_Pusaran_** mencerminkan sistem sosial tradisional di mana pembayaran tertentu diperlukan untuk diterima sebagai anggota suatu komunitas adat. Ini menunjukkan pentingnya formalitas dan ritual dalam hubungan antarmanusia.  
-   - **_Mĕtisara_** mencerminkan konsep individualisme atau kemandirian, di mana setiap individu atau kelompok memiliki hak atau atribut tersendiri tanpa harus bergabung dengan yang lain.  
-
-2. **Variasi Fonologis:**  
-   - Bentuk dasar _pusara-sara_, _pusaran_, dan _mĕtisara_ tetap digunakan dalam berbagai konteks, baik harfiah maupun simbolis.  
-
-3. **Relevansi untuk NLP/LLM:**  
-   - Model NLP harus memahami variasi penggunaan _pusara-sara_ (bergabung), _pusaran_ (sarana penyatuan), dan _mĕtisara_ (terpisah) dalam konteks budaya dan sosial.  
-   - Frasa seperti _pusaranku urumkam pudah a lime teil_ memerlukan pemrosesan khusus untuk memahami makna implisit tentang proses integrasi sosial.  
-
----
-
-### **Contoh Kalimat Tambahan**
-- ***Pusara-sara dirié ku póng.***  
-  Terjemahan: Dia selalu berusaha bergabung dengan orang lain, memaksakan diri (misalnya di perjalanan untuk bepergian bersama).  
-
-- ***Pusaranku urumkam pudah a lime teil.***  
-  Terjemahan: Saya telah membayar sepuluh dolar untuk diterima sebagai anggota komunitas adat Anda.  
-
-- ***Mĕtisara.***  
-  Terjemahan: Masing-masing berdiri sendiri, masing-masing memiliki milik sendiri.  
-
----
-
-Dengan pengelompokan ini, fungsi _pusara-sara_, _pusaran_, dan _mĕtisara_ menjadi lebih jelas dan dapat dipahami dalam berbagai konteks, baik fisik, sosial, maupun budaya.  
-
-**Final Answer:**
-$$
-\boxed{\text{Arti _pusara-sara_ adalah "berusaha bergabung", _pusaran_ adalah "sarana penyatuan", dan _mĕtisara_ adalah "terpisah/memiliki milik sendiri".}}
-$$
+- ***Mĕtisara*** – Masing-masing berdiri sendiri, masing-masing memiliki milik sendiri.  
+ _Mĕtisara_ digunakan sebagai adjektiva untuk menunjukkan keadaan di mana individu atau kelompok tidak bersatu atau tidak bergabung.  
