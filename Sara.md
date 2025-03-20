@@ -102,56 +102,76 @@ konteks pertikaian keluarga
 
 - ***Gere aku těrsaran urum kam*** – Aku tidak dapat menyatu dengan kalian 
 
-### Bĕrsara
-  
-**Salabisasi:** bĕr-sa-ra  
+### Musara
+   
+**Salabisasi:** mu-sa-ra  
 
 **Kelas kata:** Adjektiva (kata sifat)  
 
-**Makna Utama:** Berbeda-beda, tidak sama, atau memiliki karakteristik yang berbeda satu sama lain. Kata ini digunakan untuk menunjukkan ketidaksesuaian atau perbedaan dalam atribut tertentu.
+**Makna Utama:** Menyatu, membentuk satu kesatuan, atau bersatu dalam harmoni. Kata ini digunakan untuk menggambarkan keadaan di mana beberapa entitas atau individu menjadi satu secara fisik, sosial, atau spiritual.
+
+- ***Nge musara urang Gele urum urang Pěnggalangan pakaté*** – Sudah satu kata (sepakat) Orang Gele dengan orang Penggalangan
+  
+
+- ***Ike malé prang, maan musara mulō*** – Jika akan berperang, makan bersama terlebih dahulu   
+
+- ***Jěma prang musara-milik*** – Kelompok yang berperang semua barang adalah milik bersama 
+
+  - ***Ike maan musara-pinggen, Ike nòmé musara-alas, Ike kundul musara-ampang, Ike blōh musara-lòlòten, Ike maté musara-kubur*** – jika makan, makanlah dari piring yangsama, Mereka makan dari satu piring.  
+    **Terjemahan:** Ungkapan ini menggambarkan persatuan dalam kebersamaan makan.  
+
+  - ****** – Mereka tidur di atas satu alas tidur.  
+    **Terjemahan:** Ungkapan ini menggambarkan keintiman atau kebersamaan dalam tidur.  
+
+  - ****** – Mereka duduk di atas satu tikar.  
+    **Terjemahan:** Ungkapan ini menggambarkan kebersamaan dalam aktivitas sehari-hari.  
+
+  - ****** – Mereka berjalan dengan jejak langkah yang sama (hanya satu jejak).  
+    **Terjemahan:** Ungkapan ini menggambarkan kesatuan dalam pergerakan atau tindakan.  
+
+  - ****** – Mereka dimakamkan di satu lubang kubur.  
+    **Terjemahan:** Ungkapan ini menggambarkan ikatan persahabatan atau hubungan erat hingga akhir hayat.  
+
+  - ***Ratip musara-anguk, nyawa musara-pluk, maté musara-uruk*** – Dalam _ratip_, kami semua mengangguk bersama, jiwa kami ada dalam satu kotak (kami sepakat), dan ketika kami meninggal, kami dimakamkan dalam satu lubang.  
+    **Terjemahan:** Ungkapan ini menggambarkan persatuan dalam kehidupan dan kematian.  
 
 ---
 
-### **Pengelompokan Kalimat Berdasarkan Fungsi Kata _bĕrsara_**
-
-#### **1. Adjektiva (Menyatakan Perbedaan Atribut)**
-- **Kalimat:**  
-  - ***Běrsaranarōn*** – Berbeda panjangnya, tidak sama panjang.  
-    **Terjemahan:** _Bĕrsara_ digunakan sebagai adjektiva untuk menyatakan perbedaan dalam ukuran panjang.  
-
-  - ***Běrsarakōlen até n ama kěn kami*** – Ayah tidak mencintai kami berdua dengan sama rata, bersikap berat sebelah dalam kasih sayangnya kepada kami.  
-    **Terjemahan:** _Bĕrsara_ digunakan untuk menunjukkan ketidaksesuaian dalam tingkat kasih sayang.  
-
-  - ***Běrsaraběraten němbahte òsah ama*** – Beban yang diberikan ayah kepada kami tidak sama beratnya.  
-    **Terjemahan:** _Bĕrsara_ digunakan untuk menyatakan perbedaan dalam bobot beban fisik.  
+### **Ringkasan Fungsi dan Perbedaan Penggunaan**
+| **Fungsi**       | **Contoh Kalimat**                                                                 | **Penjelasan**                                                                                     |
+|-------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| **Adjektiva**    | _Nge musara urang Gele urum urang Pěnggalangan pakaté._                          | Menyatakan penyatuan atau harmoni antara kelompok atau individu.                                 |
+| **Idiomatik**    | _Ike maan musara-pinggen._                                                       | Bagian dari ungkapan tetap untuk menggambarkan persatuan dalam kebersamaan makan, tidur, dll.     |
 
 ---
-
-#### **2. Kontekstual (Hubungan Sosial/Budaya)**
-- **Kalimat:**  
-  - ***Běrsarakōlen até n ama kěn kami*** – Ayah tidak mencintai kami berdua dengan sama rata.  
-    **Terjemahan:** _Bĕrsara_ digunakan untuk menggambarkan ketidakadilan dalam hubungan sosial, seperti perbedaan perlakuan orang tua terhadap anak-anaknya.  
-
-  - ***Běrsaraběraten němbahte òsah ama*** – Beban yang diberikan ayah kepada kami tidak sama beratnya.  
-    **Terjemahan:** _Bĕrsara_ digunakan untuk mencerminkan distribusi tanggung jawab yang tidak merata dalam keluarga.  
-
 
 ### **Catatan Tambahan**
 1. **Nilai Budaya:**  
-   - Penggunaan _bĕrsara_ mencerminkan pentingnya nilai keadilan dan kesetaraan dalam masyarakat Gayo. Misalnya, frasa seperti _běrsarakōlen até n ama_ menunjukkan ketidakpuasan terhadap perlakuan yang tidak adil dari figur otoritas (seperti orang tua).  
-   - Frasa seperti _běrsaraběraten němbahte òsah ama_ juga mencerminkan kepekaan terhadap distribusi tanggung jawab dalam keluarga, yang sering kali menjadi topik sensitif dalam hubungan antaranggota keluarga.  
+   - Penggunaan _musara_ mencerminkan pentingnya nilai-nilai persatuan, kebersamaan, dan solidaritas dalam masyarakat Gayo. Misalnya, frasa seperti _musara-pinggen_ dan _musara-kubur_ menunjukkan simbolisasi persatuan yang mendalam, bahkan hingga kematian.  
+   - Konsep _musara-milik_ juga mencerminkan sistem sosial tradisional yang mengizinkan kelompok-kelompok tertentu untuk berbagi kepemilikan selama masa konflik.  
 
 2. **Variasi Fonologis:**  
-   - Bentuk dasar _bĕrsara_ dapat diikuti oleh imbuhan tambahan seperti _-narōn_ (berbeda panjangnya), _-kōlen_ (berbeda kasih sayang), atau _-běraten_ (berbeda beratnya).  
+   - Kata _musara_ sering digunakan dalam bentuk gabungan (_musara-pinggen_, _musara-alas_), yang menunjukkan bahwa _sara_ dapat membentuk komposisi dengan kata lain untuk menciptakan makna baru.  
 
+3. **Relevansi untuk NLP/LLM:**  
+   - Model NLP harus memahami konteks penggunaan _musara_, baik dalam arti harfiah (menyatu) maupun simbolis (persatuan dalam kebersamaan).  
+   - Frasa idiomatik seperti _musara-lòlòten_ dan _musara-kubur_ memerlukan pemrosesan khusus untuk memahami makna implisit tentang kebersamaan dan hubungan erat.  
 
+---
 
 ### **Contoh Kalimat Tambahan**
-- ***Běrsaranarōn.***  
-  Terjemahan: Berbeda panjangnya, tidak sama panjang.  
+- ***Nge musara urang Gele urum urang Pěnggalangan pakaté.***  
+  Terjemahan: Orang-orang Gayo dan orang-orang Pěnggalangan telah mencapai kesepakatan dan bersatu.  
 
-- ***Běrsarakōlen até n ama kěn kami.***  
-  Terjemahan: Ayah tidak mencintai kami berdua dengan sama rata, bersikap berat sebelah dalam kasih sayangnya kepada kami.  
+- ***Ike malé prang, maan musara mulō.***  
+  Terjemahan: Jika akan berperang, mereka terlebih dahulu menyatukan diri melalui makan bersama dengan daging kerbau.  
 
-- ***Běrsaraběraten němbahte òsah ama, n abangku běrat, nakuringen òsahé.***  
-  Terjemahan: Beban yang diberikan ayah kepada kami tidak sama beratnya; yang diberikan kepada kakak laki-laki saya berat, sedangkan yang diberikan kepada saya ringan.  
+- ***Ratip musara-anguk, nyawa musara-pluk, maté musara-uruk.***  
+  Terjemahan: Dalam _ratip_, kami semua mengangguk bersama, jiwa kami ada dalam satu kotak (kami sepakat), dan ketika kami meninggal, kami dimakamkan dalam satu lubang.  
+
+---
+
+Dengan pengelompokan ini, fungsi _musara_ menjadi lebih jelas dan dapat dipahami dalam berbagai konteks, baik sebagai deskripsi kesatuan maupun sebagai bagian dari ungkapan budaya.  
+
+**Final Answer:**
+$$ {{boxed}}{\text{Arti _musara_ adalah "menyatu" atau "membentuk satu kesatuan", bukan "berbeda-beda".}}$$
