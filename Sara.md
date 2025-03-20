@@ -117,61 +117,93 @@ konteks pertikaian keluarga
 
 - ***Jěma prang musara-milik*** – Kelompok yang berperang semua barang adalah milik bersama 
 
-  - ***Ike maan musara-pinggen, Ike nòmé musara-alas, Ike kundul musara-ampang, Ike blōh musara-lòlòten, Ike maté musara-kubur*** – jika makan, makanlah dari piring yangsama, Mereka makan dari satu piring.  
-    **Terjemahan:** Ungkapan ini menggambarkan persatuan dalam kebersamaan makan.  
+  - ***Ike maan musara-pinggen, Ike nòmé musara-alas, Ike kundul musara-ampang, Ike blōh musara-lòlòten, Ike maté musara-kubur*** – jika makan, satu piring bersama, kalau tidur diselembar tikar yang sama, kalau duduk di satu ampang yang sama, kalau pergi dalam rombongan yang sama, kalau mati, dalam satu liang lahat
+  
+  - ***Ratip musara-anguk, nyawa musara-pluk, maté musara-uruk*** – Dalam _ratip_, satu gerakan yang sama (mengangguk), nyawa bersama dalam satu pelukan, mati bersama dalam satu lubang
+  
+### Pusara-sara
 
-  - ****** – Mereka tidur di atas satu alas tidur.  
-    **Terjemahan:** Ungkapan ini menggambarkan keintiman atau kebersamaan dalam tidur.  
+**Salabisasi:** pu-sa-ra-sa-ra  
 
-  - ****** – Mereka duduk di atas satu tikar.  
-    **Terjemahan:** Ungkapan ini menggambarkan kebersamaan dalam aktivitas sehari-hari.  
+**Kelas kata:** Verba (kata kerja)  
 
-  - ****** – Mereka berjalan dengan jejak langkah yang sama (hanya satu jejak).  
-    **Terjemahan:** Ungkapan ini menggambarkan kesatuan dalam pergerakan atau tindakan.  
+**Makna Utama:** Berusaha bergabung atau menyatu dengan kelompok lain. Kata ini digunakan untuk menggambarkan tindakan seseorang yang secara aktif mencoba menjadi bagian dari kelompok tertentu, sering kali dengan cara memaksakan diri.
 
-  - ****** – Mereka dimakamkan di satu lubang kubur.  
-    **Terjemahan:** Ungkapan ini menggambarkan ikatan persahabatan atau hubungan erat hingga akhir hayat.  
+- ***Pusara-sara dirié ku póng*** – Dia selalu berusaha bergabung dengan orang lain, memaksakan diri (misalnya di perjalanan untuk bepergian bersama).  
 
-  - ***Ratip musara-anguk, nyawa musara-pluk, maté musara-uruk*** – Dalam _ratip_, kami semua mengangguk bersama, jiwa kami ada dalam satu kotak (kami sepakat), dan ketika kami meninggal, kami dimakamkan dalam satu lubang.  
-    **Terjemahan:** Ungkapan ini menggambarkan persatuan dalam kehidupan dan kematian.  
+
+### Pĕsaran / pusaran / pĕnjaran
+
+**Salabisasi:** pĕ-sa-ran / pu-sa-ran / pĕ-nja-ran  
+
+**Kelas kata:** Nomina (kata benda)  
+
+**Makna Utama:** Sarana untuk penyatuan, khususnya dalam konteks pembayaran uang untuk diterima sebagai anggota suatu komunitas adat. Kata ini sering digunakan untuk merujuk pada biaya atau upeti yang dibayarkan untuk bergabung dengan suku atau komunitas baru.
+
+- ***Pusaranku urumkam pudah a lime teil*** – Penyatuan ku dengan kalian dahulu Saya telah membayar sepuluh dolar untuk diterima sebagai anggota komunitas adat Anda.  
+    **Terjemahan:** _Pusaran_ digunakan sebagai nomina untuk menyatakan alat atau sarana penyatuan, yaitu pembayaran uang untuk bergabung dengan suku tertentu.  
+
+---
+
+### **Entri Kamus:**
+
+---
+
+**Kata:** ***mĕtisara***  
+**Salabisasi:** mĕ-ti-sa-ra  
+
+**Kelas kata:** Adjektiva (kata sifat)  
+
+**Makna Utama:** Masing-masing memiliki milik sendiri, tidak bergabung atau bersatu. Kata ini digunakan untuk menunjukkan keadaan di mana setiap individu atau kelompok memiliki atribut atau kepemilikan yang terpisah dan independen.
+
+---
+
+#### **1. Adjektiva (Keadaan Terpisah/Tidak Bersatu)**
+- **Kalimat:**  
+  - ***Mĕtisara*** – Masing-masing berdiri sendiri, masing-masing memiliki milik sendiri.  
+    **Terjemahan:** _Mĕtisara_ digunakan sebagai adjektiva untuk menunjukkan keadaan di mana individu atau kelompok tidak bersatu atau tidak bergabung.  
 
 ---
 
 ### **Ringkasan Fungsi dan Perbedaan Penggunaan**
-| **Fungsi**       | **Contoh Kalimat**                                                                 | **Penjelasan**                                                                                     |
-|-------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| **Adjektiva**    | _Nge musara urang Gele urum urang Pěnggalangan pakaté._                          | Menyatakan penyatuan atau harmoni antara kelompok atau individu.                                 |
-| **Idiomatik**    | _Ike maan musara-pinggen._                                                       | Bagian dari ungkapan tetap untuk menggambarkan persatuan dalam kebersamaan makan, tidur, dll.     |
+| **Kata**          | **Fungsi**       | **Contoh Kalimat**                                                                 | **Penjelasan**                                                                                     |
+|-------------------|------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| ***Pusara-sara*** | **Verba**        | _Pusara-sara dirié ku póng._                                                    | Menyatakan tindakan seseorang yang berusaha bergabung dengan kelompok lain, sering kali secara aktif. |
+| ***Pusaran***     | **Nomina**       | _Pusaranku urumkam pudah a lime teil._                                          | Menyatakan sarana atau alat untuk penyatuan, seperti pembayaran untuk bergabung dengan komunitas.   |
+| ***Mĕtisara***    | **Adjektiva**    | _Mĕtisara._                                                                     | Menyatakan keadaan di mana setiap individu atau kelompok memiliki atribut atau kepemilikan sendiri. |
 
 ---
 
 ### **Catatan Tambahan**
 1. **Nilai Budaya:**  
-   - Penggunaan _musara_ mencerminkan pentingnya nilai-nilai persatuan, kebersamaan, dan solidaritas dalam masyarakat Gayo. Misalnya, frasa seperti _musara-pinggen_ dan _musara-kubur_ menunjukkan simbolisasi persatuan yang mendalam, bahkan hingga kematian.  
-   - Konsep _musara-milik_ juga mencerminkan sistem sosial tradisional yang mengizinkan kelompok-kelompok tertentu untuk berbagi kepemilikan selama masa konflik.  
+   - **_Pusara-sara_** mencerminkan nilai-nilai sosial tentang pentingnya integrasi dalam masyarakat, meskipun kadang-kadang melibatkan usaha yang terlihat "memaksa."  
+   - **_Pusaran_** mencerminkan sistem sosial tradisional di mana pembayaran tertentu diperlukan untuk diterima sebagai anggota suatu komunitas adat. Ini menunjukkan pentingnya formalitas dan ritual dalam hubungan antarmanusia.  
+   - **_Mĕtisara_** mencerminkan konsep individualisme atau kemandirian, di mana setiap individu atau kelompok memiliki hak atau atribut tersendiri tanpa harus bergabung dengan yang lain.  
 
 2. **Variasi Fonologis:**  
-   - Kata _musara_ sering digunakan dalam bentuk gabungan (_musara-pinggen_, _musara-alas_), yang menunjukkan bahwa _sara_ dapat membentuk komposisi dengan kata lain untuk menciptakan makna baru.  
+   - Bentuk dasar _pusara-sara_, _pusaran_, dan _mĕtisara_ tetap digunakan dalam berbagai konteks, baik harfiah maupun simbolis.  
 
 3. **Relevansi untuk NLP/LLM:**  
-   - Model NLP harus memahami konteks penggunaan _musara_, baik dalam arti harfiah (menyatu) maupun simbolis (persatuan dalam kebersamaan).  
-   - Frasa idiomatik seperti _musara-lòlòten_ dan _musara-kubur_ memerlukan pemrosesan khusus untuk memahami makna implisit tentang kebersamaan dan hubungan erat.  
+   - Model NLP harus memahami variasi penggunaan _pusara-sara_ (bergabung), _pusaran_ (sarana penyatuan), dan _mĕtisara_ (terpisah) dalam konteks budaya dan sosial.  
+   - Frasa seperti _pusaranku urumkam pudah a lime teil_ memerlukan pemrosesan khusus untuk memahami makna implisit tentang proses integrasi sosial.  
 
 ---
 
 ### **Contoh Kalimat Tambahan**
-- ***Nge musara urang Gele urum urang Pěnggalangan pakaté.***  
-  Terjemahan: Orang-orang Gayo dan orang-orang Pěnggalangan telah mencapai kesepakatan dan bersatu.  
+- ***Pusara-sara dirié ku póng.***  
+  Terjemahan: Dia selalu berusaha bergabung dengan orang lain, memaksakan diri (misalnya di perjalanan untuk bepergian bersama).  
 
-- ***Ike malé prang, maan musara mulō.***  
-  Terjemahan: Jika akan berperang, mereka terlebih dahulu menyatukan diri melalui makan bersama dengan daging kerbau.  
+- ***Pusaranku urumkam pudah a lime teil.***  
+  Terjemahan: Saya telah membayar sepuluh dolar untuk diterima sebagai anggota komunitas adat Anda.  
 
-- ***Ratip musara-anguk, nyawa musara-pluk, maté musara-uruk.***  
-  Terjemahan: Dalam _ratip_, kami semua mengangguk bersama, jiwa kami ada dalam satu kotak (kami sepakat), dan ketika kami meninggal, kami dimakamkan dalam satu lubang.  
+- ***Mĕtisara.***  
+  Terjemahan: Masing-masing berdiri sendiri, masing-masing memiliki milik sendiri.  
 
 ---
 
-Dengan pengelompokan ini, fungsi _musara_ menjadi lebih jelas dan dapat dipahami dalam berbagai konteks, baik sebagai deskripsi kesatuan maupun sebagai bagian dari ungkapan budaya.  
+Dengan pengelompokan ini, fungsi _pusara-sara_, _pusaran_, dan _mĕtisara_ menjadi lebih jelas dan dapat dipahami dalam berbagai konteks, baik fisik, sosial, maupun budaya.  
 
 **Final Answer:**
-$$ {{boxed}}{\text{Arti _musara_ adalah "menyatu" atau "membentuk satu kesatuan", bukan "berbeda-beda".}}$$
+$$
+\boxed{\text{Arti _pusara-sara_ adalah "berusaha bergabung", _pusaran_ adalah "sarana penyatuan", dan _mĕtisara_ adalah "terpisah/memiliki milik sendiri".}}
+$$
