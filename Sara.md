@@ -68,9 +68,8 @@
 konteks pertikaian keluarga
 
 
-### **Entri Kamus:**
+**VARIANSI KATA SARA**
 
----
 
 **Kata:** ***saran***  
 **Salabisasi:** sa-ran  
@@ -79,68 +78,13 @@ konteks pertikaian keluarga
 
 **Makna Utama:** Menyatukan, menggabungkan, atau melakukan sesuatu secara bersama-sama. Kata ini digunakan untuk menyatakan tindakan yang melibatkan penyatuan elemen-elemen terpisah menjadi satu kesatuan.
 
----
-
-### **Pengelompokan Kalimat Berdasarkan Fungsi Kata _saran_**
-
-#### **1. Verba (Tindakan Penyatuan)**
-- **Kalimat:**  
   - ***Kusaran krō ku wan [sara] pinggen*** – Saya menggabungkan nasi dari beberapa piring ke dalam satu piring.  
-    **Terjemahan:** _Saran_ digunakan sebagai verba untuk menyatakan tindakan menggabungkan benda fisik (nasi).  
 
-  - ***Kusaran buetku, ngěrje urum nyunet*** – Saya menggabungkan dua perayaan, yaitu pernikahan dan khitanan, menjadi satu acara.  
-    **Terjemahan:** _Saran_ digunakan untuk menyatakan tindakan menyatukan dua acara adat menjadi satu.  
+  - ***Kusaran buetku, ngěrje urum nyunet*** – Saya menyatukan pesta  pernikahan dan khitanan
 
-  - ***Kěbenku nge kusaran běsilō*** – Saya telah menggabungkan dua lokasi ladang padi menjadi satu.  
-    **Terjemahan:** _Saran_ digunakan untuk menyatakan tindakan menyatukan dua lokasi fisik menjadi satu kesatuan.  
+  - ***Kěbenku nge kusaran běsilō*** – Lumbung padi ku sudah kusatukan 
+  
+  - ***Kusaran diringku ku jěma si blōh ku rantō e*** – Saya menyatukan diri dengan rombongan yang pergi merantau
 
-  - ***Kusaran diringku ku jěma si blōh ku rantō e*** – Saya bergabung dengan orang-orang yang akan pergi ke Pantai.  
-    **Terjemahan:** _Saran_ digunakan untuk menyatakan tindakan bergabung dengan kelompok tertentu.  
-
----
-
-#### **2. Kontekstual (Hubungan Sosial/Budaya)**
-- **Kalimat:**  
-  - ***Wé isaradné dirié ku Pĕnòsan*** – Dia telah bergabung dengan komunitas adat di Penosan.  
+  - ***Wé isaradné dirié ku Pĕnòsan*** – Dia telah menyatukan dirinya dengan masyarakat Penosan.  
     **Terjemahan:** _Saran_ digunakan untuk menyatakan proses integrasi seseorang ke dalam suatu komunitas atau kelompok sosial.  
-
-  - ***Kusaran buetku, ngěrje urum nyunet*** – Saya menggabungkan pernikahan dan khitanan menjadi satu perayaan.  
-    **Terjemahan:** _Saran_ digunakan untuk menunjukkan tindakan menyatukan dua tradisi budaya menjadi satu acara adat.  
-
----
-
-### **Ringkasan Fungsi dan Perbedaan Penggunaan**
-| **Fungsi**       | **Contoh Kalimat**                                                                 | **Penjelasan**                                                                                     |
-|-------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| **Verba**        | _Kusaran krō ku wan [sara] pinggen._                                             | Menyatakan tindakan fisik untuk menggabungkan sesuatu (nasi, ladang, dll.).                      |
-| **Kontekstual**  | _Wé isaradné dirié ku Pĕnòsan._                                                 | Digunakan untuk menyatakan proses integrasi sosial atau budaya (bergabung dengan komunitas).     |
-
----
-
-### **Catatan Tambahan**
-1. **Nilai Budaya:**  
-   - Penggunaan _saran_ mencerminkan pentingnya nilai-nilai persatuan dan kebersamaan dalam masyarakat Gayo. Misalnya, penggabungan acara adat seperti pernikahan dan khitanan menjadi satu acara menunjukkan efisiensi serta upaya untuk memperkuat hubungan sosial antaranggota masyarakat.  
-   - Konsep seperti _kusaran diringku_ juga mencerminkan pentingnya solidaritas dalam kegiatan kolektif, seperti perjalanan bersama ke suatu tempat.  
-
-2. **Variasi Fonologis:**  
-   - Bentuk dasar _saran_ tetap digunakan dalam berbagai konteks, baik untuk tindakan fisik maupun abstrak. Namun, dalam beberapa kasus, kata ini dapat diawali oleh partikel seperti _ku-_ (_kusaran_) untuk membentuk frasa kerja aktif.  
-
-3. **Relevansi untuk NLP/LLM:**  
-   - Model NLP harus memahami variasi konteks penggunaan _saran_, baik dalam arti fisik (menggabungkan objek) maupun abstrak (menggabungkan acara atau bergabung dengan komunitas).  
-   - Frasa seperti _kusaran buetku_ dan _kusaran diringku_ memerlukan pemrosesan khusus untuk memahami makna implisit yang terkandung dalam konteks budaya.  
-
----
-
-### **Contoh Kalimat Tambahan**
-- ***Kusaran buetku, ngěrje urum nyunet.***  
-  Terjemahan: Saya menggabungkan pernikahan dan khitanan menjadi satu perayaan.  
-
-- ***Kusaran diringku ku jěma si blōh ku rantō e.***  
-  Terjemahan: Saya bergabung dengan orang-orang yang akan pergi ke Pantai.  
-
-- ***Wé isaradné dirié ku Pĕnòsan.***  
-  Terjemahan: Dia telah bergabung dengan komunitas adat di Penosan.  
-
----
-
-Dengan pengelompokan ini, fungsi _saran_ menjadi lebih jelas dan dapat dipahami dalam berbagai konteks, baik fisik, sosial, maupun budaya.
