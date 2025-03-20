@@ -49,8 +49,7 @@
 
 - ***Ini ara sara mi*** – Di sini ada satu lagi.  
 
-: *Sidah oetangmoe?* ***Sara*** *ringgit.*  
-   Terjemahan: Berapa utangmu? Satu dolar.  
+- ****Sidah utangmu?**** - ***Sara ringgit*** : Berapa hutangmu? - Satu Ringgit  
 
 
 4. ***Idiomatik***
