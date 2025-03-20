@@ -69,8 +69,6 @@ kata ***mpu***, digunakan untuk mengambarkan hubungan kekerabatan dalam masyarak
 
 **Fungsi Utama:** Istilah ini digunakan untuk menegaskan bahwa individu tersebut adalah kakek/nenek dari pihak ibu, bukan ayah.  
 
-Berikut adalah terjemahan dan analisis entri untuk frasa-frasa tambahan yang disebutkan dalam bahasa Gayo-Belanda ke bahasa Gayo-Indonesia, dengan format sesuai standar penyusunan kamus bahasa daerah di Indonesia.
-
 - ***Sara mpu*** : Saudara sepupu yang memiliki kakek-nenek yang sama.  
 
 **Fungsi Utama:** Istilah ini digunakan untuk merujuk pada hubungan kekerabatan yang berasal dari kakek-nenek yang sama (satu garis keturunan).  
@@ -123,33 +121,49 @@ Berikut adalah terjemahan dan analisis entri untuk frasa-frasa tambahan yang dis
 
 **Fungsi Utama:** Frasa ini digunakan untuk merujuk pada individu yang secara sosial dianggap sebagai kakek/nenek meskipun belum memiliki cucu.  
 
-**Contoh Penggunaan:**
-- *Dia dipanggil mpu n mayak karena anaknya sudah menikah tetapi belum memiliki anak.*  
-  (Terjemahan: Dia dipanggil "kakek tanpa cucu" karena anaknya sudah menikah tetapi belum memiliki anak.)  
-
-**Catatan Tambahan:**
-- Gelar ini masih digunakan di Gayo Lues, tetapi tidak lagi umum di Gayo Laut.  
-
 ---
 
-### ***Mpu n Win / Mpu n Ipak***
-**Salabisasi:** m-pu n win / m-pu n i-pak  
-**Kelas Kata:** Nomina  
-**Makna:** 
-- ***Mpu n win***: Gelar untuk kakek yang memiliki cucu laki-laki.  
-- ***Mpu n ipak***: Gelar untuk nenek yang memiliki cucu perempuan.  
+### **Kesimpulan tentang Arti dan Penggunaan Kata "Mpu" dalam Bahasa Gayo**
 
-**Fungsi Utama:** Frasa ini digunakan untuk menegaskan jenis kelamin cucu dalam hubungan kekerabatan.  
+Kata ***mpu*** dalam bahasa Gayo memiliki makna yang sangat luas, mencakup berbagai aspek kehidupan sosial, spiritual, dan budaya. Berikut adalah ringkasannya
 
-**Contoh Penggunaan:**
-1. *Beliau dipanggil mpu n win karena cucunya adalah laki-laki.*  
-   (Terjemahan: Dia dipanggil "kakek dari anak laki-laki" karena cucunya adalah laki-laki.)  
-2. *Beliau dipanggil mpu n ipak karena cucunya adalah perempuan.*  
-   (Terjemahan: Dia dipanggil "nenek dari anak perempuan" karena cucunya adalah perempuan.)  
+### **1. Makna Dasar**
+- Secara umum, ***mpu*** berarti "pemilik," "tuan," atau "penjaga." 
+  - Misalnya: *mpu n umah* (tuan rumah), *mpu n uten* (tuan hutan), *mpu n ringgit* (pemilik uang/kreditur).  
+- Kata ini dapat digunakan baik untuk laki-laki maupun perempuan.
 
-**Catatan Tambahan:**
-- Dalam budaya Gayo, jenis kelamin cucu sering kali menjadi faktor penting dalam memberikan gelar kepada kakek atau nenek.  
 
----
+### **2. Hubungan Keluarga**
+- Dalam konteks keluarga, ***mpu*** merujuk pada kakek atau nenek serta hubungan kekerabatan lainnya:
+  - **Generasi Kakek/Nenek**: *Mpu pědih* (kakek/nenek kandung), *mpu rawan* (kakek), *mpu benen* (nenek).  
+  - **Hubungan Kekerabatan**: *Sara mpu* (sepupu dengan kakek-nenek yang sama), *ralik* (kakek/nenek dari pihak ibu).  
+  - **Gelar Sosial**: *Pěrěmpōn* (gelar untuk seseorang yang menjadi kakek/nenek melalui pengakuan sosial atau adat).  
 
-Entri ini dirancang untuk mendukung korpus pelatihan model NLP dan LLM dengan memuat variasi penggunaan, konteks budaya, serta elemen linguistik penting lainnya.
+### **3. Spiritual dan Alam Gaib**
+- ***Mpu*** juga digunakan untuk merujuk pada makhluk gaib atau penjaga spiritual:
+  - *Mpu n uten* (penjaga hutan atau roh alam), sering kali diidentikkan dengan binatang buas seperti harimau (*kule*) atau gajah (*gajah*).  
+  - Istilah ini mencerminkan nilai-nilai spiritual masyarakat Gayo yang menghormati alam dan makhluk halus.  
+
+
+### **4. Status Sosial dan Penghormatan**
+- Gelar ***mpu*** sering diberikan sebagai bentuk penghormatan kepada individu tertentu:
+  - Contoh: *Bĕrmpu* (memanggil seseorang dengan sebutan *mpu*), *mpui* (menggunakan gelar *mpu* untuk menyapa).  
+  - Dalam beberapa kasus, gelar ini diberikan tanpa hubungan darah langsung, seperti kepada pemimpin adat, guru spiritual, atau orang yang dihormati (*mpu n te* untuk Sultan Aceh).  
+
+### **5. Variasi Regional**
+- Penggunaan ***mpu*** bervariasi menurut wilayah dan dialek:
+  - Di Bebasan: *awan* (kakek) dan *anan/enen* (nenek).  
+  - Di Gayo Lues: Gelar *mpu* dapat disertai dengan kata ganti orang ketiga, sedangkan di Gayo Laut tidak.  
+
+### **6. Kultural dan Filosofi**
+- Konsep ***mpu*** mencerminkan nilai-nilai budaya Gayo yang mendalam:
+  - Pentingnya silsilah keluarga (*sara mpu*, *pěrěmpōn*).  
+  - Harmoni dengan alam (*mpu n uten* sebagai penjaga hutan).  
+  - Rasa hormat terhadap generasi tua (*bĕrmpu*, *pĕrĕmpu*).  
+
+
+
+### **Kesimpulan Akhir**
+Kata ***mpu*** adalah konsep yang sangat kaya dalam budaya Gayo, mencakup dimensi material (pemilik), spiritual (penjaga), dan sosial (penghormatan). Pemahaman terhadap kata ini memberikan wawasan mendalam tentang sistem kekerabatan, spiritualitas, dan nilai-nilai tradisional masyarakat Gayo.  
+
+Dengan demikian, ***mpu*** bukan sekadar kata, tetapi juga simbol penting dalam menjaga identitas budaya dan harmoni sosial masyarakat Gayo.
