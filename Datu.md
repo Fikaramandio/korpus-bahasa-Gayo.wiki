@@ -59,10 +59,10 @@ Kata ***datu*** dan ***mpu*** memiliki kesamaan dalam beberapa aspek, tetapi jug
 ### **2. Perbedaan**
 #### a. **Tingkat Generasi**
 - ***Mpu***:
-  - Merujuk pada generasi kakek/nenek, yaitu satu tingkat di atas orang tua (*pěraman/pěrinen*).
+  - Merujuk pada generasi kakek/nenek, yaitu satu tingkat di atas orang tua (*ama/ine*).
   - Contoh: *Mpu pědih* (kakek/nenek kandung).
 - ***Datu***:
-  - Merujuk pada generasi kakek buyut atau nenek buyut (*overgrootvader/moeder*), yaitu dua tingkat di atas orang tua.
+  - Merujuk pada generasi kakek buyut atau nenek buyut, yaitu dua tingkat di atas orang tua.
   - Contoh: *Datu pèdih* (kakek buyut kandung).
 
 #### b. **Lingkup Penggunaan**
@@ -70,7 +70,7 @@ Kata ***datu*** dan ***mpu*** memiliki kesamaan dalam beberapa aspek, tetapi jug
   - Lebih sering digunakan dalam konteks kehidupan sehari-hari, seperti pemilik rumah (*mpu n umah*), pemilik tanah (*mpu ni tanòh ini*), atau penjaga hutan (*mpu n uten*).
   - Juga digunakan untuk menyebut individu yang memiliki status sosial atau spiritual tinggi, seperti *mpu n te* (gelar untuk Sultan Aceh).
 - ***Datu***:
-  - Lebih bersifat historis, mitologis, atau spiritual, sering kali digunakan dalam konteks adat, legenda, atau upacara keagamaan.
+  - Lebih bersifat historis, mitologis, atau spiritual, sering kali digunakan dalam konteks adat, legenda.
   - Contoh: *Datu pitů* (tujuh kakek buyut legendaris) atau *datu-nini* (leluhur nenek moyang).
 
 #### c. **Status Sosial dan Spiritual**
@@ -80,8 +80,6 @@ Kata ***datu*** dan ***mpu*** memiliki kesamaan dalam beberapa aspek, tetapi jug
 - ***Datu***:
   - Cenderung digunakan untuk individu yang sudah meninggal dunia, terutama mereka yang dianggap sebagai leluhur atau tokoh spiritual penting.
   - Misalnya: *Datu Měrah Mege* (leluhur mitologis) atau *datu-niningku* (nenek moyang saya).
-
----
 
 ### **3. Hubungan Hierarkis**
 - Secara hierarkis, ***mpu*** menduduki posisi generasi langsung di atas orang tua, sedangkan ***datu*** berada satu tingkat lebih tinggi lagi:
@@ -108,17 +106,14 @@ Kata ***datu*** dan ***mpu*** memiliki kesamaan dalam beberapa aspek, tetapi jug
   - Contoh: *Mpu n uten* digunakan saat membuka ladang baru untuk memohon izin kepada penjaga hutan.
   - Ini menunjukkan bahwa ***mpu*** lebih dekat dengan kebutuhan sehari-hari masyarakat.
 
----
 
 ### **5. Fungsi dalam Sistem Kepercayaan**
 - ***Mpu***:
   - Terkait dengan konsep animisme dan hubungan manusia dengan alam, seperti *mpu n uten* sebagai penjaga hutan.
-  - Juga mencerminkan integrasi nilai-nilai Islam, seperti panggilan *Ō mpu Allah* untuk Tuhan.
+  
 - ***Datu***:
-  - Lebih terkait dengan leluhur dan tokoh spiritual yang dihormati, sering kali menjadi bagian dari ritual adat atau upacara keagamaan.
+  - Lebih terkait dengan leluhur dan tokoh spiritual yang dihormati
   - Misalnya: *Datu-nini* atau *datu-dèlam* digunakan dalam konteks penghormatan kepada nenek moyang.
-
----
 
 ### **6. Kesimpulan**
 Hubungan antara ***datu*** dan ***mpu*** dapat dirangkum sebagai berikut:

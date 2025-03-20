@@ -9,7 +9,7 @@
 * _abang [sara](./Sara#sara) [ama](./ama#a-ma-pĕdih)_: abang se-ayah, kadang-kadang juga disebut dengan **_abang [pedih](./Pedih#1)_** 
 * _abang [pědih](./Pedih#1)_: abang kandung
 * _abang [sara mpu](./Mpu#2)_: Sepupu satu mpu (ayahnya kakek)
-* _abang sara datu_; sepupu se-kakek
+* _abang [sara datu](./Datu#datu)_; sepupu se-kakek
 
 Digunakan juga dalam orang kedua untuk menghormati: **_ari si abang_**, dari mana abang (meski tidak memiliki hubungan kekerabatan) 
 
