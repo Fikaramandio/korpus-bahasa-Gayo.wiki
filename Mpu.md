@@ -76,92 +76,79 @@ Berikut adalah terjemahan dan analisis entri untuk frasa-frasa tambahan yang dis
 **Fungsi Utama:** Istilah ini digunakan untuk merujuk pada hubungan kekerabatan yang berasal dari kakek-nenek yang sama (satu garis keturunan).  
 
 **Contoh Penggunaan:**
-- *Sěrinen ku sara mpu.* : sepupuku se kakek/-nenek yang sama.
-- *Akoe sara mpu rum wé ilòn.*  
-  (Terjemahan: Saya masih sepupu dengannya, kami memiliki kakek-nenek yang sama.)  
+- *Sěrinen ku sara mpu.* : sepupuku se kakek/se nenek yang sama.
+- *Akoe sara mpu rum wé ilòn.*  : saya masih satu kakek/nenek dengan dia 
 
-**Catatan Tambahan:**
-- Dalam budaya Gayo, konsep *sara mpu* mencerminkan pentingnya silsilah keluarga dalam menentukan hubungan kekerabatan.  
-
----
-
-### ***Bĕrmpu***
-**Salabisasi:** bĕr-m-pu  
-**Kelas Kata:** Verba  
-**Makna:** Memanggil atau menyebut seseorang dengan sebutan *mpu* (kakek/nenek).  
+- ***Bĕrmpu*** : Memanggil atau menyebut seseorang dengan sebutan *mpu* (kakek/nenek).  
 
 **Fungsi Utama:** Frasa ini digunakan untuk menggambarkan tindakan memberikan gelar hormat kepada seseorang sebagai bentuk penghormatan.  
 
 **Contoh Penggunaan:**
-- *Wé bĕrmpu ku aku.*  
-  (Terjemahan: Dia memanggil saya "kakek" atau "nenek.")  
+- *Wé bĕrmpu ku aku* : Dia memanggil saya "kakek" atau "nenek.
 
 **Catatan Tambahan:**
 - Tindakan *bĕrmpu* sering dilakukan sebagai bentuk penghormatan kepada individu yang lebih tua atau memiliki status sosial tinggi.  
 
----
-
-### ***Bĕrsimpōn-mpōn***
-**Salabisasi:** bĕr-sim-pōn-mpōn  
-**Kelas Kata:** Verba  
-**Makna:** Saling memanggil satu sama lain sebagai kakek atau nenek.  
+-  ***Bĕrsimpōn-mpōn*** : Saling memanggil satu sama lain sebagai kakek atau nenek, meski tidak memiliki hubungan hirarki keluarga  
 
 **Fungsi Utama:** Frasa ini digunakan untuk menggambarkan interaksi antara dua pihak yang saling menggunakan gelar *mpu* sebagai bentuk hormat.  
 
-**Contoh Penggunaan:**
-- *Mereka bĕrsimpōn-mpōn saat bertemu.*  
-  (Terjemahan: Mereka saling memanggil satu sama lain sebagai kakek atau nenek saat bertemu.)  
+- ***Mpui (němpui)*** : Memanggil seseorang dengan sebutan *mpu*.  
 
-**Catatan Tambahan:**
-- Frasa ini mencerminkan nilai-nilai kekeluargaan dan rasa hormat dalam budaya Gayo.  
-
----
-
-### ***Mpui (němpui)***
-**Salabisasi:** m-pui (něm-pui)  
-**Kelas Kata:** Verba  
-**Makna:** Memanggil seseorang dengan sebutan *mpu*.  
-
-**Fungsi Utama:** Frasa ini digunakan untuk menggambarkan tindakan memberikan gelar hormat kepada seseorang sebagai bentuk penghormatan.  
-
-**Contoh Penggunaan:**
-- *Dia němpui aku saat pertemuan adat.*  
-  (Terjemahan: Dia memanggil saya "kakek" atau "nenek" saat pertemuan adat.)  
-
-**Catatan Tambahan:**
-- Sinonim: *Bĕrmpu*.  
-
----
-
-### ***Pĕtimpōn (Tĕmpōn)***
-**Salabisasi:** pĕ-tim-pōn (tĕm-pōn)  
-**Kelas Kata:** Nomina  
-**Makna:** Gelar yang diberikan kepada seseorang yang diangkat sebagai cucu oleh kakek/nenek melalui proses adat atau pengakuan sosial.  
+- ***Pĕtimpōn (Tĕmpōn)*** :  Gelar yang diberikan kepada seseorang yang diangkat sebagai cucu oleh kakek/nenek melalui proses adat atau pengakuan sosial.  
 
 **Fungsi Utama:** Frasa ini digunakan untuk merujuk pada individu yang secara resmi diakui sebagai cucu oleh kakek/nenek, meskipun tidak selalu memiliki hubungan darah langsung.  
 
 **Contoh Penggunaan:**
-- *Ama n Sědiah ipětimpōdné anaké ku Nyak Putih.*  
-  (Terjemahan: Ama n Sediah telah menjadikan anaknya sebagai cucu oleh Nyak Putih.)  
+- *Ama n Sědiah ipětimpōdné anaké ku Nyak Putih.*  ;  Ama n Sediah telah menjadikan anaknya sebagai cucu oleh Nyak Putih.  
 
 **Catatan Tambahan:**
 - Proses *pĕtimpōn* mencerminkan fleksibilitas dalam sistem kekerabatan masyarakat Gayo, di mana pengakuan sosial dapat menjadi dasar untuk membangun hubungan keluarga.  
 
----
-
-### ***Pĕrĕmpu***
-**Salabisasi:** pĕ-rĕm-pu  
-**Kelas Kata:** Adjektiva  
-**Makna:** Sangat dekat atau memiliki ikatan emosional yang kuat dengan kakek atau nenek.  
+- ***Pĕrĕmpu*** ; Sangat dekat atau memiliki ikatan emosional yang kuat dengan kakek atau nenek.  
 
 **Fungsi Utama:** Frasa ini digunakan untuk menggambarkan hubungan emosional yang mendalam antara seseorang dengan kakek atau nenek mereka.  
 
+
+- ***Pěrěmpōn*** : Gelar atau cara panggilan yang diberikan kepada seseorang yang telah menjadi kakek atau nenek, biasanya digunakan dalam konteks hubungan dengan cucu mereka.  
+
+**Fungsi Utama:** Istilah ini menggantikan panggilan lain seperti *pěraman* (ayah dari seseorang) atau *pěrinen* (ibu dari seseorang) dalam lingkup hubungan keluarga yang lebih dekat, terutama setelah seseorang resmi menjadi kakek atau nenek.  
+
+
+- ***Pěrěmpōn*** :  Gelar *pěrěmpōn* yang diberikan berdasarkan tempat asal pasangan anak atau menantu seseorang. Misalnya, jika anak laki-laki menikah dengan wanita dari Tampèng, maka orang tua tersebut akan dipanggil *mpu n Tampèng*.  
+
+**Fungsi Utama:** Frasa ini digunakan untuk menunjukkan hubungan keluarga yang terbentuk melalui pernikahan, khususnya dengan merujuk pada lokasi geografis tempat asal pasangan anak atau menantu.  
+
+- ***Mpu n Mayak (An)*** : Gelar untuk seseorang yang memiliki anak laki-laki yang sudah menikah tetapi belum memiliki cucu.  
+
+**Fungsi Utama:** Frasa ini digunakan untuk merujuk pada individu yang secara sosial dianggap sebagai kakek/nenek meskipun belum memiliki cucu.  
+
 **Contoh Penggunaan:**
-- *Anak itu pĕrĕmpu kepada kakeknya.*  
-  (Terjemahan: Anak itu sangat dekat dengan kakeknya.)  
+- *Dia dipanggil mpu n mayak karena anaknya sudah menikah tetapi belum memiliki anak.*  
+  (Terjemahan: Dia dipanggil "kakek tanpa cucu" karena anaknya sudah menikah tetapi belum memiliki anak.)  
 
 **Catatan Tambahan:**
-- Frasa ini mencerminkan pentingnya hubungan antargenerasi dalam budaya Gayo.  
+- Gelar ini masih digunakan di Gayo Lues, tetapi tidak lagi umum di Gayo Laut.  
+
+---
+
+### ***Mpu n Win / Mpu n Ipak***
+**Salabisasi:** m-pu n win / m-pu n i-pak  
+**Kelas Kata:** Nomina  
+**Makna:** 
+- ***Mpu n win***: Gelar untuk kakek yang memiliki cucu laki-laki.  
+- ***Mpu n ipak***: Gelar untuk nenek yang memiliki cucu perempuan.  
+
+**Fungsi Utama:** Frasa ini digunakan untuk menegaskan jenis kelamin cucu dalam hubungan kekerabatan.  
+
+**Contoh Penggunaan:**
+1. *Beliau dipanggil mpu n win karena cucunya adalah laki-laki.*  
+   (Terjemahan: Dia dipanggil "kakek dari anak laki-laki" karena cucunya adalah laki-laki.)  
+2. *Beliau dipanggil mpu n ipak karena cucunya adalah perempuan.*  
+   (Terjemahan: Dia dipanggil "nenek dari anak perempuan" karena cucunya adalah perempuan.)  
+
+**Catatan Tambahan:**
+- Dalam budaya Gayo, jenis kelamin cucu sering kali menjadi faktor penting dalam memberikan gelar kepada kakek atau nenek.  
 
 ---
 
