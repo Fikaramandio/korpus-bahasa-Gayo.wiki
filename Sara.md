@@ -222,7 +222,6 @@ Kata **_sara_** memiliki makna utama "satu," tetapi penggunaannya sangat luas, m
 
 ### **Entri Kamus Tambahan:**
 
----
 
 **Kata:** ***Sara òya***  
 **Salabisasi:** sa-ra ò-ya  
@@ -231,45 +230,12 @@ Kata **_sara_** memiliki makna utama "satu," tetapi penggunaannya sangat luas, m
 
 **Makna Utama:** "Seperti itu," "demikianlah," atau "dengan cara seperti itu." Kata ini digunakan untuk menunjukkan cara, metode, atau pola tertentu dalam konteks percakapan atau narasi.  
 
----
-
-### **Pengelompokan Kalimat Berdasarkan Fungsi Kata _Sara òya_**
-
-#### **1. Konjungsi (Kata Hubung):**
-- **Kalimat:**  
-  - ***Sara òya*** – Seperti itu, demikianlah.  
-    **Terjemahan:** _Sara òya_ digunakan sebagai konjungsi untuk menggambarkan suatu cara atau pola yang sedang dijelaskan.  
-
-  - ***Ncara òya*** – Dengan cara seperti itu.  
-    **Terjemahan:** Sinonim dari _Sara òya_, menunjukkan kesamaan dalam penggunaan untuk menjelaskan metode atau tindakan tertentu.  
-
----
-
-### **Catatan Tambahan:**
-1. **Perbedaan Regional:**  
    - Di **Gayo Laut**, _Sara òya_ sering digunakan dan dapat dianggap sebagai bentuk utama.  
    - Di **Gayo Lues**, bentuk yang lebih umum adalah _Ncara òya_ atau _Cara òya_, yang memiliki makna yang identik dengan _Sara òya_.  
 
-2. **Hubungan dengan _Sara 1_:**  
-   - _Sara òya_ kemungkinan merupakan bentuk turunan atau variasi dari _Sara 1_ ("satu"), tetapi telah berkembang menjadi frase khusus untuk menunjukkan cara atau pola tertentu.  
+2. **Hubungan dengan _[Sara](./Sara#1)_ :**  
+   - _Sara òya_ kemungkinan merupakan bentuk turunan atau variasi dari [Sara](./Sara#1) ("satu"), tetapi telah berkembang menjadi frase khusus untuk menunjukkan cara atau pola tertentu.  
 
 3. **Relevansi Budaya:**  
    - Frasa ini sering digunakan dalam cerita rakyat, instruksi, atau deskripsi tindakan untuk menegaskan bahwa sesuatu dilakukan "seperti itu" atau "dengan cara tersebut."  
 
-4. **Relevansi untuk NLP/LLM:**  
-   - Model NLP harus memahami bahwa _Sara òya_ adalah frase khas yang memiliki fungsi spesifik dalam bahasa Gayo, yaitu untuk menggambarkan cara atau metode tertentu.  
-   - Variasi regional (_Ncara òya_ atau _Cara òya_) juga harus diperhatikan untuk memastikan pemrosesan yang akurat.  
-
----
-
-### **Contoh Kalimat Tambahan:**
-- ***Sara òya ku jěma si blōh ku rantō e.***  
-  Terjemahan: Demikianlah mereka pergi ke pantai.  
-
-- ***Ncara òya ku urum ngěrje buetku.***  
-  Terjemahan: Dengan cara seperti itu mereka merayakan pesta saya.  
-
----
-
-### **Kesimpulan Akhir:**
-_Sara òya_ adalah frase yang digunakan untuk menunjukkan cara atau pola tertentu, dengan makna "seperti itu" atau "demikianlah." Meskipun mungkin berasal dari _Sara 1_ ("satu"), frase ini telah berkembang menjadi alat linguistik yang unik untuk menggambarkan metode atau tindakan dalam konteks budaya dan percakapan sehari-hari.  
