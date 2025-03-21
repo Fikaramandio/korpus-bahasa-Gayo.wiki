@@ -482,6 +482,9 @@
 </details>
 <details>
   <summary>R</summary>
+ <ul>
+    <li><a href="Ragi">Ragi</a></li>
+  </ul>
   <ul>
     <li><a href="Rembet">Rembet</a></li>
   </ul>
