@@ -277,6 +277,9 @@
   <ul>
     <li><a href="Kol">Kol</a></li>
   </ul>
+ <ul>
+    <li><a href="Kolak">Kolak</a></li>
+  </ul>
   <ul>
     <li><a href="Ku">Ku</a></li>
   </ul>
