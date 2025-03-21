@@ -406,6 +406,9 @@
   <ul>
     <li><a href="Ngkor">Ngkor</a></li>
   </ul>
+  <ul>
+    <li><a href="Ning">Ning</a></li>
+  </ul>
 </details>
 <details>
   <summary>O</summary>
@@ -535,6 +538,9 @@
   </ul>
   <ul>
     <li><a href="Selap">Selap</a></li>
+  </ul>
+  <ul>
+    <li><a href="Serbet">Serbet</a></li>
   </ul>
   <ul>
     <li><a href="semelah">semelah</a></li>
