@@ -48,6 +48,41 @@
 Satu ringgit setara dengan 0,6 gram emas murni
 
 
+- ***Kōlen (atau Pěkōlen atau Mukōlen)***(Verba) :  Menjadi lebih besar, tumbuh, atau berkembang dalam ukuran, usia, atau status dibandingkan dengan entitas lain.  
+
+**Fungsi Utama**: Kata ini digunakan untuk menunjukkan perbandingan antara dua objek atau individu, di mana salah satu pihak lebih besar atau lebih dewasa.  
+
+- ***Kōlen wé ari aku*** → Dia lebih besar daripada saya
+
+- ***Reje Lingge Si Pěkōl i Gayo***: Reje Lingge adalah pemimpin yang paling berpengaruh atau bergengsi di wilayah Gayo.  
+
+**Asosiasi linguistik**: Kata *pěkōl* menunjukkan kebesaran atau kehormatan, yang sering digunakan untuk menggambarkan tokoh-tokoh penting dalam masyarakat.  
+
+- ***Bur Kōl***: Nama sebuah gunung di dekat Blang Rakal.  
+
+- ***Ikōlié Pri Těngaha*** : Dia membesarkan apa yang pernah dikatakan dulu, maksudnya membesarkan suatu masalah hingga menyebabkan konflik 
+
+- ***Ikōlné Anaké — Kōrōé***: Memelihara anak-anak atau ternak hingga tumbuh besar
+
+- ***Ikōlné Lingé*** : membesarkan suara, berbicara dengan nada tinggi 
+
+-  ***Ulung Kayu Si Gere Mabuk Kěn Pèngòl Ni Bedenku We*** : Dedauanan yang tidak beracun, yang digunakan sebagai bahan makanan oleh orang miskin.  
+
+**Fungsi Utama**: Frasa ini digunakan untuk merujuk pada jenis tanaman yang aman dimakan dan menjadi sumber makanan bagi kelompok masyarakat yang kurang mampu.  
+
+**Contoh Penggunaan**:  
+- ***Ulung kayu si gere mabuk kěn pèngòl ni bedenku we*** → Daun pohon ini tidak beracun, menjadi makanan saya. (terjemahan: Daun pohon ini tidak memabukkan, menjadi makanan saya.)  
+
+**Catatan Tambahan**:  
+1. **Konteks budaya**: Dalam kondisi kemiskinan, masyarakat Gayo sering kali memanfaatkan sumber daya alam sekitar untuk bertahan hidup, termasuk daun-daunan yang aman dimakan.  
+
+---
+
+**Informasi Tambahan untuk Korpus NLP/LLM**:  
+- Variasi penggunaan *kōl* mencakup konteks fisik, sosial, dan budaya, sehingga model dapat mempelajari nuansa makna berdasarkan konteks.  
+- Penyebutan nama tempat seperti *Blang Rakal* dan tokoh seperti *Reje Lingge* dapat membantu memperkaya data korpus tentang pengetahuan lokal dan sejarah.  
+- Frasa idiomatik seperti *ikōlié pri těngaha* dapat digunakan untuk melatih model dalam memahami ungkapan figuratif dalam bahasa Gayo.  
+- Konteks budaya seperti hubungan antara manusia dan alam, serta nilai-nilai sosial dalam masyarakat Gayo, dapat digunakan untuk analisis mendalam tentang teks-teks berbahasa Gayo.
 
 
 
