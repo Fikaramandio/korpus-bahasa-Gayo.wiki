@@ -96,3 +96,38 @@ metafora orang miskin
 6. **Penggunaan Idiomatik dan Metaforis**:  
    - Kata ***kōl*** sering digunakan secara metaforis untuk menggambarkan intensitas atau skala besar dalam berbagai aspek kehidupan, seperti perasaan (*kōl atéa kěn aku*), pengeluaran uang (*kōl padné jěma òya*), atau konflik (*ikōlié pri těngaha*).  
 
+---
+
+### **Persamaan dan Perbedaan Antara Kōl dan Kòlak**
+
+| **Aspek**               | **Kōl**                                                                                   | **Kòlak**                                                                                 | **Persamaan**                                                                                     |
+|--------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| **Makna Utama**          | Besar, berukuran besar (fisik atau abstrak seperti status sosial).                         | Luas, lebar, atau besar dalam arti sesuatu yang menyebar di permukaan datar.              | - Keduanya mengacu pada konsep "besar" atau "luas."                                                |
+|                          |                                                                                           |                                                                                           | - Sama-sama digunakan untuk mendeskripsikan ukuran suatu objek atau fenomena.                      |
+| **Kelas Kata**           | Adjektiva (dalam beberapa konteks juga sebagai frasa nominal).                             | Adjektiva (juga digunakan dalam frasa verba seperti *mèngólaki*).                         | - Keduanya termasuk dalam kategori kata sifat (adjektiva).                                        |
+| **Fungsi Utama**         | Menggambarkan ukuran fisik, status sosial, atau intensitas suatu hal.                      | Menggambarkan luasan atau kelebaran suatu objek, area, atau aspek fisik manusia.          | - Digunakan untuk mendeskripsikan dimensi tertentu dari suatu objek, wilayah, atau kondisi.        |
+| **Konteks Penggunaan**   | - Geografi (*weih kōl*: sungai besar).                                                    | - Alam (*blang kòlak*: sawah luas, *uten kòlak*: hutan luas).                             | - Sama-sama digunakan dalam konteks alam (misalnya, deskripsi sungai, sawah, atau hutan).          |
+|                          | - Status sosial (*bulang kōl*: acara bergengsi).                                          | - Fisik tubuh manusia (*kòlak pědi awahmu*: mulut besar).                                 | - Keduanya dapat digunakan untuk mendeskripsikan aspek fisik manusia.                              |
+|                          | - Ekonomi (*kōl padné jěma òya*: pemborosan).                                            | - Kompetisi sosial (*bersik(kĕ)kòlaken ladang*: berlomba memiliki ladang terluas).       | - Sama-sama mencerminkan nilai-nilai budaya lokal (misalnya, kemakmuran, kehormatan, atau usaha). |
+| **Sinonim**              | *Kòlak*, *lues*.                                                                         | *Kōl*, *lues*.                                                                           | - Keduanya memiliki sinonim yang serupa (*lues*).                                                 |
+| **Antonim**              | *Kucak* atau *ucak* (kecil, tidak signifikan).                                            | *Kucak* atau *ucak* (sempit, tidak luas).                                                 | - Keduanya memiliki antonim yang sama (*kucak* atau *ucak*).                                       |
+| **Penggunaan Verba**     | Digunakan dalam frasa verba seperti *ikōlné anaké* (memelihara anak hingga besar).         | Digunakan dalam frasa verba seperti *mèngólaki* (menjadi lebih besar/luas).               | - Keduanya dapat digunakan dalam bentuk verba untuk menggambarkan proses perubahan ukuran.         |
+| **Konteks Budaya**       | - Ukuran besar sering diasosiasikan dengan kemakmuran, kekuatan, atau kehormatan.          | - Luas atau besar sering diasosiasikan dengan produktivitas, kemakmuran, atau kompetisi.  | - Keduanya mencerminkan nilai-nilai budaya Gayo, seperti pentingnya ukuran dalam simbol status.    |
+| **Contoh Penggunaan**    | - *Weih kōl*: Sungai besar.                                                              | - *Blang kòlak*: Sawah luas.                                                             | - Keduanya digunakan untuk mendeskripsikan fenomena alam yang besar atau luas.                    |
+|                          | - *Kōl atéa kěn aku*: Sangat dekat secara emosional.                                     | - *Uten kòlak*: Hutan luas.                                                              | - Keduanya dapat digunakan dalam konteks deskriptif untuk objek fisik atau metafora.              |
+
+---
+
+### **Ringkasan Persamaan dan Perbedaan**
+
+#### **Persamaan:**
+1. Keduanya mengacu pada konsep "besar" atau "luas," baik dalam konteks fisik maupun abstrak.
+2. Sama-sama digunakan untuk mendeskripsikan ukuran atau skala suatu objek, wilayah, atau fenomena.
+3. Memiliki sinonim (*lues*) dan antonim (*kucak* atau *ucak*) yang serupa.
+4. Dapat digunakan dalam konteks alam, fisik tubuh manusia, dan nilai-nilai budaya lokal.
+
+#### **Perbedaan:**
+1. **Kōl**: Lebih umum digunakan untuk menggambarkan ukuran besar secara vertikal atau intensitas (misalnya, status sosial, emosi).
+   - Contoh: *Weih kōl* (sungai besar), *bulang kōl* (acara bergengsi).
+2. **Kòlak**: Lebih spesifik untuk menggambarkan luasan atau kelebaran secara horizontal (misalnya, sawah, hutan, atau tubuh manusia).
+   - Contoh: *Blang kòlak* (sawah luas), *kòlak pědi awahmu* (mulut besar).
