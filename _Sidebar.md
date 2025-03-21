@@ -272,6 +272,9 @@
     <li><a href="Ko">Ko</a></li>
   </ul>
   <ul>
+    <li><a href="Kol">Kol</a></li>
+  </ul>
+  <ul>
     <li><a href="Ku">Ku</a></li>
   </ul>
 </details>
