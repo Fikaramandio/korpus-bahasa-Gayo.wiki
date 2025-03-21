@@ -20,7 +20,7 @@
 **Contoh Penggunaan**:  
 1. **_Bur atas_** : "gunung yang tinggi."
 
-2. **_Jema kul atas_** : "Orang yang besar dan tinggi"  
+2. **_Jema kōl atas_** : "Orang yang besar dan tinggi"  
 
 3. **_Entah kite kuatas_** : ayo kita keatas *(mari masuk kedalam rumah)* 
 

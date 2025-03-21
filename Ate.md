@@ -14,7 +14,7 @@
 - Digunakan dalam konteks ungkapan perasaan untuk menunjukkan kedalaman emosi atau sikap terhadap sesuatu.  
 
 **Contoh Penggunaan**:  
-1. **_Kul atewe ken anake_**  : Dia sangat mencintai anaknya
+1. **_Kōl atewe ken anake_**  : Dia sangat mencintai anaknya
    (Menggambarkan rasa cinta yang mendalam melalui metafora "hati.")  
 
 2. **_Sakit ate_**  : Hati terluka (merasa sedih atau tersinggung)  
@@ -26,4 +26,4 @@
 
 - **Variasi Penggunaan**:  
   - Kata ini dapat digunakan dalam konteks formal maupun informal, baik untuk menggambarkan kondisi fisik maupun emosional.  
-  - Dalam percakapan sehari-hari, *ate* sering digunakan dalam frasa pendek seperti *sakit ate* (sedih) atau *kul ate* (cinta).  
+  - Dalam percakapan sehari-hari, *ate* sering digunakan dalam frasa pendek seperti *sakit ate* (sedih) atau *kōl ate* (cinta).  

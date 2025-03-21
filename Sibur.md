@@ -19,7 +19,7 @@
   
 #### **2. Sebagai Aktivitas Budaya**
 - **_Bĕrsisiburen_**  → "Saling menyiram satu sama lain dengan air."  
-  - **_kekanak bĕrsisiburen niri i weih kul** → "Anak-anak saling menyiram satu sama lain dengan air di sungai."  
+  - **_kekanak bĕrsisiburen niri i weih kōl** → "Anak-anak saling menyiram satu sama lain dengan air di sungai."  
 
 - **_Niri bĕsibur_** → "Mandi dengan cara disiram air, sering dilakukan untuk menyegarkan diri setelah bekerja keras."  
   - Contoh: **Setelah bekerja di ladang, mereka melakukan _niri bĕsibur_ untuk menyegarkan tubuh.**  
