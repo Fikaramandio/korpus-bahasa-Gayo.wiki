@@ -66,33 +66,33 @@ Satu ringgit setara dengan 0,6 gram emas murni
 
 - ***Ikōlné Lingé*** : membesarkan suara, berbicara dengan nada tinggi 
 
--  ***Ulung Kayu Si Gere Mabuk Kěn Pèngòl Ni Bedenku We*** : Dedauanan yang tidak beracun, yang digunakan sebagai bahan makanan oleh orang miskin.  
-
-**Fungsi Utama**: Frasa ini digunakan untuk merujuk pada jenis tanaman yang aman dimakan dan menjadi sumber makanan bagi kelompok masyarakat yang kurang mampu.  
-
-**Contoh Penggunaan**:  
-- ***Ulung kayu si gere mabuk kěn pèngòl ni bedenku we*** → Daun pohon ini tidak beracun, menjadi makanan saya. (terjemahan: Daun pohon ini tidak memabukkan, menjadi makanan saya.)  
-
-**Catatan Tambahan**:  
-1. **Konteks budaya**: Dalam kondisi kemiskinan, masyarakat Gayo sering kali memanfaatkan sumber daya alam sekitar untuk bertahan hidup, termasuk daun-daunan yang aman dimakan.  
+-  ***Ulung Kayu Si Gere Mabuk Kěn Pèngòl Ni Bedenku We*** : Dedauanan yang tidak beracun, yang membesarkan aku, Aku tumbuh hanya dengan memakan dedaunan
+metafora orang miskin  
 
 ---
 
-**Informasi Tambahan untuk Korpus NLP/LLM**:  
-- Variasi penggunaan *kōl* mencakup konteks fisik, sosial, dan budaya, sehingga model dapat mempelajari nuansa makna berdasarkan konteks.  
-- Penyebutan nama tempat seperti *Blang Rakal* dan tokoh seperti *Reje Lingge* dapat membantu memperkaya data korpus tentang pengetahuan lokal dan sejarah.  
-- Frasa idiomatik seperti *ikōlié pri těngaha* dapat digunakan untuk melatih model dalam memahami ungkapan figuratif dalam bahasa Gayo.  
-- Konteks budaya seperti hubungan antara manusia dan alam, serta nilai-nilai sosial dalam masyarakat Gayo, dapat digunakan untuk analisis mendalam tentang teks-teks berbahasa Gayo.
+ kata ***kōl*** dalam bahasa Gayo memiliki makna dan fungsi yang beragam, mencakup aspek fisik, sosial, budaya, serta ekonomi.
+ 
+1. **Makna Utama**:  
+   - Secara umum, ***kōl*** berarti "besar" atau "berukuran besar," baik dalam konteks fisik (seperti ukuran objek, manusia, atau sungai) maupun abstrak (seperti status sosial, kehormatan, atau pentingnya suatu hal).  
+   - Dalam beberapa konteks, kata ini juga dapat bermakna "penting," "resmi," atau "bergengsi."  
 
+2. **Fungsi Utama**:  
+   - Digunakan untuk menggambarkan ukuran atau skala sesuatu, baik secara literal (misalnya, *weih kōl* untuk sungai besar) maupun metaforis (misalnya, *bulang kōl* untuk acara bergengsi).  
+   - Dapat digunakan dalam frasa idiomatik untuk menunjukkan perilaku atau kondisi tertentu, seperti pemborosan (*kōl padné jěma òya*) atau pertumbuhan (*ikōlné anaké*).  
 
+3. **Variasi Penggunaan**:  
+   - ***Kōl*** memiliki variasi penggunaan yang luas, termasuk dalam konteks geografi (*weih kōl*: sungai besar), bencana alam (*weih kōl*: banjir), dan ekonomi (*kōl padné jěma òya*: pemborosan).  
+   - Frasa turunan seperti *kōl atéa kěn aku* (sangat dekat secara emosional) dan *[jege kōl](./Tari#tari)*  menunjukkan fleksibilitas kata ini dalam menggambarkan konsep-konsep non-fisik.  
 
+4. **Sinonim dan Antonim**:  
+   - Sinonim: *Kòlak* (dialek lain dengan makna serupa).  
+   - Antonim: *Kucak* atau *ucak* (kecil, tidak signifikan).  
 
+5. **Konteks Budaya**:  
+   - Ukuran besar sering kali diasosiasikan dengan nilai positif dalam masyarakat Gayo, seperti kemakmuran, kekuatan, atau kehormatan. Misalnya, rumah besar (*umah kōl*) mencerminkan status pemiliknya, sementara acara bergengsi (*bulang kōl*) menunjukkan pentingnya sebuah momen sosial.  
+   - Dalam konteks alam, fenomena seperti banjir (*weih kōl*) sering kali menjadi bagian dari cerita rakyat atau pelajaran moral tentang hubungan manusia dengan lingkungan.  
 
+6. **Penggunaan Idiomatik dan Metaforis**:  
+   - Kata ***kōl*** sering digunakan secara metaforis untuk menggambarkan intensitas atau skala besar dalam berbagai aspek kehidupan, seperti perasaan (*kōl atéa kěn aku*), pengeluaran uang (*kōl padné jěma òya*), atau konflik (*ikōlié pri těngaha*).  
 
-**Catatan Tambahan**:  
-1. **Sinonim**: *Kòlak* (dialek lain dengan makna serupa).  
-2. **Antonim**: *Kucak* atau *ucak* (kecil, tidak signifikan).  
-3. **Variasi penggunaan**:  
-   - Dalam bentuk frasa seperti *bulang kōl* (resmi, bergengsi) atau *[jege kōl](./Tari#tari)* (salah satu prosesi pernikahan yang dilakukan semalam suntuk)
-   - Frasa *kōl atas* mengacu pada seseorang yang tinggi dan besar secara fisik.  
-4. **Konteks budaya**: Ukuran besar sering kali diasosiasikan dengan kekuatan, kemakmuran, atau kehormatan dalam masyarakat Gayo. Misalnya, rumah besar (*umah kōl*) mencerminkan status pemiliknya dalam komunitas.  
