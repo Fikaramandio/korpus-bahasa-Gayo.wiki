@@ -17,12 +17,12 @@ _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak l
 
 ### Variasi dan Istilah Khusus
 
-* _Abang kōl_ atau abang si ulubere: abang tertua (sulung) dalam hirarki keluarga inti.
-   _oya abang kōl ku_: itu abang sulung saya
-   _ari si abang kōl_: dari mana abang sulung
+* _Abang [kōl](./Kol#kol)_ atau abang si ulubere: abang tertua (sulung) dalam hirarki keluarga inti.
+   _oya abang [kōl](./Kol#kol) ku_: itu abang sulung saya
+   _ari si abang [kōl](./Kol#kol)_: dari mana abang sulung
 
 * _Abang ere_: (hanya di Gayo Lues) = abang kōl; **_abang ere_**, digunakan dalam pembicaraan keluarga inti (_sara ine sara ama_ seayah dan se ibu)
-* _abang tue_ = _abang kōl_ = _abang ere_ 
+* _abang tue_ = _abang [kōl](./Kol#kol)_ = _abang ere_ 
 
 * _abang lah_ atau _abang ngah_: abang tengah
 * _abang ncu_ : abang bungsu
