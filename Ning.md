@@ -23,16 +23,5 @@
 
 - **Catatan**:  
   - Istilah *ningé* sering digunakan untuk menyampaikan rasa hormat atau penghargaan terhadap sesuatu yang dianggap istimewa.  
-  - Sinonimnya dapat berupa *puikje* (bahasa Belanda) atau *terbaik* (bahasa Indonesia).  
-
----
-
-### **Variasi Penggunaan**:  
-- Dalam dialek tertentu, kata ini dapat disingkat menjadi *ningkō* (untuk konteks informal).  
-- Dalam bahasa sehari-hari, penggunaan *ning* lebih sering merujuk pada makna kedua (metaforis) dibandingkan makna pertama (fermentasi).  
-
----
-
-### **Nilai Budaya dan Relevansi Korpus**:  
-Kata *ning* mencerminkan kedekatan masyarakat Gayo dengan alam dan tradisi, terutama dalam hal pengolahan hasil pertanian seperti beras ketan. Selain itu, penggunaan metaforis dari kata ini menunjukkan apresiasi terhadap nilai-nilai keunggulan dan keindahan dalam kehidupan sehari-hari.  
-
+  - Sinonimnya dalam bahasa indonesia  *terbaik*
+  

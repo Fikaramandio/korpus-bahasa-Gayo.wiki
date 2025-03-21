@@ -449,10 +449,16 @@
        <li><a href="Pĕdih">Pĕdih</a></li>
       </ul>
      <ul>
+       <li><a href="Pencor">Pencor</a></li>
+      </ul>
+     <ul>
        <li><a href="Pédang">Pédang</a></li>
      </ul>
      <ul>
        <li><a href="Pénge">Pénge</a></li>
+     </ul>
+    <ul>
+       <li><a href="Pola">Pola</a></li>
      </ul>
      <ul>
        <li><a href="Pédemun">Pédemun</a></li>
