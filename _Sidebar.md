@@ -275,6 +275,12 @@
     <li><a href="Kikah">Kikah</a></li>
   </ul>
   <ul>
+    <li><a href="Kikir">Kikir</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kilang">Kilang</a></li>
+  </ul>
+  <ul>
     <li><a href="Ko">Ko</a></li>
   </ul>
   <ul>
