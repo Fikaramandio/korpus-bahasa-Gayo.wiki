@@ -31,10 +31,12 @@ _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak l
 
 ### Penggunaan sebagai Kata Kerja
 
-*_Abangi_ (_nabangi_): memanggil seseorang dengan sebutan abang; **_pěrabang [pědih](./Pedih#1) we, bédné jěma siara ni iabangié_**: dia sangat suka memanggil abang, semua orang di panggilnya abang.
-*_Aku běrabang ku wé_: saya memanggilnya abang.
-*_Běrabangen bédné jěma ku aku_: mereka semua memanggil saya abang.
-*_Běrsiabang(-abang)en_: saling memanggil abang (misalnya, saat bertemu dua orang yang tidak saling kenal, meski yang disebut berusia lebih muda).
+- *_Abangi_ (_nabangi_): memanggil seseorang dengan sebutan abang; 
+- *_pěrabang [pědih](./Pedih#1) we, bédné jěma siara ni iabangié_*: dia sangat suka memanggil abang, semua orang di panggilnya abang.
+- *_Aku běrabang ku wé_:* saya memanggilnya abang.
+- *_Běrabangen bédné jěma ku aku_:* mereka semua memanggil saya abang.
+
+*_Běrsiabang(-abang)en*_: saling memanggil abang (misalnya, saat bertemu dua orang yang tidak saling kenal, meski yang disebut berusia lebih muda).
 *_Pěrabangen atau tutur_: orang yang dipanggil (disebut) abang.
 
 Dengan demikian, "ABANG" dalam bahasa Gayo memiliki makna yang kaya dan mencakup berbagai hubungan kekerabatan, serta digunakan dalam berbagai konteks sapaan dan percakapan.
