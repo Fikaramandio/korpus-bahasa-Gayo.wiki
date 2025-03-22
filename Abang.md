@@ -11,7 +11,7 @@
 * _abang [sara mpu](./Mpu#2)_: Sepupu satu mpu (ayahnya kakek)
 * _abang [sara datu](./Datu#datu)_; sepupu se-kakek
 
-Digunakan juga dalam orang kedua untuk menghormati: **_[ari](./Ari#1) si abang_**, dari mana abang (meski tidak memiliki hubungan kekerabatan) 
+Digunakan juga dalam orang kedua untuk menghormati: **_[ari](./Ari#1) [si](./si#) abang_**, dari mana abang (meski tidak memiliki hubungan kekerabatan) 
 
 _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak langsung meski belum tentu lebih tua, atau kadang-kadang bahkan tidak memiliki hubungan kekerabatan.
 

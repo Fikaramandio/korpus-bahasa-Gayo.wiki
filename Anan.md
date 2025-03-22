@@ -22,7 +22,7 @@
 - **Penjelasan Budaya**:  
   - Dalam budaya Gayo, perempuan lajang dianggap kurang pantas dipanggil *anan* karena status sosial mereka belum mencapai tahap "dewasa" dalam struktur keluarga.  
   - Contoh:  
-    _Si běběru kěmèl wé ianadni, sebep ger' ilòn kěrje._  
+    _[Si](./si#2) běběru kěmèl wé ianadni, sebep ger' ilòn kěrje._  
     → Seorang gadis akan merasa malu jika dipanggil *anan*, karena ia belum menikah.  
 
 #### 3. **Variasi Regional**
