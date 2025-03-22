@@ -11,23 +11,29 @@
 * _abang [sara mpu](./Mpu#2)_: Sepupu satu mpu (ayahnya kakek)
 * _abang [sara datu](./Datu#datu)_; sepupu se-kakek
 
-Digunakan juga dalam orang kedua untuk menghormati: **_[ari](./Ari#1) [si](./si#) abang_**, dari mana abang (meski tidak memiliki hubungan kekerabatan) 
+Digunakan juga dalam orang kedua untuk menghormati: **_[ari](./Ari#1) [si](./si#1) abang_**, dari mana abang (meski tidak memiliki hubungan kekerabatan) 
 
 _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak langsung meski belum tentu lebih tua, atau kadang-kadang bahkan tidak memiliki hubungan kekerabatan.
 
 ### Variasi dan Istilah Khusus
 
-* _Abang [kōl](./Kol#kol)_ atau abang si ulubere: abang tertua (sulung) dalam hirarki keluarga inti.
-   _oya abang [kōl](./Kol#kol) ku_: itu abang sulung saya
-   _ari si abang [kōl](./Kol#kol)_: dari mana abang sulung
+- _Abang [kōl](./Kol#kol)_ atau abang si ulubere: abang tertua (sulung) dalam hirarki keluarga inti.
 
-* _Abang ere_: (hanya di Gayo Lues) = abang kōl; **_abang ere_**, digunakan dalam pembicaraan keluarga inti (_sara ine sara ama_ seayah dan se ibu)
-* _abang tue_ = _abang [kōl](./Kol#kol)_ = _abang ere_ 
+- _[oya](./Oya#òya) abang [kōl](./Kol#kol) ku_: itu abang sulung saya
 
-* _abang [lah](./Lah#1)_ atau _abang ngah_: abang tengah
-* _abang ncu_ : abang bungsu
-* _abang bungsu_: dialek Gayo Lues
-* _abang ungel_: abang tunggal
+-  _[ari](./Ari#1) [si](./si#1) abang [kōl](./Kol#kol)_: dari mana abang sulung
+
+-  _Abang ere_: (hanya di Gayo Lues) = abang kōl; **_abang ere_**, digunakan dalam pembicaraan keluarga inti (_sara ine sara ama_ seayah dan se ibu)
+
+- _abang tue_ = _abang [kōl](./Kol#kol)_ = _abang ere_ 
+
+-  _abang [lah](./Lah#1)_ atau _abang ngah_: abang tengah
+
+-  _abang ncu_ : abang bungsu
+
+-  _abang bungsu_: dialek Gayo Lues
+
+-  _abang ungel_: abang tunggal
 
 ### Penggunaan sebagai Kata Kerja
 
