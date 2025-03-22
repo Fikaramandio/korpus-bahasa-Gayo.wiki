@@ -24,7 +24,7 @@ _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak l
 * _Abang ere_: (hanya di Gayo Lues) = abang kōl; **_abang ere_**, digunakan dalam pembicaraan keluarga inti (_sara ine sara ama_ seayah dan se ibu)
 * _abang tue_ = _abang [kōl](./Kol#kol)_ = _abang ere_ 
 
-* _abang lah_ atau _abang ngah_: abang tengah
+* _abang [lah](./Lah#1)_ atau _abang ngah_: abang tengah
 * _abang ncu_ : abang bungsu
 * _abang bungsu_: dialek Gayo Lues
 * _abang ungel_: abang tunggal
