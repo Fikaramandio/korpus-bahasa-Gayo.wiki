@@ -9,7 +9,7 @@ a) Semua kerabat laki-laki seseorang yang berada pada garis keturunan patriarkal
 
 b) Suami dari semua perempuan yang berada pada garis keturunan patriarkal yang sama dengan ibunya (**_kile_**).  
 
-### _A-ma pĕdih_  
+### _A-ma [pĕdih](./Pedih#1)_  
 **Salabisasi**: a-ma pĕ-dih  
 **Kelas kata**: Nomina  
 **Makna**: Ayah kandung, yaitu ayah biologis dalam keluarga inti. Istilah ini digunakan untuk membedakan ayah kandung dari kerabat laki-laki lainnya yang juga disebut *ama*.  
