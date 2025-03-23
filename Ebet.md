@@ -86,5 +86,3 @@ Kata **"ebet"** dalam bahasa Gayo memiliki dua makna utama yang sangat berbeda:
 2. **Ebet (2)** adalah **kata sapaan familiar**, digunakan untuk menyapa teman laki-laki dalam konteks persahabatan dan keakraban.  
 
 Penggunaan kata ini mencerminkan nilai-nilai spiritual dan sosial dalam masyarakat Gayo, mulai dari keyakinan tentang takdir hingga pentingnya hubungan persahabatan. Format ini juga mendukung kebutuhan korpus untuk pelatihan model NLP dan LLM, serta memberikan wawasan tentang nilai-nilai budaya yang terkandung dalam kosakata tersebut.
-
-Jika Anda memerlukan analisis lebih lanjut atau contoh tambahan, silakan beri tahu saya!
