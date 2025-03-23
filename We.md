@@ -21,9 +21,6 @@
 
 - ***Rus wé (rusé) wet*** → Tiba-tiba dia bangkit.
 
--. ***Hana kati ipōwékō amamu*** → Mengapa kamu menyebut ayahmu dengan "wé"?  
- 
-
 
 ***PŌWÉ***
 
@@ -38,12 +35,64 @@ Menggunakan kata ganti *wé* untuk merujuk seseorang, baik secara langsung maupu
 
 **Contoh Penggunaan:**  
 1. ***Hana kati ipōwékō amamu*** → Mengapa kamu menyebut ayahmu dengan "wé"?  
-   Terjemahan: "Kenapa kamu menggunakan 'wé' untuk merujuk ayahmu?"  
+
+---
+
+## 2
+
+**Salabisasi:** wé  
+**Kelas kata:** Sufiks  
+**Makna:**  
+1. Dalam dialek Gayo Laut, digunakan sebagai pengganti sufiks *-é* ketika kata sebelumnya berakhiran *é*.  
+2. Berfungsi untuk menandai subjek atau pelaku dalam kalimat, serupa dengan fungsi sufiks *-é* dalam struktur bahasa Gayo.  
+
+**Fungsi Utama:**  
+- Digunakan sebagai penanda gramatikal untuk menunjukkan hubungan antara kata kerja dan subjeknya.  
+- Muncul sebagai variasi dialek dalam bahasa Gayo, khususnya di wilayah Gayo Laut, sebagai alternatif dari sufiks *-é*.  
+
+**Contoh Penggunaan:**  
+- ***Sakit até wé*** → Dia merasa terluka (secara emosional), secara harfiah artinya sakit hatinya
+
+- ***Weih kōl ini malé ilipéwé*** → Dia ingin menyeberangi sungai besar ini.  
+
+
+**Catatan:**  
+- Dialek Gayo Laut menggunakan *wé* sebagai pengganti sufiks *-é* untuk menghindari pengulangan bunyi *é-é*, yang dianggap kurang estetis atau sulit dilafalkan.  
+- Di wilayah lain seperti Gayo Lues, variasi ini digantikan oleh sufiks *a* (lihat entri *[a](./A#a*).  
+- Sinonim: *-é* (dalam konteks dialek lain).  
+- Konteks budaya: Penggunaan sufiks ini mencerminkan kekhasan dialek dalam bahasa Gayo, yang dipengaruhi oleh preferensi fonetik dan praktik komunikasi lokal.  
+
+---
+
+## 3
+
+**Salabisasi:** wé  
+**Kelas kata:** Nomina  
+**Makna:**  
+1. Rotan, sejenis tanaman merambat yang sering digunakan untuk membuat kerajinan tangan, bahan bangunan, atau alat rumah tangga.  
+2. Dalam konteks spesifik, merujuk pada berbagai jenis rotan dengan karakteristik dan kegunaan tertentu.  
+
+**Fungsi Utama:**  
+- Digunakan untuk menyebut rotan sebagai bahan alami yang memiliki nilai praktis dan ekonomi dalam kehidupan sehari-hari masyarakat Gayo.  
+- Setiap jenis rotan memiliki fungsi khusus, seperti untuk mengikat (*wé lilin*), membuat atap (*wé sěnsim*), atau bahan dasar anyaman (*wé ijalin*).  
+
+**Contoh Penggunaan:**  
+- ***Wé běnang*** → Jenis rotan yang halus dan lentur.  
+ 
+- ***Běrōwé*** → Mencari atau mengumpulkan rotan.  
+
+- ***Wé ijalin*** → Rotan yang dirangkai atau dianyam menjadi produk seperti alas keranjang (*krěnde*).  
+
+- ***Wé sěnsim of sěnsing*** → Rotan yang digunakan untuk mengikat atap.  
+ 
 
 **Catatan Tambahan:**  
-- Kata ini sering digunakan dalam konteks evaluasi kesopanan berbahasa, terutama dalam percakapan yang melibatkan hubungan kekerabatan atau status sosial.  
-- Sinonim: *menyebut*, *merujuk*.  
-- Konteks budaya: Penggunaan *pōwé* mencerminkan pentingnya rasa hormat dalam komunikasi verbal dalam masyarakat Gayo, di mana pemilihan kata ganti sangat dipengaruhi oleh hierarki sosial.  
+- Berbagai jenis rotan seperti *wé běte*, *wé lilin* atau *wé pědih*, *wé sěnsim*, *wé běnang*, *wé sěge*, wé kètòl, wé lama, *wé nanga*, *wé udang*, *wé pukuh* atau *kukuh* (Gayo Lues), *wé radang*, *wé ris*,* wé sěrdang*, *wé sěrèt*, * wé sidem*
+
+- Frasa seperti *běrōwé* menunjukkan aktivitas budaya yang berkaitan dengan rotan, seperti pencarian, pengolahan, dan pemanfaatannya dalam kehidupan sehari-hari.  
+
 
 **Relevansi untuk Korpus NLP/LLM:**  
-Kata ini memberikan wawasan tentang aturan sosial dalam penggunaan pronomina dalam bahasa Gayo. Model NLP dapat memanfaatkan informasi ini untuk memahami konteks budaya dalam percakapan serta mengidentifikasi potensi pelanggaran norma kesopanan berdasarkan penggunaan kata ganti.
+Kata ini mencerminkan aspek linguistik dan budaya yang terkait dengan pemanfaatan sumber daya alam dalam bahasa Gayo. Variasi jenis rotan dan kegunaannya dapat membantu model NLP memahami keragaman kosakata serta hubungan antara bahasa dan praktik tradisional. Informasi ini juga berguna untuk analisis domain spesifik, seperti lingkungan hidup, kerajinan tangan, dan ekonomi lokal.  
+
+---
