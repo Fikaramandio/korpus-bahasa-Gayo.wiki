@@ -40,22 +40,9 @@ atau ***Mayò***
 **Contoh**:  
 - ***Nge bĕrsiayòn-ayònen kampung musuh sō urum musuh ini***: "sudah saling masuk ke kampung musuh itu dengan musuh ini" 
 
-- ***Nge bĕrsiayòn-ayònen nĕmbah ku wan umah***: "sudah saling membawa barang-barang mereka ke rumah."  
-   - Terjemahan: "Mereka saling membantu membawa barang-barang mereka ke dalam rumah."  
+- ***Nge bĕrsiayòn-ayònen nĕmbah ku wan umah***: "sudah saling membawa (memasukan) barang-barang mereka ke rumah."  
 
-**Catatan Tambahan**:  
-- Konteks budaya:  
-  - Frasa ini sering digunakan untuk menggambarkan dinamika sosial atau konflik antar kelompok dalam masyarakat Gayo.  
-  - Istilah ini juga dapat digunakan dalam konteks non-konflik, seperti kerjasama atau interaksi sosial yang bersifat positif.  
-- Sinonim: **Saling melibatkan**, **saling masuk**.  
-- Antonim: **Menghindari**, **menjauhi**.  
-
----
-
-
----
-
-### Entri Kamus: **Payò-ayò**
+###  **Payò-ayò**
 
 **Salabisasi**: pa-yò-a-yò  
 **Kelas kata**: Nomina (kata benda).  
@@ -69,21 +56,16 @@ atau ***Mayò***
 - Digunakan untuk mengkritik perilaku yang dianggap berlebihan atau tidak pantas.  
 
 **Contoh Penggunaan**:  
-1. ***Payò-ayò buet n pòng***: "Orang yang suka ikut campur dalam pekerjaan orang lain."  
-   - Terjemahan: "Dia selalu ingin ikut campur dalam pekerjaan orang lain."  
-2. ***Iprén si tĕtue, kĕmali Payò-ayò pri n pòng***: "Orang tua berkata, dilarang ikut campur dalam pekerjaan orang lain."  
-   - Terjemahan: "Menurut orang tua, ikut campur dalam pekerjaan orang lain adalah larangan."  
+- ***Payò-ayò buet n pòng***: "Orang yang suka ikut campur dalam pekerjaan orang lain."  
+  
+- ***Iprén si tĕtue, kĕmali Payò-ayò pri n pòng***: "Nasihat orang tua, dilarang (memasukan) ucapan teman - maksudnya mengatakan sesuatu atas nama orang lain yang belum tentu kata itu pernah diucapkan" atau  "Menurut orang tua, dilarang ikut campur mengatas namakan orang lain"  
 
-**Catatan Tambahan**:  
+**Catatan**:  
 - Konteks budaya:  
   - Perilaku *payò-ayò* sering dianggap kurang sopan dalam masyarakat Gayo, karena mencerminkan kurangnya penghormatan terhadap batas-batas personal.  
-  - Istilah ini sering digunakan dalam nasihat atau aturan adat untuk menjaga harmoni sosial.  
-- Sinonim: **Ikut campur**, **mencampuri**.  
-- Antonim: **Menghormati batasan**, **tidak ikut campur**.  
+  
 
----
-
-### Entri Kamus: **Pĕnayò**
+**Pĕnayò**
 
 **Salabisasi**: pĕ-na-yò  
 **Kelas kata**: Nomina (kata benda).  
@@ -96,13 +78,5 @@ atau ***Mayò***
 - Menyebutkan profesi atau peran seseorang dalam kegiatan pertanian tradisional.  
 - Digunakan untuk menggambarkan aspek budaya dan kearifan lokal dalam sistem kerja komunal.  
 
-**Contoh Penggunaan**:  
+**Contoh**:  
 1. ***Ini ròm pĕnayònku manè***: "Ini adalah padi yang kugiling kemarin."  
-   - Terjemahan: "Inilah padi yang saya giling kemarin."  
-
-**Catatan Tambahan**:  
-- Konteks budaya:  
-  - Peran *pĕnayò* mencerminkan pentingnya kerja kolektif dan keahlian tradisional dalam masyarakat Gayo.  
-  - Wanita tua yang menjadi *pĕnayò* sering dihormati karena pengetahuan dan pengalaman mereka dalam teknik pengolahan padi.  
-- Sinonim: **Penggiling padi**, **penumbuk padi**.  
-- Antonim: Tidak ada antonim langsung, tetapi dapat dikontraskan dengan peran modern seperti operator mesin penggilingan padi.  
