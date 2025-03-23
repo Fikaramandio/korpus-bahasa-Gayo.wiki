@@ -86,7 +86,7 @@ b) Suami dari semua perempuan yang berada pada garis keturunan patriarkal yang s
 **Fungsi Utama**: Digunakan untuk menggambarkan tindakan memberikan gelar hormat kepada seseorang sebagai ayah, baik dalam konteks formal maupun informal.  
 
 **Contoh Penggunaan**:  
-- **_mudĕmu aku ilah n dĕné urum  jĕma, renjel iamaié aku_**  : Saya bertemu dengan seseorang diperjalanan, dia memanggil saya dengan sebutan ayah
+- **_[mudĕmu](./Demu#demu) aku ilah n dĕné urum  jĕma, renjel iamaié aku_**  : Saya bertemu dengan seseorang diperjalanan, dia memanggil saya dengan sebutan ayah
 
 - **_Anakku nge kupĕtiaman ku Ama n Ratus._**  : Anakku telah saya serahkan kepada Ama n Ratus untuk diangkat sebagai anak  
 
