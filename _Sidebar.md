@@ -20,6 +20,12 @@
   <ul>
     <li><a href="Akut">Akut</a></li>
     </ul>
+  <ul>
+    <li><a href="Alak">Alak</a></li>
+    </ul>
+  <ul>
+    <li><a href="Alam">Alam</a></li>
+    </ul>
  <ul>
     <li><a href="Allah">Alah</a></li>
     </ul>
