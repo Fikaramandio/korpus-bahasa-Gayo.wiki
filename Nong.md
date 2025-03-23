@@ -24,7 +24,7 @@
 
 ---
 
-Berikut perbedaan dan persamaan antara **aku** dan **nòng** dalam bahasa Gayo, disajikan dalam bentuk tabel untuk mempermudah pemahaman:
+Berikut perbedaan dan persamaan antara **[aku](./Aku#aku)** dan **nòng** dalam bahasa Gayo, disajikan dalam bentuk tabel untuk mempermudah pemahaman:
 
 ---
 

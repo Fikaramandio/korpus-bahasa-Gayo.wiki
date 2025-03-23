@@ -18,6 +18,12 @@
     <li><a href="Aku">Aku</a></li>
     </ul>
   <ul>
+    <li><a href="Akut">Akut</a></li>
+    </ul>
+ <ul>
+    <li><a href="Allah">Alah</a></li>
+    </ul>
+  <ul>
     <li><a href="Ama">Ama</a></li>
     </ul>
   <ul>
