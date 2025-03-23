@@ -91,8 +91,37 @@ Menggunakan kata ganti *wé* untuk merujuk seseorang, baik secara langsung maupu
 
 - Frasa seperti *běrōwé* menunjukkan aktivitas budaya yang berkaitan dengan rotan, seperti pencarian, pengolahan, dan pemanfaatannya dalam kehidupan sehari-hari.  
 
-
-**Relevansi untuk Korpus NLP/LLM:**  
-Kata ini mencerminkan aspek linguistik dan budaya yang terkait dengan pemanfaatan sumber daya alam dalam bahasa Gayo. Variasi jenis rotan dan kegunaannya dapat membantu model NLP memahami keragaman kosakata serta hubungan antara bahasa dan praktik tradisional. Informasi ini juga berguna untuk analisis domain spesifik, seperti lingkungan hidup, kerajinan tangan, dan ekonomi lokal.  
+---
 
 ---
+
+### **Ringkasan dan Kesimpulan: Tiga Jenis Kata *WÉ* dalam Bahasa Gayo**
+
+Kata *WÉ* dalam bahasa Gayo memiliki tiga makna utama yang berbeda, masing-masing dengan fungsi dan konteks penggunaan yang spesifik. Berikut adalah ringkasan dan kesimpulan dari ketiganya:
+
+---
+
+**1. WÉ (Pronomina)**  
+- **Makna:** Kata ganti orang ketiga tunggal atau jamak, digunakan untuk merujuk pada manusia.  
+- **Fungsi Utama:** Digunakan dalam percakapan sehari-hari untuk menyebut individu atau kelompok, tetapi memiliki batasan budaya terkait kesopanan.  
+- **Konteks Budaya:** Penggunaan *WÉ* untuk merujuk kerabat tua atau tokoh penting dianggap tidak sopan; lebih baik menggunakan gelar seperti *těngku*.  
+- **Relevansi:** Menunjukkan hierarki sosial dan nilai-nilai hormat dalam komunikasi verbal masyarakat Gayo.  
+
+**2. WÉ (Sufiks)**  
+- **Makna:** Sufiks dalam dialek Gayo Laut yang menggantikan sufiks *[-é](./E#1* jika kata sebelumnya berakhiran *é*.  
+- **Fungsi Utama:** Penanda subjek atau pelaku dalam kalimat, serupa dengan sufiks *-é* dalam struktur bahasa Gayo.  
+- **Konteks Budaya:** Mencerminkan kekhasan dialek Gayo Laut yang memodifikasi sufiks untuk alasan estetika fonetik atau kemudahan pelafalan.  
+- **Relevansi:** Penting untuk memahami variasi dialek dalam bahasa Gayo, khususnya perbedaan antara wilayah seperti Gayo Laut dan Gayo Lues.  
+
+
+**3. WÉ (Nomina)**  
+- **Makna:** Rotan, sejenis tanaman merambat yang digunakan untuk berbagai keperluan praktis seperti membuat kerajinan tangan, bahan bangunan, atau alat rumah tangga.  
+- **Fungsi Utama:** Menyebut rotan sebagai bahan alami dengan berbagai jenis dan kegunaan spesifik, seperti *wé lilin* (rotan untuk mengikat) atau *wé sěnsim* (rotan untuk atap).  
+- **Konteks Budaya:** Rotan memiliki nilai praktis dan ekonomi tinggi dalam kehidupan masyarakat Gayo, mencerminkan pengetahuan tradisional tentang pemanfaatan sumber daya alam.  
+- **Relevansi:** Menggambarkan hubungan erat antara bahasa, lingkungan, dan budaya dalam masyarakat Gayo, serta pentingnya rotan sebagai bagian dari identitas lokal.  
+
+**Kesimpulan Umum**  
+Kata *WÉ* dalam bahasa Gayo menunjukkan fleksibilitas makna dan fungsi yang dipengaruhi oleh konteks linguistik, budaya, dan regional. Ketiga jenis *WÉ* ini mencerminkan aspek-aspek penting dalam bahasa Gayo, termasuk:  
+1. **Norma Sosial:** Penggunaan pronomina *WÉ* mencerminkan hierarki sosial dan etika komunikasi dalam masyarakat.  
+2. **Variasi Dialek:** Penggunaan sufiks *WÉ* dalam dialek Gayo Laut menunjukkan adaptasi fonetik dan gramatikal sesuai preferensi lokal.  
+3. **Pengetahuan Tradisional:** Kata *WÉ* untuk rotan mencerminkan pengetahuan mendalam tentang alam dan pemanfaatan sumber daya alam dalam kehidupan sehari-hari.  

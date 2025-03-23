@@ -12,15 +12,15 @@
 - Sebagai penanda kepemilikan atau klaim atas sesuatu.  
 
 **Contoh**
- - ***Těraku pědih***: melalui aku saja
+ - ***Těraku [pědih](./Pedih#1)***: melalui aku saja
  
- - ***Ini ni aku*** atau ***naku, òya ni ngkam***: "Ini untuk aku, itu untuk kamu
+ - ***Ini ni aku*** atau ***naku, [òya](./Oya#òya) ni ng[kam](./Kam#kam)***: "Ini untuk aku, itu untuk kamu
  
  -  ***Nahma tĕraku***: Kewibawaan ku  
 
-- ***belo tĕrayòn aku [ku](./Ku#1) wan bungkus mu***: "Sirihku secara tidak sengaja masuk ke bungkus milikmu"
+- ***belo tĕr[ayò](./Ayo#ayo)n aku [ku](./Ku#1) wan bungkus mu***: "Sirihku secara tidak sengaja masuk ke bungkus milikmu"
 
-- ***luju Ini gere tĕrayòn aku ku wan sarungé***: "Aku tidak bisa memasukkan pisau ini ke dalam sarungnya."
+- ***[luju](./Luju#luju) Ini gere tĕr[ayò](./Ayo#ayo)n aku ku wan sarungé***: "Aku tidak bisa memasukkan pisau ini ke dalam sarungnya."
 
 **Catatan**:  
 - Variasi penggunaan:  
