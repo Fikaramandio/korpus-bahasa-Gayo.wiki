@@ -1,7 +1,5 @@
 ## Aku
 
-### 1
-
 **Salabisasi**: a-ku  
 **Kelas kata**: Pronomina (kata ganti orang pertama tunggal).  
 
@@ -20,45 +18,15 @@
  
  -  ***Nahma tĕraku***: Kewibawaan ku  
 
+- ***belo tĕrayòn aku [ku](./Ku#1) wan bungkus mu***: "Sirihku secara tidak sengaja masuk ke bungkus milikmu"
+
+- ***luju Ini gere tĕrayòn aku ku wan sarungé***: "Aku tidak bisa memasukkan pisau ini ke dalam sarungnya."
+
 **Catatan**:  
 - Variasi penggunaan:  
   - **Naku**: Bentuk singkat dari *aku*, sering digunakan dalam percakapan sehari-hari.  
-  - **Nakui**: Menunjukkan klaim atau tuntutan terhadap sesuatu, misalnya *nakui rěta ni pong* ("mengklaim barang (harta) milik orang lain").  
-  - Istilah seperti *bĕrsiakōn* menggambarkan tradisi penyelesaian sengketa melalui metode adat seperti *běrsěnum* (duel bawah air) untuk menentukan siapa yang berhak atas suatu klaim.  
 
----
-
-### 2
-**Salabisasi**: a-ku  
-**Kelas kata**: Pronomina (kata ganti orang pertama tunggal).  
-
-**Makna**:  
-1. Kata ganti untuk menyebut diri sendiri, "saya" atau "aku". Digunakan dalam semua situasi tanpa konotasi kasar atau tidak sopan.  
-2. Dalam konteks tertentu, digunakan sebagai awalan (*prefix*) atau akhiran (*suffix*), seperti pada bentuk *tĕrayòn aku* ("milikku").  
-
-**Fungsi Utama**:  
-- Menyatakan subjek atau pelaku dalam kalimat.  
-- Sebagai penanda kepemilikan atau klaim atas sesuatu.  
-
-**Contoh Penggunaan**:  
-1. ***Tĕrayòn aku ku wan bungkus mu***: "Sirihku secara tidak sengaja masuk ke bungkus milikmu."  
-   - Terjemahan: "Aku tanpa sengaja memasukkan kotak sirihku ke dalam bungkusanmu."  
-2. ***Ini gere tĕrayòn aku ku wan sarungé***: "Aku tidak bisa memasukkan pisau ini ke dalam sarungnya."  
-   - Terjemahan: "Pisau ini tidak bisa kumasukkan ke dalam sarungnya."  
-
-**Catatan Tambahan**:  
-- Variasi penggunaan:  
-  - **Naku**: Bentuk singkat dari *aku*, sering digunakan dalam percakapan sehari-hari.  
-  - **Tĕrayòn aku**: Frasa yang menunjukkan kepemilikan, "milikku."  
-- Konteks budaya:  
-  - Penggunaan *aku* mencerminkan nilai kesopanan universal dalam masyarakat Gayo, karena tidak ada pembatasan dalam penggunaannya baik kepada orang tua, muda, atau dalam situasi formal.  
-  - Istilah seperti *bĕrsiayòn-ayònen* menggambarkan interaksi sosial atau konflik antar kelompok dalam masyarakat tradisional.  
-- Sinonim: Tidak ada sinonim langsung dalam bahasa Gayo, tetapi dapat digantikan dengan frasa seperti *diriku* dalam konteks tertentu.  
-- Antonim: **Ngkam** (kamu), **ia** (dia).  
-
----
-
-### Entri Kamus: **Bĕrsiayòn-ayònen**
+### **Bĕrsiayòn-ayònen**
 
 **Salabisasi**: bĕr-si-a-yòn-ay-ò-nen  
 **Kelas kata**: Verba (kata kerja).  
@@ -165,3 +133,10 @@
   - Wanita tua yang menjadi *pĕnayò* sering dihormati karena pengetahuan dan pengalaman mereka dalam teknik pengolahan padi.  
 - Sinonim: **Penggiling padi**, **penumbuk padi**.  
 - Antonim: Tidak ada antonim langsung, tetapi dapat dikontraskan dengan peran modern seperti operator mesin penggilingan padi.  
+
+
+**Catatan**:  
+- Variasi penggunaan:  
+  - **Naku**: Bentuk singkat dari *aku*, sering digunakan dalam percakapan sehari-hari.  
+  - **Nakui**: Menunjukkan klaim atau tuntutan terhadap sesuatu, misalnya *nakui rěta ni pong* ("mengklaim barang (harta) milik orang lain").  
+  - Istilah seperti *bĕrsiakōn* menggambarkan tradisi penyelesaian sengketa melalui metode adat seperti *běrsěnum* (duel bawah air) untuk menentukan siapa yang berhak atas suatu klaim.  
