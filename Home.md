@@ -9,7 +9,11 @@ Kamus ini juga saya maksudkan sebagai salah satu sumber untuk kelengkapan korpus
 
 Seluruh atau sebagian isi kamus ini dapat dimanfaatkan oleh siapa saja dengan atau tanpa izin dari saya, terutama untuk tujuan ilmiah dan penelitian yang berhubungan dengan Gayo.
 
-Semoga Bermanfaat : Zulfikar Ahmad - Aman Dio    
+Semoga Bermanfaat : Zulfikar Ahmad - Aman Dio
+
+Catatan : 
+1. Tidak semua kata dapat difahami, sejauh ini (25/03/2025) untuk kata Bu dan Blu belum dimasukan, saat ini saya tidak pernah mendengar kata tersebut digunakan dalam bahasa Gayo.
+      
 ***
 ### [Kata Pengantar](Kata-Pengantar) - Hazeu
 
