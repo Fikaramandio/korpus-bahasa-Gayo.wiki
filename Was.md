@@ -47,43 +47,12 @@ Digunakan untuk menunjukkan lokasi sesuatu di dalam suatu tempat atau objek tert
 - *Iwas n(i) peti* : Di dalam peti 
 - *Iwas n(i) kampung* :Di dalam kampung
 - *Iwadné* : Di dalamnya.  
-- *Ibōdne ku was ni peti***  
-   Terjemahan: Dia meletakkannya di dalam kist.  
-   Kalimat: *"Ibōdne ku was ni peti."*  
-   Terjemahan: "Dia meletakkannya di dalam kist."
+- *Ibōdne ku was ni peti* : Dia memasukan ke dalam peti
+- *I wetne ari was n peti* : Dia mengambilnya dari dalam peti
 
-#### 5. ***I wetne ari was n peti***  
-   Terjemahan: Dia mengambilnya dari dalam kist.  
-   Kalimat: *"I wetne ari was n peti."*  
-   Terjemahan: "Dia mengambilnya dari dalam kist."
-
----
-
-### Catatan Tambahan:
+**Catatan**:
 - **Variasi Penggunaan**:  
-  - Kata **iwas**, **iwah**, **iwad**, atau **iwan** memiliki makna yang sama, yaitu "di dalam", tetapi variasi ini tergantung pada fonetik atau gaya bahasa daerah tertentu.  
+  - Kata **iwas**, **iwah**, **iwad**, atau **iwan** memiliki makna yang sama, yaitu "di dalam", tetapi variasi ini tergantung pada fonetik atau gaya bahasa.  
   - Bentuk **iwand a** berarti "di antara" atau "selama itu," sering digunakan sebagai kata sambung dalam cerita atau narasi.  
   - Bentuk **iwadné** berarti "di dalamnya," digunakan untuk merujuk pada objek atau tempat sebelumnya yang telah disebutkan.
 
-- **Sinonim**:  
-  - *Di dalam*, *interior*.  
-
-- **Antonim**:  
-  - *Di luar*, *eksterior*.  
-
-- **Konteks Budaya**:  
-  - Penggunaan preposisi ini mencerminkan pentingnya konsep spasial dalam kehidupan masyarakat Gayo, baik itu dalam aktivitas sehari-hari (seperti menyimpan barang di dalam kist) maupun dalam narasi tradisional (seperti penggunaan **iwand a** sebagai kata sambung dalam cerita).  
-  - Frasa seperti *"iwadné"* juga menunjukkan nilai estetika dalam bahasa lisan, sering digunakan untuk memperindah cerita atau pidato.
-
----
-
-### Relevansi untuk NLP dan LLM:
-Entri ini memberikan gambaran mendalam tentang preposisi **iwas** atau **iwan**, termasuk variasi fonetik dan penggunaannya dalam berbagai konteks (lokasi fisik, narasi, dan aktivitas sehari-hari). Informasi ini sangat berguna untuk pelatihan model NLP dan LLM dalam memahami struktur bahasa Gayo yang berkaitan dengan konsep spasial dan narasi lokal. Selain itu, deskripsi budaya membantu model memahami konteks sosial dan linguistik dari kata tersebut.
-
----
-
-### Kesimpulan:
-Preposisi **iwas** atau **iwan** adalah elemen penting dalam bahasa Gayo yang digunakan untuk menunjukkan lokasi di dalam suatu tempat atau objek. Makna dan penggunaannya sangat dipengaruhi oleh konteks, mencerminkan interaksi masyarakat Gayo dengan lingkungan fisik dan narasi tradisional mereka. Pemahaman tentang kata ini penting untuk mempelajari dinamika budaya dan struktur linguistik bahasa Gayo.
-
-**Kesimpulan Akhir**:  
-Preposisi **iwas** atau **iwan** mencerminkan konsep spasial yang mendalam dalam bahasa Gayo, serta peran pentingnya dalam narasi dan aktivitas sehari-hari. Pemahaman mendalam tentang elemen ini penting untuk studi linguistik dan pelestarian warisan budaya.
