@@ -162,113 +162,29 @@ Fungsi awalan ini serupa dengan **me-** dalam bahasa Indonesia modern, yang memb
 3. **Keteraturan dan Peniadaan**: Prefiks ini sering kali tidak digunakan jika kata dasar sudah memiliki awalan lain (misalnya **pě-**, **pěr-**, **pu-**, atau **pěti-**). Namun, pada kata-kata tertentu dengan konsonan awal **l**, **r**, atau nasal, **mĕ-** tetap digunakan.
 
 
-### 1. **Mě- diikuti oleh Konsonan Nasal (ng, nj [y], n, m)**  
-   - Awalan **mě-** membentuk kata kerja aktif yang dimulai dengan konsonan nasal. Namun, **mě-** terkadang hilang atau dilebur, terutama pada kata-kata yang dimulai dengan prefiks tambahan seperti **pě-**, **pěr-**, **pu-**, dan **pěti-**.  
-   - **Mě-** tetap bertahan jika kata dasarnya dimulai dengan **l**, **r**, atau nasal lain yang membuat pelafalan tetap berbeda.  
 
 ### 2. **Contoh Kata dengan dan tanpa Awalan Mě-**  
-   - **(Mě)nangkap** dari *angkap* – *menangkap*.  
-   - **(Mě)nikót** dari *ikòt* – *mengikuti*.  
-   - **(Mě)nulih** dari *ulih* – *memperoleh kembali, mendapatkan*.  
-   - **(Mě)nèlès** dari *èlès* – *menghindar, melesat cepat*.  
-   - **(Mě)nósah** dari *òsah* – *mencoba, berusaha*.  
-   - **Měnei** dari *e* + akhiran *-i* – *memberi*.  
+   - **(Mě)nangkap** dari *angkap* – *ambil/pungut/kumpul*.  
+   - **(Mě)nikót** dari *ikòt* – *ikat*.  
+   - **(Mě)nèlès** dari *èlès* – *sayat*.  
+   - **(Mě)nósah** dari *òsah* – *memberi*.  
+   - **Měnei** dari *e* + akhiran *-i* – *membawa*.  
    - **(Mě)ngukir** dari *ukir* – *mengukir*.  
-   - **(Mě)ngguel** dari *guel* – *menggeliat*.  
-   - **Měngěngah** dari *ngêngah* – *menyela, masuk di tengah*.  
-   - **(Mě)nyangkul** dari *cangkul* – *mencangkul*.  
-   - **(Mě)nacat** atau **(Mě)nyacat** dari *cacat* – *memperbaiki atau memberi tanda*.  
-   - **(Mě)njantar** dari *jantar* – *menyusuri*.  
-   - **Měnyanya** dari *nyanya* – *menyanyi*.  
-   - **(Mě)nòmbang** dari *tòmbang* – *menumbangkan, merobohkan*.  
-   - **(Mě)něnah** dari *těnah* – *menenangkan*.  
+   - **(Mě)ngguel** dari *guel* – *membunyikan*.  
+   - **(Mě)nyangkul** dari *cangkul* – *alat penangkap ikan*.  
+   - **(Mě)njantar** dari *jantar* – *memasak sayur*.  
+   - **Měnyanya** dari *nyanya* – *semakin susah*.   
+   - **(Mě)něnah** dari *těnah* – *memesan*.  
    - **Měrěbus** dari *rěbus* – *merebus*.  
-   - **(Mě)lamut** dari *lambut* – *melunakkan, membuat halus*.  
    - **(Mě)nyabung** dari *sabung* – *bertaruh, beradu*.  
    - **(Mě)ng(h)ukum** dari *hukum* – *menghukum*.  
 
 ### 3. **Kata Dasar Satu Suku Kata dengan Awalan Mě-**  
    Kata dasar satu suku kata sering kali diubah menjadi dua suku kata dengan tambahan bunyi awal *ĕ* yang tidak bertekanan, lalu menerima nasal *n* di depannya:  
-   - **(Mě)něsah** dari *sah* – *menyahkan, memisahkan*.  
-   - **(Mě)nětus** dari *tus* – *meletus*.  
-   - **Měněng(g)ōken** dari *nggōk* + akhiran *-ěn* – *membuat terdengar (menggōk)*.  
-   - **Měněngkipi** dari *ngkip* + akhiran *-i* – *mengintip*.  
-   - **(Mě)němbah** dari *mbah* – *menyembah*.  
-   - **(Mě)nós** dari *tós* – *melempar cepat, melontar*.  
-
-### Kesimpulan  
-Awalan **mě-** berfungsi sebagai prefiks yang sangat produktif dalam bahasa kuno dan berperan penting dalam pembentukan kata kerja aktif dari kata dasar. Pada kata kerja satu suku kata, *mě-* sering ditambahkan dengan nasal *n* atau vokal tambahan *ĕ* agar lebih mudah dilafalkan.  
-
-Awalan ini memiliki kemiripan dengan **me-** dalam bahasa Indonesia modern, yang juga berfungsi untuk membentuk kata kerja aktif seperti *menangkap*, *mengikuti*, *mencangkul*, dan *menyembah*.
-
-### Contoh Penggunaan:
-
-#### 1. ***Mĕnangkap***  
-   Terjemahan: Menangkap.  
-   Kalimat: *"Ia mĕnangkap ikan di sungai."*  
-   Terjemahan: "Dia menangkap ikan di sungai."
-
-#### 2. ***Mĕnikót***  
-   Terjemahan: Mengikat.  
-   Kalimat: *"Anak itu mĕnikót tali."*  
-   Terjemahan: "Anak itu mengikat tali."
-
-#### 3. ***Mĕngukir***  
-   Terjemahan: Mengukir.  
-   Kalimat: *"Pengukir itu mĕngukir kayu menjadi patung."*  
-   Terjemahan: "Pengukir itu mengukir kayu menjadi patung."
-
-#### 4. ***Mĕnyangkul***  
-   Terjemahan: Mencangkul.  
-   Kalimat: *"Petani itu mĕnyangkul tanah."*  
-   Terjemahan: "Petani itu mencangkul tanah."
-
-#### 5. ***Mĕrěbus***  
-   Terjemahan: Merebus.  
-   Kalimat: *"Ibu mĕrěbus air untuk teh."*  
-   Terjemahan: "Ibu merebus air untuk teh."
-
-#### 6. ***Mĕněsah***  
-   Terjemahan: Menyentuh.  
-   Kalimat: *"Tangan anak itu mĕněsah benda panas."*  
-   Terjemahan: "Tangan anak itu menyentuh benda panas."
-
-#### 7. ***Mĕn(h)ukum***  
-   Terjemahan: Menghukum.  
-   Kalimat: *"Hakim mĕn(h)ukum pelaku kejahatan."*  
-   Terjemahan: "Hakim menghukum pelaku kejahatan."
-
----
-
-### Catatan Tambahan:
-- **Variasi Fonetik**:  
-  - Prefiks **mĕ-** sering kali memengaruhi konsonan awal kata dasar, menghasilkan perubahan fonemis. Misalnya:  
-    - *"Mĕnangkap"* dari *"angkap"*.  
-    - *"Mĕngukir"* dari *"ukir"*.  
-    - *"Mĕnyangkul"* dari *"cangkul"*.  
-  - Kata dasar satu suku kata sering kali diperpanjang dengan penambahan vokal **ĕ** sebelum konsonan awal, lalu diikuti oleh neusklank **n**. Misalnya:  
-    - *"Mĕněsah"* dari *"sah"*.  
-    - *"Mĕnětus"* dari *"tus"*.  
-
-- **Peniadaan Prefiks**:  
-  - Prefiks **mĕ-** sering dihilangkan jika kata dasar sudah memiliki awalan lain, seperti **pě-**, **pěr-**, **pu-**, atau **pěti-**.  
-  - Namun, pada kata-kata dengan konsonan awal **l**, **r**, atau nasal, **mĕ-** tetap digunakan.
-
-- **Sinonim dan Alternatif**:  
-  - Dalam beberapa kasus, kata kerja dapat dibentuk tanpa menggunakan **mĕ-**, terutama jika konteks kalimat sudah cukup jelas.  
-
-- **Konteks Budaya**:  
-  - Penggunaan **mĕ-** mencerminkan dinamika bahasa Gayo dalam menggambarkan aktivitas sehari-hari, seperti bertani, memasak, atau berburu. Hal ini menunjukkan pentingnya interaksi manusia dengan lingkungan dalam budaya Gayo.
-
----
-
-### Relevansi untuk NLP dan LLM:
-Entri ini memberikan gambaran mendalam tentang prefiks **mĕ-**, termasuk aturan fonetik dan variasi penggunaannya. Informasi ini sangat berguna untuk pelatihan model NLP dan LLM dalam memahami pola morfologi dan semantik bahasa Gayo. Selain itu, contoh-contoh penggunaan dan variasi fonetik membantu model mengenali struktur bahasa yang kompleks.
-
----
-
-### Kesimpulan:
-Prefiks **mĕ-** adalah elemen penting dalam bahasa Gayo yang digunakan untuk membentuk kata kerja aktif. Fungsinya sangat dipengaruhi oleh struktur fonetik kata dasar dan konteks penggunaan. Dengan mempelajari prefiks ini, kita dapat lebih memahami dinamika bahasa Gayo serta nilai-nilai budaya yang terkandung di dalamnya.  
-
-**Kesimpulan Akhir**:  
-Prefiks **mĕ-** mencerminkan fleksibilitas dan keragaman bahasa Gayo dalam menggambarkan aktivitas manusia. Pemahaman mendalam tentang elemen ini penting untuk studi linguistik dan pelestarian budaya lokal.
+   - **(Mě)něsah** dari *sah* – *mencuci*.  
+   - **(Mě)nětus** dari *tus* – *memotong*.  
+   - **Měněng(g)ōken** dari *nggōk* + akhiran *-ěn* – *meng iya-kan (menggōk)*.  
+   - **Měněngkipi** dari *ngkip* + akhiran *-i* – *mememnuhi*.  
+   - **(Mě)němbah** dari *mbah* – *membawa*.  
+   - **(Mě)nós** dari *tós* – *membuat
+   
