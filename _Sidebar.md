@@ -80,10 +80,7 @@
   <ul>
     <li><a href="Blum">Blum</a></li>
   </ul>
- <ul>
-   <li><a href="Bulang">Bulang</a></li>
- </ul>
- <ul>
+  <ul>
    <details>
         <summary><a href="Boh">Boh</a></summary>
         <ul>
@@ -93,6 +90,9 @@
         </ul>
       </details>
  <ul>
+   <li><a href="Bu">Bu</a></li>
+ </ul>
+<ul>
    <li><a href="Bulang">Bulang</a></li>
  </ul>
  </details>
