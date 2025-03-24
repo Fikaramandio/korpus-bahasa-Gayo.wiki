@@ -2,13 +2,54 @@
 
 **Salabisasi** : bu  
 
-**Kelas kata**  : Konjungsi  
+**Kelas kata**  : Partikel (menunjukkan keinginan, keharusan, atau konsesi)  
 
 **Makna**  
 Kata yang menunjukkan keinginan, keharusan, atau konsekuensi dalam suatu konteks. Dapat diterjemahkan sebagai "supaya," "agar," "biar," atau "harus" 
 
 **Fungsi Utama**  
 Digunakan untuk menyatakan niat, harapan, atau kebutuhan agar sesuatu terjadi. Kata ini sering muncul dalam kalimat perintah, permintaan, atau ungkapan keinginan.
+
+**Contoh Penggunaan**:  
+- ***Bu ara tura hé běsilō pèngku ibèrikō*** Haruslah ada sekarang uang saya kamu bayar - Kamu harus membayar sekarang uang saya 
+
+kamu membayar uangku sekarang).  
+- ***Bu lanjut mi umurmu, bumurah mi arijěkim u*** (Semoga umurmu panjang dan rezekimu lancar).  
+- ***Bu maté mi kō*** (Biarlah kamu mati – sebagai bentuk kutukan).  
+**Catatan Tambahan**:  
+- Kata ***bu*** memiliki variasi seperti ***be*** atau ***bě***, yang digunakan tergantung konteks dan dialek.  
+- Dalam budaya Gayo, kata ini sering digunakan dalam doa, harapan, atau bahkan kutukan, mencerminkan nilai-nilai lokal yang kuat terkait dengan keinginan dan keharusan.  
+
+---
+
+**Salabisasi**: *bu-ara*  
+**Kelas kata**: Frasa (gabungan partikel dan kata kerja).  
+**Makna**: Harus ada, harus terjadi.  
+**Fungsi Utama**: Menekankan keharusan atau kepastian suatu tindakan atau kejadian.  
+**Contoh Penggunaan**:  
+- ***Bu-ara kō kasé ku ini, nti lěgih*** (Kamu harus datang ke sini nanti, tanpa gagal).  
+- ***Bu-ara tura hé běsilō pèngku ibèrikō*** (Kamu harus membayar uangku sekarang).  
+**Catatan Tambahan**:  
+- Frasa ini sering digunakan dalam konteks yang lebih formal atau tegas.  
+
+---
+
+**Salabisasi**: *buuren*  
+**Kelas kata**: Verba (kata kerja).  
+**Makna**: Harus terjadi, pasti terjadi.  
+**Fungsi Utama**: Menyatakan kepastian atau keharusan suatu kejadian.  
+**Contoh Penggunaan**:  
+- ***Buuren mi kire lō 'ni, umengku kring*** (Pasti akan hujan hari ini, sawahku sudah kering).  
+**Catatan Tambahan**:  
+- Kata ini sering digunakan dalam konteks alam atau kejadian yang dianggap tak terelakkan.  
+
+---
+
+Dengan format ini, korpus untuk pelatihan model NLP dan LLM dapat dibangun dengan mempertimbangkan variasi penggunaan kata, konteks budaya, dan nilai-nilai lokal yang terkait.
+
+
+
+
 
 **Contoh**  
 1. ***Bu ara tura hé běsilō pèngku ibèrikō***  
