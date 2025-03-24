@@ -346,6 +346,9 @@
 <details>
   <summary>M</summary>
   <ul>
+    <li><a href="Majelis">Majelis</a></li>
+  </ul>
+  <ul>
     <li><a href="Mana">Mana</a></li>
   </ul>
   <ul>
