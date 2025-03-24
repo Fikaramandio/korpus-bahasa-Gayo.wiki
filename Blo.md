@@ -4,35 +4,20 @@
 
 **Kelas kata** : Nomina  
 
-**Makna** : ; Sirih, yaitu tanaman merambat yang sering digunakan dalam budaya Gayo untuk berbagai keperluan, seperti upacara adat, konsumsi (pruim), atau simbolisasi.  
+**Makna** : Sirih, yaitu tanaman merambat yang sering digunakan dalam budaya Gayo untuk berbagai keperluan, seperti upacara adat, konsumsi, atau simbolisasi.  
 
-#### Fungsi Utama  
+***Fungsi Utama***  
 Digunakan untuk merujuk pada tanaman sirih secara umum, bagian-bagiannya (batang, daun), serta jenis-jenis sirih tertentu. Kata ini juga memiliki makna kultural dalam konteks ritual dan adat istiadat.
 
----
 
-### Subentri Terkait
 
-#### 1. **_Batang ni blō_**  
-- **Salabisasi**: ba-tang ni blō  
-- **Kelas kata**: Nomina  
-- **Makna**: Batang tanaman sirih.  
-- **Fungsi Utama**: Merujuk pada batang tanaman sirih yang menjadi media tumbuhnya daun dan cabang.  
+- **_Batang ni blō_** : Batang tanaman sirih.  
 
----
+-  **_Ulung ni blō_ / _ulung_** : Daun sirih yang tumbuh di batang utama atau cabang-cabang tanaman sirih.  ***Ulung krakap*** Daun yang tumbuh di batang muda, ***Ulung rudang*** atau ***ulung jěróh*** (Gayo Lues) Daun yang tumbuh di cabang samping.  
 
-#### 2. **_Ulung ni blō_ / _ulung_**  
-- **Salabisasi**: u-lung ni blō / u-lung  
-- **Kelas kata**: Nomina  
-- **Makna**: Daun sirih yang tumbuh di batang utama atau cabang-cabang tanaman sirih.  
-- **Fungsi Utama**: Digunakan untuk merujuk pada daun sirih secara spesifik, tergantung lokasi pertumbuhannya.  
-- **Catatan Tambahan**:  
-  - ***Ulung krakap***: Daun yang tumbuh di batang muda.  
-  - ***Ulung rudang*** atau ***ulung jěróh*** (Gayo Lues): Daun yang tumbuh di cabang samping.  
 
----
 
-#### 3. **Jenis-Jenis Sirih**  
+### **Jenis-Jenis Sirih**  
 Berikut adalah variasi jenis sirih dalam bahasa Gayo:
 
 | **Nama Jenis Sirih** | **Arti dalam Bahasa Indonesia** | **Keterangan** |
@@ -45,9 +30,9 @@ Berikut adalah variasi jenis sirih dalam bahasa Gayo:
 | **Blō rang**         | Sirih rang                      | Disebut juga **blō lawang** di Gayo Lues. |
 | **Blō tō** atau **blō kòlak** | Sirih tō/kòlak           | Jenis sirih yang dianggap baik. |
 
----
 
-#### 4. **Ukuran dan Pengelompokan Daun Sirih**  
+**Ukuran dan Pengelompokan Daun Sirih**  
+
 - **Blō sara rèbèk (rèsèk)**  
   - **Makna**: Setengah lembar daun sirih.  
   - **Fungsi Utama**: Digunakan dalam konteks pengukuran atau penyiapan daun sirih untuk pruim.  
