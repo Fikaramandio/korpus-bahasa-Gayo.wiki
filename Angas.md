@@ -68,156 +68,25 @@ Berikut adalah daftar bahan-bahan yang termasuk dalam **_angas_**:
 - **_Nge itós sěger mangas_** :  sudah disiapkan perlengakpan bersirih untuk satu kali kunyah 
 
 - **_Sěger mangas_**: Sekali mengunyah sirih (mangas).  
-- **_N(d)òn mangas_**: Dua kali mengunyah sirih.  
-- **_Ntulōn mangas_**: Tiga kali mengunyah sirih.  
+- **_N(d)òn mangas_**: Dua kali mangas  
+- **_Ntulōn mangas_**: Tiga kali mangas
+
 - **Fungsi Utama**: Digunakan sebagai satuan waktu atau jarak dalam kehidupan sehari-hari.  
-- **Catatan Tambahan**:  
-  - Mirip dengan istilah Jawa **_sapanginang, rong panginang_**, frasa ini mencerminkan budaya yang menggunakan aktivitas mengunyah sirih sebagai referensi waktu atau jarak.  
-- **Contoh Penggunaan**:  
-  - ***Sěger mangas nge sawah***  
-    *Dalam waktu yang dibutuhkan untuk satu kali mengunyah sirih, dia sudah sampai di sawah.*  
+frasa ini mencerminkan budaya yang menggunakan aktivitas mengunyah sirih sebagai referensi waktu atau jarak.  
 
----
+- ***Sěger mangas nge sawah*** : jarak yang ditempuh selama satu kali mengunyah sirih 
 
-#### 6. **_Mangas tasak_**  
-- **Salabisasi**: ma-ngas ta-sak  
-- **Kelas kata**: Nomina  
-- **Makna**: Sirih pruim yang telah disiapkan, siap untuk digunakan.  
-- **Fungsi Utama**: Merujuk pada sirih pruim yang telah diracik dan siap dikunyah.  
-- **Contoh Penggunaan**:  
-  - ***Tòskō pé mangas tasak běrdue-puluh e kén sělěpahku blōh***  
-    *Siapkan dua puluh sirih pruim untuk bekal perjalananku.*  
+-  **_Mangas tasak_** : Sirih siap saji 
 
----
+- ***Tòskō pé mangas tasak běrdue-puluh e kén sělěpahku blōh*** : Siapkan dua puluh sirih untuk bekal perjalananku
 
-#### 7. **_Renjel wé mangas_**  
-- **Salabisasi**: ren-jel wé ma-ngas  
-- **Kelas kata**: Verba  
-- **Makna**: "Lalu dia pergi mengunyah sirih."  
-- **Fungsi Utama**: Menunjukkan tindakan pergi untuk mengunyah sirih, sering kali sebagai bagian dari rutinitas harian.  
-- **Contoh Penggunaan**:  
-  - ***Renjel wé mangas***  
-    *Lalu dia pergi mengunyah sirih.*  
+- **_Nge kuangasen (m)angasmu sara, sara mi nge kuangasi jamu sō bédné_** : Sebagian perlengkapan bersirih mu sudah kusiapkan (siap saji), sebagian lainnya kusiapkan untuk para tamu di sana."  
 
----
+- **_Aku nangasné angasmu sine_** ; Saya yang mempersiapkan sirih mu tadi 
 
-#### 8. **_Aku malé mangas_**  
-- **Salabisasi**: a-ku ma-lé ma-ngas  
-- **Kelas kata**: Verba  
-- **Makna**: "Saya ingin mengunyah sirih."  
-- **Fungsi Utama**: Menyatakan keinginan untuk mengunyah sirih.  
-- **Contoh Penggunaan**:  
-  - ***Aku malé mangas***  
-    *Saya ingin mengunyah sirih.*  
+- **_Mpĕlangasi (of ntangasi) jamu_** : Memberikan sirih kepada para tamu untuk dikunyah."  
 
----
-
-#### 9. **_Angas, vervoegd (aangas)_**  
-- **Salabisasi**: an-gas, ver-voegd (aan-gas)  
-- **Kelas kata**: Verba  
-- **Makna**: Menggunakan sesuatu bersama dengan sirih pruim.  
-- **Fungsi Utama**: Menunjukkan tindakan menggunakan sirih pruim sebagai medium untuk mengonsumsi obat atau bahan lainnya.  
-- **Contoh Penggunaan**:  
-  - ***Waké iangasé urum mangas***  
-    *Dia menggunakan obatnya bersama dengan sirih pruim (misalnya untuk menutupi rasa pahit).*  
-
----
-
-### Catatan Tambahan
-
-1. **Konteks Budaya**:  
-   - Mengunyah sirih (**_mangas_**) adalah aktivitas yang sangat penting dalam budaya Gayo. Selain sebagai kebiasaan sehari-hari, aktivitas ini juga memiliki nilai sosial dan spiritual, terutama dalam acara adat seperti penyambutan tamu, pernikahan, dan pertemuan formal.  
-   - Satuan waktu atau jarak berbasis aktivitas mengunyah sirih mencerminkan integrasi budaya dengan kehidupan sehari-hari.  
-
-2. **Variasi Regional**:  
-   - Beberapa komponen sirih pruim mungkin berbeda antar wilayah, tetapi ritual mengunyah sirih tetap menjadi elemen universal dalam budaya Gayo.  
-
-3. **Nilai Simbolis**:  
-   - Sirih pruim (**_mangas_**) melambangkan keramah-tamahan, kesopanan, dan kebersamaan. Proses menyiapkan dan mengunyah sirih sering kali menjadi simbol hubungan sosial yang harmonis.  
-
-4. **Peribahasa Terkait**:  
-   - Ungkapan seperti **_dělé pědih iangaskō blō_** (*Enam lembar daun sirih digunakan untuk satu sirih pruim*) dapat digunakan sebagai sindiran terhadap seseorang yang boros atau berlebihan.  
-
----
-
-### Contoh Penggunaan dalam Kalimat
-
-1. ***Ósah kō mangasku blōh***  
-   *Berikan saya bahan-bahan sirih untuk dikunyah selama perjalanan.*  
-
-2. ***Nge itós sěger mangas***  
-   *Dia menyiapkan satu sirih pruim.*  
-
-3. ***Sěger mangas nge sawah***  
-   *Dalam waktu yang dibutuhkan untuk satu kali mengunyah sirih, dia sudah sampai di sawah.*  
-
-4. ***Waké iangasé urum mangas***  
-   *Dia menggunakan obatnya bersama dengan sirih pruim.*  
-
-5. ***Aku malé mangas***  
-   *Saya ingin mengunyah sirih.*  
-
----
-
-D### Entri Kamus: **_angas_** dan Turunan (Lanjutan)
-
----
-
-#### Salabisasi  
-an-gas  
-
-#### Kelas kata  
-Nomina, Verba (dalam bentuk turunan)
-
----
-
-### Subentri Terkait
-
-#### 1. **_Nge kuangasen (m)angasmu_**  
-- **Salabisasi**: nge ku-an-ga-sen (ma-ngas)-mu  
-- **Kelas kata**: Frasa Verba  
-- **Makna**: "Saya telah menghabiskan persediaan sirih kamu."  
-- **Fungsi Utama**: Digunakan untuk menyatakan bahwa seseorang telah menggunakan habis bahan-bahan sirih milik orang lain.  
-- **Contoh Penggunaan**:  
-  - ***Nge kuangasen (m)angasmu***  
-    *Saya telah menghabiskan persediaan sirih kamu.*  
-
----
-
-#### 2. **_Nge kuangasen (m)angasmu sara, sara mi nge kuangasi jamu sō bédné_**  
-- **Salabisasi**: nge ku-an-ga-sen (ma-ngas)-mu sa-ra, sa-ra mi nge ku-an-ga-si ja-mu sō béd-né  
-- **Kelas kata**: Frasa Verba  
-- **Makna**: "Sebagian dari persediaan sirihmu telah saya gunakan sendiri, sebagian lagi saya bagikan kepada para tamu di sana."  
-- **Fungsi Utama**: Menunjukkan pembagian penggunaan sirih antara diri sendiri dan orang lain.  
-- **Contoh Penggunaan**:  
-  - ***Nge kuangasen (m)angasmu sara, sara mi nge kuangasi jamu sō bédné***  
-    *Sebagian dari persediaan sirihmu telah saya gunakan sendiri, sebagian lagi saya bagikan kepada para tamu di sana.*  
-
----
-
-#### 3. **_Aku nangasné angasmu sine_**  
-- **Salabisasi**: a-ku na-ngas-né an-gas-mu si-ne  
-- **Kelas kata**: Verba  
-- **Makna**: "Saya telah menggunakan sirihmu yang tadi."  
-- **Fungsi Utama**: Menyatakan bahwa seseorang telah mengonsumsi sirih pruim dari bahan yang disediakan oleh orang lain.  
-- **Contoh Penggunaan**:  
-  - ***Aku nangasné angasmu sine***  
-    *Saya telah menggunakan sirihmu yang tadi.*  
-
----
-
-#### 4. **_Mpĕlangasi (of ntangasi) jamu_**  
-- **Salabisasi**: mpĕ-lan-ga-si (of nta-ngas-i) ja-mu  
-- **Kelas kata**: Verba  
-- **Makna**: "Memberikan sirih kepada para tamu untuk dikunyah."  
-- **Fungsi Utama**: Menunjukkan tindakan memberikan sirih kepada para tamu sebagai bentuk keramah-tamahan.  
-- **Contoh Penggunaan**:  
-  - ***Ipětangasié pětěri sine, nta mangas***  
-    *Dia memberikan sirih kepada putri tersebut, lalu dia mengunyahnya.*  
-
----
-
-#### 5. **_Bungkusmu nge kupĕtangasen ku pòlan_**  
+- **_Bungkusmu nge kupĕtangasen ku pòlan_** ; Bekal mu sudah kulengkapi  
 - **Salabisasi**: bung-kus-mu nge ku-pĕ-tan-gas-en ku pò-lan  
 - **Kelas kata**: Frasa Verba  
 - **Makna**: "Dari kain sirihmu, saya telah memberikan sirih kepada N."  
