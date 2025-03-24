@@ -18,7 +18,7 @@
  
  -  ***Nahma tĕraku***: Kewibawaan ku  
 
-- ***belo tĕr[ayò](./Ayo#ayo)n aku [ku](./Ku#1) wan bungkus mu***: "Sirihku secara tidak sengaja masuk ke bungkus milikmu"
+- ***[belo](./Blo#blo) tĕr[ayò](./Ayo#ayo)n aku [ku](./Ku#1) wan bungkus mu***: "Sirihku secara tidak sengaja masuk ke bungkus milikmu"
 
 - ***[luju](./Luju#luju) Ini gere tĕr[ayò](./Ayo#ayo)n aku ku wan sarungé***: "Aku tidak bisa memasukkan pisau ini ke dalam sarungnya."
 
