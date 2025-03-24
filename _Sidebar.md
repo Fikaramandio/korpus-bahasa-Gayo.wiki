@@ -75,6 +75,9 @@
     <li><a href="Blenye">Blenye</a></li>
   </ul>
   <ul>
+    <li><a href="Blo">Blo</a></li>
+  </ul>
+  <ul>
     <li><a href="Bloh">Bloh</a></li>
   </ul>
   <ul>
@@ -89,9 +92,6 @@
           <li><a href="#3">3</a></li>
         </ul>
       </details>
- <ul>
-   <li><a href="Bu">Bu</a></li>
- </ul>
 <ul>
    <li><a href="Bulang">Bulang</a></li>
  </ul>
