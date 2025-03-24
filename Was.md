@@ -13,70 +13,41 @@ Nomina (kata benda).
 - Arti: Bagian dalam, isi dalam, atau bagian terdalam dari sesuatu. Dalam bahasa Indonesia, dapat diterjemahkan sebagai "bagian dalam" atau "interior".  
 
 **Fungsi Utama**:
-Digunakan untuk merujuk pada bagian dalam suatu tempat, seperti rumah (*umah*), kampung (*kampung*), atau hutan (*woud*). Kata ini sering digunakan untuk menunjukkan pergerakan atau lokasi di dalam suatu area.
+Digunakan untuk merujuk pada bagian dalam suatu tempat, seperti rumah (*umah*), kampung (*kampung*), atau hutan (*uten*). Kata ini sering digunakan untuk menunjukkan pergerakan atau lokasi di dalam suatu area.
 
-#### Contoh Penggunaan:
-1. ***Nge sawah aku ku Kebayakan, tape gere aku ku was***  
-   Kalimat: *"Nge sawah aku ku Kebayakan, tape gere aku ku was."*  
-   Terjemahan: "Saya pernah ke Kebayakan, tetapi tidak masuk ke dalam kampung."
+**Contoh** :
+- ***Nge sawah aku ku Kebayakan, tape gere aku ku was***  : Sudah sampai saya  ke Kebayakan, tetapi tidak masuk (ke dalam kampung)"
 
-2. ***Ntah kite ku was***  
-   Kalimat: *"Ntah kite ku was."*  
-   Terjemahan:  
-   - "Mari kita masuk ke dalam rumah."  
-   - "Mari kita masuk ke dalam kampung."  
-   - "Mari kita pergi ke hutan besok." (dalam konteks mencari getah atau melakukan perjalanan).
+- ***Ntah kite ku was*** : "Mari kita masuk ke dalam rumah (kampung)" 
 
-3. ***Kite ku was lang***  
-   Kalimat: *"Kite ku was lang."*  
-   Terjemahan: "Mari kita pergi ke hutan besok."
+- ***Kite ku was lang*** : kita pergi ke dalam (hutan) besok"
 
----
+**Catatan** 
+- **Variasi Penggunaan** : Kata **was** memiliki makna fleksibel tergantung pada konteksnya. Misalnya:  
+- Jika merujuk pada rumah (*umah*), **was** berarti bagian dalam rumah, termasuk ruang tengah (*sěrambi*) dan area sekitarnya (*atas rindung*).  
+- Jika merujuk pada kampung (*kampoeng*), **was** berarti area dalam kampung.  
+- Jika merujuk pada hutan (*uten*), **was** berarti area dalam hutan, sering dikaitkan dengan aktivitas seperti mencari getah (*gĕtah*).  
 
-### Catatan Tambahan:
-- **Variasi Penggunaan**:  
-  - Kata **was** memiliki makna fleksibel tergantung pada konteksnya. Misalnya:  
-    - Jika merujuk pada rumah (*umah*), **was** berarti bagian dalam rumah, termasuk ruang tengah (*sěrambi*) dan area sekitarnya (*atas rindung*).  
-    - Jika merujuk pada kampung (*kampoeng*), **was** berarti area dalam kampung.  
-    - Jika merujuk pada hutan (*woud*), **was** berarti area dalam hutan, sering dikaitkan dengan aktivitas seperti mencari getah (*gĕtah*).  
+### *I was* atau *Iwan*
 
-### Entri Kamus: **I WAS** atau **IWAN**
-
-#### Salabisasi:
+**Salabisasi**:
 *i-was* | *i-wan*
 
-#### Kelas Kata:
+**Kelas Kata**:
 Preposisi (kata depan).
 
----
 
-### 1. **Makna sebagai Preposisi**:
-- **Preposisi**:  
-  - Arti: "Di dalam" atau "binnen in". Dalam bahasa Indonesia, dapat diterjemahkan sebagai "di dalam" atau "pada bagian dalam".  
+**Makna** :
+Di dalam atau pada bagian dalam  
 
-#### Fungsi Utama:
-Digunakan untuk menunjukkan lokasi sesuatu di dalam suatu tempat atau objek tertentu, seperti kampung (*kampung*), kist (*peti*), atau hutan (*woud*). Kata ini sering digunakan dalam konteks spasial dan naratif.
+**Fungsi Utama**:
+Digunakan untuk menunjukkan lokasi sesuatu di dalam suatu tempat atau objek tertentu, seperti kampung, hutan. Kata ini sering digunakan dalam konteks spasial dan naratif.
 
----
-
-### Contoh Penggunaan:
-
-#### 1. ***Iwas n(i) peti***  
-   Terjemahan: Di dalam kist.  
-   Kalimat: *"Iwas n(i) peti."*  
-   Terjemahan: "Di dalam kist."
-
-#### 2. ***Iwas n(i) kampung***  
-   Terjemahan: Di dalam kampung.  
-   Kalimat: *"Iwas n(i) kampung."*  
-   Terjemahan: "Di dalam kampung."
-
-#### 3. ***Iwadné***  
-   Terjemahan: Di dalamnya.  
-   Kalimat: *"Wadn a kèdah (a)."*  
-   Terjemahan: "Di dalamnya, begitu kata mereka (sebagai penghubung cerita)."
-
-#### 4. ***Ibōdne ku was ni peti***  
+**Contoh**
+- *Iwas n(i) peti* : Di dalam peti 
+- *Iwas n(i) kampung* :Di dalam kampung
+- *Iwadné* : Di dalamnya.  
+- *Ibōdne ku was ni peti***  
    Terjemahan: Dia meletakkannya di dalam kist.  
    Kalimat: *"Ibōdne ku was ni peti."*  
    Terjemahan: "Dia meletakkannya di dalam kist."
