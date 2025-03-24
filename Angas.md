@@ -104,34 +104,40 @@ frasa ini mencerminkan budaya yang menggunakan aktivitas mengunyah sirih sebagai
 
 - **_Angasan_** : Nama sebuah perkampungan yang termasuk wilayah Pěnósan.  
 
-
-### Catatan Tambahan
-
-1. **Konteks Budaya**:  
-   - Aktivitas seperti **_běrsiangasen_** (saling memberikan sirih) mencerminkan nilai-nilai keramah-tamahan, kesopanan, dan kebersamaan dalam budaya Gayo.  
-   - Sirih sering digunakan sebagai medium komunikasi sosial, baik dalam acara formal maupun pertemuan sehari-hari.  
-
-2. **Nilai Simbolis**:  
-   - Sirih (**_angas_**) melambangkan hubungan sosial yang harmonis. Proses memberikan sirih kepada tamu atau sesama anggota masyarakat menjadi simbol penghormatan dan keakraban.  
-
-3. **Peribahasa Terkait**:  
-   - Ungkapan seperti **_puanga(s)-angas wé ku bungkuste_** dapat digunakan sebagai sindiran terhadap seseorang yang bergantung pada orang lain meskipun memiliki kemampuan atau sumber daya sendiri.  
-
 ---
 
-### Contoh Penggunaan dalam Kalimat
+### Ringkasan Definisi Kata **_anggas_** dan Variannya
 
-1. ***Nge kuangasen (m)angasmu***  
-   *Saya telah menghabiskan persediaan sirih kamu.*  
+**1. Anggas (Nomina)**  
+- **Makna**: Segala sesuatu yang diperlukan untuk bersirih, termasuk daun sirih (**_blō_**), kapur (**_kapur_**), pinang (**_pinang_**), tembakau (**_bakō_**), dan bahan tambahan lainnya seperti gambir (**_kacu_**) atau kulit kayu konyèl (**_kònyèl_**).  
+- **Fungsi Utama**: Digunakan untuk merujuk pada komponen-komponen sirih pruim dalam konteks ritual adat, keramah-tamahan, atau kehidupan sehari-hari.  
+- **Konteks Budaya**: bersirih memiliki nilai sosial, spiritual, dan simbolis dalam budaya Gayo, sering digunakan dalam acara adat seperti pernikahan, penyambutan tamu, atau pertemuan formal.
 
-2. ***Nge bĕrangasen bédné jamu e***  
-   *Ketika semua tamu bersama-sama mengunyah sirih.*  
+**2. Mangas (Verba/Nomina)**  
+- **Makna**:  
+  - **nomina**: Sama dengan **_anggas_**, yaitu bahan-bahan sirih pruim.  
+  - **verba**: Mengunyah sirih, termasuk proses menyiapkan dan mengonsumsinya.  
+- **Fungsi Utama**: Menunjukkan aktivitas mengunyah sirih sebagai bagian dari rutinitas harian atau ritual adat.
 
-3. ***Běrsiangasen of bĕrsiagas-angasen***  
-   *Saling memberikan sirih satu sama lain.*  
+**3. Anggasen/Angasen (Verba)**  
+- **Makna**: Menggunakan atau menghabiskan persediaan sirih 
 
-4. ***Gere tĕrangasi aku jamue, dělé tu***  
-   *Saya tidak bisa memberikan sirih kepada para tamu karena jumlahnya terlalu banyak.*  
+- **Fungsi Utama**: Menunjukkan tindakan menggunakan bahan sirih secara pribadi atau membagikannya kepada orang lain.  
 
-5. ***Datòk òya pěrangas (puangas) pědih, rōa pědi mbèh sěrělō mangas***  
-   *Kakek tua itu sangat suka mengunyah sirih; dalam sehari, dia bisa menghabiskan dua ikatan daun sirih.*  
+**4. Mpĕlangasi/Ntangasi (Verba)**  
+- **Makna**: Memberikan sirih kepada para tamu untuk dikunyah.  
+- **Fungsi Utama**: Menunjukkan keramah-tamahan dengan memberikan sirih kepada tamu sebagai bentuk penghormatan.  
+
+**5. Běrsiangasen/Bĕrsiagas-angasen (Verba)**  
+- **Makna**: Saling memberikan sirih satu sama lain sebagai bentuk kesopanan saat bertemu atau berkunjung.  
+- **Fungsi Utama**: Menunjukkan praktik saling memberikan sirih sebagai simbol hubungan baik dan keramah-tamahan.  
+
+**6. Těrangas (Verba)**  
+- **Makna**: Tanpa sengaja menggunakan bahan tertentu dalam sirih.  
+- **Fungsi Utama**: Menunjukkan kesalahan dalam proses menyiapkan sirih pruim.  
+
+**7. Puanga(s)-angas (Verba)**  
+- **Makna**: Melakukan *mangas* berulang-ulang
+
+**8. Angasan (Nomina)**  
+- **Makna**: Nama sebuah perkampungan yang termasuk wilayah Pěnósan.
