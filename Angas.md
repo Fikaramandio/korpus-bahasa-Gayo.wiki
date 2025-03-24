@@ -86,92 +86,24 @@ frasa ini mencerminkan budaya yang menggunakan aktivitas mengunyah sirih sebagai
 
 - **_Mpĕlangasi (of ntangasi) jamu_** : Memberikan sirih kepada para tamu untuk dikunyah."  
 
-- **_Bungkusmu nge kupĕtangasen ku pòlan_** ; Bekal mu sudah kulengkapi  
-- **Salabisasi**: bung-kus-mu nge ku-pĕ-tan-gas-en ku pò-lan  
-- **Kelas kata**: Frasa Verba  
-- **Makna**: "Dari kain sirihmu, saya telah memberikan sirih kepada N."  
-- **Fungsi Utama**: Menggambarkan tindakan mengambil sirih dari kain pembungkusnya untuk diberikan kepada seseorang.  
-- **Contoh Penggunaan**:  
-  - ***Bungkusmu nge kupĕtangasen ku pòlan***  
-    *Dari kain sirihmu, saya telah memberikan sirih kepada N.*  
+- **_Bungkusmu nge kupĕtangasen ku pòlan_** ; Bekal mu sudah kulengkapi dengan sirih dan kutitip ke polan
 
----
+- **_Nge bĕrangasen bédné jamu e_**  : semua tamu sudah mengunyah sirih 
 
-#### 6. **_Nge bĕrangasen bédné jamu e_**  
-- **Salabisasi**: nge bĕr-an-gas-en béd-né ja-mu e  
-- **Kelas kata**: Verba  
-- **Makna**: "Ketika semua tamu bersama-sama mengunyah sirih."  
-- **Fungsi Utama**: Menunjukkan aktivitas kolektif para tamu dalam mengunyah sirih, sering kali sebagai bagian dari ritual atau acara adat.  
-- **Contoh Penggunaan**:  
-  - ***Nge bĕrangasen bédné jamu e***  
-    *Ketika semua tamu bersama-sama mengunyah sirih.*  
+- **_Běrsiangasen_** atau **_bĕrsiagas-angasen_** : "Saling memberikan sirih satu sama lain" (sebagai bentuk keramah-tamahan saat bertemu atau berkunjung).  
 
----
+- **_Těrangas aku pinang mude_** : tanpa sengaja menggunakan pinang muda dalam sirih saya."  
 
-#### 7. **_Běrsiangasen of bĕrsiagas-angasen_**  
-- **Salabisasi**: běr-si-a-gas-en of bĕr-si-a-gas-an-gas-en  
-- **Kelas kata**: Verba  
-- **Makna**: "Saling memberikan sirih satu sama lain" (sebagai bentuk keramah-tamahan saat bertemu atau berkunjung).  
-- **Fungsi Utama**: Menunjukkan praktik saling memberikan sirih sebagai simbol kesopanan dan hubungan baik.  
-- **Contoh Penggunaan**:  
-  - ***Běrsiangasen of bĕrsiagas-angasen***  
-    *Saling memberikan sirih satu sama lain.*  
+-  **_Gere tĕrangasi aku jamue, dělé tu_** : Tidak mampu saya menyediakan sirih untuk tamu, terlalu banyak tamunya
 
----
+- **_Puanga(s)-angas wé ku bungkuste, bungkus dirie ara_** : Setiap kali hendak bersirih dia selau mengambil sirih dari bungkus kita, padahal dia juga punya sirih sindiri
 
-#### 8. **_Těrangas aku pinang mide_**  
-- **Salabisasi**: těr-an-gas a-ku pi-nang mi-de  
-- **Kelas kata**: Verba  
-- **Makna**: "Saya tanpa sengaja menggunakan pinang mide dalam sirih pruim saya."  
-- **Fungsi Utama**: Menunjukkan kesalahan atau kelalaian dalam proses menyiapkan sirih pruim.  
-- **Contoh Penggunaan**:  
-  - ***Těrangas aku pinang mide***  
-    *Saya tanpa sengaja menggunakan pinang mide dalam sirih pruim saya.*  
+- **_Datòk òya pěrangas (puangas) pědih, rōa pědi mbèh sěrělō mangas (of iangasné)_**  : "Kakek tua itu sangat suka mengunyah sirih; dalam sehari, dia bisa menghabiskan dua *pedi*."
 
----
+**Catatan** : 1 pedi = 2 susun, 1 susun = 22 lembar daun sirih, jadi 1 Pedi = 44 lembar daun sirih
 
-#### 9. **_Gere tĕrangasi aku jamue, dělé tu_**  
-- **Salabisasi**: ge-re těr-an-ga-si a-ku ja-mu-e, dě-lé tu  
-- **Kelas kata**: Frasa Verba  
-- **Makna**: "Saya tidak bisa memberikan sirih kepada para tamu karena jumlahnya terlalu banyak."  
-- **Fungsi Utama**: Menunjukkan ketidakmampuan untuk memenuhi permintaan sirih dari para tamu karena keterbatasan persediaan.  
-- **Contoh Penggunaan**:  
-  - ***Gere tĕrangasi aku jamue, dělé tu***  
-    *Saya tidak bisa memberikan sirih kepada para tamu karena jumlahnya terlalu banyak.*  
+- **_Angasan_** : Nama sebuah perkampungan yang termasuk wilayah Pěnósan.  
 
----
-
-#### 10. **_Puanga(s)-angas wé ku bungkuste, bungkus dirie ara_**  
-- **Salabisasi**: pu-an-gas-an-gas wé ku bung-kus-te, bung-kus di-rie a-ra  
-- **Kelas kata**: Frasa Verba  
-- **Makna**: "Dia terus mengambil sirih dari kantong sirih kami, padahal dia punya kantong sirih sendiri!"  
-- **Fungsi Utama**: Menggambarkan situasi di mana seseorang menggunakan barang milik orang lain meskipun memiliki barang yang sama.  
-- **Contoh Penggunaan**:  
-  - ***Puanga(s)-angas wé ku bungkuste, bungkus dirie ara***  
-    *Dia terus mengambil sirih dari kantong sirih kami, padahal dia punya kantong sirih sendiri!*  
-
----
-
-#### 11. **_Datòk òya pěrangas (puangas) pědih, rōa pědi mbèh sěrělō mangas (of iangasné)_**  
-- **Salabisasi**: da-tòk ò-ya pěr-an-gas (pu-an-gas) pě-di-h, rōa pě-di mbèh sě-rě-lō ma-ngas (of i-an-gas-né)  
-- **Kelas kata**: Frasa Verba  
-- **Makna**: "Kakek tua itu sangat suka mengunyah sirih; dalam sehari, dia bisa menghabiskan dua ikatan daun sirih."  
-- **Fungsi Utama**: Menunjukkan kebiasaan berlebihan dalam mengunyah sirih.  
-- **Contoh Penggunaan**:  
-  - ***Datòk òya pěrangas (puangas) pědih, rōa pědi mbèh sěrělō mangas (of iangasné)***  
-    *Kakek tua itu sangat suka mengunyah sirih; dalam sehari, dia bisa menghabiskan dua ikatan daun sirih.*  
-
----
-
-#### 12. **_Angasan_**  
-- **Salabisasi**: an-gas-an  
-- **Kelas kata**: Nomina  
-- **Makna**: Nama sebuah perkampungan kecil yang termasuk wilayah desa Pěnósan.  
-- **Fungsi Utama**: Merujuk pada nama tempat tertentu dalam konteks geografis.  
-- **Catatan Tambahan**:  
-  - Kata ini merupakan nama lokasi, bukan terkait dengan aktivitas sirih secara langsung.  
-
----
 
 ### Catatan Tambahan
 
