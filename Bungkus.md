@@ -29,7 +29,3 @@
 - ***Nge kupĕtangasen ku pòlan bungkusmu*** : sudah kusiapkan semua perlatan bersirih mu dalam *bungkus* ku titip pada polan
 
 - ***Puanga(s)-angas wé ku bungkuste, bungkus dirie ara***  : Dia terus mengambil sirih dari kantong sirih kami, padahal dia punya kantong sirih sendiri!
-
-
-**_Bungkus_** adalah kain sirih persegi yang digunakan untuk menyimpan bahan-bahan sirih dan memiliki peran penting dalam kehidupan sosial dan budaya masyarakat Gayo. Selain fungsi praktisnya, **_bungkus_** juga melambangkan nilai-nilai kesopanan, keramah-tamahan, dan status sosial. Dalam interaksi sosial, **_bungkus_** menjadi alat komunikasi nonverbal yang memperkuat hubungan antarindividu.  
-
