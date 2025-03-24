@@ -7,71 +7,30 @@
 Verba (kata kerja).
 
 
-### 1. **Makna sebagai Verba**:
+1. **Makna sebagai Verba**:
 - **Verba**:  
-  - Arti: Menjual barang-barang dagangan secara keliling, khususnya di kampung-kampung. Barang yang dijajakan bisa berupa *upuh*, *bĕnang*,*kacu*, beras (*oros*), atau getah (*glang*).  
+  - Arti: Menjual barang-barang dagangan secara keliling, khususnya di kampung-kampung. Barang yang dijajakan bisa berupa *upuh*, *bĕnang*,*kacu*,*bahru*, atau *glang*.  
 
-#### Fungsi Utama:
+**Fungsi Utama**:
 Digunakan untuk menggambarkan aktivitas jualan keliling, terutama dalam konteks perdagangan tradisional masyarakat Gayo.
 
-#### Contoh Penggunaan:
-1. ***Mĕmĕkat***  
-   Kalimat: *"Ia mĕmĕkat oepoeh di kampoeng."*  
-   Terjemahan: "Dia menjual kain secara keliling di kampung."
+1. **MÈKAT** – Bentuk Dasar  
+   - **Makna**: Menawarkan barang dagangan keliling, atau *meronda barang dagangan* di kampung-kampung.
+   - Contoh:  
+     - *Mĕkat upuh jĕjep kampung* – *Menawarkan kain di seluruh kampung.  
+     - *Mĕkatenkō pé upuh ku ini* – *Tolong jualkan kain ku ini 
+     - *Kampung óya pĕmĕkaten ku* – *Kampung itu tempat ku berjualan*  
 
-2. ***Mĕkat oepoeh djĕdjöp kampoeng***  
-   Kalimat: *"Mĕkat oepoeh djĕdjöp kampoeng."*  
-   Terjemahan: "Menjual kain di setiap kampung."
+2. **Mĕmĕkat** – Bentuk Verbal Terbentuk  
+   - Bentuk ini digunakan untuk menyatakan aktivitas berjualan atau menjajakan barang.  
 
-3. ***Mĕkatönkō pé oepoeh koe ini***  
-   Kalimat: *"Mĕkatönkō pé oepoeh koe ini, koe osah pĕnajah moe lang sō."*  
-   Terjemahan: "Coba jualkan kain-kain ini, nanti aku akan memberimu imbalan."
+3. **Mĕnĕkat** – Barang Dagangan  
+   - **Mĕnĕkat** mengacu pada *barang yang dijual* atau *yang ditawarkan keliling* oleh pedagang.  
+   - Contoh:  
+     - *Mĕnĕkat ni urang Gayo* – *Barang dagangan orang Gayo.*  
+     
+**Perubahan Tradisional**:  
+Teks ini juga menyebutkan bahwa pada masa lalu (sekitar 50-60 tahun sebelumnya), pedagang yang membawa barang dari wilayah pesisir hanya menjualnya di rumah mereka sendiri. Namun, kemudian berkembanglah praktik berjualan keliling, terutama untuk produk seperti kain (*oepoeh*) dan benang (*bĕnang*).
 
-4. ***Kampoeng ója pĕmĕkatön koe***  
-   Kalimat: *"Kampoeng ója pĕmĕkatön koe."*  
-   Terjemahan: "Di kampung itu, saya rutin menjajakan dagangan."
-
----
-
-### 2. **Makna sebagai Nomina**:
-- **Nomina**:  
-  - Bentuk: *mĕnĕkat*.  
-  - Arti: Barang dagangan atau produk yang ditawarkan untuk dijual.  
-
-#### Fungsi Utama:
-Digunakan untuk menyebut barang-barang dagangan yang dijual oleh pedagang keliling, seperti kain (*oepoeh*), benang (*bĕnang*), tembakau (*bakō*), kerbau (*kōrō*), kuda (*koedö*), dan getah (*gĕtah*).
-
-#### Contoh Penggunaan:
-1. ***Mĕnĕkat ni oerang Gajö***  
-   Kalimat: *"Mĕnĕkat ni oerang Gajö: bakō, kōrō, koedö, gĕtah."*  
-   Terjemahan: "Barang dagangan orang Gayo adalah: tembakau, kerbau, kuda, dan getah."
-
----
-
-### Catatan Tambahan:
-- **Variasi Penggunaan**:  
-  - Kata ini memiliki dua bentuk verba: *mĕmĕkat* (dengan awalan **mĕ-**) dan *mĕkat* (tanpa awalan tambahan). Keduanya digunakan bergantung pada konteks fonetik atau gaya bahasa.  
-  - Dalam konteks modern, aktivitas *mĕkat* lebih jarang dilakukan dibandingkan masa lalu, terutama sejak perkembangan pasar-pasar tetap.
-
-- **Sinonim**:  
-  - *Berjualan*, *menjual keliling*.  
-
-- **Antonim**:  
-  - Tidak ada antonim langsung, namun lawan maknanya dapat dinyatakan dengan kata seperti *"tidak berdagang"*.
-
-- **Konteks Budaya**:  
-  - Aktivitas *mĕkat* mencerminkan sistem perdagangan tradisional masyarakat Gayo, di mana pedagang membawa barang dagangan ke kampung-kampung untuk menjangkau konsumen. Barang-barang yang dijual sering kali merupakan hasil pertanian atau kerajinan lokal.  
-  - Pada masa lalu, pedagang dari Gayo juga membawa komoditas seperti tembakau (*bakō*), kerbau (*kōrō*), dan getah (*gĕtah*) ke wilayah Aceh untuk diperdagangkan.
-
----
-
-### Relevansi untuk NLP dan LLM:
-Entri ini memberikan gambaran mendalam tentang kata **mèkat**, termasuk variasi makna dan penggunaannya dalam berbagai konteks (perdagangan keliling dan barang dagangan). Informasi ini sangat berguna untuk pelatihan model NLP dan LLM dalam memahami kosakata bahasa Gayo yang berkaitan dengan ekonomi tradisional dan budaya lokal. Selain itu, deskripsi budaya membantu model memahami konteks sosial dan historis dari kata tersebut.
-
----
-
-### Kesimpulan:
-Kata **mèkat** adalah verba yang merujuk pada aktivitas menjual barang dagangan secara keliling, serta nomina yang merujuk pada barang dagangan itu sendiri. Kata ini mencerminkan sistem perdagangan tradisional masyarakat Gayo, di mana interaksi antara pedagang dan konsumen terjadi secara langsung di kampung-kampung. Pemahaman tentang kata ini penting untuk mempelajari dinamika ekonomi dan budaya masyarakat Gayo, baik pada masa lalu maupun saat ini.
-
-**Kesimpulan Akhir**:  
-Kata **mèkat** adalah contoh bagaimana bahasa Gayo merepresentasikan praktik ekonomi tradisional dalam struktur verbal dan nominalnya. Pemahaman mendalam tentang elemen ini penting untuk studi linguistik dan pelestarian warisan budaya.
+### Kesimpulan:  
+Kata **mèkat** dan bentuk turunannya mencerminkan tradisi ekonomi masyarakat Aceh, di mana perdagangan tidak hanya dilakukan di pasar atau di satu tempat tetap, tetapi juga secara keliling, dengan pedagang menawarkan barang langsung kepada masyarakat di kampung-kampung. Ini menunjukkan sistem ekonomi tradisional yang berbasis pada perdagangan hasil bumi dan kerajinan tangan.
