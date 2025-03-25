@@ -33,5 +33,4 @@ Digunakan untuk merujuk pada pajak atau hasil yang dikenakan atas pengumpulan pr
 ### Kesimpulan:
 Kata *wasil* adalah nomina yang merujuk pada pajak atau hasil yang dikenakan atas produk hutan tertentu, seperti gading, tanduk badak, dan getah. Makna dan penggunaannya sangat dipengaruhi oleh konteks ekonomi dan budaya masyarakat Gayo. Pemahaman tentang kata ini penting untuk mempelajari dinamika ekonomi tradisional dan struktur kekuasaan lokal dalam masyarakat Gayo.
 
-**Kesimpulan Akhir**:  
 Kata *wasil* mencerminkan konsep pajak dan hasil yang mendalam dalam bahasa Gayo, serta peran pentingnya dalam sistem ekonomi tradisional. Pemahaman mendalam tentang elemen ini penting untuk studi linguistik dan pelestarian warisan budaya.
