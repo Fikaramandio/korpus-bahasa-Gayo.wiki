@@ -6,29 +6,16 @@
 **Kelas Kata**:
 Nomina (kata benda).
 
-**Makna** : Pajak, hasil, atau pendapatan yang diperoleh dari sumber daya alam tertentu, seperti produk hutan. Dalam bahasa Indonesia, dapat diterjemahkan sebagai "pajak", "hasil", atau "upeti".  
+**Makna** : Pajak, hasil, atau pendapatan yang diperoleh dari sumber daya alam tertentu, seperti produk hutan. 
 
-#### Fungsi Utama:
-Digunakan untuk merujuk pada pajak atau hasil yang dikenakan atas pengumpulan produk hutan oleh orang asing (*vreemden*) atau non-saudara (*niet-saudörö’s*) di wilayah tertentu. Kata ini juga mencakup rincian jenis pajak berdasarkan produk tertentu, seperti gading (*gading*), tanduk badak (*rhinoceroshoorns*), dan getah (*gětah*).
+**Fungsi Utama** :
+Digunakan untuk merujuk pada pajak atau hasil yang dikenakan atas pengumpulan produk hutan oleh orang asing atau ***non-sudere*** di wilayah tertentu. Kata ini juga mencakup rincian jenis pajak berdasarkan produk tertentu, seperti gading (*gading*), tanduk badak, dan getah (*gětah*).
 
----
+- ***Wasil ni gětah pudaha i wadni sěpikul opat aré"*** : Pajak/retribusi untuk getah dulunya, 4 aré per pikul
 
-### Contoh Penggunaan:
+- ***Wasil ni sumbu, sara ringgit sara ulu"*** : Pajak untuk tanduk badak adalah satu ringgit  per kepala (ekor)
 
-#### 1. ***Wasil ni gětah***  
-   Terjemahan: Pajak untuk getah.  
-   Kalimat: *"Wasil ni gětah poedaha i wadni sěpikoel opat aré."*  
-   Terjemahan: "Pajak untuk getah dulunya adalah 4 aré per pikoel."
-
-#### 2. ***Wasil ni soemboe***  
-   Terjemahan: Pajak untuk tanduk badak.  
-   Kalimat: *"Wasil ni soemboe, sara ringgit sara oeloe."*  
-   Terjemahan: "Pajak untuk tanduk badak adalah satu dollar per pasang."
-
-#### 3. ***Wasil ni gading***  
-   Terjemahan: Pajak untuk gading.  
-   Kalimat: *"Wasil ni gading, röa ringgit sara oeloe."*  
-   Terjemahan: "Pajak untuk gading adalah dua dollar per pasang."
+- ***Wasil ni gading, röa ringgit sara ulu***  :  Pajak untuk gading adalah dua tinggit per pasang."
 
 #### 4. ***Berwasil toerah gading***  
    Terjemahan: Anda harus membayar pajak untuk gading.  
