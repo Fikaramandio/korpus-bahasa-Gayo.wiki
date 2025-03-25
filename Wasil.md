@@ -15,37 +15,20 @@ Digunakan untuk merujuk pada pajak atau hasil yang dikenakan atas pengumpulan pr
 
 - ***Wasil ni sumbu, sara ringgit sara ulu"*** : Pajak untuk tanduk badak adalah satu ringgit  per kepala (ekor)
 
-- ***Wasil ni gading, röa ringgit sara ulu***  :  Pajak untuk gading adalah dua tinggit per pasang."
+- ***Wasil ni gading, röa ringgit sara ulu***  :  Pajak untuk gading adalah dua tinggit per pasang
 
-#### 4. ***Berwasil toerah gading***  
-   Terjemahan: Anda harus membayar pajak untuk gading.  
-   Kalimat: *"Berwasil toerah gading, ikö görö běrwasil gör ilon těrmöi ko."*  
-   Terjemahan: "Anda harus membayar pajak untuk gading sebelum membawanya."
+- ***Berwasil toerah gading, ike gere běrwasil ger ilon těrmei ko*** : Gading wajib pajak, jika belum dibayar tidak boleh di bawa
 
----
 
-### Catatan Tambahan:
-- **Variasi Penggunaan**:  
-  - Bentuk *wasil* sering digunakan dalam konteks pajak tradisional, sedangkan bentuk turunan seperti *wasili* atau *n(oe)wasili* menunjukkan aktivitas terkait pembayaran pajak.  
+**Catatan** :
+  - Bentuk *wasil* sering digunakan dalam konteks pajak tradisional, sedangkan bentuk turunan seperti *wasili* atau *n(u)wasili* menunjukkan aktivitas terkait pembayaran pajak.  
   - Frasa seperti *"wasil ni gětah"* menunjukkan spesifikasi pajak berdasarkan produk tertentu, seperti getah, gading, atau tanduk badak.
 
-- **Sinonim**:  
-  - *Pajak*, *hasil*, *upeti*.  
-
-- **Antonim**:  
-  - Tidak ada antonim langsung, namun lawan maknanya dapat dinyatakan dengan kata seperti *"bebas pajak"*.
-
 - **Konteks Budaya**:  
-  - Sistem pajak *wasil* mencerminkan struktur ekonomi tradisional masyarakat Gayo, di mana kepala wilayah (*Kĕdjoeroen*) memungut upeti atas produk hutan yang dikumpulkan di wilayahnya.  
+  - Sistem pajak *wasil* mencerminkan struktur ekonomi tradisional masyarakat Gayo, di mana kepala wilayah (*Kĕjurun*) memungut upeti atas produk hutan yang dikumpulkan di wilayahnya.  
   - Produk seperti gading, tanduk badak, dan getah memiliki nilai ekonomis tinggi, sehingga pajak atas barang-barang ini menjadi sumber pendapatan penting bagi penguasa lokal.  
-  - Frasa seperti *"wasili saudorö diri e pe"* menunjukkan bahwa bahkan anggota kelompok sendiri (*saudörö*) tidak luput dari kewajiban membayar pajak.
+  - Frasa seperti *"wasili saudere diri e pe"* menunjukkan bahwa bahkan anggota kelompok sendiri (*saudere*) tidak luput dari kewajiban membayar pajak.
 
----
-
-### Relevansi untuk NLP dan LLM:
-Entri ini memberikan gambaran mendalam tentang kata *wasil*, termasuk variasi makna dan penggunaannya dalam konteks pajak tradisional. Informasi ini sangat berguna untuk pelatihan model NLP dan LLM dalam memahami kosakata bahasa Gayo yang berkaitan dengan sistem ekonomi dan budaya lokal. Selain itu, deskripsi budaya membantu model memahami konteks sosial dan historis dari kata tersebut.
-
----
 
 ### Kesimpulan:
 Kata *wasil* adalah nomina yang merujuk pada pajak atau hasil yang dikenakan atas produk hutan tertentu, seperti gading, tanduk badak, dan getah. Makna dan penggunaannya sangat dipengaruhi oleh konteks ekonomi dan budaya masyarakat Gayo. Pemahaman tentang kata ini penting untuk mempelajari dinamika ekonomi tradisional dan struktur kekuasaan lokal dalam masyarakat Gayo.
