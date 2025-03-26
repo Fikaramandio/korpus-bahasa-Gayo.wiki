@@ -26,24 +26,15 @@ Kata *usur* digunakan untuk mendeskripsikan berbagai jenis pajak atau pungutan y
 
 **Contoh**
 
-1. ***Kĕjurun si opat usure ku reje Acéh*** – Empat Kĕjurun wajib membayar upeti kepada Sultan Aceh.  
+***Kĕjurun si opat usure ku reje Acéh*** – Empat Kĕjurun wajib membayar upeti kepada Sultan Aceh.  
 note : Secara tradisional, pajak ini harus dibayarkan setiap 3 tahun sekali, tetapi dalam praktiknya lebih sering dikumpulkan setiap sekitar 10 tahun  
 
-2. ***Usur kĕblat ku baba n laki-laki*** – Honorarium pernikahan dibayarkan oleh ayah mempelai laki-laki.  
-   *Terjemahan*: Biaya pernikahan dibayarkan oleh ayah mempelai laki-laki kepada pemimpin adat.  
 
-3. ***Usur ku bol opium*** – Pajak atas bola opium.  
-   *Terjemahan*: Pajak yang dikenakan pada penjualan opium di tingkat ritel.  
-
----
-
-### **Catatan Tambahan**
+**Catatan Tambahan**
 
 - **Sinonim**:  
-  - Untuk makna pajak: *wasil*, *edet*.  
+  - Untuk makna pajak: *[wasil](./Wasil#wasil)*, *[edet](./Edet#edet)*.  
   - Untuk makna upeti: *upeti*, *kontribusi*.  
-
-- **Antonim**: Tidak ada antonim langsung karena *usur* adalah konsep integral dalam sistem ekonomi dan adat. Namun, pelanggaran pembayaran *usur* dapat dianggap sebagai tindakan melawan aturan adat (*kurang edep*).  
 
 - **Variasi Penggunaan**:  
   - *Nusuri*: Bentuk verba yang berarti "memungut pajak" atau "mengenakan upeti." Contoh: ***Reje nusuri urum saudereé*** – Pemimpin adat memungut pajak dari rakyatnya.  
@@ -51,59 +42,3 @@ note : Secara tradisional, pajak ini harus dibayarkan setiap 3 tahun sekali, tet
 
 - **Konteks Budaya**:  
   - Sistem *usur* mencerminkan relasi kekuasaan antara masyarakat Gayo dengan pemimpin lokal maupun pihak luar seperti Aceh atau kolonial. Pajak ini tidak hanya berfungsi sebagai sumber pendapatan tetapi juga sebagai alat kontrol sosial dan politik. Misalnya, pembayaran *usur* kepada Sultan Aceh menunjukkan loyalitas dan hubungan hierarkis antara Gayo dan Aceh.  
-
-- **Konteks Korpus NLP/LLM**:  
-  - Kata *usur* sering muncul dalam teks-teks historis, ekonomi, atau adat yang mendokumentasikan praktik-praktik tradisional. Model NLP dapat menggunakan variasi penggunaan seperti *nusuri*, *iusuri*, dan konteks spesifik lainnya untuk memahami dinamika ekonomi, politik, dan budaya dalam masyarakat Gayo.  
-
----
-
-### **Entri Kamus: NUSURI**
-
----
-
-**Salabisasi**: nu-su-ri  
-**Kelas kata**: Verba  
-
-**Makna**: Memungut pajak, mengenakan upeti, atau menagih pembayaran sesuai dengan ketentuan adat atau sistem ekonomi.
-
-**Fungsi Utama**:  
-Verba ini digunakan untuk menjelaskan tindakan konkret seseorang, biasanya pemimpin adat (*reje*) atau otoritas tertentu, dalam memungut pajak atau menagih upeti dari masyarakat atau pihak-pihak terkait.
-
-**Contoh Penggunaan**:  
-1. ***Reje nusuri urum saudereé*** – Pemimpin adat memungut pajak dari rakyatnya.  
-   *Terjemahan*: Pemimpin adat mengenakan pajak kepada anggota sukunya.  
-
-2. ***Kĕjurun nusuri usur ku reje Atjéh*** – Kĕjurun memungut upeti untuk Sultan Aceh.  
-   *Terjemahan*: Kepala wilayah Gayo memungut pajak untuk diserahkan kepada Sultan Aceh.  
-
-**Catatan Tambahan**:  
-- **Sinonim**: Mengenakan pajak, menagih, memungut.  
-- **Konteks Budaya**: Tindakan *nusuri* mencerminkan tanggung jawab pemimpin adat dalam menjaga sistem ekonomi tradisional dan menjalin hubungan dengan pihak luar seperti Aceh.  
-
----
-
-### **Entri Kamus: IUSURI**
-
----
-
-**Salabisasi**: i-u-su-ri  
-**Kelas kata**: Verba  
-
-**Makna**: Memberlakukan pajak atau menagih upeti dari seseorang atau kelompok tertentu.
-
-**Fungsi Utama**:  
-Kata ini digunakan untuk menggambarkan tindakan pemimpin adat atau otoritas tertentu dalam memberlakukan pajak atau menagih upeti sesuai dengan ketentuan adat atau sistem ekonomi.
-
-**Contoh Penggunaan**:  
-1. ***Reje iusuri usur ku urum saudereé*** – Pemimpin adat menagih pajak dari rakyatnya.  
-   *Terjemahan*: Pemimpin adat memberlakukan pajak kepada anggota sukunya.  
-
-2. ***Kĕjurun iusuri usur ku reje Atjéh*** – Kĕjurun menagih upeti untuk Sultan Aceh.  
-   *Terjemahan*: Kepala wilayah Gayo menagih pajak untuk diserahkan kepada Sultan Aceh.  
-
-**Catatan Tambahan**:  
-- **Konteks Budaya**: Frasa ini sering digunakan dalam konteks ekonomi tradisional atau hubungan politik antara Gayo dan pihak luar seperti Aceh.  
-
----
-
-Dengan format ini, entri kamus dapat digunakan untuk pelatihan model NLP/LLM serta dokumentasi linguistik dan budaya bahasa Gayo.
