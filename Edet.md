@@ -41,51 +41,20 @@ Istilah *edet* digunakan untuk mendeskripsikan berbagai konsep yang berkaitan de
   - *Nedeti*: Bentuk verba yang berarti "menerapkan atau menjalankan aturan adat." Contoh: ***Gere iedeti*** – Dia melaksanakan adat.  
   - *Iedetié*: Frasa yang berarti "memungut pajak adat."  
 
+**Catatan** :
+1. Bea cukai atau pajak ekspor yang dipungut di kantor pajak Aceh atas barang yang dibawa orang Gayo ke Aceh, seperti:
+ - Kerbau (1 Ringgit per ekor)
 
+ - Tembakau (tarif tidak disebutkan)
 
-### **Entri Kamus: NEDETI**
+2. Pajak atas hasil hutan yang dipungut oleh kepala adat Gayo dari barang yang dikumpulkan oleh orang luar (bukan saudara masyarakat dalam kampung setempat), seperti:
 
----
+- Getah (10 atau 15 ringgit per pikul)
 
-**Salabisasi**: ne-de-ti  
-**Kelas kata**: Verba  
+- Gading gajah (2 ringgit per pasang)
 
-**Makna**: Menerapkan, menjalankan, atau memungut pajak adat (*edet*).
+- Cula badak (2 ringgit per pasang)
 
-**Fungsi Utama**:  
-Verba ini digunakan untuk menjelaskan tindakan konkret seseorang, biasanya pemimpin adat, dalam melaksanakan aturan adat atau memungut pajak atas hasil hutan sesuai dengan ketentuan *edet*.
+- Rotan (10% dari hasil)
 
-**Contoh Penggunaan**:  
-1. ***Gere nedeti saudereé*** – Dia menerapkan aturan adat kepada rakyatnya.  
-   *Terjemahan*: Dia menjalankan aturan adat kepada anggota sukunya.  
-2. ***Pĕngulu nedeti urum Pĕtiambang*** – Para Pengulu memungut pajak adat untuk Kĕjurun Pĕtiambang.  
-   *Terjemahan*: Para pemimpin adat memungut pajak adat dan membaginya dengan Kĕjurun Pĕtiambang.  
-
-**Catatan Tambahan**:  
-- **Sinonim**: Menjalankan, menerapkan, memungut.  
-- **Konteks Budaya**: Tindakan *nedeti* mencerminkan tanggung jawab pemimpin adat dalam menjaga keberlanjutan sistem adat dan mengelola sumber daya alam.  
-
----
-
-### **Entri Kamus: IEDETIÉ**
-
----
-
-**Salabisasi**: ie-de-tié  
-**Kelas kata**: Verba  
-
-**Makna**: Memungut pajak adat atau memberlakukan aturan adat terhadap seseorang atau kelompok.
-
-**Fungsi Utama**:  
-Kata ini digunakan untuk menggambarkan tindakan pemimpin adat dalam memungut pajak atau menjalankan aturan adat terhadap anggota masyarakat atau pihak luar.
-
-**Contoh Penggunaan**:  
-1. ***Gere iedetié saudereé*** – Dia memungut pajak adat dari rakyatnya.  
-   *Terjemahan*: Dia memberlakukan aturan adat kepada anggota sukunya.  
-
-**Catatan Tambahan**:  
-- **Konteks Budaya**: Frasa ini sering digunakan dalam konteks ekonomi tradisional, seperti pengelolaan hasil hutan atau barang-barang ekspor.  
-
----
-
-Dengan format ini, entri kamus dapat digunakan untuk pelatihan model NLP/LLM serta dokumentasi linguistik dan budaya bahasa Gayo.
+- Lilin (10% dari hasil)
