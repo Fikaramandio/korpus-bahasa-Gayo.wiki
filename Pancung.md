@@ -52,14 +52,14 @@ Berikut adalah tabel perbandingan pajak dari lima kata yang disebutkan (*Wasil*,
    - *[Upet](./Upet#1)* unik karena terkait dengan aktivitas sosial informal, seperti perjudian dan pernikahan.
 
 2. **Objek Pajak**:  
-   - Objek pajak bervariasi, mulai dari hasil hutan (*[wasil](./Wasil#wasil)*, *[pancung alas](./Pancung#pancung)*), barang dagangan (*mĕjélis](./Majelis#mejelis)*), hingga aktivitas sosial (*[Upet](./Upet#1)*).  
-   - Tembakau (*mĕjélis](./Majelis#mejelis)*) dan rotan (*[pancung alas](./Pancung#pancung)*) adalah contoh komoditas penting dalam perdagangan antarwilayah.
+   - Objek pajak bervariasi, mulai dari hasil hutan (*[wasil](./Wasil#wasil)*, *[pancung alas](./Pancung#pancung)*), barang dagangan (*[mĕjélis](./Majelis#mejelis)*), hingga aktivitas sosial (*[Upet](./Upet#1)*).  
+   - Tembakau (*[mĕjélis](./Majelis#mejelis)*) dan rotan (*[pancung alas](./Pancung#pancung)*) adalah contoh komoditas penting dalam perdagangan antarwilayah.
 
 3. **Pihak yang Memungut**:  
    - Pemimpin adat (*reje*, *kĕjurun*) memainkan peran besar dalam memungut pajak lokal seperti *wasil* dan *pancung alas*.  
-   - Pihak luar seperti Sultan Aceh (*[usur](./Usur#usur)*) dan menara bea cukai Aceh (*mĕjélis*) juga memiliki hak untuk memungut pajak, mencerminkan hubungan hierarkis dan ekonomi antara Gayo dan Aceh.
+   - Pihak luar seperti Sultan Aceh (*[usur](./Usur#usur)*) dan menara bea cukai Aceh (*[mĕjélis](./Majelis#mejelis)*) juga memiliki hak untuk memungut pajak, mencerminkan hubungan hierarkis dan ekonomi antara Gayo dan Aceh.
 
 4. **Konteks Budaya/Ekonomi**:  
-   - Pajak seperti *wasil* dan *pancung alas* mencerminkan nilai-nilai adat dan keberlanjutan lingkungan.  
-   - *[usur](./Usur#usur)* dan *mĕjélis* menunjukkan dinamika politik dan ekonomi antara Gayo dan Aceh, termasuk loyalitas dan kontrol ekonomi.  
+   - Pajak seperti *[wasil](./Wasil#wasil)* dan *[pancung alas](./Pancung#pancung)* mencerminkan nilai-nilai adat dan keberlanjutan lingkungan.  
+   - *[usur](./Usur#usur)* dan *[mĕjélis](./Majelis#mejelis)* menunjukkan dinamika politik dan ekonomi antara Gayo dan Aceh, termasuk loyalitas dan kontrol ekonomi.  
    - *Upet* menggambarkan adaptasi sistem adat terhadap aktivitas sosial yang tidak selalu sesuai dengan norma agama, tetapi tetap diakui dalam masyarakat.
