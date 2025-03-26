@@ -27,7 +27,7 @@ Kata *usur* digunakan untuk mendeskripsikan berbagai jenis pajak atau pungutan y
 **Contoh**
 
 1. ***Kĕjurun si opat usure ku reje Acéh*** – Empat Kĕjurun wajib membayar upeti kepada Sultan Aceh.  
-  
+note : Secara tradisional, pajak ini harus dibayarkan setiap 3 tahun sekali, tetapi dalam praktiknya lebih sering dikumpulkan setiap sekitar 10 tahun  
 
 2. ***Usur kĕblat ku baba n laki-laki*** – Honorarium pernikahan dibayarkan oleh ayah mempelai laki-laki.  
    *Terjemahan*: Biaya pernikahan dibayarkan oleh ayah mempelai laki-laki kepada pemimpin adat.  
