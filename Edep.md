@@ -29,29 +29,7 @@
 1. ***Ike gere mupĕnedep kune nedepi jamu*** – Jika tidak ada apa pun (seperti sirih pinang atau makanan) untuk menjamu tamu, bagaimana bisa menunjukkan kesopanan?  
 atau  Bagaimana mungkin seseorang dapat menunjukkan rasa hormat jika tidak ada sarana untuk melakukannya?  
 
-
-**Entri Kamus: KURANG EDEP**
-
 ---
 
-**Salabisasi**: ku-rang e-dep  
-**Kelas kata**: Adjektiva  
+### 2
 
-**Makna**: Kurang sopan, kurang menunjukkan rasa hormat atau kesopanan dalam tindakan atau perkataan.
-
-**Fungsi Utama**: Kata ini digunakan untuk mengkritik seseorang yang tidak mematuhi norma kesopanan atau tidak memberikan perlakuan yang layak kepada orang lain.
-
-**Contoh Penggunaan**:  
-1. ***Kurang edep*** – Tidak sopan.  
-   *Terjemahan*: Tidak cukup menunjukkan rasa hormat atau kesopanan.  
-
-**Catatan Tambahan**:  
-- **Antonim**: Sopan, hormat, *edep*.  
-- **Konteks Budaya**: Istilah ini sering digunakan untuk mengingatkan seseorang akan pentingnya menjaga norma kesopanan dalam interaksi sosial. Pelanggaran terhadap *edep* dapat menyebabkan konflik sosial atau penilaian negatif dari masyarakat.  
-
-**Konteks Korpus NLP/LLM**:  
-*Kurang edep* sering muncul dalam dialog atau narasi yang menggambarkan konflik sosial atau pelanggaran norma. Model NLP dapat menggunakan istilah ini untuk memahami dinamika sosial dalam masyarakat Gayo serta implikasi dari pelanggaran norma kesopanan.  
-
---- 
-
-Dengan format ini, entri kamus dapat digunakan untuk pelatihan model NLP/LLM serta dokumentasi budaya dan linguistik bahasa Gayo.
