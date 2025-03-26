@@ -12,23 +12,22 @@
    - Dalam konteks pernikahan, *usur* adalah biaya yang harus dibayarkan oleh ayah mempelai laki-laki kepada pemimpin adat (*reje*) dari pihak mempelai perempuan sebesar 1-2 dollar (ringgit).
 
 3. **Pajak ekspor kerbau**:  
-   - *Usur* juga dapat merujuk pada pajak impor atau ekspor yang dikenakan di menara bea cukai Aceh atas kerbau yang diekspor dari Gayo ke Aceh. Pajak ini kadang disebut juga sebagai *edet* 
+   - *Usur* juga dapat merujuk pada pajak impor atau ekspor yang dikenakan di menara bea cukai Aceh atas kerbau yang diekspor dari Gayo ke Aceh. Pajak ini kadang disebut juga sebagai *[edet](./Edet#edet)* 
 
 4. **Upeti kepada Sultan Aceh**:  
    - Menurut tradisi lisan, *usur* adalah pajak yang wajib dibayar oleh masyarakat Gayo kepada Sultan Aceh. Upeti ini biasanya dibayarkan dalam bentuk uang dan dikumpulkan oleh empat Kĕjurun (kepala wilayah) Gayo.
 
 5. **Pajak penjualan opium**:  
-   - Dalam konteks ekonomi kolonial, *usur* juga digunakan untuk merujuk pada pajak penjualan opium di tingkat ritel, yaitu satu dollar per bola opium.
+   - Dalam konteks ekonomi kolonial, *usur* juga digunakan untuk merujuk pada pajak penjualan opium di tingkat ritel, yaitu satu dollar (ringgit) per bal opium.
 
 **Fungsi Utama**:  
 Kata *usur* digunakan untuk mendeskripsikan berbagai jenis pajak atau pungutan yang berkaitan dengan sistem ekonomi, adat, dan politik dalam masyarakat Gayo. Kata ini mencerminkan hubungan antara masyarakat lokal dengan pemimpin adat serta pihak luar seperti Aceh atau kolonial.
 
----
 
-### **Contoh Penggunaan**
+**Contoh**
 
-1. ***Kĕjurun si ispat usure ku reje Atjéh*** – Empat Kĕjurun wajib membayar upeti kepada Sultan Aceh.  
-   *Terjemahan*: Keempat kepala wilayah Gayo wajib membayar pajak kepada Sultan Aceh.  
+1. ***Kĕjurun si opat usure ku reje Acéh*** – Empat Kĕjurun wajib membayar upeti kepada Sultan Aceh.  
+  
 
 2. ***Usur kĕblat ku baba n laki-laki*** – Honorarium pernikahan dibayarkan oleh ayah mempelai laki-laki.  
    *Terjemahan*: Biaya pernikahan dibayarkan oleh ayah mempelai laki-laki kepada pemimpin adat.  
