@@ -13,22 +13,10 @@
 - ***Jĕròh pĕdih edepé*** – Dia sangat sopan
 
 - ***Kurang edep*** – Kurang sopan.  
-   *Terjemahan*: Tidak cukup menunjukkan rasa hormat atau kesopanan dalam tindakannya.  
 
-**Catatan Tambahan**:  
-- **Sinonim**: Hormat, tata krama, adab.  
-- **Antonim**: Kasar, tidak sopan (*kurang edep*).  
-- **Variasi Penggunaan**: Dalam bentuk verba, kata ini dapat ditemukan sebagai *(mĕ)nedep* atau *nyedep*, yang berarti "melakukan tindakan dengan sopan" atau "menerima tamu sesuai aturan etika." Contoh: ***Jĕreh le iedep jamu*** – Terimalah tamu dengan baik (supaya mereka tidak merasa tersinggung).  
-- **Konteks Budaya**: *Edep* memiliki peran penting dalam kehidupan sosial masyarakat Gayo, di mana menjaga hubungan harmonis dengan tamu adalah nilai utama. Tamu yang datang sering kali dihormati dengan menyuguhkan sirih pinang, makanan, atau hewan ternak seperti ayam atau kambing. Ketidakhadiran suguhan ini dapat dianggap sebagai pelanggaran terhadap norma *edep*.  
 
-**Konteks Korpus NLP/LLM**:  
-Kata *edep* dapat ditemukan dalam variasi dialek lokal Gayo, meskipun maknanya tetap konsisten. Penggunaan kata ini sering kali muncul dalam teks-teks yang berkaitan dengan etika, adat istiadat, atau cerita moral. Model NLP dapat memanfaatkan variasi penggunaan seperti *(mĕ)nedep* untuk memperkaya pemahaman tentang konteks budaya dan linguistik dalam bahasa Gayo.  
+**MENDEP/NYEDEP**
 
---- 
-
-**Entri Kamus: MENDEP / NYEDEP**
-
----
 
 **Salabisasi**: me-n-dep / nye-dep  
 **Kelas kata**: Verba  
@@ -39,17 +27,8 @@ Kata *edep* dapat ditemukan dalam variasi dialek lokal Gayo, meskipun maknanya t
 
 **Contoh Penggunaan**:  
 1. ***Ike gere mupĕnedep kune nedepi jamu*** – Jika tidak ada apa pun (seperti sirih pinang atau makanan) untuk menjamu tamu, bagaimana bisa menunjukkan kesopanan?  
-   *Terjemahan*: Bagaimana mungkin seseorang dapat menunjukkan rasa hormat jika tidak ada sarana untuk melakukannya?  
+atau  Bagaimana mungkin seseorang dapat menunjukkan rasa hormat jika tidak ada sarana untuk melakukannya?  
 
-**Catatan Tambahan**:  
-- **Sinonim**: Menghormati, menjamu.  
-- **Variasi Penggunaan**: Bentuk *(mĕ)nedep* lebih umum digunakan dalam percakapan sehari-hari, sementara *nyedep* muncul dalam konteks formal atau sastra.  
-- **Konteks Budaya**: Tindakan *mendep* mencerminkan nilai-nilai keramahtamahan yang sangat dijunjung tinggi dalam masyarakat Gayo. Kegagalan untuk melaksanakan *mendep* dapat dianggap sebagai pelanggaran adat dan dapat merusak hubungan sosial.  
-
-**Konteks Korpus NLP/LLM**:  
-Verba ini sering muncul dalam naskah-naskah adat atau cerita rakyat yang mendokumentasikan praktik-praktik tradisional. Model NLP dapat memanfaatkan variasi penggunaan seperti *mendep* dan *nyedep* untuk memahami konteks tindakan dalam bahasa Gayo serta hubungannya dengan norma-norma budaya.  
-
---- 
 
 **Entri Kamus: KURANG EDEP**
 
