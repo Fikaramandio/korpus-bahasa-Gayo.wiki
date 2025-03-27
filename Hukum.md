@@ -39,51 +39,29 @@
 - **_Hukum tungkum atau perebe_** : Penyelesaian hukum secara tertutup untuk menghindari publisitas.  
     - untuk kasus-kasus sensitif yang dapat berdampak negatif dalam jangka panjang baik bagi pelaku maupun masyarakat secara luas, seperti kehamilan diluar nikah
 
-- ***Menosah hukum [ku rempele]*** :  ritual formal dalam pernikahan Islam yang melibatkan figur otoritas seperti imam atau katip (sekretaris agama).
-Contoh Penggunaan :
-"Menosah hukum ku rempele ni bruyang."
-Artinya : Memberikan hukum (stempel hukum agama) kepada pasangan pengantin.
-2. Niro hukum ku reje
-Makna : Meminta keadilan atau keputusan hukum kepada reje (kepala adat).
-Fungsi Utama : Menunjukkan proses mencari penyelesaian sengketa melalui sistem hukum adat.
-Contoh Penggunaan :
-"Niro hukum ku reje kale patoet meuraboet edet."
-Artinya : Meminta keadilan kepada reje kadang-kadang bertentangan dengan hukum adat.
-3. Nos — of memboh hukum
-Makna : Memberikan keputusan hukum, menjatuhkan vonis, atau membuat keputusan resmi.
-Fungsi Utama : Menggambarkan tindakan penegakan hukum oleh otoritas seperti reje atau imam.
-Contoh Penggunaan :
-"Reje si nos hukum kin kale patoet meuraboet hukum Allah."
-Artinya : Reje memberikan keputusan hukum kadang-kadang bertentangan dengan hukum Allah.
-4. Aku pe (h)ukum ni reje
-Makna : Saya dan milik saya sepenuhnya berada di bawah kekuasaan Anda, wahai reje.
-Fungsi Utama : Ungkapan penghormatan atau penyerahan diri kepada otoritas adat.
-Contoh Penggunaan :
-"Aku pe hukum ni reje, retakupe hukum ni reje."
-Artinya : Saya dan seluruh milik saya berada sepenuhnya di bawah kekuasaan reje.
-5. Hukum Allah, hukum nabi, hukum reje
-Makna : Apapun yang terjadi adalah atas kehendak Allah, Nabi, dan reje.
-Fungsi Utama : Menunjukkan keyakinan bahwa semua keputusan akhir berada di tangan Tuhan, Nabi, dan pemimpin adat.
-Contoh Penggunaan :
-"Hukum Allah, hukum nabi, hukum reje, aku unuhen ike."
-Artinya : Apapun yang terjadi adalah kehendak Allah, Nabi, dan reje, saya serahkan sepenuhnya.
-6. Hukum ni pun we aku
-Makna : Saya sepenuhnya berada di bawah kekuasaan Anda, lakukan apa yang Anda inginkan.
-Fungsi Utama : Ungkapan penyerahan diri kepada otoritas, baik secara formal maupun emosional.
-Contoh Penggunaan :
-"Hukum ni pun we aku, ike unuhen, i unuhen aku."
-Artinya : Saya sepenuhnya berada di bawah kekuasaan Anda, lakukan apa yang Anda inginkan, jika Anda ingin membunuh saya, bunuhlah.
-7. Men(h)ukum atau meng(h)ukum (Verba)
-Makna : Menegakkan hukum, memberikan vonis, atau menyelesaikan sengketa.
-Fungsi Utama : Digunakan untuk menggambarkan tindakan penegakan hukum oleh otoritas seperti reje atau imam.
-Contoh Penggunaan :
-"Reje si menukum kale patoet meuraboet hukum Allah."
-Artinya : Reje yang menegakkan hukum kadang-kadang bertentangan dengan hukum Allah.
-8. Edet menhukum musipet wujut
+- ***Menosah hukum [ku rempele]*** : ritual formal dalam pernikahan Islam yang melibatkan figur otoritas seperti imem atau katip
+
+- ***Niro hukum ku reje***: Meminta keadilan atau keputusan hukum kepada reje.
+
+- ***Memboh hukum*** atau ***Nos***: Memberikan keputusan hukum, menjatuhkan vonis, atau membuat keputusan resmi.
+
+- ***aku pe (h)ukum ni reje, retakupe (h)ukum ni reje***: Saya dan milik saya sepenuhnya berada di bawah kekuasaan reje.
+  - Ungkapan penghormatan atau penyerahan diri kepada reje.
+
+- ***ukum ni pun we aku, ike unuhen, i unuhen aku*** : Saya sepenuhnya berada dalam keputusan atau kekuasaan paman, terserah paman, jika ingin membunuh saya, maka bunuhlah saya."
+  - Ini adalah bentuk kepasrahan seseorang terhadap keputusan orang lain, khususnya dalam konteks kekuasaan atau hukum.
+  
+  - Dalam hal ini, kata _ukum_ digunakan dalam arti "keputusan" atau "hukum", sedangkan *unuhen* berasal dari kata kerja *unuh* yang berarti "membunuh" dan mendapat akhiran -en, yang menunjukkan bentuk imperatif atau perintah dalam bahasa Gayo
+  
+- ***Men(h)ukum*** atau ***meng(h)ukum*** (Verba) : Menegakkan hukum, memberikan vonis, atau menyelesaikan sengketa.
+  - Digunakan untuk menggambarkan tindakan penegakan hukum oleh otoritas seperti reje atau imem.
+
+- Edet menukum musipet wujut, Hukum menhukum musipet kalam
+Makna
 Makna : Hukum adat menegakkan keadilan berdasarkan sifat-sifat Tuhan yang disebut "Wujud" (Keberadaan).
 Fungsi Utama : Menggambarkan dasar filosofis hukum adat yang berasal dari sifat-sifat ilahi.
 Catatan Tambahan : Refleksi nilai-nilai spiritual dalam sistem hukum adat Gayo.
-9. Hukum menhukum musipet kalam
-Makna : Hukum agama menegakkan keadilan berdasarkan sifat-sifat Tuhan yang disebut "Kalam" (Perkataan).
+9. 
+ : Hukum agama menegakkan keadilan berdasarkan sifat-sifat Tuhan yang disebut "Kalam" (Perkataan).
 Fungsi Utama : Menggambarkan dasar teologis hukum agama Islam.
 Catatan Tambahan : Menunjukkan harmonisasi antara hukum agama dan hukum adat dalam masyarakat Gayo.
