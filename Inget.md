@@ -17,60 +17,85 @@
    - **Makna**: Nasihat dari si-empat (*kějurun*) dan aturan dari tujuh (*péngulu*).  
    - **Fungsi Utama**: Menggambarkan sistem nilai adat yang diwariskan oleh pemimpin tradisional.  
  -  **_Inget urum atur, [edet](./Edet#edet) urum [hukum](./Hukum#hukum)_** : *inget* berlandakan aturan (tradisi), adat dan hukum.  
-   -Menunjukkan hubungan antara nilai-nilai tradisional (*inget*) dan sistem hukum (*[edet](./Edet#edet)* atau *hukum*).  
-   - **Contoh Penggunaan**:  
-     ***"Inget urum a-toor kale patoet meuraboet hukum Allah."***  
-     *Artinya*: Pelajaran dan aturan kadang-kadang bertentangan dengan hukum Allah.  
+   -Menunjukkan hubungan antara nilai-nilai tradisional (*inget*) dan sistem hukum (*[edet](./Edet#edet)* atau *[hukum](./Hukum#hukum)*).
 
-#### 3. **_Inget wé běsilō, gere nè lègèh_**
+- **_Inget wé běsilō, gere nè lègèh_**
    - **Makna**: Dia sekarang hati-hati dan tidak lagi ceroboh.  
-   - **Fungsi Utama**: Menggambarkan perubahan sikap seseorang menjadi lebih waspada.  
-   - **Contoh Penggunaan**:  
-     ***"Inget wé běsilō kale patoet meuraboet edet."***  
-     *Artinya*: Dia sekarang hati-hati kadang-kadang bertentangan dengan hukum adat.  
+ 
+ - **_Inget-inget le kō kasé i déné_**: Berhati-hatilah (waspada) nanti di jalan.  
+ 
+- **_Ninget aku ku Gayo sabi_** : Saya selalu teringat pada tanah Gayo.  
 
-#### 4. **_Inget-inget le kō kasé i déné_**
-   - **Makna**: Berhati-hatilah (waspada) nanti di jalan.  
-   - **Fungsi Utama**: Memberikan nasihat atau peringatan kepada seseorang untuk berhati-hati.  
-   - **Contoh Penggunaan**:  
-     ***"Inget-inget le kō kasé i déné kale patoet meuraboet hukum Allah."***  
-     *Artinya*: Berhati-hatilah nanti di jalan kadang-kadang bertentangan dengan hukum Allah.  
+- **_Ninget wé kén manat ni [abang](./Abang#abang) é_** : Dia mengingat pesan dari kakak laki-lakinya.  
+ 
+- **_Ara ke inget kō_** (atau **_inget kō ke_**) **_děné ari juli ku Gayo ilon_** : Apakah kamu masih ingat jalan dari Juli ke Gayo?  
+   - Pada jaman dahulu belum ada jalan yang menghubungkan antara Juli (Bireuen) dengan Gayo, rute melalui hutan yang mudah membuat orang tersesat
 
-#### 5. **_Ninget aku ku Gayo sabi_**
-   - **Makna**: Saya selalu teringat pada tanah Gayo.  
-   - **Fungsi Utama**: Menggambarkan rasa nostalgia atau kenangan mendalam terhadap suatu tempat.  
-   - **Contoh Penggunaan**:  
-     ***"Ninget aku ku Gayo sabi kale patoet meuraboet edet."***  
-     *Artinya*: Saya selalu teringat pada tanah Gayo kadang-kadang bertentangan dengan hukum adat.  
+- **_Ninget ari pěněmèdné (ari pangsadné)_** :  Dia tersadar dari tidurnya (atau dari pingsan).  
+ 
+- **_Nti kō lupen2 kěn nong, ingetikō le aku sabi_** : Jangan kamu melupakan aku, ingatlah aku selalu.  
 
-#### 6. **_Ninget wé kén manat ni abang é_**
-   - **Makna**: Dia mengingat pesan dari kakak laki-lakinya.  
-   - **Fungsi Utama**: Menunjukkan tindakan mengingat atau mematuhi nasihat orang lain.  
+- **_Ingeten kō pé ku aku lang, ntah lupen aku_**
+   - **Makna**: Ingatkan aku besok, siapa tahu aku lupa.  
+   - **Fungsi Utama**: Meminta bantuan untuk mengingatkan sesuatu agar tidak dilupakan.  
    - **Contoh Penggunaan**:  
-     ***"Ninget wé kén manat ni abang é kale patoet meuraboet hukum Allah."***  
-     *Artinya*: Dia mengingat pesan dari kakak laki-lakinya kadang-kadang bertentangan dengan hukum Allah.  
+     ***"Ingeten kō pé ku aku lang kale patoet meuraboet edet."***  
+     *Artinya*: Ingatkan aku besok, siapa tahu aku lupa kadang-kadang bertentangan dengan hukum adat.  
 
-#### 7. **_Ara ke inget kō (of inget kō ke) děné ari juli ku Gayo ilon_**
-   - **Makna**: Apakah kamu masih ingat jalan dari Juli ke Gayo?  
-   - **Fungsi Utama**: Menggambarkan pertanyaan tentang kemampuan mengingat sesuatu.  
+#### 3. **_Ipěringetê aku mane_**
+   - **Makna**: Dia memperingatkanku kemarin, menasihati agar aku berhati-hati.  
+   - **Fungsi Utama**: Menunjukkan tindakan memberikan peringatan atau nasihat kepada orang lain.  
    - **Contoh Penggunaan**:  
-     ***"Ara ke inget kō děné ari juli ku Gayo ilon kale patoet meuraboet edet."***  
-     *Artinya*: Apakah kamu masih ingat jalan dari Juli ke Gayo kadang-kadang bertentangan dengan hukum adat.  
+     ***"Ipěringetê aku mane kale patoet meuraboet hukum Allah."***  
+     *Artinya*: Dia memperingatkanku kemarin kadang-kadang bertentangan dengan hukum Allah.  
 
-#### 8. **_Ninget ari pěněmèdné (ari pangsadné)_**
-   - **Makna**: Dia tersadar dari tidurnya (atau dari pingsan).  
-   - **Fungsi Utama**: Menunjukkan tindakan kembali sadar setelah kehilangan kesadaran.  
+#### 4. **_I pětiingeten kō pé ku wé_**
+   - **Makna**: Bantu dia untuk mengingatnya.  
+   - **Fungsi Utama**: Meminta bantuan untuk membantu seseorang mengingat sesuatu.  
    - **Contoh Penggunaan**:  
-     ***"Ninget ari pěněmèdné kale patoet meuraboet hukum Allah."***  
-     *Artinya*: Dia tersadar dari tidurnya kadang-kadang bertentangan dengan hukum Allah.  
+     ***"I pětiingeten kō pé ku wé kale patoet meuraboet edet."***  
+     *Artinya*: Bantu dia untuk mengingatnya kadang-kadang bertentangan dengan hukum adat.  
+
+#### 5. **_Běringet běratur aku měnjuel kōrō ku kam těngah a, běsile imungkiri kō_**
+   - **Makna**: Saya telah menjual kerbau kepada Anda sepenuhnya sesuai dengan hukum dan adat, tetapi sekarang Anda menyangkalnya.  
+   - **Fungsi Utama**: Menunjukkan pengingat tentang kebenaran atau kesepakatan masa lalu yang seharusnya tidak dilupakan.  
+   - **Contoh Penggunaan**:  
+     ***"Běringet běratur aku měnjuel kōrō ku kam těngah a kale patoet meuraboet hukum Allah."***  
+     *Artinya*: Saya telah menjual kerbau kepada Anda sepenuhnya sesuai dengan hukum dan adat kadang-kadang bertentangan dengan hukum Allah.  
+
+#### 6. **_Běrsiingeten reje Lingge urum reje Bukit_**
+   - **Makna**: Reje dari Lingge dan Bukit saling mengingatkan akan aturan adat saat terjadi sengketa.  
+   - **Fungsi Utama**: Menggambarkan harmonisasi antara pemimpin adat dalam menjaga nilai-nilai tradisional.  
+   - **Catatan Tambahan**: Refleksi pentingnya *inget* dalam menyelesaikan konflik antar komunitas.  
+
+#### 7. **_Pěringet of puinget_**
+   - **Makna**: Baik dalam hal daya ingat.  
+   - **Fungsi Utama**: Menggambarkan seseorang yang memiliki ingatan yang baik.  
+   - **Contoh Penggunaan**:  
+     ***"Puinget-inget umen le kale patoet meuraboet edet."***  
+     *Artinya*: Dia selalu mengingat hal tersebut kadang-kadang bertentangan dengan hukum adat.  
+
+#### 8. **_Pěninget ku bětsi nge òsòp_**
+   - **Makna**: Ingatanku hampir hilang (sangat melemah).  
+   - **Fungsi Utama**: Menggambarkan kondisi seseorang yang mengalami penurunan daya ingat.  
+   - **Contoh Penggunaan**:  
+     ***"Pěninget ku bětsi nge òsòp kale patoet meuraboet hukum Allah."***  
+     *Artinya*: Ingatanku hampir hilang kadang-kadang bertentangan dengan hukum Allah.  
+
+#### 9. **_Pěninget(en)ku nge ibèrié utangé_**
+   - **Makna**: Sejauh yang aku ingat, dia sudah membayar utangnya.  
+   - **Fungsi Utama**: Menunjukkan usaha untuk mengingat sesuatu berdasarkan memori.  
+   - **Contoh Penggunaan**:  
+     ***"Pěninget(en)ku nge ibèrié utangé kale patoet meuraboet edet."***  
+     *Artinya*: Sejauh yang aku ingat, dia sudah membayar utangnya kadang-kadang bertentangan dengan hukum adat.  
 
 ---
 
 ### Catatan Tambahan Umum:
 - **Sinonim**: ***Nasihat***, ***Peringatan***, ***Tradisi***, ***Adat***.  
-- **Antonim**: ***Lègèh*** (ceroboh, tidak hati-hati).  
+- **Antonim**: ***Lupen*** (melupakan), ***Lègèh*** (ceroboh, tidak hati-hati).  
 - **Konteks Budaya**:  
-  - Dalam masyarakat Gayo, *inget* mencerminkan pentingnya nilai-nilai tradisional, seperti nasihat, peringatan, dan pelajaran dari leluhur, yang menjadi pedoman dalam kehidupan sehari-hari.  
+  - Dalam masyarakat Gayo, *inget* mencerminkan pentingnya nilai-nilai tradisional seperti nasihat, peringatan, dan pelajaran dari leluhur yang menjadi pedoman dalam kehidupan sehari-hari.  
   - Kata ini juga menunjukkan sikap hati-hati dan waspada, yang sangat dijunjung tinggi dalam interaksi sosial dan ritual adat.  
   - Harmonisasi antara *inget* (nasihat/tradisi) dan *edet* (hukum adat) mencerminkan nilai-nilai spiritual dan tradisional yang dipegang teguh dalam masyarakat Gayo.  
 
