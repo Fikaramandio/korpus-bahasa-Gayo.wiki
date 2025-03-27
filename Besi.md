@@ -1,6 +1,6 @@
 #### **BĚSI**  
 
-### **1. _Besi_: Besi (Logam)**
+**1. _Besi_: Besi (Logam)**
 - logam keras yang sering digunakan dalam berbagai peralatan dan senjata.  
 - Kata ini juga bisa merujuk pada benda yang terbuat dari besi.  
 

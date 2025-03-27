@@ -1,10 +1,10 @@
 ### BĔT  
 *Kata penunjuk kesetaraan atau perbandingan*  
 
-#### **Makna & Penggunaan:**  
+**Makna & Penggunaan:**  
 Kata **_bět_** digunakan untuk menunjukkan **kesetaraan, perbandingan, atau persamaan** antara dua hal, mirip dengan kata "seperti", "sebagaimana", atau "sama dengan" dalam bahasa Indonesia. Kata ini sering digunakan bersama **pronomina**, terutama **kata tunjuk (demonstrativa)**.  
 
-#### **Contoh Penggunaan:**  
+**Contoh Penggunaan:**  
 1. _Jangguté bět jarum těgeré_: "bulu di tubuhnya keras seperti jarum."(_bět_ digunakan untuk menyatakan kesamaan antara "bulu di tubuh" dan "jarum")
 
 2. _Bět ari ini ku Pasangan_: "Sejauh dari sini ke Peusangan." (_bět_ menunjukkan perbandingan jarak) 
