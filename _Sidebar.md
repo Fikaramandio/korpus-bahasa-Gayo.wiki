@@ -226,7 +226,10 @@
     <li><a href="Ike">Ike</a></li>
   </ul>
  <ul>
-    <li><a href="INI">INI</a></li>
+    <li><a href="Inget">Inget</a></li>
+  </ul>
+ <ul>
+    <li><a href="Ini">Ini</a></li>
   </ul>
  <ul>
     <li><a href="Iok/yok">Iok/yok</a></li>
