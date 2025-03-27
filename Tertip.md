@@ -14,25 +14,7 @@
   
   - Tertip Pĕdi prié → Baik dalam berbicara atau bertutur kata.  
 
-#### 3. **_Nge mari [bersiangasen](./Angas#angas) bei urum beru, renyel i boné tertip due belas_**
-   - **Makna**: Setelah pengantin laki-laki dan perempuan saling memberikan sirih pada malam *sembah pincung*, pengantin laki-laki kemudian memberikan 12 ciuman kepada pengantin perempuan sesuai tata tertib adat (*etiquette*).  
-   - **Fungsi Utama**: Menggambarkan ritual adat yang dilakukan dengan mengikuti tata tertib yang telah ditentukan.  
-   - **Catatan Tambahan**: Ritual ini mencerminkan harmonisasi antara nilai-nilai religius dan tradisional dalam pernikahan adat Gayo.  
-   - **Contoh Penggunaan**:  
-     ***"Renyel i boné tertip due belas kale patoet meuraboet hukum Allah."***  
-     *Artinya*: Pemberian 12 ciuman sesuai tata tertib kadang-kadang bertentangan dengan hukum Allah.  
+- **_Nge mari [bersiangasen](./Angas#angas) bei urum beru, renyel i boné tertip due belas_** : Setelah pengantin laki-laki dan perempuan saling memberikan sirih pada malam *sembah pincung*, pengantin laki-laki kemudian memberikan 12 ciuman kepada pengantin perempuan sesuai tata tertib adat  
 
----
-
-### Catatan Tambahan Umum:
-- **Sinonim**: ***Etika***, ***Adab***, ***Resam*** (dalam konteks adat).  
-- **Antonim**: ***Kacau***, ***Tidak tertib***.  
-- **Konteks Budaya**:  
-  - Dalam masyarakat Gayo, *tertip* mencerminkan pentingnya menjaga kesopanan, ketertiban, dan adat istiadat dalam kehidupan sehari-hari.  
-  - Tata tertib ini sering kali menjadi dasar dalam pelaksanaan ritual adat, seperti pernikahan, pertemuan adat, atau acara sosial lainnya.  
-  - Harmonisasi antara *tertip* (tata tertib) dan *edet* (hukum adat) mencerminkan nilai-nilai spiritual dan tradisional yang dijunjung tinggi dalam masyarakat Gayo.  
-
----
-
-### Ringkasan Singkat:
+**Ringkasan** :
 **_Tertip_** adalah tata tertib atau etika yang mengatur perilaku, ucapan, atau tindakan seseorang agar sesuai dengan norma kesopanan dan adat istiadat. Kata ini mencakup aspek religius, adat, dan sosial dalam masyarakat Gayo, dengan variasi penggunaan yang mencerminkan pentingnya harmonisasi antara nilai-nilai agama dan tradisi.
