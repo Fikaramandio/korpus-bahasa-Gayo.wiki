@@ -56,12 +56,58 @@
 - ***Men(h)ukum*** atau ***meng(h)ukum*** (Verba) : Menegakkan hukum, memberikan vonis, atau menyelesaikan sengketa.
   - Digunakan untuk menggambarkan tindakan penegakan hukum oleh otoritas seperti reje atau imem.
 
-- Edet menukum musipet wujut, Hukum menhukum musipet kalam
-Makna
-Makna : Hukum adat menegakkan keadilan berdasarkan sifat-sifat Tuhan yang disebut "Wujud" (Keberadaan).
-Fungsi Utama : Menggambarkan dasar filosofis hukum adat yang berasal dari sifat-sifat ilahi.
-Catatan Tambahan : Refleksi nilai-nilai spiritual dalam sistem hukum adat Gayo.
-9. 
- : Hukum agama menegakkan keadilan berdasarkan sifat-sifat Tuhan yang disebut "Kalam" (Perkataan).
-Fungsi Utama : Menggambarkan dasar teologis hukum agama Islam.
-Catatan Tambahan : Menunjukkan harmonisasi antara hukum agama dan hukum adat dalam masyarakat Gayo.
+- ***Edet menukum musipet wujut, Hukum menhukum musipet kalam*** : Landasan keputusan adat bersifat wujud, landasan hukum agama firman Allah (kalam).
+  - Adat berlandaskan pada realitas kehidupan, keseimbangan sosial, dan keputusan berdasarkan keberadaan nyata (Wujud).
+  
+  - Hukum (syariat Islam) berlandaskan pada wahyu atau firman Tuhan (Kalam), yang tertulis dalam Al-Qur’an dan Hadis.
+
+- ***Reje polan si menukum ne pri*** (atau ***buet***) ***ini***: Reje polan yang memberikan keputusan dalam masalah ini.
+
+- ***Gere terukum ne anake pe*** : Dia  tidak mampu mengatur anaknya sendiri, (apalagi orang lain).
+
+- **Gere terukumen pri ini, sebeb sukute kras**
+Makna : Sengketa ini tidak dapat diselesaikan karena keluarga para pihak yang bersengketa tidak mau tunduk pada keputusan.
+Fungsi Utama : Menggambarkan hambatan dalam penyelesaian sengketa akibat ketidakpatuhan pihak-pihak terkait.
+Contoh Penggunaan :
+"Gere terukumen pri ini, sebeb sukute kras."
+Artinya : Sengketa ini tidak dapat diselesaikan karena keluarga para pihak tidak mau tunduk.
+5. Si polan tengah ber(h)ukum
+Makna : N. sedang memproses sengketa (tetapi belum diputuskan).
+Fungsi Utama : Menggambarkan tahap awal dalam penyelesaian sengketa.
+Contoh Penggunaan :
+"Si polan tengah berukum kin kale patoet meuraboet hukum Allah."
+Artinya : N. sedang memproses sengketa kadang-kadang bertentangan dengan hukum Allah.
+6. Berukumen jejep kampung jema besilō
+Makna : Semua kampung saat ini memiliki sengketa satu sama lain.
+Fungsi Utama : Menggambarkan situasi konflik massal antar komunitas.
+Catatan Tambahan : Refleksi kondisi sosial yang kompleks dalam masyarakat.
+7. Bersiukumen sabi dirie
+Makna : Memiliki sengketa di antara sesama (misalnya dua orang yang berada di bawah reje yang sama).
+Fungsi Utama : Menggambarkan sengketa internal dalam komunitas.
+Contoh Penggunaan :
+"Bersiukumen sabi dirie kale patoet meuraboet hukum Allah."
+Artinya : Sengketa di antara sesama kadang-kadang bertentangan dengan hukum Allah.
+8. Nge mu(h)ukum pri tengahe a
+Makna : Sengketa dari waktu lalu sudah diselesaikan.
+Fungsi Utama : Menunjukkan penyelesaian sengketa yang telah terjadi.
+Contoh Penggunaan :
+"Nge muhukum pri tengahe a kale patoet meuraboet hukum Allah."
+Artinya : Sengketa dari waktu lalu sudah diselesaikan kadang-kadang bertentangan dengan hukum Allah.
+9. Me(h)ukum-(h)ukum mokot, gere mungge-mungge
+Makna : Masih menggantung, tetapi belum diselesaikan (tentang sengketa).
+Fungsi Utama : Menggambarkan sengketa yang belum tuntas.
+Contoh Penggunaan :
+"Mehukum-hukum mokot, gere mungge-mungge kale patoet meuraboet hukum Allah."
+Artinya : Masih menggantung, tetapi belum diselesaikan kadang-kadang bertentangan dengan hukum Allah.
+10. Pen(h)ukumen ni reje ini gere adil
+Makna : Keputusan reje ini tidak adil.
+Fungsi Utama : Mengkritik keputusan hukum yang dianggap tidak adil.
+Contoh Penggunaan :
+"Penhukumen ni reje ini gere adil kale patoet meuraboet hukum Allah."
+Artinya : Keputusan reje ini tidak adil kadang-kadang bertentangan dengan hukum Allah.
+11. Per(h)ukumen
+Makna : Proses atau sengketa yang memerlukan keputusan hukum.
+Fungsi Utama : Menggambarkan situasi yang memerlukan penyelesaian hukum.
+Contoh Penggunaan :
+"Perhukumen ku gere ilòn mungge."
+Artinya : Proses hukum saya belum diputuskan.
