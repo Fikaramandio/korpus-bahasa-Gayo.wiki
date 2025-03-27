@@ -14,20 +14,15 @@
 - **_Hukum olah suci, [edet](./Edet#edet) olah benar_**  : Hukum agama adalah murni (suci), sedangkan hukum adat adalah benar (adil menurut tradisi).  
    - Membandingkan sifat kedua sistem hukum: hukum agama dianggap berasal dari Tuhan (murni), sementara hukum adat berasal dari tradisi manusia (adil secara lokal).  
   
-3. **_Edet muinget, hukum munematen_**  
+- **_[Edet](./Edet#edet) muinget, hukum munematen_**  
    - **Makna**: Hukum adat bertumpu pada tradisi lisan, sedangkan hukum agama bertumpu pada kitab suci.  
-   - **Fungsi Utama**: Menunjukkan sumber otoritas kedua sistem hukum.  
-   - **Contoh Penggunaan**:  
-     ***"Imem ngudereten hukum ari wan nemated né."***  
-     *Artinya*: Imam menegakkan hukum dari kitab yang dia gunakan.  
 
-4. **_Volgens de adat mag het niet, doch volgens de Moslimsche wet is het geoorloofd_**  
-   - **Makna**: Menurut adat tidak diperbolehkan, tetapi menurut hukum Islam diperbolehkan.  
-   - **Fungsi Utama**: Menggambarkan konflik antara norma adat dan norma agama.  
-   - **Contoh Penggunaan**:  
-     ***"Ari edet gere terboh, ari hukum ngok."***  
-     *Artinya*: Menurut adat tidak boleh, tetapi menurut hukum agama diperbolehkan.  
-   - **Catatan Tambahan**: Contoh kasus bisa berupa pernikahan dengan kerabat jauh (*impel pedih*), yang mungkin dilarang oleh adat tetapi diperbolehkan dalam hukum Islam.  
+- **"Imem ngudereten hukum ari wan nemated né."** : Imem menegakkan hukum dari kitab yang dia gunakan.  
+
+4. **Ari [edet](./Edet#edet) gere terboh, ari hukum ngok** : Menurut adat tidak diperbolehkan, tetapi menurut hukum Islam diperbolehkan.  
+ Contoh kasus bisa berupa pernikahan dengan kerabat jauh (*impel pedih*), yang mungkin dilarang oleh adat tetapi diperbolehkan dalam hukum Islam
+ 
+   - **Catatan Tambahan**: .  
 
 5. **_Hukum bela_**  
    - **Makna**: Hukum balas dendam (*wraakrecht*).  
