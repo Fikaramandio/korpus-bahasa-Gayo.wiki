@@ -65,49 +65,17 @@
 
 - ***Gere terukum ne anake pe*** : Dia  tidak mampu mengatur anaknya sendiri, (apalagi orang lain).
 
-- **Gere terukumen pri ini, sebeb sukute kras**
-Makna : Sengketa ini tidak dapat diselesaikan karena keluarga para pihak yang bersengketa tidak mau tunduk pada keputusan.
-Fungsi Utama : Menggambarkan hambatan dalam penyelesaian sengketa akibat ketidakpatuhan pihak-pihak terkait.
-Contoh Penggunaan :
-"Gere terukumen pri ini, sebeb sukute kras."
-Artinya : Sengketa ini tidak dapat diselesaikan karena keluarga para pihak tidak mau tunduk.
-5. Si polan tengah ber(h)ukum
-Makna : N. sedang memproses sengketa (tetapi belum diputuskan).
-Fungsi Utama : Menggambarkan tahap awal dalam penyelesaian sengketa.
-Contoh Penggunaan :
-"Si polan tengah berukum kin kale patoet meuraboet hukum Allah."
-Artinya : N. sedang memproses sengketa kadang-kadang bertentangan dengan hukum Allah.
-6. Berukumen jejep kampung jema besilō
-Makna : Semua kampung saat ini memiliki sengketa satu sama lain.
-Fungsi Utama : Menggambarkan situasi konflik massal antar komunitas.
-Catatan Tambahan : Refleksi kondisi sosial yang kompleks dalam masyarakat.
-7. Bersiukumen sabi dirie
-Makna : Memiliki sengketa di antara sesama (misalnya dua orang yang berada di bawah reje yang sama).
-Fungsi Utama : Menggambarkan sengketa internal dalam komunitas.
-Contoh Penggunaan :
-"Bersiukumen sabi dirie kale patoet meuraboet hukum Allah."
-Artinya : Sengketa di antara sesama kadang-kadang bertentangan dengan hukum Allah.
-8. Nge mu(h)ukum pri tengahe a
-Makna : Sengketa dari waktu lalu sudah diselesaikan.
-Fungsi Utama : Menunjukkan penyelesaian sengketa yang telah terjadi.
-Contoh Penggunaan :
-"Nge muhukum pri tengahe a kale patoet meuraboet hukum Allah."
-Artinya : Sengketa dari waktu lalu sudah diselesaikan kadang-kadang bertentangan dengan hukum Allah.
-9. Me(h)ukum-(h)ukum mokot, gere mungge-mungge
-Makna : Masih menggantung, tetapi belum diselesaikan (tentang sengketa).
-Fungsi Utama : Menggambarkan sengketa yang belum tuntas.
-Contoh Penggunaan :
-"Mehukum-hukum mokot, gere mungge-mungge kale patoet meuraboet hukum Allah."
-Artinya : Masih menggantung, tetapi belum diselesaikan kadang-kadang bertentangan dengan hukum Allah.
-10. Pen(h)ukumen ni reje ini gere adil
-Makna : Keputusan reje ini tidak adil.
-Fungsi Utama : Mengkritik keputusan hukum yang dianggap tidak adil.
-Contoh Penggunaan :
-"Penhukumen ni reje ini gere adil kale patoet meuraboet hukum Allah."
-Artinya : Keputusan reje ini tidak adil kadang-kadang bertentangan dengan hukum Allah.
-11. Per(h)ukumen
-Makna : Proses atau sengketa yang memerlukan keputusan hukum.
-Fungsi Utama : Menggambarkan situasi yang memerlukan penyelesaian hukum.
-Contoh Penggunaan :
-"Perhukumen ku gere ilòn mungge."
-Artinya : Proses hukum saya belum diputuskan.
+- **Gere terukumen pri ini, sebeb sukute kras** : Sengketa ini tidak dapat diselesaikan karena keluarga para pihak yang bersengketa tidak menerima keputusan.
+
+- ***Si polan tengah ber(h)ukum*** : si polan sedang memproses sengketa (tetapi belum diputuskan). - Menggambarkan tahap awal dalam penyelesaian sengketa.
+
+- ***Berukumen jejep kampung jema besilō***: Semua kampung saat ini memiliki sengketa satu sama lain. 
+
+- ***Bersiukumen sabi dirie***: Bersengketa di antara sesama (misalnya dua orang yang berada di bawah reje yang sama). - sengketa internal
+
+- ***Nge mu(h)ukum pri tengahe a***: Sengketa itu (dari waktu lalu) sudah diselesaikan.
+
+- ***Me(h)ukum-(h)ukum mokot, gere mungge-mungge*** : Sengketa menggantung, belum diselesaikan 
+
+- ***Per(h)ukumen***: Proses atau sengketa yang memerlukan keputusan hukum.
+
