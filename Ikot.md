@@ -40,7 +40,7 @@
  
 - ***Měnikot kirimen urum běnang***: Mengikat kiriman (paket biasanya berisi hadiah persahabatan)  dengan benang.
 
-- ***Měnikot kěn [pri](./Pri#***: "Menahan seseorang karena utang." (Praktik ini biasanya melibatkan orang dari luar komunitas setempat, seperti orang Aceh dari pesisir atau warga Gayo dari wilayah lain.)  
+- ***Měnikot kěn [pri](./Pri#pri)***: "Menahan seseorang karena utang." (Praktik ini biasanya melibatkan orang dari luar komunitas setempat, seperti orang Aceh dari pesisir atau warga Gayo dari wilayah lain.)  
 
 ####  ***mĕnikot pětik***  
 **Salabisasi**: mĕ-ni-kot pě-tik  
@@ -56,9 +56,9 @@
 **Fungsi Utama**: Digunakan untuk menggambarkan tindakan mengikat untuk menahan sesuatu
   
 **Contoh**:  
-- ***Tĕrikòt aku kirimen sěrit maté***: Aku secara tidak sengaja mengikat paket itu hingga membentuk simpul mati  
+- ***Tĕrikòt [aku](./Aku#aku) kirimen sěrit maté***: Aku secara tidak sengaja mengikat paket itu hingga membentuk simpul mati  
 
-- ***Jěma měnahma gere tĕrikòti*** : Orang terpandang tidak boleh ditahan sebagai jaminan utang.
+- ***Jěma měnahma [gere](./Gere#gere) tĕrikòti*** : Orang terpandang tidak boleh ditahan sebagai jaminan utang.
 
 ### ***bĕ-ri-kòt***  
 **Salabisasi**: bĕ-ri-kòt  
@@ -78,8 +78,8 @@
 **Fungsi Utama**: Digunakan untuk menggambarkan situasi di mana seseorang atau sesuatu dijadikan jaminan dalam konteks sosial atau ekonomi.  
 
 **Contoh**:  
-- ***Anakku nge muiket i rantó***: "Anak saya dijadikan sandera oleh orang Aceh di Pesisir." (Ungkapan yang menunjukkan dampak dari utang-piutang lintas wilayah.)  
-- ***Nge muikót blō n anakku ku Pěnósan, tapé muikót pri we ilòn, ger' ilòn muikót buet***: "Anak saya sudah bertunangan dengan gadis dari Penosan, tetapi pertunangannya masih bersifat sementara, belum final." 
+- ***Anakku [nge](./Nge#nge) muiket i rantó***: "Anak saya dijadikan sandera oleh orang Aceh di Pesisir." (Ungkapan yang menunjukkan dampak dari utang-piutang lintas wilayah.)  
+- ***[Nge](./Nge#nge) muikót [blō](./Blo#blo) n anakku ku Pěnósan, [tapé](./Ketape#kětapě) muikót [pri](./Pri#pri) [we](./We#1) ilòn, ger' ilòn muikót buet***: "Anak saya sudah bertunangan dengan gadis dari Penosan, tetapi pertunangannya masih bersifat sementara, belum final." 
 
 
 **Rangkuman**
