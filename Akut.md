@@ -6,9 +6,9 @@
 **Fungsi Utama:** Kata ini digunakan untuk menggambarkan aktivitas mengeluarkan atau mengambil bahan dari tempat penyimpanannya, terutama dalam konteks pertanian atau ritual tradisional seperti membuat kuburan.  
 
 **Contoh Penggunaan:**  
-- ***Nakut ròm ari wan kěben*** → Mengambil padi dari lumbung 
+- ***Nakut [ròm](./Rom#ròm) [ari](./Ari#1) [wan](./Was#1) kěben*** → Mengambil padi dari lumbung 
 
 - ***Gèh uren, nakuti jĕmur tir-tir*** → Ketika hujan mulai turun, segera angkat padi yang sedang dijemur.  
  
-- ***Ini ròm pĕnakutenku ari wan kěben manè*** → Ini adalah padi yang saya ambil dari lumbung kemarin.  
+- ***[Ini](./Ini#ini) [ròm](./Rom#ròm) pĕnakutenku [ari](./Ari#1) [wan](./Was#1) kěben manè*** → Ini adalah padi yang saya ambil dari lumbung kemarin.  
  

@@ -20,7 +20,7 @@
 
 - ***[belo](./Blo#blo) tĕr[ayò](./Ayo#ayo)n aku [ku](./Ku#1) [wan](./Was#1) [bungkus](./Bungkus#bungkus) mu***: "Sirihku secara tidak sengaja masuk ke *bungkus* milikmu"
 
-- ***[luju](./Luju#luju) [ini](./Ini#ini) [gere](./Gere#gere) tĕr[ayò](./Ayo#ayo)n aku ku [wan](./Was#1) sarungé***: "Aku tidak bisa memasukkan pisau ini ke dalam sarungnya."
+- ***[luju](./Luju#luju) [ini](./Ini#ini) [gere](./Gere#gere) tĕr[ayò](./Ayo#ayo)n aku ku [wan](./Was#1) [sarung](./Sarung#sa-rung)é***: "Aku tidak bisa memasukkan pisau ini ke dalam sarungnya."
 
 **Catatan**:  
 - Variasi penggunaan:  
