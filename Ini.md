@@ -1,15 +1,15 @@
-# **_ini_**
+## **_ini_**
 
 Kata **_ini_** dalam bahasa Gayo adalah kata demonstratif yang digunakan untuk menunjuk sesuatu yang dekat dengan pembicara atau relevan dengan konteks pembicaraan. 
 
 
-## 1. **Fungsi Utama**
+1. **Fungsi Utama**
 - **Menunjuk sesuatu yang dekat**: Kata **_ini_** merujuk pada benda, situasi, atau konsep yang berada di dekat pembicara secara fisik atau dalam konteks percakapan.
 - **Relevansi kontekstual**: Kata ini juga digunakan untuk merujuk pada sesuatu yang memiliki hubungan khusus dengan pembicara, meskipun tidak selalu secara fisik dekat.
 
-## 2. **Penggunaan dalam Kalimat**
+2. **Penggunaan dalam Kalimat**
 
-### A. **Sebagai Kata Sifat**
+ A. **Sebagai Kata Sifat**
 Kata **_ini_** sering digunakan sebagai kata sifat untuk memberikan deskripsi tambahan tentang benda, orang, atau situasi. Biasanya diletakkan setelah kata utama:
 
 - Contoh:  

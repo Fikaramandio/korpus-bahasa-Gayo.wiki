@@ -14,13 +14,13 @@
 **Contoh**
  - ***Těraku [pědih](./Pedih#1)***: melalui aku saja
  
- - ***Ini ni aku*** atau ***naku, [òya](./Oya#òya) ni ng[kam](./Kam#kam)***: "Ini untuk aku, itu untuk kamu
+ - ***[Ini](./Ini#ini) ni aku*** atau ***naku, [òya](./Oya#òya) [ni](./Ini#ini) ng[kam](./Kam#kam)***: "Ini untuk aku, itu untuk kamu
  
  -  ***Nahma tĕraku***: Kewibawaan ku  
 
-- ***[belo](./Blo#blo) tĕr[ayò](./Ayo#ayo)n aku [ku](./Ku#1) wan [bungkus](./Bungkus#bungkus) mu***: "Sirihku secara tidak sengaja masuk ke *bungkus* milikmu"
+- ***[belo](./Blo#blo) tĕr[ayò](./Ayo#ayo)n aku [ku](./Ku#1) [wan](./Was#1) [bungkus](./Bungkus#bungkus) mu***: "Sirihku secara tidak sengaja masuk ke *bungkus* milikmu"
 
-- ***[luju](./Luju#luju) Ini gere tĕr[ayò](./Ayo#ayo)n aku ku wan sarungé***: "Aku tidak bisa memasukkan pisau ini ke dalam sarungnya."
+- ***[luju](./Luju#luju) [ini](./Ini#ini) [gere](./Gere#gere) tĕr[ayò](./Ayo#ayo)n aku ku [wan](./Was#1) sarungé***: "Aku tidak bisa memasukkan pisau ini ke dalam sarungnya."
 
 **Catatan**:  
 - Variasi penggunaan:  
