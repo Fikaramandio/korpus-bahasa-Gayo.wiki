@@ -16,7 +16,7 @@
  
  - ***[Ini](./Ini#ini) ni aku*** atau ***naku, [òya](./Oya#òya) [ni](./Ini#ini) ng[kam](./Kam#kam)***: "Ini untuk aku, itu untuk kamu
  
- -  ***Nahma tĕraku***: Kewibawaan ku  
+ -  ***[Nahma](./Nahma#nahma) tĕraku***: Kewibawaan ku  
 
 - ***[belo](./Blo#blo) [tĕr](./Ter#2)[ayò](./Ayo#ayo)n aku [ku](./Ku#1) [wan](./Was#1) [bungkus](./Bungkus#bungkus) mu***: "Sirihku secara tidak sengaja masuk ke *bungkus* milikmu"
 
