@@ -739,6 +739,9 @@
     <li><a href="Tĕmpaus">Tĕmpaus</a></li>
   </ul>
   <ul>
+    <li><a href="Ter">Ter</a></li>
+  </ul>
+  <ul>
     <li><a href="Tere">Tere</a></li>
   </ul>
   <ul>
