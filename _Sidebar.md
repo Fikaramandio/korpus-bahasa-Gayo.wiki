@@ -63,6 +63,15 @@
 <details>
   <summary>B</summary>
   <ul>
+    <li><a href="Batil">Batil</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bebakon">Bebakon</a></li>
+  </ul>
+  <ul>
+    <li><a href="Belbuk">Belbuk</a></li>
+  </ul>
+  <ul>
     <li><a href="Bese">Bese</a></li>
   </ul>
   <ul>
@@ -340,6 +349,9 @@
     <li><a href="Kilang">Kilang</a></li>
   </ul>
   <ul>
+    <li><a href="King">King</a></li>
+  </ul>
+  <ul>
     <li><a href="Ko">Ko</a></li>
   </ul>
   <ul>
@@ -517,9 +529,13 @@
        <li><a href="Padang">Padang</a></li>
    </ul>
     <ul>
-       <li><a href="Pancung">Pancung</a></li>     </ul>
+       <li><a href="Pancung">Pancung</a></li>     
+    </ul>
     <ul>
        <li><a href="Pangan">Pangan</a></li>
+     </ul>
+    <ul>
+       <li><a href="Pat">Pat</a></li>
      </ul>
     <ul>
        <li><a href="Pé">Pé</a></li>
@@ -583,6 +599,9 @@
     <li><a href="Rembet">Rembet</a></li>
   </ul>
   <ul>
+    <li><a href="Rempak">Rempak</a></li>
+  </ul>
+  <ul>
     <li><a href="Reng">Reng</a></li>
   </ul>
    <ul>
@@ -639,6 +658,9 @@
     <li><a href="Sembah">Sembah</a></li>
   </ul>
   <ul>
+    <li><a href="Sembilu">Sembilu</a></li>
+  </ul>
+  <ul>
     <li><a href="Serbet">Serbet</a></li>
   </ul>
   <ul>
@@ -673,6 +695,9 @@
   </ul>
   <ul>
     <li><a href="So">So</a></li>
+  </ul>
+  <ul>
+    <li><a href="Sungguh">Sungguh</a></li>
   </ul>
 </details>
 <details>
@@ -727,6 +752,9 @@
   <summary>U</summary>
   <ul>
     <li><a href="Uken">Uken</a></li>
+  </ul>
+  <ul>
+    <li><a href="Uki">Uki</a></li>
   </ul>
  <ul>
     <li><a href="Ules">Ules</a></li>

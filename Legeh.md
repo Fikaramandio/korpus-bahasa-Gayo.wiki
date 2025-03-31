@@ -13,4 +13,4 @@
 
 **Catatan**:  
 - **Variasi Penggunaan**: Kata ini memiliki makna luas, dari deskripsi fisik (seperti ikatan yang tidak kuat) hingga penggambaran sikap atau perilaku (seperti ketidakpastian atau kelalaian).  
-- **Antonim**: Kata ini sering berlawanan dengan kata-kata seperti *"king"* (kokoh) atau *"sungguh"* (pasti), yang menunjukkan stabilitas atau kepastian.  
+- **Antonim**: Kata ini sering berlawanan dengan kata-kata seperti *"[king](./King#king)"* (kokoh) atau *"sungguh"* (pasti), yang menunjukkan stabilitas atau kepastian.  
