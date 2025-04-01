@@ -603,7 +603,16 @@
     <ul>
        <li><a href="Pulo">Pulo</a></li>
      </ul>
-    <ul>
+     <ul>
+       <li><a href="Puluh">Puluh</a></li>
+     </ul>
+     <ul>
+       <li><a href="Pulung">Pulung</a></li>
+     </ul>
+     <ul>
+       <li><a href="Pulut">Pulut</a></li>
+     </ul>
+   <ul>
        <li><a href="Pun">Pun</a></li>
      </ul>
 </details>
