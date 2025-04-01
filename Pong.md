@@ -16,28 +16,73 @@ Pada masa itu, setelah melakukan akad nikah, selama beberapa hari pegantin tidak
   - *Pòng*: Teman, sahabat, atau orang lain secara umum. Contoh: *Ara pòngku sara paké* (Saya punya satu teman bersama saya).  
   - *Pòng ni bei*: Gadis-gadis dari keluarga pengantin laki-laki yang membantu selama masa *pantang*.  
   - *Póng ni krō*: Lauk pauk yang disajikan bersama nasi.  
-  - *Póng ni gere lĕgih*: Frasa untuk menunjukkan sinonim antara *gere* dan *lĕgih*.  
+  - *Póng ni gere [lĕgih](./Legih#lěgih)*: Frasa untuk menunjukkan sinonim antara *[gere](./Gere#gere)* dan *lĕgih* : Gere = legih  
+- ***Pòng ni gues sĕnawat*** : Untuk memukul [seekor kerbau], dibutuhkan sebuah cambuk."
+
+- ***Pòng ni pri manè ini ilòn*** : Selain apa yang saya katakan kemarin, masih ada tambahan ini
+
+- ***Pòng maan nangka, kite kóna gĕtah*** : Orang lain makan nangka, kita terkena getahnya.
+
+- ***Pòng bĕrume, kite kòna tunah***  : Orang lain menggarap sawah, kita terkena lumpurnya
+(Makna kiasan: Kita selalu kena dampak negatif dari perbuatan orang lain.)
+
+- ***Pòngsi mĕmangan, kite pĕlōah*** : Orang lain makan, kita yang muntah
+(Makna kiasan: Kita selalu menanggung akibat dari kesalahan atau tindakan orang lain.)
+
+- ***Nume kōrōngku, kōrō ni pòng òya*** : Itu bukan kerbau saya, itu milik orang lain (teman)
+
+- ***Ume ni pòng òya, nume umente*** : Itu sawah milik orang lain, bukan bagian dari sawah keluarga kami
+
+- ***Urum pòng 'ni blōh aku sine*** : Saya  pergi bersama teman ini."
+
+Luju ini òsahen kō pé ku pòng sō.
+→ "Berikan pisau ini kepada orang itu."
+
+Nge le jĕròh reje, kĕné pòng bédné.
+→ "Itu bagus, reje (raja), kata semua orang yang hadir."
+
+Pacah pĕdih pòng a.
+→ "Orang itu berbicara dengan sangat kasar."
+
+Pĕkĕdik pĕdih pòng a.
+→ "Orang itu terlalu banyak tertawa."
+
+Pòng bédné bĕrume, gèh ni sé bĕladang.
+→ "Orang lain bertani di sawah, tetapi dia malah membuka ladang."
+
+Nge ikĕdrim pòng.
+→ "Ini kebiasaan umum di masyarakat."
+
+Takut ikĕdiki pòng mĕra.
+→ "Dia takut orang-orang akan menertawakannya."
+
+Pĕmarédné itubei pòng.
+→ "Akhirnya, dia diracun."
+
+Nge imei pòng kōrōé.
+→ "Kerbaunya dicuri orang."
+
+Nti buet ken kĕkĕdiken pòng [ibueten].
+→ "Jangan melakukan sesuatu yang membuat orang lain menertawakanmu."
+
+Turunan Kata & Makna Tambahan
+Pòngen (mĕmòngen)
+→ "Menemani atau mengawal seseorang (misalnya, seorang wanita ke pegunungan)."
+
+Bĕrpòng (atau mupòng)
+→ "Wanita ini memiliki pendamping pria, jadi dia tidak sendirian (artinya, kita tidak bisa mempermainkannya)."
+
+Bĕrsipòngen
+→ "Saling menemani dalam berbagai kesempatan."
+
+
+
+
+
   - *Bĕrpòng*: Memiliki teman atau pendamping. Contoh: *Bĕrpòng benen òya* (Wanita itu memiliki teman laki-laki).  
-  - *Mĕpòngen*: Menemani atau mendampingi seseorang (misalnya, mengantar wanita ke gunung).  
+  - *Mĕpòngen*: Menemani atau mendampingi seseorang 
   - *Bĕrsipòngen*: Saling mendampingi dalam berbagai kesempatan.  
 - **Sinonim**: Dalam bahasa Indonesia modern, sinonimnya adalah *teman*, *sahabat*, atau *pengikut*.  
-- **Antonim**: Tidak ada antonim langsung, namun dapat dibandingkan dengan istilah *musuh* (lawan).  
-- **Konteks budaya**:  
-  - *Pòng* mencerminkan pentingnya hubungan sosial dalam masyarakat Gayo. Kata ini sering digunakan dalam konteks persahabatan, kerja sama, atau tanggung jawab kolektif.  
-  - Ungkapan seperti *pòng maan nangka* (orang lain makan buah nangka, kita hanya kebagian getahnya) menggambarkan ketidakadilan sosial atau nasib buruk yang dialami oleh individu atau kelompok tertentu.  
-  - Frasa seperti *Bĕrpòng benen òya* menunjukkan pentingnya pendampingan dalam budaya Gayo, terutama untuk melindungi wanita atau menjaga norma sosial.  
-- **Frasa terkait**:  
-  - *Pòng ni bei*: Gadis-gadis dari keluarga pengantin laki-laki.  
-  - *Póng ni krō*: Lauk pauk yang disajikan bersama nasi.  
-  - *Pòng maan nangka*: Metafora tentang ketidakadilan sosial.  
-  - *Bĕrpòng benen òya*: Wanita itu memiliki teman laki-laki sebagai pendamping.  
 
----
-
-### Relevansi untuk Korpus NLP dan LLM
-
-Kata *pòng* sangat relevan untuk pelatihan model NLP dan LLM karena mencerminkan aspek hubungan sosial, budaya, dan kehidupan sehari-hari dalam masyarakat Gayo. Model dapat dilatih untuk mengenali variasi-variasi penggunaan *pòng* dalam konteks yang berbeda, seperti persahabatan (*pòng*), pendampingan (*bĕrpòng*), atau ungkapan metaforis (*pòng maan nangka*).  
-
-Selain itu, kata ini membantu memperluas pemahaman model tentang terminologi sosial dan budaya dalam bahasa daerah. Informasi ini dapat digunakan untuk aplikasi seperti penerjemahan otomatis, analisis teks naratif, atau dokumentasi praktik budaya.  
-
-Penggunaan *pòng* dalam konteks budaya mencerminkan nilai-nilai lokal terkait kebersamaan, keadilan sosial, dan perlindungan terhadap individu atau kelompok. Hal ini memberikan wawasan tambahan tentang hubungan antara bahasa, hubungan sosial, dan praktik budaya dalam korpus bahasa daerah.
+- *Pòng* mencerminkan pentingnya hubungan sosial dalam masyarakat Gayo. Kata ini sering digunakan dalam konteks persahabatan, kerja sama, atau tanggung jawab kolektif.  
+- Ungkapan seperti *pòng maan nangka* (orang lain makan buah nangka, kita hanya kebagian getahnya) menggambarkan ketidakadilan sosial atau nasib buruk yang dialami oleh individu atau kelompok tertentu.  
