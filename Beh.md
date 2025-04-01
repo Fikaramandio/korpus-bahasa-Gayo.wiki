@@ -5,48 +5,40 @@
 **Fungsi Utama:** Digunakan untuk menyatakan keseluruhan atau keberagaman sesuatu dalam konteks umum.  
 
 **Contoh:**  
-- ***Bèh si bĕrpri ku aku.***  
-  (Artinya: Semua orang telah memberitahuku.)  
+- ***Bèh [si](./si#3) bĕr[pri](./Pri#pri) ku [aku](./Aku#aku).***  : Semua orang telah memberitahuku
 
 **Catatan Tambahan:**  
 - Kata ini sering digunakan untuk menunjukkan generalisasi, baik mengenai orang, benda, maupun tindakan. Contohnya:  
-  - ***Bèwèh nge kucube mĕmèrah jelen, gere we ara si ken lebe.***  
-    (Artinya: Saya telah mencoba segala cara untuk mendapatkan penghidupan yang baik, namun tidak ada satu pun yang berhasil.)  
+  - ***Bèwèh [nge](./Nge#nge) kucube mĕmèrah jelen, [gere](./Gere#gere) [we](./We#1) ara si ken lebe.***  : Saya telah mencoba segala cara untuk mendapatkan penghidupan yang baik, namun tidak ada satu pun yang menghasilkan keuntungan (laba).
+
 - Dalam beberapa konteks, kata ini dapat digunakan untuk menunjukkan kurangnya selektivitas, seperti dalam frasa *bèh si ipadné* (dia makan apa saja).  
 
----
 
-### **Entri: *bèwèh***  
+### Bèwèh  
 **Salabisasi:** bè-wèh  
 **Kelas Kata:** Pronomina/Adjektiva  
 **Makna:** Segala sesuatu, semua hal, atau berbagai macam hal.  
 **Fungsi Utama:** Digunakan untuk merujuk pada keseluruhan atau keragaman sesuatu secara spesifik.  
-**Contoh Penggunaan:**  
-- ***Bèwèh si prédné ku aku.***  
-  (Artinya: Dia berkata segala macam hal kepada saya [baik dan buruk].)  
+   
+- ***Bèwèh si prédné ku aku.***  : Dia mengatakan berbagai hal kepadaku (baik dan buruk).
 
-**Catatan Tambahan:**  
+ 
 - Variasi penggunaan: *bèwèh* sering digunakan dalam konteks percakapan sehari-hari untuk menunjukkan keluhan atau ungkapan umum. Misalnya:  
-  - ***Bèwèh jĕma suara 'ni ianggodné.***  
-    (Artinya: Dia telah mengundang semua orang yang bisa diundang.)  
+  - ***Bèwèh jĕma suara 'ni ianggodné.***  : Dia mengundang semua orang yang bisa diundang  
 
----
 
-### **Entri: *bèdné***  
+### Bèdné  
 **Salabisasi:** bè-dné  
 **Kelas Kata:** Pronomina  
 **Makna:** Semua, seluruhnya, atau keseluruhan.  
 **Fungsi Utama:** Digunakan untuk merujuk pada keseluruhan entitas atau kelompok tertentu.  
-**Contoh Penggunaan:**  
-- ***Rĕtaé bèdné imeié.***  
-  (Artinya: Dia membawa semua barang miliknya.)  
+
+- ***Rĕtaé bèdné imeié.***  : Dia membawa semua barang miliknya
 
 **Catatan Tambahan:**  
 - Frasa ini sering digunakan dalam konteks kolektif, seperti menggambarkan keseluruhan komunitas atau wilayah. Contohnya:  
-  - ***Nĕgĕri Gayo bédné nge iarung Blende.***  
-    (Artinya: Seluruh tanah Gayo telah dikunjungi oleh Belanda.)  
+  - ***Nĕgĕri Gayo bédné nge iarung Blende.***  : Seluruh tanah Gayo telah dikunjungi oleh Belanda  
 
----
 
 ### **Entri: *bèdnkami***  
 **Salabisasi:** bè-dn-ka-mi  
