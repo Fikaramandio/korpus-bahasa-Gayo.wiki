@@ -1,4 +1,4 @@
-## A
+ ## A
 **A** dalam bahasa Gayo dapat berfungsi sebagai kata seru dan engklitik demonstratif
 ### A sebagai kata seru
 
