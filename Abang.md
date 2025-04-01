@@ -33,7 +33,7 @@ _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak l
 
 -  _abang bungsu_: dialek Gayo Lues
 
--  _abang ungel_: abang tunggal
+-  _abang [ungel](./Unggel#unggel)_: abang tunggal
 
 ### Penggunaan sebagai Kata Kerja
 

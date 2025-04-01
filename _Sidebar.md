@@ -226,6 +226,9 @@
 <details>
   <summary>H</summary>
   <ul>
+    <li><a href="Hareta">Hareta</a></li>
+  </ul>
+  <ul>
     <li><a href="Hukum">Hukum</a></li>
   </ul>
 </details>
