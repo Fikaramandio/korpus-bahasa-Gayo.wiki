@@ -40,66 +40,42 @@
   - ***Nĕgĕri Gayo bédné nge iarung Blende.***  : Seluruh tanah Gayo telah dikunjungi oleh Belanda  
 
 
-### **Entri: *bèdnkami***  
+### Bèdnkami  
 **Salabisasi:** bè-dn-ka-mi  
 **Kelas Kata:** Pronomina  
 **Makna:** Kami semua (tidak termasuk orang yang diajak bicara).  
 **Fungsi Utama:** Digunakan untuk menyatakan kelompok eksklusif, yaitu kelompok yang tidak mencakup lawan bicara.  
-**Contoh Penggunaan:**  
-- ***Bèdnkami ke malim si sara bèrine? — Bèdn ku, kĕné.***  
-  (Artinya: Apakah kalian semua adalah saudara-saudara yang pandai tulis-menulis? Ya, kami semua, jawab mereka.)  
 
-**Catatan Tambahan:**  
-- Istilah ini penting dalam konteks budaya Gayo karena menunjukkan inklusi atau eksklusi dalam percakapan.  
-
----
-
-### **Entri: *bèdnte***  
+### Bèdnte 
 **Salabisasi:** bè-dn-te  
 **Kelas Kata:** Pronomina  
-**Makna:** Kami semua (termasuk orang yang diajak bicara).  
+**Makna:** Kita semua (termasuk orang yang diajak bicara).  
 **Fungsi Utama:** Digunakan untuk menyatakan kelompok inklusif, yaitu kelompok yang mencakup lawan bicara.  
-**Contoh Penggunaan:**  
-- Tidak ada contoh langsung dalam teks, tetapi dapat digunakan dalam kalimat seperti:  
-  - ***Bèdnte male blōh.***  
-    (Artinya: Kami semua [termasuk kamu] akan pergi.)  
+  - ***Bèdnte male blōh.***  : Kita semua [termasuk kamu] akan pergi
 
----
 
-### **Entri: *bèdnmè***  
+### Bèdnmè  
 **Salabisasi:** bè-dn-mè  
 **Kelas Kata:** Pronomina  
 **Makna:** Kalian semua (penghormatan).  
 **Fungsi Utama:** Digunakan sebagai bentuk hormat ketika merujuk pada kelompok orang yang lebih tua atau dihormati.  
-**Contoh Penggunaan:**  
-- Tidak ada contoh langsung dalam teks, tetapi dapat digunakan dalam kalimat seperti:  
-  - ***Bèdnmè male blōh.***  
-    (Artinya: Kalian semua [secara hormat] akan pergi.)  
 
----
-
-### **Entri: *bèdnmu***  
+### Bèdnmu  
 **Salabisasi:** bè-dn-mu  
 **Kelas Kata:** Pronomina  
 **Makna:** Kalian semua (kurang formal).  
 **Fungsi Utama:** Digunakan untuk merujuk pada kelompok dengan nada yang kurang formal atau kepada orang yang lebih muda.  
 **Contoh Penggunaan:**  
 - Tidak ada contoh langsung dalam teks, tetapi dapat digunakan dalam kalimat seperti:  
-  - ***Bèdnmu male blōh.***  
-    (Artinya: Kalian semua [kurang formal] akan pergi.)  
 
----
+  
+- ***Bèdnmu ke malim si sara bèrine? — Bèdn ku, kĕné.*** : Apakah kamu sesekeluarga (satu ibu) pandai tulis-menulis? Ya, kami semua, jawab mereka  
 
-### **Entri: *bèdnku***  
+**Catatan Tambahan:**  
+- Istilah ini penting dalam konteks budaya Gayo karena menunjukkan inklusi atau eksklusi dalam percakapan.  
+
+### Bèdnku  
 **Salabisasi:** bè-dn-ku  
 **Kelas Kata:** Pronomina  
 **Makna:** Kami semua (jarang digunakan, mirip dengan *bèdnkami*).  
 **Fungsi Utama:** Digunakan dalam konteks eksklusif, sama seperti *bèdnkami*.  
-**Contoh Penggunaan:**  
-- Tidak ada contoh langsung dalam teks, tetapi dapat digunakan dalam kalimat seperti:  
-  - ***Bèdnku male blōh.***  
-    (Artinya: Kami semua [tidak termasuk kamu] akan pergi.)  
-
----
-
-Informasi tambahan tentang variasi penggunaan dan konteks budaya disertakan untuk mendukung pelatihan model NLP dan LLM. Format ini memastikan bahwa data yang disajikan relevan, informatif, dan mudah dipahami.

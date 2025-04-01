@@ -19,7 +19,7 @@ _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak l
 
 - _Abang [kōl](./Kol#kol)_ atau abang si ulubere: abang tertua (sulung) dalam hirarki keluarga inti.
 
-- _[oya](./Oya#òya) abang [kōl](./Kol#kol) ku_: itu abang sulung saya
+- _[oya](./Oya#òya) abang [kōl](./Kol#kol) [ku](./Aku#aku)_: itu abang sulung saya
 
 -  _[ari](./Ari#1) [si](./si#1) abang [kōl](./Kol#kol)_: dari mana abang sulung
 
@@ -38,7 +38,7 @@ _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak l
 ### Penggunaan sebagai Kata Kerja
 
 - *_Abangi_ (_nabangi_)*: memanggil seseorang dengan sebutan abang; 
-- *_pěrabang [pědih](./Pedih#1) [we](./We#1), bédné jěma siara ni iabangié_*: dia sangat suka memanggil abang, semua orang di panggilnya abang.
+- *_pěrabang [pědih](./Pedih#1) [we](./We#1), [bédné](./Beh#bèdné) [jěma](./Jema#jěma) [si](./si#ara ni iabangié_*: dia sangat suka memanggil abang, semua orang di panggilnya abang.
 - *_Aku běrabang ku wé_:* saya memanggilnya abang.
 - *_Běrabangen bédné jěma ku aku_:* mereka semua memanggil saya abang.
 - *Běrsiabang(-abang)en*: saling memanggil abang (misalnya, saat bertemu dua orang yang tidak saling kenal, meski yang disebut berusia lebih muda).
