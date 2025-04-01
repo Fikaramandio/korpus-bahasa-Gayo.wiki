@@ -33,37 +33,27 @@ Pada masa itu, setelah melakukan akad nikah, selama beberapa hari pegantin tidak
 
 - ***Ume ni pòng òya, nume umente*** : Itu sawah milik orang lain, bukan bagian dari sawah keluarga kami
 
-- ***Urum pòng 'ni blōh aku sine*** : Saya  pergi bersama teman ini."
+- ***Urum pòng 'ni blōh aku sine*** : Saya  pergi bersama teman ini
 
-Luju ini òsahen kō pé ku pòng sō.
-→ "Berikan pisau ini kepada orang itu."
+- ***Luju ini òsahen kō pé ku pòng sō***  : Berikan pisau ini kepada dia
 
-Nge le jĕròh reje, kĕné pòng bédné.
-→ "Itu bagus, reje (raja), kata semua orang yang hadir."
+- ***Nge le jĕròh reje, kĕné pòng bédné*** : Itu bagus, reje (raja), kata semua orang yang hadir
 
-Pacah pĕdih pòng a.
-→ "Orang itu berbicara dengan sangat kasar."
+- ***Pacah pĕdih pòng a***  : Orang itu berbicara dengan sangat kasar
 
-Pĕkĕdik pĕdih pòng a.
-→ "Orang itu terlalu banyak tertawa."
+- ***Pĕkĕdik pĕdih pòng a***  : Orang itu suku tertawa
 
-Pòng bédné bĕrume, gèh ni sé bĕladang.
-→ "Orang lain bertani di sawah, tetapi dia malah membuka ladang."
+- ***Pòng bédné bĕrume, gèh ni sé bĕladang*** : Semua orang bersawah, tapi dia berladang (menanam padi ladang - lahan kering)
 
-Nge ikĕdrim pòng.
-→ "Ini kebiasaan umum di masyarakat."
+- ***Nge ikĕdrim pòng*** : Ini kebiasaan umum di masyarakat
 
-Takut ikĕdiki pòng mĕra.
-→ "Dia takut orang-orang akan menertawakannya."
+- ***Takut ikĕdiki pòng mĕra*** : takut orang-orang akan menertawakannya 
 
-Pĕmarédné itubei pòng.
-→ "Akhirnya, dia diracun."
+- ***Pĕmarédné itubei pòng*** : Akhirnya, dia diracun orang
 
-Nge imei pòng kōrōé.
-→ "Kerbaunya dicuri orang."
+- ***Nge imei pòng kōrōé*** : Kerbaunya dicuri orang
 
-Nti buet ken kĕkĕdiken pòng [ibueten].
-→ "Jangan melakukan sesuatu yang membuat orang lain menertawakanmu."
+- ***Nti buet ken kĕkĕdiken pòng [ibueten]*** : Jangan melakukan sesuatu yang ditertawakan orang
 
 Turunan Kata & Makna Tambahan
 Pòngen (mĕmòngen)
@@ -74,15 +64,6 @@ Bĕrpòng (atau mupòng)
 
 Bĕrsipòngen
 → "Saling menemani dalam berbagai kesempatan."
-
-
-
-
-
-  - *Bĕrpòng*: Memiliki teman atau pendamping. Contoh: *Bĕrpòng benen òya* (Wanita itu memiliki teman laki-laki).  
-  - *Mĕpòngen*: Menemani atau mendampingi seseorang 
-  - *Bĕrsipòngen*: Saling mendampingi dalam berbagai kesempatan.  
-- **Sinonim**: Dalam bahasa Indonesia modern, sinonimnya adalah *teman*, *sahabat*, atau *pengikut*.  
 
 - *Pòng* mencerminkan pentingnya hubungan sosial dalam masyarakat Gayo. Kata ini sering digunakan dalam konteks persahabatan, kerja sama, atau tanggung jawab kolektif.  
 - Ungkapan seperti *pòng maan nangka* (orang lain makan buah nangka, kita hanya kebagian getahnya) menggambarkan ketidakadilan sosial atau nasib buruk yang dialami oleh individu atau kelompok tertentu.  

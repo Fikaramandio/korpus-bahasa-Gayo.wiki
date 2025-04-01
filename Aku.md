@@ -29,7 +29,7 @@
 **Catatan**:  
 - Variasi penggunaan:  
   - **Naku**: Bentuk singkat dari *aku*, sering digunakan dalam percakapan sehari-hari.  
-  - **Nakui**: Menunjukkan klaim atau tuntutan terhadap sesuatu, misalnya *nakui [rěta](./Hareta#harĕta) ni pong* ("mengklaim barang (harta) milik orang lain").  
+  - **Nakui**: Menunjukkan klaim atau tuntutan terhadap sesuatu, misalnya *nakui [rěta](./Hareta#harĕta) ni [pong](./Pong#pòng)* ("mengklaim barang (harta) milik orang lain").  
   - Istilah seperti *bĕrsiakōn* menggambarkan tradisi penyelesaian sengketa melalui metode adat seperti *běrsěnum* (duel bawah air) untuk menentukan siapa yang berhak atas suatu klaim.  
 
 ---
