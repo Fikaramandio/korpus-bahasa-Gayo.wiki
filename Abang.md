@@ -44,4 +44,4 @@ _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak l
 - *Běrsiabang(-abang)en*: saling memanggil abang (misalnya, saat bertemu dua orang yang tidak saling kenal, meski yang disebut berusia lebih muda).
 - *Pěrabangen atau tutur*: orang yang dipanggil (disebut) abang.
 
-Dengan demikian, "ABANG" dalam bahasa Gayo memiliki makna yang kaya dan mencakup berbagai hubungan kekerabatan, serta digunakan dalam berbagai konteks sapaan dan percakapan.
+Dengan demikian, "***Abang***" dalam bahasa Gayo memiliki makna yang kaya dan mencakup berbagai hubungan kekerabatan, serta digunakan dalam berbagai konteks sapaan dan percakapan.
