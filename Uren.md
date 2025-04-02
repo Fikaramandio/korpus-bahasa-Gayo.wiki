@@ -21,33 +21,16 @@
 - ***Uren sĕrĕlah*** : Hujan sambil matahari bersinar (hujan panas)
 
 - ***Uren bĕbĕrtih / uren wah-wah***  : Hujan es (hail), *bertih* = popcorn  
-   - **Contoh:** ***"Uren wah-wah nge rusak tanaman."***  
-     (*"Hujan es merusak tanaman."*)  
 
-6. ***Uren anak bulen / ujen tunggel***  
-   - **Arti:** Hujan tiba-tiba di musim kemarau.  
-   - **Contoh:** ***"Uren anak bulen nge tiba-tiba i tengah musim kemarau."***  
-     (*"Hujan tiba-tiba datang di tengah musim kemarau."*)  
+- ***Uren anak bulen / ujen tunggel*** : Hujan tiba-tiba di musim kemarau
 
-7. ***Nge tĕduh (sidang) uren***  
-   - **Arti:** Hujan sudah berhenti (cuaca cerah kembali).  
-   - **Contoh:** ***"Nge tĕduh uren, kité bisa jën i sawah."***  
-     (*"Hujan sudah berhenti, kita bisa pergi ke sawah."*)  
+- ***Nge tĕduh (sidang) uren***  : Hujan sudah berhenti (cuaca cerah kembali)
 
-8. ***Bĕruren***  
-   - **Arti:** Berjalan dalam hujan (basah kuyup).  
-   - **Contoh:** ***"Ia bĕruren pulang, basah kuyup."***  
-     (*"Dia pulang berjalan dalam hujan, basah kuyup."*)  
+- ***Bĕruren***  : Berjalan dalam hujan (basah kuyup)
 
-9. ***Musim péruren***  
-   - **Arti:** Musim hujan (musim timur/musim monsoon).  
-   - **Contoh:** ***"Musim péruren nge mulai bulan Oktober."***  
-     (*"Musim hujan dimulai bulan Oktober."*)  
+- ***Musim péruren***  : Musim hujan (musim timur/musim monsoon)
 
-10. ***Kĕurednen / urednen***  
-    - **Arti:** Basah karena hujan (manusia atau pakaian).  
-    - **Contoh:** ***"Pakaian urednen karna lō uren deras."***  
-      (*"Pakaian basah karena hujan deras."*)  
+- ***Kĕurednen / urednen*** :Basah karena hujan (manusia atau pakaian)
 
 #### **Catatan Tambahan:**  
 - **Konteks Budaya:**  
@@ -58,9 +41,3 @@
   - *Lewen* (lihat entri terkait).  
 - **Fenomena Unik:**  
   - *Uren sĕrĕlah* (hujan panas) dan *uren anak bulen* (hujan mendadak di kemarau) adalah fenomena cuaca khas yang sering dibahas dalam kearifan lokal.  
-
----  
-Entri ini mencakup:  
-- Semua variasi makna dan frasa terkait *uren*.  
-- Contoh kalimat dalam konteks alam dan budaya.  
-- Penjelasan untuk NLP/LLM tentang nuansa budaya dan linguistik.
