@@ -220,6 +220,21 @@
 <details>
   <summary>G</summary>
   <ul>
+    <li><a href="Gegerdip">Gegerdip</a></li>
+  </ul>
+  <ul>
+    <li><a href="Geguk">Geguk</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gegerdip">Gegerdip</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gegulungen">Gegulungen</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gegur">Gegur</a></li>
+  </ul>
+  <ul>
     <li><a href="Gere">Gere</a></li>
   </ul>
   <ul>
@@ -307,6 +322,21 @@
     <li><a href="Kala">Kala</a></li>
   </ul>
   <ul>
+    <li><a href="Kalang Bebet">Kalang Bebet</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kalang memang">Kalang memang</a>
+  </li>
+<ul>
+    <li><a href="Kalang Pepot">Kalang Pepot</a>
+  </li>
+<ul>
+    <li><a href="Kalang Pines">Kalang Pines</a>
+  </li>
+ <ul>
+    <li><a href="Kalang">Kalang</a></li>
+  </ul>
+  <ul>
     <li><a href="Kalul">Kalul</a></li>
   </ul>
   <ul>
@@ -344,6 +374,15 @@
   </ul>
   <ul>
     <li><a href="Kebo">Kebo</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kedah">Kedah</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kede">Kede</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kedek">Kedek</a></li>
   </ul>
   <ul>
     <li><a href="Keder">Keder</a></li>

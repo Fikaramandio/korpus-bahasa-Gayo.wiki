@@ -10,5 +10,5 @@
 
 - ***Gèh [uren](./Uren#uren), nakuti jĕmur tir-tir*** → Ketika hujan mulai turun, segera angkat padi yang sedang dijemur.  
  
-- ***[Ini](./Ini#ini) [ròm](./Rom#ròm) pĕnakutenku [ari](./Ari#1) [wan](./Was#1) kěben manè*** → Ini adalah padi yang saya ambil dari lumbung kemarin.  
+- ***[Ini](./Ini#ini) [ròm](./Rom#ròm) pĕnakutenku [ari](./Ari#1) [wan](./Was#1) [kěben](./Keben#kĕben) manè*** → Ini adalah padi yang saya ambil dari lumbung kemarin.  
  
