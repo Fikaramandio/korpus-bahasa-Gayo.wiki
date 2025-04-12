@@ -119,6 +119,9 @@
 <ul>
    <li><a href="Bungkus">Bukus</a></li>
  </ul>
+<ul>
+   <li><a href="Busuk">Busuk</a></li>
+ </ul>
  </details>
 <details>
   <summary>C</summary>
@@ -472,6 +475,9 @@
     <li><a href="Mana">Mana</a></li>
   </ul>
   <ul>
+    <li><a href="Mas">Mas</a></li>
+  </ul>
+  <ul>
     <li><a href="Me">Me</a></li>
   </ul>
   <ul>
@@ -631,6 +637,9 @@
        <li><a href="Pédang">Pédang</a></li>
      </ul>
      <ul>
+       <li><a href="Peng">Peng</a></li>
+      </ul>
+     <ul>
        <li><a href="Pénge">Pénge</a></li>
      </ul>
      <ul>
@@ -745,6 +754,9 @@
   <ul>
     <li><a href="Ropa">Ropa</a></li>
   </ul>
+  <ul>
+    <li><a href="Rukun">Rukun</a></li>
+  </ul>
   </details>
 <details>
   <summary>S</summary>
@@ -780,6 +792,9 @@
   </ul>
   <ul>
     <li><a href="Serbet">Serbet</a></li>
+  </ul>
+  <ul>
+    <li><a href="Serepih">Serepih</a></li>
   </ul>
   <ul>
     <li><a href="semelah">semelah</a></li>
@@ -849,6 +864,9 @@
   </ul>
   <ul>
     <li><a href="Teik">Teik</a></li>
+  </ul>
+  <ul>
+    <li><a href="Teil">Teil</a></li>
   </ul>
   <ul>
     <li><a href="Tembege">Tembege</a></li>
