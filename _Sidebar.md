@@ -104,18 +104,20 @@
   <ul>
     <li><a href="Blum">Blum</a></li>
   </ul>
-  <ul>
-   <details>
-        <summary><a href="Boh">Boh</a></summary>
-        <ul>
-          <li><a href="#1">1</a></li>
-          <li><a href="#2">2</a></li>
-          <li><a href="#3">3</a></li>
-        </ul>
-      </details>
+<ul>
+<details>
+  <summary><a href="Boh">Boh</a></summary>
+    <ul>
+      <li><a href="#1">1</a></li>
+      <li><a href="#2">2</a></li>
+      <li><a href="#3">3</a></li>
+    </ul>
+</details>
+</ul>
 <ul>
    <li><a href="Bulang">Bulang</a></li>
  </ul>
+</ul>
 <ul>
    <li><a href="Bungkus">Bukus</a></li>
  </ul>
@@ -915,6 +917,9 @@
   </ul>
  <ul>
     <li><a href="Ungus">Ungus</a></li>
+  </ul>
+ <ul>
+    <li><a href="Unjuk">Unjuk</a></li>
   </ul>
 <ul>
     <li><a href="Upet">Upet</a></li>
