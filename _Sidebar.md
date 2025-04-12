@@ -432,6 +432,15 @@
   <ul>
     <li><a href="Ku">Ku</a></li>
   </ul>
+  <ul>
+    <li><a href="Kukur">Kukur</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kupang">Kupang</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kuren">Kuren</a></li>
+  </ul>
 </details>
 <details>
   <summary>L</summary>
@@ -630,7 +639,9 @@
      <ul>
        <li><a href="Pincung">Pincung</a></li>
      </ul>
-    <ul>
+ <ul>
+       <li><a href="Pirak">Pirak</a></li>     
+    </ul>    <ul>
        <li><a href="Pola">Pola</a></li>
     </ul>
     <ul>
@@ -689,6 +700,9 @@
      </ul>
    <ul>
        <li><a href="Pun">Pun</a></li>
+     </ul>
+   <ul>
+       <li><a href="Puro">Puro</a></li>
      </ul>
 </details>
 <details>
@@ -835,6 +849,9 @@
   </ul>
   <ul>
     <li><a href="Teik">Teik</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tembege">Tembege</a></li>
   </ul>
   <ul>
     <li><a href="Tĕmpaus">Tĕmpaus</a></li>
