@@ -724,6 +724,9 @@
  <ul>
     <li><a href="Ragi">Ragi</a></li>
   </ul>
+ <ul>
+    <li><a href="Reje">Reje</a></li>
+  </ul>
   <ul>
     <li><a href="Rembet">Rembet</a></li>
   </ul>
@@ -923,6 +926,9 @@
   </ul>
 <ul>
     <li><a href="Upet">Upet</a></li>
+  </ul>
+<ul>
+    <li><a href="Upuh">Upuh</a></li>
   </ul>
 <ul>
     <li><a href="Urel">Urel</a></li>
