@@ -32,15 +32,13 @@ _N_
 - **Gayo Lues**: Neusklank **_n_** kadang-kadang digunakan, tergantung pada variasi lokal.  
 
 
-### **Catatan Tambahan**
+**Catatan Tambahan**
 - **Kontrastif dengan Pĕngé**:  
   - Neusklank **_n_** sering kali dibandingkan dengan pola pembentukan kata lain seperti *pĕngé* (lihat entri sub *pĕti-*), yang menggunakan mekanisme berbeda.  
 
 
-### **Relevansi untuk Korpus Linguistik dan NLP/LLM**
 - **Variasi Dialektal**: Penggunaan neusklank **_n_** menunjukkan perbedaan dialektal antara Gayo Laut dan Gayo Lues, yang penting untuk analisis linguistik regional.  
 - **Pola Morfologis**: Neusklank **_n_** adalah elemen kunci dalam memahami pola pembentukan kata dalam bahasa Gayo, terutama dalam konteks verba aktif dan sufiks **_-te_**.  
-- **Multifungsi**: Meskipun hanya berupa partikel fonetik, neusklank *n* memiliki peran besar dalam struktur bahasa, sehingga relevan untuk pelatihan model NLP/LLM dalam memproses teks berbahasa Gayo.  
 
 
 ### **Kesimpulan Umum**

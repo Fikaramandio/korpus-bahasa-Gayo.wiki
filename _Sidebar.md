@@ -378,6 +378,9 @@
  <ul>
     <li><a href="Kalang">Kalang</a></li>
   </ul>
+ <ul>
+    <li><a href="Kalas">Kalas</a></li>
+  </ul>
   <ul>
     <li><a href="Kalul">Kalul</a></li>
   </ul>
