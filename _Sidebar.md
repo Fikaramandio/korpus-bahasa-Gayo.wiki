@@ -227,6 +227,18 @@
   <ul>
     <li><a href="Gegerdip">Gegerdip</a></li>
   </ul>
+<ul>
+    <li><a href="Geget">Geget</a></li>
+  </ul>
+<ul>
+    <li><a href="Gegiring">Gegiring</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gegoyong">Gegiring</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gegrip">Gegrip</a></li>
+  </ul>
   <ul>
     <li><a href="Geguk">Geguk</a></li>
   </ul>
@@ -238,6 +250,9 @@
   </ul>
   <ul>
     <li><a href="Gegur">Gegur</a></li>
+  </ul>
+  <ul>
+    <li><a href="Geh">Geh</a></li>
   </ul>
   <ul>
     <li><a href="Gere">Gere</a></li>
@@ -287,6 +302,9 @@
 </details>
 <details>
   <summary>J</summary>
+ <ul>
+    <li><a href="Jakat">Jakat</a></li>
+  </ul>
  <ul>
     <li><a href="Jem">Jem</a></li>
   </ul>
