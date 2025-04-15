@@ -887,12 +887,9 @@
     <li><a href="Taan">Taan</a></li>
   </ul>
   <ul>
-    <li><a href="Talu">Talu</a></li>
-  </ul>
-   <ul>
     <li><a href="Tabak">Tabak</a></li>
   </ul>
- <ul>
+  <ul>
     <li><a href="Talu">Talu</a></li>
   </ul>
  <ul>
@@ -924,6 +921,18 @@
   </ul>
   <ul>
     <li><a href="Tertip">Tertip</a></li>
+  </ul>
+   <ul>
+    <li><a href="Tiep">Tiep</a></li>
+  </ul>
+   <ul>
+    <li><a href="Tipak">Tipak</a></li>
+  </ul>
+   <ul>
+    <li><a href="Tipu">Tipu</a></li>
+  </ul>
+   <ul>
+    <li><a href="Tir">Tir</a></li>
   </ul>
   <ul>
     <li><a href="Tue">Tue</a></li>
