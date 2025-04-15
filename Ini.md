@@ -9,7 +9,7 @@ Kata **_ini_** dalam bahasa Gayo adalah kata demonstratif yang digunakan untuk m
 
 2. **Penggunaan dalam Kalimat**
 
- A. **Sebagai Kata Sifat**
+### A. **Sebagai Kata Sifat**
 Kata **_ini_** sering digunakan sebagai kata sifat untuk memberikan deskripsi tambahan tentang benda, orang, atau situasi. Biasanya diletakkan setelah kata utama:
 
 - Contoh:  
@@ -36,7 +36,7 @@ Kata **_ini_** juga berfungsi sebagai kata keterangan untuk menunjuk waktu, temp
 - Contoh:  
   - **_Ah ku si òsòp sěnsim ku? — Ini mana_** : Aduh, kemana hilangnya cicin saya? — Ini dia
 
-### B. **Variasi Penggunaan**
+**Variasi Penggunaan**
 - Dalam beberapa ungkapan, kata **_ini_** digunakan secara eliptis (ringkas) untuk mengingatkan secara singkat tentang hubungan antara benda, orang, atau tempat dengan pembicara.
 
 - Contoh:  
@@ -61,7 +61,7 @@ Kata **_ini_** juga berfungsi sebagai kata keterangan untuk menunjuk waktu, temp
   - **_Tĕrjĕmat 'ni"_: Hari Jumat depan.
 
 
-## 5. **Contoh Frasa dan Kalimat**
+**Contoh Frasa dan Kalimat**
 
 Berikut adalah beberapa contoh penggunaan kata **"ini"** dalam berbagai konteks:
 

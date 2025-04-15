@@ -234,7 +234,7 @@
     <li><a href="Gegiring">Gegiring</a></li>
   </ul>
   <ul>
-    <li><a href="Gegoyong">Gegiring</a></li>
+    <li><a href="Gegoyong">Gegoyong</a></li>
   </ul>
   <ul>
     <li><a href="Gegrip">Gegrip</a></li>
@@ -255,7 +255,23 @@
     <li><a href="Geh">Geh</a></li>
   </ul>
   <ul>
+    <li><a href="Gelam">Gelam</a></li>
+  </ul>
+  </ul>
+  <ul>
+    <li><a href="Gelap">Gelap</a></li>
+  </ul>
+  <ul>
+    <li><a href="Geldok">Geldok</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gelduk">Gelduk</a></li>
+  </ul>
+  <ul>
     <li><a href="Gere">Gere</a></li>
+  </ul>
+  <ul>
+    <li><a href="Geleng">Geleng</a></li>
   </ul>
   <ul>
     <li><a href="Glam">Glam</a></li>

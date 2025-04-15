@@ -1,17 +1,18 @@
-## 1  
+## i
+### 1  
 
 1. **Kelas kata**: Preposisi (Kata Depan)  
 2. **Makna**: Kata depan yang menunjukkan tempat, posisi, atau keterkaitan dengan suatu hal tertentu. Dapat diterjemahkan sebagai "di," "pada," "ke," "tentang," atau "mengenai" tergantung konteksnya.  
 3. **Fungsi Utama**: Digunakan untuk menunjukkan lokasi fisik, hubungan logis, atau aspek kultural dalam kalimat.  
 
 4. **Contoh**:  
-   - ***I umah*** → "Di (dalam) rumah."  
+   - ***I [umah](./Umah#umah)*** → "Di (dalam) rumah."  
    - ***I Gayo ara dĕpik, i nĕgĕri-nĕgĕri lèn Ger’ ara*** → "Di Gayo ada ikan depik, tetapi di tempat lain tidak ada"
   
 5. **Catatan Tambahan**:  
    - Variasi penggunaan: Kata ini sangat fleksibel dan dapat digunakan dalam berbagai konteks, baik literal maupun abstrak.  
 
-### **Analisis Berdasarkan Fungsi**
+**Analisis Berdasarkan Fungsi**
 
 #### **1. I sebagai Penunjuk Tempat (Lokasi Fisik)**  
 - **Makna**: Menunjukkan lokasi fisik atau posisi suatu objek atau orang.  
@@ -74,7 +75,7 @@ Kata **"i"** dalam bahasa Gayo adalah **preposisi (kata depan)** yang sangat fle
    - Variasi penggunaan: Awalan *I* sering kali dihilangkan dalam konteks imperatif atau percakapan sehari-hari.  
    - Konteks budaya: Penggunaan awalan ini mencerminkan struktur bahasa Gayo yang mengutamakan kejelasan tentang siapa yang menjadi penerima tindakan dalam sebuah kalimat.
 
-### **Analisis Berdasarkan Fungsi**
+**Analisis Berdasarkan Fungsi**
 
 #### **1. I sebagai Penanda Subjek Penerima Tindakan**
 - **Makna**: Menunjukkan bahwa subjek dalam kalimat adalah penerima tindakan dari suatu aktivitas.  

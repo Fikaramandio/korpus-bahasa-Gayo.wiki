@@ -21,10 +21,10 @@
    - Kata ini digunakan untuk menunjukkan kedekatan atau dominasi sosial, tetapi juga dapat menjadi alat untuk mengekspresikan kemarahan atau ketidakpuasan.  
    - Dalam situasi non-formal, **_ko_** sering digunakan antara teman sebaya atau kepada mereka yang lebih muda untuk menunjukkan keakraban.
 
-### **Sinonim**
+**Sinonim**
 - **Kam**: Bentuk lebih sopan untuk orang kedua.  
 
-### **Contoh Kalimat**
+**Contoh Kalimat**
 * **_Ku ini ko mulo win-** : Kemari sebentar, nak  
 
 * **_Sé ko bédnmu si běbujang_** : sekarang kalian semua sudah remaja 
@@ -40,7 +40,7 @@
 * **_Ngiku atawa anakku ngok kukoi_** :   Adik atau anakku boleh kupanggil/kusebut dengan "_ko_"  
 
 
-### **Catatan**
+**Catatan**
 - **"Ko"** adalah kata ganti yang sangat kontekstual, bergantung pada hubungan sosial, usia, dan status dalam hierarki kekerabatan.  
 - Penggunaannya mencerminkan norma-norma budaya masyarakat Gayo, di mana penghormatan kepada yang lebih tua sangat dijunjung tinggi.  
 - Meskipun **_ko_** dapat dianggap kasar dalam beberapa situasi, kata ini juga dapat menunjukkan keakraban atau kedekatan dalam hubungan informal.  

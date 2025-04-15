@@ -1,4 +1,4 @@
-### **_Ike_ (atau _Gike_)**
+## Ike
 
 **_i·ke_** atau **_gi·ke_**  
 *Kata penghubung (konjungsi)*  
@@ -24,14 +24,14 @@
        - **"_Ke bĕta (atau kĕbĕta) nge jěròh_**  : kalau begitu sudah baik/bagus  
 
 
-### **Contoh lain**
+**Contoh lain**
 
 * **_Ike sĕngkiren ara, nti prénko lěgih_** : Jika sekiranya ada, jangan katakan tidak   
 
 * **"K' ari (= ike ari) Laut ku Isak, sawah sěrělo_** : Kalau dari (Gayo) Laut ke Isak, sampai sehari *(hanya butuh satu hari perjalanan)*  
 
 
-### **Catatan**
+**Catatan**
 - **"Ike"** adalah salah satu konjungsi paling umum dalam bahasa Gayo dan memiliki fleksibilitas tinggi dalam penggunaannya.  
 - Penyederhanaan fonetik seperti **"ke"** atau **"kĕ"** menunjukkan adaptasi bahasa dalam percakapan sehari-hari, di mana efisiensi pengucapan menjadi prioritas tanpa mengorbankan makna.  
 - Penggunaan **"ike"** dalam konteks konfirmasi atau permintaan persetujuan mencerminkan budaya komunikasi interaktif dalam masyarakat Gayo, di mana dialog sering kali dibangun melalui pertanyaan atau klarifikasi.  
