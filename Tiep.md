@@ -1,6 +1,6 @@
 ##  TIEP
 
-### 1*
+### 1
 
 **Salabisasi**: tiep  
 **Kelas Kata**: Verba  

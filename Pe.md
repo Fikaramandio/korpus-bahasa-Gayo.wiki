@@ -1,4 +1,181 @@
-## Pě
+## Pe
+
+### Pě
+
+**Kategori Gramatikal:**  
+*Kata keterangan (adverbia)* dan *konjungsi*.  
+
+
+**Definisi**
+*Pé* (atau *pèh*, yang dianggap lebih kasar) adalah kata yang digunakan untuk menekankan atau menarik perhatian khusus pada kata sebelumnya. Fungsinya mirip dengan kata-kata seperti **"juga," "pun," "bahkan," "apa yang menyangkut,"** atau **"baik... maupun..."** dalam bahasa Indonesia. Kata ini sering digunakan untuk menambah penegasan, melunakkan permintaan, atau menghubungkan dua hal dalam kalimat.
+
+**Fungsi Utama**
+
+**1. Penegasan**
+- **Deskripsi:**  
+  *Pé* digunakan untuk menegaskan suatu kondisi, tindakan, atau ketiadaan sesuatu secara mutlak.  
+  - *[Ini](./Ini#ini) pé [bèta](./Beta#běta) [we](./We#2):*  
+    "Ini-pun sama halnya."
+  - *Ara běkas-běkasé pé [běsilo](./Besilo#běsilo):*  
+    "Saat ini pun masih ada bekasnya."
+  - *[Gere](./Gere#gere) sanah pé:*  
+    "Tidak ada apa pun atau sedikit pun tidak."
+  - *Gere sanahku pé ipadnié:*  
+    "Tidak ada apapun makananku yang dimakannya."
+
+---
+
+**2. Perbandingan**
+- **Deskripsi:**  
+  *Pé* dapat digunakan untuk menyatakan kesetaraan atau kontras antara dua hal.  
+  - *Pé ….., pé …..:*  
+    "Baik ….. maupun ….."
+  - *Wé pé bloh, aku pé bloh:*  
+    "Diapun pergi, akupun pergi."
+  - *Ike tue pé ko, těger ilen:*  
+    "Meskipun kamu sudah tua, kamu masih kuat."
+  - *Barik ku sih pé blohé, mahat kutundung:*  
+    "Ke mana pun dia pergi, saya akan mengikutinya."
+  - *Ike sanah pé kukundei, mahat tir-tir isautié:*  
+    "Apa pun yang saya tanya, dia langsung menjawabnya *(cepat-cepat dijawabnya).*"
+
+---
+
+**3. Pelunak dalam Permintaan**
+- **Deskripsi:**  
+  Dalam konteks permintaan atau perintah, *pé* berfungsi sebagai pelunak untuk membuat nada bicara terdengar lebih sopan atau ramah.  
+  - *Rai pé kějep:*  
+    "Ambil/jemputkan sebentar."
+  - *Běsilo pé aku kutiro ampun ku reje:*  
+    "Saat ini pun saya mohon ampun kepada Anda, Reje."  
+    *(Catatan: Kata *pé* di sini sering digunakan hanya untuk menambah kesopanan atau formalitas.)*
+  - *Bloh pé ko k' oné kějep:*  
+    "Tolong pergi kesana sebentar."
+  - *Turun pé ko ku tuyuh 'ni:*  
+    "Turunlah kamu kebawah sini."
+  - *Ósanko pé ku aku:*  
+    "Berikanlah kepada saya."
+  - *Si pé (atau pèh) weihé tikik, ètèk! gěrah pědih aku:*  
+    "Berilah saya sedikit air, gadis! Saya sangat haus."
+
+---
+
+**4. Pilihan atau Kebebasan**
+- **Deskripsi:**  
+  *Pé* digunakan untuk memberikan opsi tanpa memaksa pilihan tertentu.  
+  - *Kundul pé nguk, sěsuk pé nguk:*  
+    "Dudukpun boleh, berdiripun boleh."
+
+**5. Narasi atau Deskripsi**
+- **Deskripsi:**  
+  *Pé* digunakan untuk menghubungkan dua tindakan atau kejadian dalam narasi.  
+  - *Iparédné anaké a, wé pé bloh měsangka:*  
+    "Dia meletakkan anaknya, lalu dia sendiri berlari cepat menjauh."
+  - *Nge kuderet alak-alaké pé:*  
+    "Dia berkeringat karena beban berat yang harus dipikulnya."
+  - *Si pè(h) kěta kucube:*  
+    "Berikanlah biar saya coba."
+  - *Si pèh kucube jantarmè a:*  
+    "Mana biar saya coba sayur *(hidangan)* mu."
+
+---
+
+**6. Metafora atau Moralitas**
+- **Deskripsi:**  
+  *Pé* sering digunakan dalam ungkapan metaforis atau moral untuk menekankan makna filosofis atau sosial.  
+  - *Putih pé kaming ituyuh n kěben, item pé kuren i atan para:*  
+    "Meskipun putih kambing ditempatkan di bawah lumbung padi; kuali, meskipun hitam legam, tetap ditempatkan di atas para (tempat yang lebih tinggi)."  
+    *(Makna moral: Tidak semua orang diperlakukan sesuai dengan jasa atau kebaikannya.)*
+  - *Kité pé ara, suyen pé ara:*  
+    "tangga ada, tiangpun ada"  
+    *(Makna implisit: Segala sesuatu memiliki tempat atau perannya masing-masing.)*
+
+---
+
+**7. Peminjaman atau Berbagi**
+- **Deskripsi:**  
+  *Pé* digunakan untuk meminta sesuatu dengan sopan, sering kali dalam konteks peminjaman atau berbagi.  
+  - *Si pé bungkusmu kějep, aku malé mangas:*  
+    "Pinjamkan bungkusanmu *(tempat sirih)* sebentar, saya ingin bersirih."
+  - *Si pé lujumu kějep:*  
+    "Pinjamkan pisaumu sebentar."
+
+**Analisis Budaya**
+- **Kesopanan dalam Permintaan:**  
+  Penggunaan *pé* dalam konteks permintaan mencerminkan pentingnya kesopanan dalam budaya Gayo. Kata ini membantu menjaga hubungan harmonis antara individu dengan cara melunakkan nada bicara.
+
+- **Interaksi Sosial:**  
+  Kalimat seperti *si pé bungkusmu kějep* dan *si pé lujumu kějep* menunjukkan kebiasaan saling berbagi atau meminjam barang dalam masyarakat Gayo, yang sering kali diiringi dengan sikap hormat.
+
+- **Kebersamaan dan Kehidupan Sehari-hari:**  
+  Kalimat seperti *si pèh kěta kucube* dan *si pèh kucube jantarmè a* mencerminkan nilai-nilai kebersamaan dalam budaya Gayo, di mana orang-orang sering kali berbagi makanan atau barang lainnya.
+
+Kata **"pé"** dalam bahasa Gayo adalah **adverbia** dan **konjungsi** yang fleksibel, dengan fungsi utama sebagai penegas, pelunak, atau penghubung dalam kalimat. Penggunaannya mencerminkan nilai-nilai budaya seperti kesopanan, kebersamaan, dan interaksi sosial.
+---
+
+### Pé
+
+***PÉ/PÈH***
+
+**Salabisasi**: pé/pèh  
+**Kelas kata**: Partikel / Adverbia
+
+**Makna**:  
+1. **Penekanan atau Perhatian Khusus**: Digunakan untuk menekankan kata sebelumnya atau mengarahkan perhatian khusus pada sesuatu. Dapat diterjemahkan sebagai "juga," "bahkan," atau "mengenai."  
+2. **Adverbia Pelunak**: Digunakan untuk melunakkan permintaan dalam bentuk imperatif, seperti "tolong," "sekali," atau "mohon."  
+3. **Konjungsi**: Menghubungkan dua elemen dalam kalimat, sering kali diterjemahkan sebagai "baik... maupun..." atau "juga... juga..."  
+
+
+Variasi dan Makna Spesifik:
+
+1. **Pé ... Pé ...**  
+   - **Makna**: Digunakan untuk menyatakan kesetaraan atau hubungan antara dua hal, seperti "baik ... maupun ..." atau "sama dengan ... juga ..."  
+   - **Contoh**: ***Pé pĕ....., pé .....*** → "Baik ini ... maupun itu ..."  
+
+2. **Pé + Kata Kerja/Adjektiva**  
+   - **Makna**: Menambahkan penekanan atau pelunakan pada tindakan atau sifat tertentu.  
+   - **Contoh**: ***Pé bloh*** → "Juga pergi" atau "Sama saja pergi."  
+
+3. **Pé + Konjungsi**  
+   - **Makna**: Digunakan untuk memperluas makna atau memberikan variasi dalam konteks.  
+   - **Contoh**: ***Kundul pé nguk, sěsuk pé nguk*** → "Boleh duduk atau berdiri sesuai pilihan."  
+
+4. **Pé + Permintaan**  
+   - **Makna**: Melunakkan permintaan dalam bentuk imperatif, sering dikombinasikan dengan kata seperti ***kějep*** ("sekali").  
+   - **Contoh**: ***Ósanko pé ku aku*** → "Tolong berikan sekali kepada saya."  
+
+5. **Pé + Ekspresi Negatif**  
+   - **Makna**: Digunakan untuk menegaskan ketiadaan atau kehampaan.  
+   - **Contoh**: ***Gere sanah pé*** → "Sama sekali tidak ada."  
+
+
+**Contoh Penggunaan**:
+
+1. ***Ini pé bèta wé*** → Juga ini sama saja.  
+
+2. ***Ara běkas-běkasé pé běsilo*** →Sampai sekarang masih ada sisa bekasnya
+
+3. ***Putih pé kaming ituyuh n kěben, item pé kuren i atan para*** → Kambing, meskipun putih bersih, tetap ditempatkan di bawah lumbung padi; panci, meskipun hitam legam, tetap diletakkan di atas para-para
+
+4. ***Blo pé ko k' oné kějep*** → Tolong pergi ke sana sebentar.  
+
+5. ***Si pé weihé tikik, ètèk! Gěrah pědih aku*** → Gadis, tolong beri aku sedikit air, aku sangat haus!  
+
+
+6. ***Barik ku sih pé blohé, mahat kutundung*** → Ke mana pun dia pergi, aku akan mengikutinya.  
+
+
+7. ***Ike sanah pé kukundei, mahat tir-tir isautié*** → Apa pun yang aku minta, dia langsung menjawab.  
+
+8. ***Gere sanah pé ipadnié*** → Dia tidak makan apa pun
+
+
+**Penjelasan Tambahan**:
+
+Partikel ***pé*** mencerminkan integrasi antara fungsi linguistik dan nilai-nilai budaya dalam masyarakat Gayo. Misalnya, penggunaannya dalam permintaan (*pé + kějep*) menunjukkan bagaimana bahasa digunakan untuk menciptakan interaksi yang harmonis dan saling menghormati. Sementara itu, penggunaannya dalam konteks penekanan atau kesetaraan mencerminkan fleksibilitas bahasa dalam menggambarkan realitas sosial.
+
+Lihat juga: ***kějep*** (untuk referensi lebih lanjut tentang adverbia pelunak), ***sanah*** (untuk referensi tentang ketiadaan atau kehampaan).
+
 
 ### **Tabel Ringkasan**
 
@@ -16,17 +193,17 @@
 
 ### **A**
 
-### **1. Definisi dan Karakteristik**
+**1. Definisi dan Karakteristik**
 Prefiks *Pě-* atau *Pu-* (**tidak pernah** *Pěr-*) digunakan untuk membentuk **kata sifat keadaan (*toestandswoorden*)** atau **partisip (*deelwoorden*)**. Kata-kata ini memiliki makna yang menunjukkan **keadaan terus-menerus**, **berkelanjutan**, atau **sudah lama berlangsung** sesuai dengan kondisi yang diungkapkan oleh kata dasar.
 
-### **2. Makna Umum**
+**2. Makna Umum**
 Kata-kata yang dibentuk dengan *Pě-* atau *Pu-* menunjukkan:
 - **Keadaan terus-menerus :** Sesuatu yang terjadi tanpa henti.
 - **Berkelanjutan :** Sesuatu yang terus berlangsung selama periode tertentu.
 - **Sudah lama berlangsung :** Sesuatu yang telah berada dalam kondisi tertentu untuk waktu yang lama.
 
 
-### **3. Contoh**
+**3. Contoh**
 
 | **Kata**         | **Arti**                                      | **Deskripsi**                                                                 |
 |-------------------|-----------------------------------------------|-------------------------------------------------------------------------------|
@@ -39,7 +216,7 @@ Kata-kata yang dibentuk dengan *Pě-* atau *Pu-* menunjukkan:
 | *Pějěmur / Pujěmur*| "Terus-menerus dikeringkan."                 | Menggambarkan proses pengeringan yang berlangsung terus-menerus.              |
 | *Pějěrang / Pujěrang*| "Terus-menerus berada di atas api (periuk nasi)." | Menunjukkan bahwa sesuatu (seperti periuk nasi) terus-menerus di atas api. |
 
-#### **4. Fungsi Gramatikal**
+**4. Fungsi Gramatikal**
 - **Kata Sifat Keadaan :**  
   Kata-kata ini mendeskripsikan keadaan tertentu yang dialami oleh subjek atau objek. Misalnya, *putèngkang* menggambarkan cara duduk seseorang.
 
@@ -50,16 +227,16 @@ Kata-kata yang dibentuk dengan *Pě-* atau *Pu-* menunjukkan:
 
 ### **B**
 
-### **1. Definisi dan Karakteristik**
+**1. Definisi dan Karakteristik**
 Prefiks *Pě-* atau *Pu-* yang digabungkan dengan **pengulangan kata dasar** digunakan untuk membentuk **frequentatif**, yaitu kata-kata yang menunjukkan tindakan berulang, terus-menerus, atau dilakukan secara intensif.
 
-### **2. Makna Umum**
+**2. Makna Umum**
 Kata-kata yang dibentuk dengan pola ini memiliki makna:
 - **Tindakan berulang:** Sesuatu yang dilakukan secara berulang-ulang.
 - **Terus-menerus:** Tindakan yang dilakukan tanpa henti atau dalam jangka waktu tertentu.
 - **Intensitas tinggi:** Tindakan yang dilakukan dengan frekuensi atau intensitas tinggi.
 
-### **3. Contoh dan Penjelasan**
+**3. Contoh dan Penjelasan**
 
 | **Kata**              | **Arti**                                      | **Deskripsi**                                                                 |
 |-----------------------|-----------------------------------------------|-------------------------------------------------------------------------------|
@@ -75,7 +252,7 @@ Kata-kata yang dibentuk dengan pola ini memiliki makna:
 | *Pupěputer gumisé*    | "Terus-menerus memutar kumisnya."             | Menunjukkan kebiasaan seseorang yang sering memainkan atau memutar kumisnya.   |
 
 
-#### **4 Fungsi Gramatikal**
+**4 Fungsi Gramatikal**
 - **Frequentatifs:**  
   Kata-kata ini berfungsi sebagai alat derivasi untuk mengekspresikan tindakan yang dilakukan secara berulang, terus-menerus, atau dengan intensitas tinggi. Misalnya, *pèsèsapu* menunjukkan tindakan menggosok yang tidak hanya sekali, tetapi berulang kali.
 
@@ -86,19 +263,19 @@ Kata-kata yang dibentuk dengan pola ini memiliki makna:
 
 ### **C**
 
-### **1. Definisi dan Karakteristik**
+**1. Definisi dan Karakteristik**
 Prefiks *Pě-* atau *Pu-* digunakan untuk membentuk **kata kerja transitif**, yaitu kata kerja yang memerlukan objek langsung. Kata-kata ini sering kali menunjukkan tindakan yang dilakukan secara **terus-menerus**, **berkelanjutan**, atau **sudah lama berlangsung** terhadap suatu objek.
 
 Dalam bentuk tak baku atau tidak diubah, awalan **m-** ditambahkan ke kata kerja, sementara bunyi **p-** dari prefiks tetap dipertahankan.
 
 
-### **2. Makna Umum**
+**2. Makna Umum**
 Kata-kata yang dibentuk dengan *Pě-* atau *Pu-* memiliki makna:
 - **Terus-menerus :** Tindakan yang dilakukan tanpa henti terhadap objek.
 - **Berkelanjutan :** Tindakan yang berlangsung selama periode tertentu.
 - **Sudah lama berlangsung :** Tindakan yang telah dilakukan atau dialami oleh objek untuk waktu yang lama.
 
-### **3. Contoh**
+**3. Contoh**
 
 | **Kata**                      | **Arti**                                                                                     | **Deskripsi**                                                                                   |
 |--------------------------------|---------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
@@ -109,7 +286,7 @@ Kata-kata yang dibentuk dengan *Pě-* atau *Pu-* memiliki makna:
 | *Ipětumpit ineé anaké maté*    | "Ibu memangku anaknya yang sudah meninggal."                                   | Menunjukkan bahwa subjek terus-menerus melakukan tindakan tertentu (memangku) meskipun situasinya berubah. |
 
 
-#### **4 Fungsi Gramatikal**
+**4 Fungsi Gramatikal**
 - **Kata Kerja Transitif:**  
   Kata-kata ini memerlukan objek langsung karena tindakan tersebut dilakukan terhadap sesuatu atau seseorang. Misalnya, *ipějujungé němbahé* memiliki objek "bebannya" (*němbahé*).
 
@@ -120,13 +297,13 @@ Kata-kata yang dibentuk dengan *Pě-* atau *Pu-* memiliki makna:
 
 ### **D**
 
-### **1. Definisi dan Karakteristik**
+**1. Definisi dan Karakteristik**
 Prefiks *Pěr-*, *Pě-*, atau *Pu-* digunakan untuk membentuk **kata sifat** dengan makna intensitas tinggi, superlatif, atau komparatif. Kata-kata ini sering kali menunjukkan sifat yang sangat menonjol, keahlian tertentu, atau kondisi ekstrem dari kata dasar.
 
 Dalam beberapa kasus, kata-kata ini diikuti oleh sufiks seperti *pědih* ("sangat") atau awalan lain seperti *bet* untuk menambah intensitas maknanya.
 
 
-### **2. Makna Umum**
+**2. Makna Umum**
 Kata-kata yang dibentuk dengan *Pěr-*, *Pě-*, atau *Pu-* memiliki makna:
 - **Intensitas tinggi :** Menunjukkan sifat yang sangat menonjol.
 - **Keahlian atau kepakaran :** Menunjukkan bahwa subjek adalah ahli dalam sesuatu.
@@ -135,7 +312,7 @@ Kata-kata yang dibentuk dengan *Pěr-*, *Pě-*, atau *Pu-* memiliki makna:
 
 ---
 
-### **3. Contoh dan Penjelasan**
+**3. Contoh dan Penjelasan**
 
 | **Kata**                      | **Arti**                                      | **Deskripsi**                                                                                   |
 |--------------------------------|-----------------------------------------------|-------------------------------------------------------------------------------------------------|
@@ -153,10 +330,10 @@ Kata-kata yang dibentuk dengan *Pěr-*, *Pě-*, atau *Pu-* memiliki makna:
 
 ---
 
-### **4. Superlatif dan Komparatif**
+**4. Superlatif dan Komparatif**
 Selain membentuk kata sifat dengan intensitas tinggi, prefiks ini juga dapat digunakan untuk mengekspresikan **superlatif** (paling) atau **komparatif** (lebih).
 
-#### **Contoh Superlatif dan Komparatif:**
+**Contoh Superlatif dan Komparatif:**
 - *Kol:*  
   "Besar."
 - *Kolen (mukol(en) atau pukolen):*  
@@ -168,7 +345,7 @@ Selain membentuk kata sifat dengan intensitas tinggi, prefiks ini juga dapat dig
 - *Si pěkolné pědih:*  
   "yang paling besar saja"
 
-#### **5 Fungsi Gramatikal**
+**5 Fungsi Gramatikal**
 - **Kata Sifat dengan Intensitas Tinggi:**  
   Kata-kata ini mendeskripsikan karakteristik manusia, benda, atau situasi tertentu dengan intensitas tinggi. Misalnya, *pěrusuh* menggambarkan seseorang yang sering mencuri.
 
