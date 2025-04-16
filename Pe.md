@@ -109,7 +109,6 @@
 
 - **Kebersamaan dan Kehidupan Sehari-hari:**  
   Kalimat seperti *si pèh kěta kucube* dan *si pèh kucube jantarmè a* mencerminkan nilai-nilai kebersamaan dalam budaya Gayo, di mana orang-orang sering kali berbagi makanan atau barang lainnya.
-
 Kata **"pé"** dalam bahasa Gayo adalah **adverbia** dan **konjungsi** yang fleksibel, dengan fungsi utama sebagai penegas, pelunak, atau penghubung dalam kalimat. Penggunaannya mencerminkan nilai-nilai budaya seperti kesopanan, kebersamaan, dan interaksi sosial.
 ---
 
