@@ -664,7 +664,7 @@
        <li><a href="Pat">Pat</a></li>
      </ul>
     <ul>
-       <li><a href="Pé">Pé</a></li>
+       <li><a href="Pe">Pe</a></li>
      </ul>
      <ul>
        <li><a href="Pĕdih">Pĕdih</a></li>
