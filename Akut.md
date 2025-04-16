@@ -10,5 +10,5 @@
 
 - ***[Gèh](./Geh#gèh) [uren](./Uren#uren), nakut[i](./I#3) [jĕmur](./Jemur#jěmur) [tir-tir](./Tir#tir)*** → Ketika hujan mulai turun, segera angkat padi yang sedang dijemur.  
  
-- ***[Ini](./Ini#ini) [ròm](./Rom#ròm) pĕnakuten-[ku](./Ku#b-sebagai-akhiran-suffix) [ari](./Ari#1) [wan](./Was#1) [kěben](./Keben#kĕben) manè*** → Ini adalah padi yang saya ambil dari lumbung kemarin.  
+- ***[Ini](./Ini#ini) [ròm](./Rom#ròm) [pĕn](./Pe#e)-akuten-[ku](./Ku#b-sebagai-akhiran-suffix) [ari](./Ari#1) [wan](./Was#1) [kěben](./Keben#kĕben) manè*** → Ini adalah padi yang saya ambil dari lumbung kemarin.  
  
