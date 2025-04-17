@@ -42,6 +42,9 @@
     <li><a href="Angas">Angas</a></li>
     </ul>
   <ul>
+    <li><a href="Apit">Apit</a></li>
+    </ul>
+  <ul>
     <li><a href="Ari">Ari</a></li>
     </ul>
     <ul>
@@ -218,12 +221,18 @@
   <ul>
     <li><a href="Eje">Eje</a></li>
   </ul>
+  <ul>
+    <li><a href="Empet">Empet</a></li>
+  </ul>
 </details>
 <details>
   <summary>F</summary>
 </details>
 <details>
   <summary>G</summary>
+  <ul>
+    <li><a href="Gecip">Gecip</a></li>
+  </ul>
   <ul>
     <li><a href="Gegerdip">Gegerdip</a></li>
   </ul>
@@ -592,6 +601,9 @@
     <li><a href="Meta">Meta</a></li>
   </ul>
   <ul>
+    <li><a href="Mpit">Mpit</a></li>
+  </ul>
+  <ul>
     <li><a href="Mpu">Mpu</a></li>
   </ul>
   <ul>
@@ -719,6 +731,9 @@
       </ul>
      <ul>
        <li><a href="Pénge">Pénge</a></li>
+     </ul>
+     <ul>
+       <li><a href="Pepet">Pepet</a></li>
      </ul>
      <ul>
        <li><a href="Pérnahma">Pérnahma</a></li>
@@ -870,6 +885,12 @@
   </ul>
   <ul>
     <li><a href="Sembilu">Sembilu</a></li>
+  </ul>
+  <ul>
+    <li><a href="Sempit">Sempit</a></li>
+  </ul>
+  <ul>
+    <li><a href="Sepit">Sepit</a></li>
   </ul>
   <ul>
     <li><a href="Serbet">Serbet</a></li>
@@ -1067,3 +1088,6 @@
 <details>
   <summary>Z</summary>
 </details>
+  <ul>
+    <li><a href="Zakat">Zakat</a></li>
+  </ul>
