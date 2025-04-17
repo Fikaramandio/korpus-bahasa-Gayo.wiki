@@ -231,7 +231,7 @@
 <details>
   <summary>G</summary>
   <ul>
-    <li><a href="Gecip">Gecip</a></li>
+    <li><a href="Gacip">Gacip</a></li>
   </ul>
   <ul>
     <li><a href="Gegerdip">Gegerdip</a></li>
@@ -889,7 +889,25 @@
   <ul>
     <li><a href="Sempit">Sempit</a></li>
   </ul>
-  <ul>
+   <ul>
+    <li><a href="Sempol">Sempol</a></li>
+  </ul>
+   <ul>
+    <li><a href="Sempul">Sempul</a></li>
+  </ul>
+   <ul>
+    <li><a href="Sempulo">Sempulo</a></li>
+  </ul>
+   <ul>
+    <li><a href="Sempur">Sempur</a></li>
+  </ul>
+   <ul>
+    <li><a href="Sena">Sena</a></li>
+  </ul>
+   <ul>
+    <li><a href="Senam">Senam</a></li>
+  </ul>
+ <ul>
     <li><a href="Sepit">Sepit</a></li>
   </ul>
   <ul>
@@ -933,6 +951,9 @@
   </ul>
   <ul>
     <li><a href="Sungguh">Sungguh</a></li>
+  </ul>
+  <ul>
+    <li><a href="Supit">Supit</a></li>
   </ul>
 </details>
 <details>
