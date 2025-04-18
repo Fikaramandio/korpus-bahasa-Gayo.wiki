@@ -14,7 +14,7 @@
 - **Pertanyaan Retoris**: Digunakan untuk mengungkapkan keraguan, ketidakpastian, atau ketidakbergunaan sesuatu dalam konteks percakapan.  
 
 **Contoh Penggunaan**:  
-1. **_Gere nè blōh ku rantō aku, nge tue-** : Aku tidak lagi pergi merantau, aku sudah tua.*  
+1. ***Gere nè blōh ku rantō aku, nge tue*** : Aku tidak lagi pergi merantau, aku sudah tua.*  
 
 2. **_Nume ne oya umahku_** : "Bukan lagi itu rumah saya*  
 

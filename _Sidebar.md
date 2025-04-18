@@ -66,10 +66,16 @@
 <details>
   <summary>B</summary>
   <ul>
+    <li><a href="Balut">Balut</a></li>
+  </ul>
+  <ul>
     <li><a href="Batil">Batil</a></li>
   </ul>
   <ul>
     <li><a href="Bebakon">Bebakon</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bebalut">Bebalut</a></li>
   </ul>
   <ul>
     <li><a href="Beh">Beh</a></li>
@@ -170,6 +176,15 @@
  <ul>
     <li><a href="Datu">Datu</a></li>
   </ul>
+ <ul>
+    <li><a href="Dedayang">Dedayang</a></li>
+  </ul>
+ <ul>
+    <li><a href="Dem">Dem</a></li>
+  </ul>
+ <ul>
+    <li><a href="Dembemir">Dembemir</a></li>
+  </ul>
   <ul>
     <li><a href="Demem">Demem</a></li>
   </ul>
@@ -194,8 +209,41 @@
   <ul>
     <li><a href="Demu">Demu</a></li>
   </ul>
+  <ul>
+    <li><a href="Dep">Dep</a></li>
+  </ul>
+  <ul>
+    <li><a href="Depet">Depet</a></li>
+  </ul>
    <ul>
+    <li><a href="Dere">Dere</a></li>
+  </ul>
+   <ul>
+    <li><a href="Deret">Deret</a></li>
+  </ul>
+   <ul>
+    <li><a href="Des">Des</a></li>
+  </ul>
+  <ul>
     <li><a href="Diang">Diang</a></li>
+  </ul>
+   <ul>
+    <li><a href="Ding">Ding</a></li>
+  </ul>
+   <ul>
+    <li><a href="Dondang">Dondang</a></li>
+  </ul>
+   <ul>
+    <li><a href="Dong">Dong</a></li>
+  </ul>
+   <ul>
+    <li><a href="Dongra">Dongra</a></li>
+  </ul>
+   <ul>
+    <li><a href="Dora">Dora</a></li>
+  </ul>
+   <ul>
+    <li><a href="Doran">Doran</a></li>
   </ul>
 </details>
 <details>
@@ -786,6 +834,9 @@
        <li><a href="Pri">Pri</a></li>
      </ul>
     <ul>
+       <li><a href="Puket">Puket</a></li>
+     </ul>
+    <ul>
        <li><a href="Pulo">Pulo</a></li>
      </ul>
      <ul>
@@ -876,6 +927,9 @@
   </ul>
   <ul>
     <li><a href="sawah">sawah</a></li>
+  </ul>
+  <ul>
+    <li><a href="sedepet">sedepet</a></li>
   </ul>
   <ul>
     <li><a href="Selap">Selap</a></li>
@@ -1017,6 +1071,9 @@
   </ul>
   <ul>
     <li><a href="Tue">Tue</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tutit">Tutit</a></li>
   </ul>
  <ul>
     <li><a href="Tutur">Tutur</a></li>

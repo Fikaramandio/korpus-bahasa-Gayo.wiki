@@ -27,7 +27,7 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 - Mereka juga dapat merujuk kembali secara lemah ke orang atau benda yang telah disebutkan sebelumnya, mirip dengan versi lemah dari "si".
 
- ### Contoh Penggunaan
+**Contoh Penggunaan**
 
 * _[si](./Si#1) [nge](./Nge#Nge) [jema](./Jema#Jema) [si](./Si#2) [nebang](./Tebang#1) a (atau [e](./E#2))_: mana orang yang akan menebang kayu itu. 
 

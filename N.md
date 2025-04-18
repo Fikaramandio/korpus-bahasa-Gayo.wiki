@@ -136,8 +136,7 @@ Neusklank ***n*** adalah elemen fonetik dan morfologis yang penting dalam bahasa
 ---
 
 ## 4
-
-**_N_ 4_**  
+  
 **Salabisasi**: *n*  
 **Kelas kata**: Afiks (akhiran yang disingkat)  
 **Makna**: Bentuk singkat dari akhiran **-en**, terutama digunakan sebelum sufiks yang dimulai dengan vokal.  

@@ -11,7 +11,7 @@
 - Dalam penggunaan metaforis, kata ini dapat menggambarkan kelelahan atau usaha keras, seperti "keringat kuning" (*alak-alak kuning*) yang berarti berkeringat sangat banyak hingga mencapai batas maksimal.  
 
 **Contoh Penggunaan:**  
-- ***Musèmpur alakku*** → bercucuran keringat ku"  
+- ***[Musèmpur](./Sempur#sempur) alakku*** → bercucuran keringat ku"  
 - ***Kuderet alak-alak kuningku*** → Saya berkeringat sangat banyak (keringat kuning).  
  
  - ***Sěger malak*** → Sekali berkeringat, biasanya digunakan untuk menyatakan tanggung, seperti melanjutkan perjalanan, melanjutkan pekerjaan
