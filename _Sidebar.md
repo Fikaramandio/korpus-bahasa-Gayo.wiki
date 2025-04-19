@@ -252,6 +252,15 @@
     <li><a href="E">E</a></li>
   </ul>
   <ul>
+    <li><a href="Èa">Èa</a></li>
+  </ul>
+  <ul>
+    <li><a href="Èas">Èas</a></li>
+  </ul>
+  <ul>
+    <li><a href="Èat">Èat</a></li>
+  </ul>
+  <ul>
     <li><a href="Eben">Eben</a></li>
   </ul>
   <ul>
@@ -545,6 +554,18 @@
   </ul>
   <ul>
     <li><a href="Kukur">Kukur</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kung">Kung</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kuning">Kuning</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kunyit">Kunyit</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kunyur">Kunyur</a></li>
   </ul>
   <ul>
     <li><a href="Kupang">Kupang</a></li>
