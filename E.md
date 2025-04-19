@@ -1,6 +1,6 @@
 ## 1
 
-### a.
+ ### A
 1. **Kelas kata**: Interjeksi (Kata Seru)  
 2. **Makna**: Ekspresi untuk memberikan dorongan atau dukungan kepada seseorang yang sedang bercerita, sering diucapkan berulang kali ("e!... e!...") selama jeda pendek atau akhir kalimat dalam cerita.  
 4. **Fungsi Utama**:  
