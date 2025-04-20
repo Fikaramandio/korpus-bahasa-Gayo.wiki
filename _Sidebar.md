@@ -174,6 +174,9 @@
 <details>
   <summary>D</summary>
  <ul>
+    <li><a href="Daling">Daling</a></li>
+  </ul>
+ <ul>
     <li><a href="Datu">Datu</a></li>
   </ul>
  <ul>
@@ -255,10 +258,10 @@
     <li><a href="Èa">Èa</a></li>
   </ul>
   <ul>
-    <li><a href="Èas">Èas</a></li>
+    <li><a href="Eas">Eas</a></li>
   </ul>
   <ul>
-    <li><a href="Èat">Èat</a></li>
+    <li><a href="Eat">Eat</a></li>
   </ul>
   <ul>
     <li><a href="Eben">Eben</a></li>
@@ -327,6 +330,9 @@
     <li><a href="Geh">Geh</a></li>
   </ul>
   <ul>
+    <li><a href="Geip">Geip</a></li>
+  </ul>
+  <ul>
     <li><a href="Gelam">Gelam</a></li>
   </ul>
   </ul>
@@ -337,16 +343,37 @@
     <li><a href="Geldok">Geldok</a></li>
   </ul>
   <ul>
+    <li><a href="Gele">Gele</a></li>
+  </ul>
+  <ul>
+  <ul>
     <li><a href="Gelduk">Gelduk</a></li>
   </ul>
   <ul>
     <li><a href="Gere">Gere</a></li>
   </ul>
   <ul>
+    <li><a href="Getah">Getah</a></li>
+  </ul> <ul>
     <li><a href="Geleng">Geleng</a></li>
   </ul>
   <ul>
+    <li><a href="Gende">Gende</a></li>
+  </ul>
+  <ul>
+    <li><a href="Genye">Genye</a></li>
+  </ul>
+  <ul>
+    <li><a href="Ger">Ger</a></li>
+  </ul>
+  <ul>
     <li><a href="Glam">Glam</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gompol">Gompol</a></li>
+  </ul>
+  <ul>
+    <li><a href="Guel">Guel</a></li>
   </ul>
 </details>
 <details>
@@ -511,6 +538,15 @@
     <li><a href="Keis">Keis</a></li>
   </ul>
   <ul>
+    <li><a href="Keliliken">Keliliken</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kemenyen">Kemenyen</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kemili">Kemili</a></li>
+  </ul>
+  <ul>
     <li><a href="Kempong">Kempong</a></li>
   </ul>
   <ul>
@@ -549,6 +585,9 @@
  <ul>
     <li><a href="Kolak">Kolak</a></li>
   </ul>
+ <ul>
+    <li><a href="Koro">Koro</a></li>
+  </ul>
   <ul>
     <li><a href="Ku">Ku</a></li>
   </ul>
@@ -580,13 +619,22 @@
     <li><a href="Lah">Lah</a></li>
   </ul>
   <ul>
+    <li><a href="Lah">Lah</a></li>
+  </ul>
+  <ul>
     <li><a href="Laya">Laya</a></li>
+  </ul>
+  <ul>
+    <li><a href="Lede">Lede</a></li>
   </ul>
   <ul>
     <li><a href="Legeh">Legeh</a></li>
   </ul>
   <ul>
     <li><a href="Legih">Legih</a></li>
+  </ul>
+  <ul>
+    <li><a href="Lelon">Lelon</a></li>
   </ul>
   <ul>
     <li><a href="Luang">Luang</a></li>
@@ -638,6 +686,9 @@
   </ul>
   <ul>
     <li><a href="Mas">Mas</a></li>
+  </ul>
+  <ul>
+    <li><a href="Mata">Mata</a></li>
   </ul>
   <ul>
     <li><a href="Me">Me</a></li>
@@ -1074,6 +1125,12 @@
   </ul>
   <ul>
     <li><a href="Tĕmpaus">Tĕmpaus</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tĕngkam">Tĕngkam</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tĕnde">Tĕnde</a></li>
   </ul>
   <ul>
     <li><a href="Ter">Ter</a></li>

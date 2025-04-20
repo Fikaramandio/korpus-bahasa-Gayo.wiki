@@ -12,9 +12,10 @@
 
 **Contoh Penggunaan:**  
 - ***[Musèmpur](./Sempur#sempur) alak-[ku](./Ku#2)*** → bercucuran keringat ku"  
-- ***[Kuderet](./Deret#kuderet) alak-alak [kuning](./Kuning#kuning)-[ku](./Ku#2)*** → Saya berkeringat sangat banyak (keringat kuning). : kata ***"kuderet"*** adalah satu kata, *ku* bukan awalan 
+- ***[Kuderet](./Deret#kuderet) alak-alak [kuning](./Kuning#kuning)-[ku](./Ku#2)*** → Saya berkeringat sangat banyak (keringat kuning). : 
+_kata ***"kuderet"*** adalah satu kata, *"ku"* bukan awalan_ 
  
- - ***Sěger malak*** → Sekali berkeringat, biasanya digunakan untuk menyatakan tanggung, seperti melanjutkan perjalanan, melanjutkan pekerjaan
+ - ***[Sěger malak](./Ger#sĕger)*** → Sekali berkeringat, biasanya digunakan untuk menyatakan tanggung, seperti melanjutkan perjalanan, melanjutkan pekerjaan
  
 
 **Catatan Tambahan:**  
