@@ -346,7 +346,6 @@
     <li><a href="Gele">Gele</a></li>
   </ul>
   <ul>
-  <ul>
     <li><a href="Gelduk">Gelduk</a></li>
   </ul>
   <ul>
@@ -1130,7 +1129,7 @@
     <li><a href="Tĕngkam">Tĕngkam</a></li>
   </ul>
   <ul>
-    <li><a href="Tĕnde">Tĕnde</a></li>
+    <li><a href="Tende">Tende</a></li>
   </ul>
   <ul>
     <li><a href="Ter">Ter</a></li>
