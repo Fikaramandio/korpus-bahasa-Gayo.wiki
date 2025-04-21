@@ -6,14 +6,17 @@
 
 **Fungsi Utama**: Digunakan untuk menyebut benda tradisional yang memiliki fungsi praktis dan simbolis dalam konteks adat, keramahtamahan, atau penyelesaian konflik.  
 
-**Contoh**:  
-- ***Batil mangas***: Nampan tembaga untuk menyajikan perlengkapan sirih.
+
+### ***Batil mangas***: 
+Nampan tembaga untuk menyajikan perlengkapan sirih.
   
-- ***Batil běrsap***: Nampan tembaga ditutupi dengan kain merah atau putih di atasnya, disajikan dengan penghormatan tinggi untuk.
+### ***Batil běrsap***: 
+Nampan tembaga ditutupi dengan kain merah atau putih di atasnya, disajikan dengan penghormatan tinggi untuk.
   - Pernikahan : Pengantin wanita mempersembahkan kepada tamu sebagai tanda penghormatan.
   - Pelepasan Hutang : Seorang yang berhutang atau pelanggar hukum mempersembahkan kepada pihak berwenang (reje) sebagai bentuk permohonan pengampunan atas sisa hutang atau denda.
 
-- ***Batil ni medet***: Mangkuk tembaga kecil yang digunakan untuk menyiapkan candu.  
+### ***Batil ni medet***: 
+Mangkuk tembaga kecil yang digunakan untuk menyiapkan candu.  
 
 
 

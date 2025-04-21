@@ -33,6 +33,9 @@
     <li><a href="Ama">Ama</a></li>
     </ul>
   <ul>
+    <li><a href="Amanremu">Amanremu</a></li>
+    </ul>
+  <ul>
     <li><a href="Anak">Anak</a></li>
     </ul>
   <ul>
@@ -372,6 +375,10 @@
     <li><a href="Gompol">Gompol</a></li>
   </ul>
   <ul>
+    <li><a href="Gong">Gong</a></li>
+  </ul>
+  </ul>
+  <ul>
     <li><a href="Guel">Guel</a></li>
   </ul>
 </details>
@@ -537,6 +544,9 @@
     <li><a href="Keis">Keis</a></li>
   </ul>
   <ul>
+    <li><a href="Kekap">Kekap</a></li>
+  </ul>
+  <ul>
     <li><a href="Keliliken">Keliliken</a></li>
   </ul>
   <ul>
@@ -618,7 +628,7 @@
     <li><a href="Lah">Lah</a></li>
   </ul>
   <ul>
-    <li><a href="Lah">Lah</a></li>
+    <li><a href="Laut">Laut</a></li>
   </ul>
   <ul>
     <li><a href="Laya">Laya</a></li>
@@ -864,6 +874,9 @@
        <li><a href="Pérnahma">Pérnahma</a></li>
      </ul>
      <ul>
+       <li><a href="Pesam">Pesam</a></li>
+     </ul>
+     <ul>
        <li><a href="Pincung">Pincung</a></li>
      </ul>
  <ul>
@@ -884,6 +897,15 @@
        <li><a href="Ponok">Ponok</a></li>
      </ul>
      <ul>
+       <li><a href="Porak">Porak</a></li>
+     </ul>
+    <ul>
+       <li><a href="Pracut">Pracut</a></li>
+     </ul>
+    <ul>
+       <li><a href="Prau">Prau</a></li>
+     </ul>
+    <ul>
        <li><a href="Pédemun">Pédemun</a></li>
      </ul>
      <ul>
@@ -968,6 +990,9 @@
     <li><a href="Ringgit">Ringgit</a></li>
   </ul>
    <ul>
+    <li><a href="Riru">Riru</a></li>
+  </ul>
+   <ul>
     <li><a href="Rom">Rom</a></li>
   <ul>
     <li><a href="Rondeng">Rondeng</a></li>
@@ -1007,6 +1032,9 @@
   </ul>
   <ul>
     <li><a href="sedepet">sedepet</a></li>
+  </ul>
+  <ul>
+    <li><a href="sejuk">sejuk</a></li>
   </ul>
   <ul>
     <li><a href="Selap">Selap</a></li>
@@ -1110,6 +1138,12 @@
  <ul>
     <li><a href="Tari">Tari</a></li>
   </ul>
+ <ul>
+    <li><a href="Tatang">Tatang</a></li>
+  </ul>
+ <ul>
+    <li><a href="Tawar">Tawar</a></li>
+  </ul>
   <ul>
     <li><a href="Tebang">Tebang</a></li>
   </ul>
@@ -1126,7 +1160,7 @@
     <li><a href="Tĕmpaus">Tĕmpaus</a></li>
   </ul>
   <ul>
-    <li><a href="Tĕngkam">Tĕngkam</a></li>
+    <li><a href="Tengkam">Tengkam</a></li>
   </ul>
   <ul>
     <li><a href="Tende">Tende</a></li>
@@ -1230,6 +1264,9 @@
 </details>
 <details>
   <summary>W</summary>
+ <ul>
+    <li><a href="Wali">Wali</a></li>
+  </ul> 
  <ul>
     <li><a href="Was">Was</a></li>
   </ul> 

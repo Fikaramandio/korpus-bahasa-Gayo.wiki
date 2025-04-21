@@ -1,4 +1,5 @@
-## *Blah* atau *Bĕlah*  
+## Blah 
+atau *Bĕlah*  
 
 1. **Salabisasi**:  
    - *Blah* → *Bl-ah*  
@@ -38,9 +39,8 @@ Untuk membantu tugas-tugas Reje, jika wilayah terlalu luas maka dalam wilayah Re
 
 - **_I Isak blah Reje i Kute Kring, Blah Cik i Krambil Bur_** : Keluarga besar reje tinggal di Kute Kring, sedangkan keluarga cik di Kerambil bur
 
---- 
 
-## *Sĕmĕlah*  
+### *Sĕmĕlah*  
 
 1. **Salabisasi**: *Sĕ-mĕ-lah*  
 2. **Kelas kata**: Nomina  
@@ -77,7 +77,7 @@ Untuk membantu tugas-tugas Reje, jika wilayah terlalu luas maka dalam wilayah Re
 
 ---
 
-## *Mĕmb(ĕ)lah* atau *(Mĕ)mĕlah***  
+### *Mĕmb(ĕ)lah* atau *(Mĕ)mĕlah***  
 
 1. **Salabisasi**:  
    - *Mĕm-b(ĕ)-lah* → *Mĕm-bĕ-lah*  
@@ -109,17 +109,20 @@ Kata **"mĕmb(ĕ)lah"** memiliki makna yang mirip dengan kata-kata lain seperti 
    - *Mĕmb(ĕ)lah* lebih umum digunakan dalam konteks tindakan fisik atau aktivitas praktis.  
    - *Blah* atau *sĕmĕlah* lebih sering digunakan untuk merujuk pada hasil atau bagian dari sesuatu yang telah terbelah.  
 
----
+
 
 Kata **"blah"** dan variasinya (seperti *ipublah-blahé*, *mublah*, *pĕmblah*, dll.) memiliki makna yang sangat kontekstual, terutama ketika digunakan dalam bentuk verbal atau deskriptif.
 
-**_I(pu)blah-blahé_**
+### **_I(pu)blah-blahé_**
 1. **Salabisasi**: *I-pu-blah-blahé*  
 2. **Kelas kata**: Verba  
+
 3. **Makna**: Menyebabkan perpecahan, pertengkaran, atau konflik antara dua pihak.  
+
 4. **Fungsi Utama**:  
    - Menggambarkan tindakan seseorang yang memicu perselisihan atau konflik.  
    - Digunakan untuk merujuk pada situasi di mana hubungan antar-keluarga, kelompok, atau individu menjadi retak atau terganggu.  
+
 5. **Contoh Penggunaan**:  
    - ***I(pu)blah-blahé kite urum sauderente*** → "Dia menyebabkan perpecahan antara kita dan saudara kita."  
      - **Penjelasan**: Kata *ipublah-blahé* digunakan untuk menggambarkan tindakan seseorang yang memicu konflik antara dua kelompok.  

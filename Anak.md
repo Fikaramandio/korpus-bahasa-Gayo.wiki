@@ -8,7 +8,7 @@
 2. Anak hewan, yaitu makhluk hidup yang masih muda dari spesies tertentu.  
 3. Tunas muda dari tanaman.  
 4. Bagian dari keseluruhan, misalnya inti buah.  
-5. Dalam konteks budaya Gayo, anak tidak hanya merujuk pada keturunan biologis tetapi juga mencakup anak-anak dari kerabat dalam garis keturunan patriarkal yang sama (*[serinen](./Serinen#serinen*).  
+5. Dalam konteks budaya Gayo, anak tidak hanya merujuk pada keturunan biologis tetapi juga mencakup anak-anak dari kerabat dalam garis keturunan patriarkal yang sama (*[serinen](./Serinen#serinen)*).  
 
 **Fungsi Utama**: Kata *anak* digunakan untuk menyebut individu yang memiliki hubungan kekerabatan, baik secara biologis maupun sosial, serta untuk menunjukkan bagian dari suatu entitas yang lebih besar.  
 
@@ -72,7 +72,7 @@
 
 - ***Anak Murik*** : Murid atau pengikut seorang guru agama
 
--* **Anak Nang*** : Anak lembu/buffalo atau anak kuda yang baru lahir
+- ***Anak Nang*** : Anak lembu/buffalo atau anak kuda yang baru lahir
 
 - ***Pri Muanak-Nang Prié*** : Peribahasa yang menggambarkan situasi di mana konflik terus berlanjut tanpa akhir, dari satu masalah muncul masalah lain
 
