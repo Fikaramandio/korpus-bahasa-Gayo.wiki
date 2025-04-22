@@ -844,7 +844,13 @@
        <li><a href="Pancung">Pancung</a></li>     
     </ul>
     <ul>
+       <li><a href="Pande">Pande</a></li>
+     </ul>
+    <ul>
        <li><a href="Pangan">Pangan</a></li>
+     </ul>
+    <ul>
+       <li><ahref="Pangkal">Pangkal</a></li>
      </ul>
     <ul>
        <li><a href="Pat">Pat</a></li>
@@ -853,15 +859,27 @@
        <li><a href="Pe">Pe</a></li>
      </ul>
      <ul>
+       <li><a href="Pédang">Pédang</a></li>
+     </ul>
+    <ul>
+       <li><a href="Pédemun">Pédemun</a></li>
+     </ul>
+       <ul>
+       <li><a href="Pèdèr">Pèdèr</a></li>
+     </ul>
+     <ul>
+       <li><a href="pèdèt">pèdèt</a></li>
+     </ul>
+     <ul>
+       <li><a href="pedi">pedi</a></li>
+     </ul>
+          <ul>
        <li><a href="Pĕdih">Pĕdih</a></li>
       </ul>
      <ul>
        <li><a href="Pencor">Pencor</a></li>
       </ul>
-     <ul>
-       <li><a href="Pédang">Pédang</a></li>
-     </ul>
-     <ul>
+      <ul>
        <li><a href="Peng">Peng</a></li>
       </ul>
      <ul>
@@ -869,6 +887,9 @@
      </ul>
      <ul>
        <li><a href="Pepet">Pepet</a></li>
+     </ul>
+     <ul>
+       <li><a href="Pergayon">Pergayon</a></li>
      </ul>
      <ul>
        <li><a href="Pérnahma">Pérnahma</a></li>
@@ -881,7 +902,8 @@
      </ul>
  <ul>
        <li><a href="Pirak">Pirak</a></li>     
-    </ul>    <ul>
+    </ul>    
+    <ul>
        <li><a href="Pola">Pola</a></li>
     </ul>
     <ul>
@@ -899,26 +921,35 @@
      <ul>
        <li><a href="Porak">Porak</a></li>
      </ul>
+     <ul>
+       <li><a href="Porang">Porang</a></li>
+     </ul>
+     <ul>
+       <li><a href="Porol">Porol</a></li>
+     </ul>
+     <ul>
+       <li><a href="Potalah">Potalah</a></li>
+     </ul>
+     <ul>
+       <li><a href="Potek">Potek</a></li>
+     </ul>
+     <ul>
+       <li><a href="Pra'il">Pra'il</a></li>
+     </ul>
     <ul>
        <li><a href="Pracut">Pracut</a></li>
      </ul>
     <ul>
-       <li><a href="Prau">Prau</a></li>
+       <li><a href="Prah">Prah</a></li>
      </ul>
     <ul>
-       <li><a href="Pédemun">Pédemun</a></li>
-     </ul>
-     <ul>
-       <li><a href="Pèdèr">Pèdèr</a></li>
-     </ul>
-     <ul>
-       <li><a href="pèdèt">pèdèt</a></li>
-     </ul>
-     <ul>
-       <li><a href="pedi">pedi</a></li>
+       <li><a href="Prajah">Prajah</a></li>
      </ul>
     <ul>
-       <li><a href="Pracut">Pracut</a></li>
+       <li><a href="Prak">Prak</a></li>
+     </ul>
+    <ul>
+       <li><a href="Prang">Prang</a></li>
      </ul>
     <ul>
        <li><a href="Prau">Prau</a></li>
@@ -995,6 +1026,7 @@
    <ul>
     <li><a href="Rom">Rom</a></li>
   <ul>
+  </ul>
     <li><a href="Rondeng">Rondeng</a></li>
   </ul>
     <ul>
@@ -1285,7 +1317,8 @@
 </details>
 <details>
   <summary>Z</summary>
-</details>
-  <ul>
+ <ul>
     <li><a href="Zakat">Zakat</a></li>
   </ul>
+</details>
+ 

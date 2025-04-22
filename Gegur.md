@@ -14,7 +14,8 @@ Kata ini digunakan untuk merujuk pada suara gemuruh petir yang dianggap memiliki
 
 - ***Datu Tinjō Langit mugĕgur ilamat malé gèh pĕnyakit***: Ketika Datu Tinjō Langit menggelegar, itu pertanda bahwa wabah penyakit sedang mendekat. 
 
-Yang dimaksud dengan Datu Tinjo Langit adalah; D diaerah Nalon ada sebuah gunung yang bernama Bur Prajah, di Selatannya ada gunung Tinjo Langit, di kawasan tersebut terdapat formasi batu yang mirip dengan manusia, pada itu (sampai tahun 1903) formasi batu itu diyakini jelmaan manusia yang disebut *[Datu](./Datu#datu)* (Ayahnya kakek). Jika batu ini menimbulkan suara bergetar (*[geguk](./Geguk#geguk)*), diyakini akan datang bencana, suara *geguk* terdengar diseluruh Gayo, seperti saat epidemi kolera
+### Tinjo Langit
+Yang dimaksud dengan Datu Tinjo Langit adalah; Di daerah Nalon ada sebuah gunung yang bernama Bur [Prajah](./Prajah#prajah), di Selatannya ada gunung Tinjo Langit, di kawasan tersebut terdapat formasi batu yang mirip dengan manusia, saat itu (sampai tahun 1903) formasi batu itu diyakini jelmaan manusia yang disebut *[Datu](./Datu#datu)* (Ayahnya kakek). Jika batu ini menimbulkan suara bergetar (*[geguk](./Geguk#geguk)*), diyakini akan datang bencana, suara *geguk* terdengar diseluruh Gayo, seperti saat epidemi kolera
 
 
 **Variasi Penggunaan:**  
