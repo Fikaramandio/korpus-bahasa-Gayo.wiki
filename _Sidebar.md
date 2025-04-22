@@ -850,7 +850,7 @@
        <li><a href="Pangan">Pangan</a></li>
      </ul>
     <ul>
-       <li><ahref="Pangkal">Pangkal</a></li>
+       <li><a href="Pangkal">Pangkal</a></li>
      </ul>
     <ul>
        <li><a href="Pat">Pat</a></li>
