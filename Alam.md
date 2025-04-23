@@ -13,7 +13,7 @@
 - Sering dikaitkan dengan ritual, upacara adat, atau peristiwa sejarah yang melibatkan tokoh-tokoh penting seperti sultan atau pemimpin masyarakat.  
 - Setiap pemimpin memiliki bendera yang dibawa di depannya pada acara-acara penting. 
 
-- ***Alam [prang](./Prang#prang) [běr](./ber#1-bèr)-suret kalimah*** → Bendera perang bertuliskan kalimat syahadat. 
+- ***Alam [prang](./Prang#prang) [běr](./ber#2-bĕr-)-suret kalimah*** → Bendera perang bertuliskan kalimat syahadat. 
 
 - ***Jěma mbah bei běalam-alam*** → Orang-orang yang mengiringi pengantin pria membawa bendera-bendera.  
  
