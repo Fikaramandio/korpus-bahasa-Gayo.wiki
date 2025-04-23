@@ -4,7 +4,7 @@
 **Kelas kata**: Nomina (kata benda)  
 
 **Makna**:  
-1. Gagang, batang, atau tangkai dari suatu alat atau objek, seperti gagang cangkul (**_ger pacul_**), gagang tombak (**_ger kunjur_**), atau pegangan sendok (**_ger sĕn(d)uk_**).  
+1. Gagang, batang, atau tangkai dari suatu alat atau objek, seperti gagang cangkul (**_ger jelbang_**), gagang tombak (**_ger kunjur_**), atau pegangan sendok (**_ger sĕn(d)uk_**).  
 2. Dalam konteks waktu atau frekuensi, digunakan untuk menyatakan jumlah pengulangan atau kesempatan tertentu, seperti "sekali" atau "satu kali."  
 
 **Fungsi Utama**:  

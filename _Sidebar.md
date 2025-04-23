@@ -84,7 +84,34 @@
     <li><a href="Beh">Beh</a></li>
   </ul>
   <ul>
+    <li><a href="Beke">Beke</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bela">Bela</a></li>
+  </ul>
+  <ul>
+    <li><a href="Belale">Belale</a></li>
+  </ul>
+  <ul>
     <li><a href="Belbuk">Belbuk</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bengkuk">Bengkuk</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bentor">Bentor</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bentuk">Bentuk</a></li>
+  </ul>
+  <ul>
+    <li><a href="Beola">Beola</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bep">Bep</a></li>
+  </ul>
+  <ul>
+    <li><a href="Ber">Ber</a></li>
   </ul>
   <ul>
     <li><a href="Bese">Bese</a></li>
@@ -129,6 +156,8 @@
 <ul>
    <li><a href="Bulang">Bulang</a></li>
  </ul>
+<ul>
+   <li><a href="Bumi">Bumi</a></li>
 </ul>
 <ul>
    <li><a href="Bungkus">Bukus</a></li>
@@ -810,6 +839,9 @@
   <ul>
     <li><a href="Nong">Nong</a></li>
   </ul>
+  <ul>
+    <li><a href="Nyawa">Nyawa</a></li>
+  </ul>
 </details>
 <details>
   <summary>O</summary>
@@ -1011,11 +1043,11 @@
    <ul>
     <li><a href="Renggel">Renggel</a></li>
   </ul>
-   <ul>
-    <li><a href="Rengka">Rengka</a></li>
- </ul>
  <ul>
     <li><a href="Renyel">Renyel</a></li>
+  </ul> 
+ <ul>
+    <li><a href="Rering">Rering</a></li>
   </ul> 
    <ul>
     <li><a href="Ringgit">Ringgit</a></li>
@@ -1029,6 +1061,9 @@
   </ul>
     <li><a href="Rondeng">Rondeng</a></li>
   </ul>
+   <ul>
+    <li><a href="Rongka">Rongka</a></li>
+ </ul>
     <ul>
     <li><a href="Rongok">Rongok</a></li>
   </ul>
@@ -1223,6 +1258,15 @@
   </ul>
   <ul>
     <li><a href="Tutit">Tutit</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tutuh">Tutuh</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tutung">Tutung</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tutup">Tutup</a></li>
   </ul>
  <ul>
     <li><a href="Tutur">Tutur</a></li>

@@ -1,4 +1,4 @@
-## _Rengka_
+## _Rongka_
 
 **Salabisasi**: reng-ka  
 
