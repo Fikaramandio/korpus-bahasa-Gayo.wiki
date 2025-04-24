@@ -60,6 +60,9 @@
     <li><a href="Ate">Ate</a></li>
     </ul>
   <ul>
+    <li><a href="Atu">Atu</a></li>
+    </ul>
+  <ul>
     <li><a href="Atur">Atur</a></li>
     </ul>
   <ul>
@@ -79,6 +82,18 @@
   </ul>
   <ul>
     <li><a href="Bebalut">Bebalut</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bedang">Bedang</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bedari">Bedari</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bede'ah">Bede'ah</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bedil">Bedil</a></li>
   </ul>
   <ul>
     <li><a href="Beh">Beh</a></li>
@@ -204,7 +219,9 @@
   <ul>
     <li><a href="Cemul">Cemul</a></li>
   </ul>
-
+  <ul>
+    <li><a href="Cicok">Cicok</a></li>
+  </ul>
 </details>
 <details>
   <summary>D</summary>
@@ -243,6 +260,9 @@
   </ul>
   <ul>
     <li><a href="Dendem">Dendem</a></li>
+  </ul>
+  <ul>
+    <li><a href="Denden">Denden</a></li>
   </ul>
   <ul>
     <li><a href="Demu">Demu</a></li>
@@ -521,6 +541,9 @@
  <ul>
     <li><a href="Kalas">Kalas</a></li>
   </ul>
+ <ul>
+    <li><a href="Kalimah">Kalimah</a></li>
+  </ul>
   <ul>
     <li><a href="Kalul">Kalul</a></li>
   </ul>
@@ -571,6 +594,9 @@
   </ul>
   <ul>
     <li><a href="Keder">Keder</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kedidi">Kedidi</a></li>
   </ul>
   <ul>
     <li><a href="Keis">Keis</a></li>
@@ -678,6 +704,9 @@
     <li><a href="Lelon">Lelon</a></li>
   </ul>
   <ul>
+    <li><a href="Lesung">Lesung</a></li>
+  </ul>
+  <ul>
     <li><a href="Luang">Luang</a></li>
   </ul>
   <ul>
@@ -730,6 +759,15 @@
   </ul>
   <ul>
     <li><a href="Mata">Mata</a></li>
+  </ul>
+  <ul>
+    <li><a href="Mbacang">Mbacang</a></li>
+  </ul>
+  <ul>
+    <li><a href="Mbah">Mbah</a></li>
+  </ul>
+  <ul>
+    <li><a href="Mbeh">Mbeh</a></li>
   </ul>
   <ul>
     <li><a href="Me">Me</a></li>
@@ -889,6 +927,9 @@
      </ul>
     <ul>
        <li><a href="Pat">Pat</a></li>
+     </ul>
+    <ul>
+       <li><a href="Patok">Patok</a></li>
      </ul>
     <ul>
        <li><a href="Pe">Pe</a></li>
@@ -1184,6 +1225,9 @@
   <ul>
     <li><a href="Supit">Supit</a></li>
   </ul>
+  <ul>
+    <li><a href="Suret">Suret</a></li>
+  </ul>
 </details>
 <details>
   <summary>T</summary>
@@ -1255,6 +1299,9 @@
   </ul>
    <ul>
     <li><a href="Tir">Tir</a></li>
+  </ul>
+   <ul>
+    <li><a href="Titok">Titok</a></li>
   </ul>
   <ul>
     <li><a href="Tue">Tue</a></li>
