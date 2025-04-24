@@ -15,6 +15,9 @@
     <li><a href="Aci-Aci">Aci-Aci</a></li>
     </ul>
   <ul>
+    <li><a href="Acu">Acu</a></li>
+    </ul>
+  <ul>
     <li><a href="Aku">Aku</a></li>
     </ul>
   <ul>
@@ -63,6 +66,9 @@
     <li><a href="Atu">Atu</a></li>
     </ul>
   <ul>
+    <li><a href="Atuk">Atuk</a></li>
+    </ul>
+  <ul>
     <li><a href="Atur">Atur</a></li>
     </ul>
   <ul>
@@ -97,6 +103,9 @@
   </ul>
   <ul>
     <li><a href="Beh">Beh</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bei">Bei</a></li>
   </ul>
   <ul>
     <li><a href="Bekat">Bekat</a></li>
@@ -704,13 +713,13 @@
     <li><a href="Lelon">Lelon</a></li>
   </ul>
   <ul>
-    <li><a href="Lesung">Lesung</a></li>
-  </ul>
-  <ul>
     <li><a href="Luang">Luang</a></li>
   </ul>
   <ul>
     <li><a href="Luju">Luju</a></li>
+  </ul>
+  <ul>
+    <li><a href="Lusung">Lusung</a></li>
   </ul>
   </details>
 <details>

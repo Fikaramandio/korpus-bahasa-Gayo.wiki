@@ -15,7 +15,7 @@
 
 - ***Alam [prang](./Prang#prang) [běr](./ber#2-bĕr-)-[suret](./Suret#suret) [kalimah](./Kalimah#kalimah)*** → Bendera perang bertuliskan kalimat syahadat. 
 
-- ***[Jěma](./Jema#jěma) [mbah](./Mbah#mbah) bei běalam-alam*** → Orang-orang yang mengiringi pengantin pria membawa bendera-bendera.  
+- ***[Jěma](./Jema#jěma) [mbah](./Mbah#mbah) [bei](./Bei#bei) běalam-alam*** → Orang-orang yang mengiringi pengantin pria membawa bendera-bendera.  
  
  
 **Catatan Tambahan:**  
