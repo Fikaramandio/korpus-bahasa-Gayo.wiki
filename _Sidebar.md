@@ -48,7 +48,22 @@
     <li><a href="Angas">Angas</a></li>
     </ul>
   <ul>
+    <li><a href="Angir">Angir </a></li>
+    </ul>
+ <ul>
+    <li><a href="Angkam">Angkam </a></li>
+    </ul>  
+ <ul>
+    <li><a href="Angkan">Angkan </a></li>
+    </ul>  
+ <ul>
+    <li><a href="Angkap">Angkap </a></li>
+    </ul>  
+  <ul>
     <li><a href="Apit">Apit</a></li>
+    </ul>
+  <ul>
+    <li><a href="Arak">Arak</a></li>
     </ul>
   <ul>
     <li><a href="Ari">Ari</a></li>
@@ -312,6 +327,9 @@
    <ul>
     <li><a href="Doran">Doran</a></li>
   </ul>
+   <ul>
+    <li><a href="Duduk">Duduk</a></li>
+  </ul>
 </details>
 <details>
   <summary>E</summary>
@@ -362,6 +380,12 @@
   <summary>G</summary>
   <ul>
     <li><a href="Gacip">Gacip</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gajah">Gajah</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gasing">Gasing</a></li>
   </ul>
   <ul>
     <li><a href="Gegerdip">Gegerdip</a></li>
@@ -523,6 +547,9 @@
  <ul>
     <li><a href="Jemur">Jemur</a></li>
   </ul>
+ <ul>
+    <li><a href="Juluk">juluk</a></li>
+  </ul>
 </details>
 <details>
   <summary>K</summary>
@@ -569,6 +596,9 @@
     <li><a href="Kangku">Kangku</a></li>
   </ul>
   <ul>
+    <li><a href="Kangkung">Kangkung</a></li>
+  </ul>
+  <ul>
     <li><a href="Kase">Kase</a></li>
   </ul>
   <ul>
@@ -609,6 +639,9 @@
   </ul>
   <ul>
     <li><a href="Keis">Keis</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kekadang">Kekadang</a></li>
   </ul>
   <ul>
     <li><a href="Kekap">Kekap</a></li>
@@ -653,6 +686,9 @@
     <li><a href="King">King</a></li>
   </ul>
   <ul>
+    <li><a href="Kite">Kite</a></li>
+  </ul>
+  <ul>
     <li><a href="Ko">Ko</a></li>
   </ul>
   <ul>
@@ -669,6 +705,12 @@
   </ul>
   <ul>
     <li><a href="Kukur">Kukur</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kule">Kule</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kundul">Kundul</a></li>
   </ul>
   <ul>
     <li><a href="Kung">Kung</a></li>
@@ -827,6 +869,9 @@
     <li><a href="Mungge">Mungge</a></li>
   </ul>
   <ul>
+    <li><a href="Mungkir">Mungkir</a></li>
+  </ul>
+  <ul>
     <li><a href="Musim">Musim</a></li>
   </ul>
   <ul>
@@ -958,10 +1003,16 @@
      <ul>
        <li><a href="pedi">pedi</a></li>
      </ul>
-          <ul>
-       <li><a href="Pĕdih">Pĕdih</a></li>
-      </ul>
      <ul>
+       <li><a href="Pedih">Pedih</a></li>
+      </ul> 
+    <ul>
+       <li><a href="Pegasing">Pegasing</a></li>
+    </ul>
+    <ul>
+       <li><a href="Peger">Peger</a></li>
+    </ul>
+    <ul>
        <li><a href="Pencor">Pencor</a></li>
       </ul>
       <ul>
@@ -969,6 +1020,39 @@
       </ul>
      <ul>
        <li><a href="Pénge">Pénge</a></li>
+     </ul>
+     <ul>
+       <li><a href="Penimen">Penimen</a></li>
+     </ul>
+     <ul>
+       <li><a href="Penget">Penget</a></li>
+     </ul>
+     <ul>
+       <li><a href="Penggele">Penggele</a></li>
+     </ul>
+     <ul>
+       <li><a href="Penggong">Penggong</a></li>
+     </ul>
+     <ul>
+       <li><a href="Pengit">Pengit</a></li>
+     </ul>
+     <ul>
+       <li><a href="Pengo">Pengo</a></li>
+     </ul>
+     <ul>
+       <li><a href="Pengulu">Pengulu</a></li>
+     </ul>
+     <ul>
+       <li><a href="Penimbun">Penimbun</a></li>
+     </ul>
+     <ul>
+       <li><a href="Peninyon">Peninyon</a></li>
+     </ul>
+     <ul>
+       <li><a href="Penumpon">Penumpon</a></li>
+     </ul>
+     <ul>
+       <li><a href="Penungguren">Penungguren</a></li>
      </ul>
      <ul>
        <li><a href="Pepet">Pepet</a></li>
@@ -1157,6 +1241,9 @@
     <li><a href="sejuk">sejuk</a></li>
   </ul>
   <ul>
+    <li><a href="selambo">selambo</a></li>
+  </ul>
+  <ul>
     <li><a href="Selap">Selap</a></li>
   </ul>
   <ul>
@@ -1255,6 +1342,9 @@
   <ul>
     <li><a href="Talu">Talu</a></li>
   </ul>
+  <ul>
+    <li><a href="Tangkas">Tangkas</a></li>
+  </ul>
  <ul>
     <li><a href="Tape">Tape</a></li>
   </ul>
@@ -1344,6 +1434,9 @@
   </ul>
  <ul>
     <li><a href="Ules">Ules</a></li>
+  </ul>
+ <ul>
+    <li><a href="Ulu">Ulu</a></li>
   </ul>
  <ul>
     <li><a href="Umah">Umah</a></li>
