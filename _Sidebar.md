@@ -372,6 +372,9 @@
   <ul>
     <li><a href="En-">En-</a></li>
   </ul>
+  <ul>
+    <li><a href="Era-">Era-</a></li>
+  </ul>
 </details>
 <details>
   <summary>F</summary>
@@ -500,7 +503,10 @@
     <li><a href="Ini">Ini</a></li>
   </ul>
  <ul>
-    <li><a href="Iok/yok">Iok/yok</a></li>
+    <li><a href="Iok">Iok</a></li>
+  </ul>
+ <ul>
+    <li><a href="Ite">Ite</a></li>
   </ul>
  <ul>
     <li><a href="Iwih">Iwih</a></li>
@@ -513,6 +519,9 @@
   </ul>
  <ul>
     <li><a href="Jambur">Jambur</a></li>
+  </ul>
+ <ul>
+    <li><a href="Jejel">Jejel</a></li>
   </ul>
  <ul>
     <li><a href="Jem">Jem</a></li>
@@ -597,6 +606,9 @@
   </ul>
   <ul>
     <li><a href="Kangkung">Kangkung</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kare">Kare</a></li>
   </ul>
   <ul>
     <li><a href="Kase">Kase</a></li>
@@ -911,13 +923,25 @@
     <li><a href="Nahma">Nahma</a></li>
   </ul>
     <ul>
+    <li><a href="Ncu">Ncu</a></li>
+  </ul>
+    <ul>
     <li><a href="Ne">Ne</a></li>
+  </ul>
+    <ul>
+    <li><a href="Nejer">Nejer</a></li>
+  </ul>
+    <ul>
+    <li><a href="Neniwer">Neniwer</a></li>
   </ul>
   <ul>
     <li><a href="Nge">Nge</a></li>
   </ul>
   <ul>
     <li><a href="Ngga">Ngga</a></li>
+  </ul>
+  <ul>
+    <li><a href="Ngi">Ngi</a></li>
   </ul>
   <ul>
     <li><a href="Ngkok">Ngkok</a></li>
@@ -932,7 +956,28 @@
     <li><a href="Ning">Ning</a></li>
   </ul>
   <ul>
+    <li><a href="Niru">Niru</a></li>
+  </ul>
+  <ul>
+    <li><a href="Nitis">Niru</a></li>
+  </ul>
+  <ul>
+    <li><a href="Niwer">Niwer</a></li>
+  </ul>
+  <ul>
+    <li><a href="Noang">Noang</a></li>
+  </ul>
+  <ul>
+    <li><a href="No">No</a></li>
+  </ul>
+  <ul>
     <li><a href="Nong">Nong</a></li>
+  </ul>
+  <ul>
+    <li><a href="Nuhur">Nuhur</a></li>
+  </ul>
+  <ul>
+    <li><a href="Nume">Nume</a></li>
   </ul>
   <ul>
     <li><a href="Nyawa">Nyawa</a></li>
@@ -948,6 +993,9 @@
   </ul>
   <ul>
     <li><a href="Obem">Obem</a></li>
+  </ul>
+  <ul>
+    <li><a href="Osah">Osah</a></li>
   </ul>
   <ul>
     <li><a href="Oya">Oya</a></li>
@@ -1503,6 +1551,9 @@
   </ul> 
   <ul>
     <li><a href="We">We</a></li>
+  </ul>
+  <ul>
+    <li><a href="Wet">Wet</a></li>
   </ul>
 </details>
 <details>

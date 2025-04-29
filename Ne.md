@@ -1,5 +1,6 @@
-## 1
+## Ne
 
+### Nè 1
 **_Nè_** atau **_né_**  
 
 
@@ -30,7 +31,7 @@
 
 ---  
 
-## 2
+### Nè 2
 
 **Nĕ**  
 
@@ -50,3 +51,51 @@
 - **Sinonim Morfologis**:  
   - *Mĕn-* (prefiks lain yang juga digunakan untuk membentuk kata kerja aktif).  
   - *-ĕn-* (infiks yang dapat digantikan oleh *nĕ-* dalam konteks tertentu).  
+
+---
+
+### Ne 1
+
+- **Salabisasi**: ne  
+- **Kelas kata**: Partikel / Seruan (Interjeksi)  
+
+- **Makna**: "ini!" / "sini!" / "lihat ini!" — digunakan sebagai panggilan atau penunjuk benda/objek; juga sebagai seruan untuk menarik perhatian hewan (terutama kerbau) saat diberi makan  
+
+- **Fungsi Utama**: 
+  - Menunjukkan sesuatu yang sedang diberikan atau dimaksudkan
+  - Sebagai alat komunikasi non-verbal terhadap hewan, khususnya dalam konteks pemberian makanan (misalnya: memberi garam pada kerbau dari tangan kiri)
+
+- **Contoh Penggunaan**:
+  - _**Ne ningkō ini!**_ → Ini dia! Ini milikmu!  
+  - _**Ne! Ne!**_ (seruan kepada kerbau)  
+
+- **Catatan Tambahan**:
+  - Bentuk turunan: *mĕnenei* ("memanggil kerbau dengan seruan *ne-ne*")
+  - Fungsi budaya: Dalam tradisi peternakan Gayo, para pemilik kerbau biasa menggunakan seruan seperti *ne!* untuk memanggil ternak mereka, terutama saat memberi makan atau merawatnya.  
+  - Peternak biasanya memberi garam kepada kerbau, sambil mengatakan ne..! ....ne...!, sebuah praktik tradisional dalam merawat kerbau.
+
+
+---
+
+### Ne 2
+
+- **Salabisasi**: ne  
+- **Kelas kata**: Partikel (Enklitis)  
+
+- **Makna**: bentuk partikel penunjuk kembali (anafora), digunakan untuk mengacu pada orang atau benda yang telah disebut sebelumnya, biasanya untuk memberi penekanan lemah  
+
+- **Fungsi Utama**: 
+  - Mengganti atau melengkapi kata penunjuk seperti *sine*, tetapi dengan nuansa pengacuan yang lebih samar atau kurang spesifik  
+  - Digunakan setelah nomina atau kata penunjuk lain jika kata tersebut tidak cukup memberikan tekanan makna
+
+- **Contoh Penggunaan**:
+  - _**Amaé ne nge tue.**_ → Ayahnya itu sudah tua.  
+  - _**Iòsadné òròs òya ne mien ku Bangt’ Amat.**_ → Ia mengembalikan beras itu kepada Bangt' Amat.  
+  - _**Iayòdné mien ku pĕti e ne.**_ → Mereka memasukkannya kembali ke dalam peti itu.
+
+- **Catatan Tambahan**:
+  - Kata ini termasuk dalam kategori enklitik, yaitu partikel yang selalu bergantung pada kata sebelumnya dan tidak bisa berdiri sendiri.
+  
+  - Berbeda dari *sine*, yang lebih jelas dan spesifik dalam menunjuk, *ne* digunakan ketika *sine* dianggap kurang memiliki penekanan atau kekuatan dalam kalimat tertentu.
+  
+  - Asal usul: Diturunkan dari bentuk lama *hne*, yang bersinonim dengan *sine* atau *na* dalam fungsi anaforik.
