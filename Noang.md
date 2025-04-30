@@ -1,4 +1,4 @@
-## Noang_
+## Noang
 
 atau **_nōang_** 
 

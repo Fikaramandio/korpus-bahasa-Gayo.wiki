@@ -1,6 +1,6 @@
 ## Ber
 
-### 1. BÈR
+### BÈR
 atau Bir
 
 ***Salabisasi:*** ; bèr  
@@ -48,7 +48,7 @@ Verba (kata kerja) dan Nomina (kata benda, dalam konteks tertentu)
 
 ---
 
-### 2. BĔR- 
+### BĔR- 
 
 ***Salabisasi:*** : Bĕr-  
 
@@ -175,7 +175,7 @@ Berikut adalah terjemahan dan penjelasan mendalam dalam bahasa Indonesia mengena
 
 ---
 
-### 3. Bĕrsi-en
+### Bĕrsi-en
 
 
 ***Salabisasi:*** : bĕr-en  
@@ -221,7 +221,7 @@ Ungkapan-ungkapan itu lebih idiomatis atau kiasan dan tidak mengikuti pola *ber-
 
 ---
 
-### 4. Bĕrsi-en
+### Bĕrsi-en
 
 ***Salabisasi:*** : bĕr-si-en  
 
