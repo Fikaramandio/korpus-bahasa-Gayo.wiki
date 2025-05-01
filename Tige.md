@@ -36,3 +36,69 @@
   - **Teknik Anyaman**: *Tali bĕrtige* (tali tiga lapis) digunakan dalam pembuatan perahu, alat pertanian, atau ritual adat untuk memastikan kekuatan maksimal.  
 - **Sinonim**:  
   - *tulu* (kata bilangan dasar untuk "tiga"), tetapi *tige* lebih umum dalam bilangan majemuk dan konteks adat.  
+
+---
+
+**Perbandingan Definisi *[tulu](./tulu#tulu)* dan *tige* dalam Bahasa Gayo**  
+
+
+**Perbedaan**  
+| Aspek                | **[tulu](./tulu#tulu)**                          | **[tige](./Tige#tige)**                          |  
+|----------------------|-----------------------------------|-----------------------------------|  
+| **Mandiri**          | Bisa digunakan mandiri (*tulu lō*). | Hanya dalam bentuk majemuk (*tige bulen*). |  
+| **Fungsi Adat**      | Simbol sosial (*si Tulu*).        | Hukum adat (*tigen*).             |  
+| **Verba**            | Tidak memiliki bentuk kerja.       | Memiliki bentuk kerja (*mĕnige*, *tigen*). |  
+| **Konteks Temporal** | Menghitung hari (*tulōn*).         | Menghitung jumlah (*kĕtige*).     |  
+
+
+**Makna Dasar**  
+- **[tulu](./tulu#tulu)**:  
+  - **Numeralia dasar** untuk angka "tiga", digunakan **secara mandiri** sebagai kata bilangan (*tulu lō* = tiga hari, *tulu paké* = tiga orang).  
+  - Dapat berfungsi sebagai **adjektiva** (*si Tulu* = triad pemimpin: reje, imem, tue).  
+
+- **[tige](./Tige#tige)**:  
+  - **Numeralia** untuk angka "tiga", **tidak digunakan secara mandiri**. Hanya muncul dalam **bentuk majemuk** (*tige bulen* = tiga bulan, *tige ratus* = tiga ratus).  
+  - Digunakan dalam **konteks formal/adat** (*kĕtige* = ketiga) atau aktivitas agraris/ritual.  
+
+**Penggunaan Gramatikal**  
+- **[tulu](./tulu#tulu)**:  
+  - **Bentuk mandiri**: *tulu lō*, *tulu ringgit*.  
+  - **Bentuk ordinal**: *tulōn* (hari setelah besok/hari ketiga).  
+  - **Fungsi temporal**: *tulōn malé* (tiga hari lagi), *ntulōn blit* (tiga kali).  
+
+- **[tige](./Tige#tige)**:  
+  - **Bentuk majemuk**: *tige bēlas* (13), *tige puluh tige* (33).  
+  - **Bentuk ordinal**: *kĕtige* (ketiga).  
+  - **Kata kerja**: *mĕnige* (melakukan ulang untuk ketiga kalinya), *tigen* (melibatkan pihak ketiga dalam hubungan utang).  
+
+
+**Konteks Budaya dan Fungsi**  
+- **[tulu](./tulu#tulu)**:  
+  - **Simbol sosial**: Merujuk pada institusi adat *si Tulu* (triad pemimpin Gayo).  
+  - **Waktu**: Digunakan untuk menghitung hari (*tulōn*) atau frekuensi (*ntulōn blit*).  
+  - **Ritual**: Tidak disebutkan konteks khusus selain perhitungan waktu dan jumlah.  
+
+- **[tige](./Tige#tige)**:  
+  - **Hukum adat**: *tigen* merujuk pada praktik melibatkan pihak ketiga dalam penyelesaian utang (misalnya, transfer utang ke pihak yang memiliki utang pada pemberi utang).  
+  - **Teknik agraris**: Digunakan dalam proses pengolahan padi (*mĕnige padi* = menumbuk padi untuk ketiga kalinya).  
+  - **Objek fisik**: *tali bĕrtige* = tali tiga lapis (lebih kuat).  
+
+**Contoh Penggunaan**  
+- **[tulu](./tulu#tulu)**:  
+  - *Tulu ringgit* → Tiga dollar.  
+  - *Si Tulu* → Triad pemimpin (reje, imem, tue).  
+  - *Tulōn malé* → Hari setelah besok (tiga hari lagi).  
+
+- **[tige](./Tige#tige)**:  
+  - *Tige bēlas* → Tiga belas.  
+  - *Tige puluh tige* → Tiga puluh tiga.  
+  - *Utangku nge kutigen ku pĕridonku* → Aku telah menyerahkan utangku kepada debitor lain.  
+
+
+- **[tulu](./tulu#tulu)** adalah bilangan dasar dengan penggunaan luas dalam kehidupan sehari-hari, termasuk simbol sosial (*si Tulu*) dan perhitungan waktu (*tulōn*).  
+- **[tige](./Tige#tige)** lebih spesifik dalam konteks formal/adat (*hukum utang*) dan teknis agraris (*penumbukan padi*), serta tidak digunakan secara mandiri.  
+- Keduanya merujuk pada angka "tiga", tetapi **[tulu](./tulu#tulu)** lebih umum dalam percakapan sehari-hari, sementara **[tige](./Tige#tige)** lebih khusus dalam struktur formal atau ritual.  
+
+**Catatan Tambahan**:  
+- **[tulu](./tulu#tulu)** dan **[tige](./Tige#tige)** saling melengkapi dalam sistem bilangan Gayo, dengan perbedaan utama pada konteks penggunaan dan struktur gramatikal.  
+- **[tige](./Tige#tige)** memiliki konotasi hukum dan teknis yang lebih jelas, sedangkan **[tulu](./tulu#tulu)** lebih dekat dengan kehidupan sosial dan temporal.

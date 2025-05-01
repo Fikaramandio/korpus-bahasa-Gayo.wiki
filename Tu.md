@@ -65,5 +65,3 @@
 - **Konteks Budaya**:  
   - Partikel ini sering muncul dalam percakapan sehari-hari untuk menegaskan batas (*jangan terlalu...*) atau memberi penekanan pada keadaan (*terlalu...*).  
   - Dalam larangan, *tu* digunakan untuk memperkuat instruksi (*nti geip tu kō blōh*).  
-- **Sinonim**: Tidak disebutkan, tetapi fungsinya mirip dengan partikel penekanan dalam bahasa Melayu (*lah*, *tu* dalam konteks ini lebih spesifik).  
-- **Korpus NLP**: Penting untuk mengenali pola penggunaan *tu* dalam teks naratif, dialog interaktif, atau instruksi adat yang melibatkan larangan atau penekanan kualitas. Varian seperti *pòra tu tutué* membantu model memahami struktur penilaian kualitatif.

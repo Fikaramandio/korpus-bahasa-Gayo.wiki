@@ -186,6 +186,9 @@
     <li><a href="Belbuk">Belbuk</a></li>
   </ul>
   <ul>
+    <li><a href="Beltek">Beltek</a></li>
+  </ul>
+  <ul>
     <li><a href="Bengkuk">Bengkuk</a></li>
   </ul>
   <ul>
@@ -383,6 +386,9 @@
   </ul>
    <ul>
     <li><a href="Due">Due</a></li>
+  </ul>
+   <ul>
+    <li><a href="Duru">Duru</a></li>
   </ul>
 </details>
 <details>
@@ -619,6 +625,12 @@
   </ul>
  <ul>
     <li><a href="Jemur">Jemur</a></li>
+  </ul>
+ <ul>
+    <li><a href="Jik">Jik</a></li>
+  </ul>
+ <ul>
+    <li><a href="Jule">Jule</a></li>
   </ul>
  <ul>
     <li><a href="Juluk">juluk</a></li>
@@ -1204,6 +1216,9 @@
        <li><a href="Pepet">Pepet</a></li>
      </ul>
      <ul>
+       <li><a href="Pepor">Pepor</a></li>
+     </ul>
+     <ul>
        <li><a href="Pergayon">Pergayon</a></li>
      </ul>
      <ul>
@@ -1570,6 +1585,9 @@
     <li><a href="Tige">Tige</a></li>
   </ul>
    <ul>
+    <li><a href="Tikon">Tikon</a></li>
+  </ul>
+   <ul>
     <li><a href="Tipak">Tipak</a></li>
   </ul>
    <ul>
@@ -1589,6 +1607,9 @@
   </ul>
   <ul>
     <li><a href="Tulu">Tulu</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tungket">Tungket</a></li>
   </ul>
   <ul>
     <li><a href="Tutit">Tutit</a></li>
@@ -1670,6 +1691,9 @@
   </ul>
  <ul>
     <li><a href="Usur">Usur</a></li>
+  </ul>
+ <ul>
+    <li><a href="Uyem">Uyem</a></li>
   </ul>
  </details>
 <details>
