@@ -381,6 +381,9 @@
    <ul>
     <li><a href="Duduk">Duduk</a></li>
   </ul>
+   <ul>
+    <li><a href="Due">Due</a></li>
+  </ul>
 </details>
 <details>
   <summary>E</summary>
@@ -460,15 +463,12 @@
     <li><a href="Geguk">Geguk</a></li>
   </ul>
   <ul>
-    <li><a href="Gegerdip">Gegerdip</a></li>
-  </ul>
-  <ul>
     <li><a href="Gegulungen">Gegulungen</a></li>
   </ul>
   <ul>
     <li><a href="Gegur">Gegur</a></li>
   </ul>
-  <ul>
+ <ul>
     <li><a href="Geh">Geh</a></li>
   </ul>
   <ul>
@@ -485,17 +485,12 @@
     <li><a href="Geldok">Geldok</a></li>
   </ul>
   <ul>
-    <li><a href="Gele">Gele</a></li>
-  </ul>
-  <ul>
     <li><a href="Gelduk">Gelduk</a></li>
   </ul>
   <ul>
-    <li><a href="Gere">Gere</a></li>
+     <li><a href="Gele">Gele</a></li>
   </ul>
-  <ul>
-    <li><a href="Getah">Getah</a></li>
-  </ul> <ul>
+<ul>
     <li><a href="Geleng">Geleng</a></li>
   </ul>
   <ul>
@@ -508,6 +503,18 @@
     <li><a href="Ger">Ger</a></li>
   </ul>
   <ul>
+    <li><a href="Gerbol">Gerbol</a></li>
+  </ul>
+<ul>
+    <li><a href="Gere">Gere</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gergah">Gergah</a></li>
+  </ul>
+  <ul>
+    <li><a href="Getah">Getah</a></li>
+  </ul> 
+  <ul>
     <li><a href="Glam">Glam</a></li>
   </ul>
   <ul>
@@ -515,6 +522,9 @@
   </ul>
   <ul>
     <li><a href="Gong">Gong</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gosok">Gosok</a></li>
   </ul>
   </ul>
   <ul>
@@ -773,7 +783,14 @@
     <li><a href="Koro">Koro</a></li>
   </ul>
   <ul>
+ <ul>
+    <li><a href="Kri">Kri</a></li>
+  </ul>
+  <ul>
     <li><a href="Ku">Ku</a></li>
+  </ul>
+  <ul>
+    <li><a href="Kude">Kude</a></li>
   </ul>
   <ul>
     <li><a href="Kukur">Kukur</a></li>
@@ -815,6 +832,9 @@
     <li><a href="Laya">Laya</a></li>
   </ul>
   <ul>
+    <li><a href="Le">Le</a></li>
+  </ul>
+  <ul>
     <li><a href="Lede">Lede</a></li>
   </ul>
   <ul>
@@ -831,6 +851,9 @@
   </ul>
   <ul>
     <li><a href="Luju">Luju</a></li>
+  </ul>
+  <ul>
+    <li><a href="Lumet">Lumet</a></li>
   </ul>
   <ul>
     <li><a href="Lusung">Lusung</a></li>
@@ -1244,6 +1267,9 @@
        <li><a href="Prang">Prang</a></li>
      </ul>
     <ul>
+       <li><a href="Pras">Pras</a></li>
+     </ul>
+    <ul>
        <li><a href="Prau">Prau</a></li>
      </ul>
     <ul>
@@ -1290,7 +1316,14 @@
   </ul>
 <ul>
     <li><a href="Ralan">Ralan</a></li>
-  </ul> <ul>
+</ul> 
+<ul>
+    <li><a href="Rebah">Rebah</a></li>
+</ul> 
+<ul>
+    <li><a href="Rebeb">Rebeb</a></li>
+</ul> 
+<ul>
     <li><a href="Reje">Reje</a></li>
   </ul>
   <ul>
@@ -1444,6 +1477,9 @@
     <li><a href="So">So</a></li>
   </ul>
   <ul>
+    <li><a href="Sulang">Sulang</a></li>
+  </ul>
+  <ul>
     <li><a href="Sungguh">Sungguh</a></li>
   </ul>
   <ul>
@@ -1531,6 +1567,9 @@
     <li><a href="Tiep">Tiep</a></li>
   </ul>
    <ul>
+    <li><a href="Tige">Tige</a></li>
+  </ul>
+   <ul>
     <li><a href="Tipak">Tipak</a></li>
   </ul>
    <ul>
@@ -1543,7 +1582,13 @@
     <li><a href="Titok">Titok</a></li>
   </ul>
   <ul>
+    <li><a href="Tu">Tu</a></li>
+  </ul>
+  <ul>
     <li><a href="Tue">Tue</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tulu">Tulu</a></li>
   </ul>
   <ul>
     <li><a href="Tutit">Tutit</a></li>
@@ -1649,6 +1694,9 @@
   </ul>
   <ul>
     <li><a href="Wet">Wet</a></li>
+  </ul>
+  <ul>
+    <li><a href="Wing">Wing</a></li>
   </ul>
 </details>
 <details>

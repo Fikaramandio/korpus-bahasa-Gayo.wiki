@@ -29,7 +29,7 @@
 - **Sinonim**: *menawan*, *ramah*, *lemah lembut*  
 - **Antonim**: *kasar*, *sakit ni pri* (perkataan yang menyakitkan)  
 
-***manisen***  
+### *manisen* 
 **Suku Kata**: ma-ni-sen  
 **Kelas Kata**: nomina (kata benda)  
 
