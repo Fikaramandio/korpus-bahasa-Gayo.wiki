@@ -876,6 +876,9 @@
     <li><a href="Majelis">Majelis</a></li>
   </ul>
   <ul>
+    <li><a href="Male">Male</a></li>
+  </ul>
+  <ul>
     <li><a href="Mana">Mana</a></li>
   </ul>
   <ul>
@@ -949,6 +952,9 @@
   </ul>
   <ul>
     <li><a href="Menter">Menter</a></li>
+  </ul>
+  <ul>
+    <li><a href="Mera">Mera</a></li>
   </ul>
   <ul>
     <li><a href="Merek">Merek</a></li>

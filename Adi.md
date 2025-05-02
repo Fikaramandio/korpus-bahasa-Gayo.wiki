@@ -17,7 +17,7 @@
 **Contoh Penggunaan**:
 - ***Adih [aku](./Aku#aku) [kōl](./Kol#kol)-[en](./En-#en--komparatif) [kō](./Ko#ko)*** → dibanding saya, kamu lebih besar/tinggi daripada saya.
 
-- ***Adi [nungger](./Ungger#ungger)-[né](./Ne#ne-2) mĕran aku nunuhen kō*** → Lebih baik saya membunuhmu daripada mengatakan rahasia itu.
+- ***Adi [nungger](./Ungger#ungger)-[né](./Ne#ne-2) [mĕra](./Mera#1) [aku](./Aku#aku) nunuhen [kō](./Ko#ko)*** → Lebih baik saya membunuhmu daripada mengatakan rahasia itu.
 
 **Catatan Tambahan**:  
 - Fungsi ini sama dengan fungsi *[padi](./Padi#2)* 
