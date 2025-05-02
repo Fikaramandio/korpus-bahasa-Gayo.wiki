@@ -15,8 +15,9 @@
 - Menunjukkan mana dari dua hal yang lebih unggul atau lebih disukai.
 
 **Contoh Penggunaan**:
-- ***Adih aku kōlen kō*** → Dalam perbandingan dengan saya, kamu lebih besar; kamu lebih besar daripada saya.
-- ***Adi nunggerné mĕran aku nunuhen kō*** → Lebih baik saya membunuhmu daripada mengatakan rahasia itu.
+- ***Adih [aku](./Aku#aku) [kōl](./Kol#kol)-[en](./En-#en--komparatif) [kō](./Ko#ko)*** → dibanding saya, kamu lebih besar/tinggi daripada saya.
+
+- ***Adi [nungger](./Ungger#ungger)-[né](./Ne#ne-2) mĕran aku nunuhen kō*** → Lebih baik saya membunuhmu daripada mengatakan rahasia itu.
 
 **Catatan Tambahan**:  
 - Fungsi ini sama dengan fungsi *[padi](./Padi#2)* 

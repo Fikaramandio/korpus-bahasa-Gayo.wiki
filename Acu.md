@@ -15,7 +15,7 @@ Kata **acu-acu** digunakan untuk menggambarkan tindakan yang berupa gerakan pura
 
 2. ***[I](./I#1)-acu-acu [é](./E#2) [blōh](./Bloh#1-sebagai-kata-kerja-pergi-atau-berangkat)***: Dia berpura-pura ingin pergi sebagai ancaman kepada anaknya -  Dia membuat gerakan seolah-olah ingin meninggalkan rumah (tetapi tidak pergi), misal sebagai bentuk ancaman kepada anaknya.  
 
-3. ***[I](./I#1)-acu-acu [é](./E#2) [I](./I#1)-[ósah](./Osah#òsah) [é](./E#2) pèng***: Dia berpura-pura ingin memberi uang    
+3. ***[I](./I#1)-acu-acu [é](./E#2) [I](./I#1)-[ósah](./Osah#òsah) [é](./E#2) [pèng](./Peng#1)***: Dia berpura-pura ingin memberi uang    
 
 #### Catatan Tambahan  
 - **Variasi Penggunaan**:  

@@ -1,6 +1,6 @@
 ## Ne
 
-### Nè 1
+### Nè
 **_Nè_** atau **_né_**  
 
 
@@ -31,9 +31,7 @@
 
 ---  
 
-### Nè 2
-
-**Nĕ**  
+### Nĕ  
 
 **Kelas kata**: Prefiks (awalan)  
 
@@ -54,7 +52,7 @@
 
 ---
 
-### Ne 1
+### Ne
 
 - **Salabisasi**: ne  
 - **Kelas kata**: Partikel / Seruan (Interjeksi)  

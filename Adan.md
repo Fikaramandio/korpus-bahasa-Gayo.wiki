@@ -5,7 +5,7 @@
 
 **Makna**:  
 1. Azan, Panggilan ritual untuk melaksanakan salat (ibadah wajib umat Islam).
-2. Disebutkan dalam konteks perbandingan dengan kata *"bang"* — keduanya merujuk pada panggilan keagamaan untuk menunaikan salat.
+2. Disebutkan dalam konteks perbandingan dengan kata *"[bang](./Bang#2)"* — keduanya merujuk pada panggilan keagamaan untuk menunaikan salat.
 
 **Fungsi Utama**:  
 - Digunakan sebagai istilah dalam praktik keagamaan Islam di wilayah Gayo untuk menyebutkan panggilan kepada jamaah agar menunaikan ibadah salat secara bersama-sama di masjid.

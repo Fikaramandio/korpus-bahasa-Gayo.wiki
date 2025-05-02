@@ -15,7 +15,7 @@
 - Bentuk turunan:
 ### Berabun
 - *[bĕr](./Ber#bĕr-)-abun*: memberikan syarat atau memasukkan pembatasan (verba).
-- *[bĕr](./Ber#bĕr-)-[pri](./Pri#pri) [bĕr](./Ber#bĕr-)-abun, [rĕmalan](./Ralan#rĕmalan) [bĕr](./Ber#bĕr-)-tungket*: berbicara dengan syarat-syarat (tidak mutlak), seperti berjalan dengan menggunakan tongkat 
+- *[bĕr](./Ber#bĕr-)-[pri](./Pri#pri) [bĕr](./Ber#bĕr-)-abun, [rĕmalan](./Ralan#rĕmalan) [bĕr](./Ber#bĕr-)-[tungket](./Tungket#tungket)*: berbicara dengan syarat-syarat (tidak mutlak), seperti berjalan dengan menggunakan tongkat 
   
   ---
 
