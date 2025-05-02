@@ -20,4 +20,4 @@ Kata ini digunakan untuk mendeskripsikan warna biru indigo yang digunakan sebaga
 **Kelas Kata**: Nomina
 
 **Makna**:
-Alat berbentuk tang kecil yang diimpor dari Pulau Pinang, digunakan untuk menarik kawat logam dengan bantuan alat lain (*unusen*).
+Alat berbentuk tang kecil yang diimpor dari Pulau Pinang, digunakan untuk menarik kawat logam dengan bantuan alat lain (*[unusen](./Unusen#unusen)*).
