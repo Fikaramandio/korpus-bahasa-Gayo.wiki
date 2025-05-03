@@ -1632,7 +1632,7 @@
     <li><a href="Teratak">Teratak</a></li>
   </ul>
  <ul>
-    <li><a href="Tarbis">Tarbis</a></li>
+    <li><a href="Terbis">Terbis</a></li>
   </ul>
   <ul>
     <li><a href="Tere">Tere</a></li>
