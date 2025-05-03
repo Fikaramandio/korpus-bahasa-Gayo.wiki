@@ -1638,7 +1638,7 @@
     <li><a href="Tere">Tere</a></li>
   </ul>
  <ul>
-    <li><a href="Tarlis">Tarlis</a></li>
+    <li><a href="Terlis">Terlis</a></li>
   </ul>
   <ul>
     <li><a href="Tertip">Tertip</a></li>
