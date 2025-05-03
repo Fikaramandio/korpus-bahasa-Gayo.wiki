@@ -1,0 +1,21 @@
+## AH  
+
+**Salabisasi:** AH  
+**Kelas kata:** Interjeksi  
+
+**Makna:**  
+1. **Interjeksi**: Ungkapan emosi atau reaksi spontan, seperti kegembiraan, kesenangan, atau protes.  
+**Fungsi Utama:**  
+- Menyatakan ekspresi emosional atau reaksi terhadap situasi tertentu.  
+
+**Contoh Penggunaan:**  
+- ***Ah tĕmasé!*** : Wah, betapa menyenangkannya!  
+- ***Ah sĕdepé!*** : Wah, betapa lezatnya!  
+- ***Ah, nti bĕta!*** : Aduh, jangan lakukan itu!  
+
+**Catatan Tambahan:**  
+- **Konteks budaya**:  
+  - Digunakan dalam percakapan sehari-hari untuk mengekspresikan perasaan spontan.  
+- **Aspek linguistik**:  
+  - Kata ini bersifat universal dan tidak memiliki makna leksikal selain fungsi interjektifnya.  
+
