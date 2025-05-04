@@ -1,6 +1,6 @@
-## 1
+## É
 
- ### A
+ ### 1
 1. **Kelas kata**: Interjeksi (Kata Seru)  
 2. **Makna**: Ekspresi untuk memberikan dorongan atau dukungan kepada seseorang yang sedang bercerita, sering diucapkan berulang kali ("e!... e!...") selama jeda pendek atau akhir kalimat dalam cerita.  
 4. **Fungsi Utama**:  
@@ -15,7 +15,7 @@
 
 ---
 
-### b. 
+### 2 
 
 1. **Kelas kata**: Interjeksi (Kata Seru)  
 2. **Makna**: Ekspresi persetujuan atau konfirmasi, setara dengan "ya!" dalam bahasa Indonesia.  
@@ -34,7 +34,7 @@ Kata **"ei (mĕnei/mĕnĕ'ei)"** dan **"e"** adalah dua bentuk interjeksi dalam 
 
 ---
 
-## 2 
+## 3 
 
 **_e_** sebagai **"kata tunjuk yang terikat"** atau **"kata tunjuk enclitic"**. 
 

@@ -165,6 +165,9 @@
 <details>
   <summary>B</summary>
   <ul>
+    <li><a href="Bagi">Bagi</a></li>
+  </ul>
+  <ul>
     <li><a href="Balut">Balut</a></li>
   </ul>
   <ul>
@@ -799,6 +802,9 @@
   </ul>
   <ul>
     <li><a href="Ketape">Ketape</a></li>
+  </ul>
+  <ul>
+    <li><a href="Ketaring">Ketaring</a></li>
   </ul>
   <ul>
     <li><a href="Keting">Keting</a></li>
@@ -1588,6 +1594,9 @@
   </ul>
  <ul>
     <li><a href="Tari">Tari</a></li>
+  </ul>
+ <ul>
+    <li><a href="Taring">Taring</a></li>
   </ul>
  <ul>
     <li><a href="Tatang">Tatang</a></li>

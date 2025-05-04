@@ -14,7 +14,7 @@
 
 **Analisis Berdasarkan Fungsi**
 
-#### **1. I sebagai Penunjuk Tempat (Lokasi Fisik)**  
+#### Penunjuk Tempat (Lokasi Fisik)**  
 - **Makna**: Menunjukkan lokasi fisik atau posisi suatu objek atau orang.  
 - **Contoh Kalimat**:  
   - ***I atas, i tujuh*** → "Di atas, di bawah."  
@@ -23,14 +23,14 @@
   - ***I tujuh n umah*** → "Di bawah rumah."  
   - ***I deret n kampung*** → "Di luar desa."  
 
-#### **2. I sebagai Penunjuk Hubungan Logis (Abstrak)**  
+#### Penunjuk Hubungan Logis (Abstrak)**  
 - **Makna**: Menunjukkan hubungan logis, seperti topik pembicaraan, pendapat, atau pandangan tertentu.  
 - **Contoh Kalimat**:  
   - ***I aku ara dōa kĕbel sara*** → "Saya memiliki ilmu kekebalan."  
   - ***Ara kĕkeberen sara i aku*** → "Saya memiliki sebuah cerita."  
   - ***Ike i aku. jĕròhen blōh kō bĕsilō*** → "Menurut saya, lebih baik kamu pergi sekarang."  
 
-#### **3. I sebagai Penunjuk Norma atau Hukum**  
+#### Penunjuk Norma atau Hukum**  
 - **Makna**: Menunjukkan keterkaitan dengan norma adat, hukum, atau agama.  
 - **Contoh Kalimat**:  
   - ***I edet ngōk, i hukum gere tĕrbōh*** → "Menurut adat diperbolehkan, tetapi menurut hukum Islam tidak boleh."  

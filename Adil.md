@@ -12,7 +12,7 @@
 
 **Contoh Penggunaan**:
 - ***[Reje](./Reje#reje) adil*** → Pemimpin yang adil.
-- ***Tĕnaring namaé gere adil ibehé bagié*** → Ia tidak membagi warisan ayahnya secara adil.
+- ***[Tĕ](./Ter#2)[-naring](./Taring#taring) [n](./N#3)-[ama](./ama#ama)-[é](./E#3) [gere](./Gere#gere) adil [i](./I#2)-[bōh](./Boh#1)-[é](./I#3) [bagi](./Bagi#bagi) é*** → Ia tidak membagi warisan ayahnya secara adil.
 - ***Nĕraca si timbang, reje si adil*** → Timbangan harus seimbang, raja harus adil.
 - ***Iadilen bêsile bagie*** → Bagilah warisan itu secara adil.
 

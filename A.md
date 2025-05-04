@@ -29,17 +29,17 @@ Berikut adalah beberapa poin penting mengenai penggunaan "a" dan "e":
 
 **Contoh Penggunaan**
 
-* _[si](./Si#1) [nge](./Nge#Nge) [jema](./Jema#Jema) [si](./Si#2) [nebang](./Tebang#1) a (atau [e](./E#2))_: mana orang yang akan menebang kayu itu. 
+* _[si](./Si#1) [nge](./Nge#Nge) [jema](./Jema#Jema) [si](./Si#2) [nebang](./Tebang#1) a (atau e)_: mana orang yang akan menebang kayu itu. 
 
-*(dalam kalimat ini terdapat 2 buah "si", yang pertama "[si nge jema](./Si#1)" dan yang kedua "[si nebang](./Si#2)" meski sama-sama menanyakan orang namun memiliki seidikit perbedaan)*
+*(dalam kalimat ini terdapat 2 buah "si", yang pertama "[si nge jema](./Si#1)" dan yang kedua "[si nebang](./Si#2)" meski sama-sama menanyakan orang namun memiliki perbedaan. Si nge; si sebagai katanya tanya menayakan orang, si nebang; si disini sebagai kata ganti relatif )*
 
 * _[gere](./Gere#Gere) [ipengedne](./Pénge#pĕngĕ) [pri](./Pri#pri) [ku](./Ku#2) o_: tidak diindahkan apa yang saya katakan. ; variasi yang lazim digunakan saat ini untuk kata **_ipengedne_** adalah **_ipengene_** atau **_ipengen e_**, _pengen_ = dengar
 
-* _[cemul](./Cemul#Cemul) [oya](./Oya#Oya) [i](./I#1) [semelah](./Blah#sĕmĕlah) [si](./Si#2)? — [Sisihen](./Si#1), [si](./Si#1) [lah](./Lah#1) a [ke](./Ke#Ke) [atawa](./Atawa#Atawa) [si](./Si#1) [iwih](./Iwih#Iwih) [e](./E#2) [ke](./Ke#1)_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
+* _[cemul](./Cemul#Cemul) [oya](./Oya#Oya) [i](./I#1) [semelah](./Blah#sĕmĕlah) [si](./Si#2)? — [Sisihen](./Si#1), [si](./Si#1) [lah](./Lah#1) a [ke](./Ke#Ke) [atawa](./Atawa#Atawa) [si](./Si#1) [iwih](./Iwih#Iwih) e [ke](./Ke#1)_: ``kotak perhiasan itu disebelah mana? — dimananya ditengah ini atau yang dekat sampingnya ?
 
-* _[ku](./Ku#1) [uken](./Uken#Uken) [ne](./Ne#Ne) [bloh](./Bloh#Bloh) [e](./E#2)_: Ke hulu sana perginya.
+* _[ku](./Ku#1) [uken](./Uken#Uken) [ne](./Ne#Ne) [bloh](./Bloh#Bloh) e_: Ke hulu sana perginya.
 
-* [nge](./Nge#Nge) [i](./I#2)[demu](./Demu#demu) [e](./E#2) [luju](./Luju#luju) [ni](./N#3) [ama](./ama#ama) [e](./E#2) a, [renjel](./Renyel#Renyel) [i](./I#2) [mei](./Mei#Mei) [e](./E#2) [ku](./Ku#1) [umah](./Umah#umah): sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
+* [nge](./Nge#Nge) [i](./I#2)[demu](./Demu#demu) e [luju](./Luju#luju) [ni](./N#3) [ama](./ama#ama) [e](./E#3) a, [renjel](./Renyel#Renyel) [i](./I#2) [mei](./Mei#Mei) [e](./E#2) [ku](./Ku#1) [umah](./Umah#umah): sudah ketemu pisau ayahnya, lalu di dia membawanya ke rumah
 * _[nge](./Nge#Nge) [meta](./Meta#Meta) [italu](./Talu#1) [e](./E#2) [anak](./Anak.md)e a_: setelah itu dia memangil anaknya  
 
 *_[beta](./Beta#běta)_* dan *_[meta](./Meta#meta)_*
