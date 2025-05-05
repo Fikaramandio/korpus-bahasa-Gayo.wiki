@@ -51,9 +51,6 @@
     <li><a href="Agama">Agama</a></li>
     </ul>
   <ul>
-    <li><a href="Agen">Agen</a></li>
-    </ul>
-  <ul>
     <li><a href="Agih">Agih</a></li>
   </ul>
   <ul>
@@ -102,6 +99,9 @@
     <li><a href="Anan">Anan</a></li>
     </ul>
   <ul>
+    <li><a href="Ancak">Ancak</a></li>
+    </ul>
+  <ul>
     <li><a href="Angas">Angas</a></li>
     </ul>
   <ul>
@@ -115,6 +115,9 @@
     </ul>  
  <ul>
     <li><a href="Angkap">Angkap </a></li>
+    </ul>  
+ <ul>
+    <li><a href="Anyang">Anyang </a></li>
     </ul>  
   <ul>
     <li><a href="Apit">Apit</a></li>
@@ -154,6 +157,9 @@
   </ul>
   <ul>
     <li><a href="Ayak">Ayak</a></li>
+    </ul>
+  <ul>
+    <li><a href="Ayang">Ayang</a></li>
     </ul>
   <ul>
     <li><a href="Ayar">Ayar</a></li>
@@ -250,6 +256,9 @@
   </ul>
   <ul>
     <li><a href="Beta">Beta</a></li>
+  </ul>
+  <ul>
+    <li><a href="Bimer">Bimer</a></li>
   </ul>
   <ul>
     <li><a href="Blah">Blah</a></li>
@@ -485,6 +494,9 @@
   </ul>
   <ul>
     <li><a href="Gasing">Gasing</a></li>
+  </ul>
+  <ul>
+    <li><a href="Gegayang">Gegayang</a></li>
   </ul>
   <ul>
     <li><a href="Gegerdip">Gegerdip</a></li>
@@ -1098,6 +1110,9 @@
     <li><a href="Nge">Nge</a></li>
   </ul>
   <ul>
+    <li><a href="Neraca">Neraca</a></li>
+  </ul>
+  <ul>
     <li><a href="Ngga">Ngga</a></li>
   </ul>
   <ul>
@@ -1660,6 +1675,9 @@
   </ul>
    <ul>
     <li><a href="Tikon">Tikon</a></li>
+  </ul>
+   <ul>
+    <li><a href="Timbang">Timbang</a></li>
   </ul>
    <ul>
     <li><a href="Tipak">Tipak</a></li>
