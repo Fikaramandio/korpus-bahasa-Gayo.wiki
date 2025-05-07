@@ -12,9 +12,9 @@
 - Digunakan dalam percakapan sehari-hari dan biasanya tidak menjadi bagian dari struktur kalimat formal.
 
 **Contoh Penggunaan**:
-- ***Aduh temasé!*** → Wah enaknya!
-- ***Aduh sakité!*** → Ouch, sakit sekali!
-- ***Jĕma sakit tuke aduh, aduh kéné*** → Orang itu sakit perut, terus-menerus mengeluh "aduh, aduh".
+- ***Aduh [temas](./Temas#tĕmas)-[é](./E#é)!*** → Wah enaknya!
+- ***Aduh [sakit](./Sakit#sakit)-[é](./E#é)!*** → Ouch, sakit sekali!
+- ***[Jĕma](./Jema#jěma) sakit tuke aduh, aduh kéné*** → Orang itu sakit perut, terus-menerus mengeluh "aduh, aduh".
 
 **Catatan Tambahan**:
 - Termasuk dalam kategori interjeksi universal yang juga ditemukan dalam banyak bahasa daerah dan nasional di Nusantara.
