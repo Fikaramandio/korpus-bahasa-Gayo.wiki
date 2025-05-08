@@ -1,9 +1,9 @@
-## 1
-### ku
+## ku
+### 1
 
 **Kelas Kata**: Kata depan (praeposisi)
 
-### Fungsi Utama:
+Fungsi Utama:
 **_Ku_** adalah kata depan yang digunakan untuk menunjukkan arah, tujuan, atau hubungan tertentu. Artinya dapat bervariasi tergantung pada konteks, seperti **ke**, **menuju**, **sampai**, **pada**, atau **dalam arah**.
 
 ### Penggunaan dalam Kalimat dan Konteks:
@@ -72,8 +72,10 @@ Kata **_Ku_** digunakan sebagai penanda subjek atau pemilik dalam kalimat. Kata 
     - "Ngiku" atau "Ngingku" → Adik laki-laki saya (lebih muda).
     - "Kude(ng)ku" → Kuda saya.
 
+
 ---
-# Perbedaan Penggunaan Ketiga Jenis Ku
+
+**Perbedaan Penggunaan Ketiga Jenis Ku**
 
 | **Kategori**                     | **Ku 1 (Arah/Tujuan)**                                                                 | **Ku 2 (Pronomina Awalan)**                                                                 | **Ku 3 (Pronomina Akhiran)**                                                                 |
 |----------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
@@ -87,3 +89,21 @@ Kata **_Ku_** digunakan sebagai penanda subjek atau pemilik dalam kalimat. Kata 
 |                                  | - "Kol ku kol" → Semakin besar dan semakin besar.                                     | - "Kucube bang kusudi" → Saya akan mencoba dan melihat hasilnya.                           |                                                                                              |
 | **Catatan Tambahan**             | - Dapat disingkat menjadi **k'** sebelum vokal.                                        | - Digunakan untuk menandai subjek dalam kata kerja yang telah dikonjugasikan.               | - Jika kata benda berakhiran vokal, ditambahkan **ng** sebelum **ku** di beberapa dialek.     |
 |                                  | - Fleksibel digunakan untuk menggambarkan hubungan spasial, sosial, dan konseptual.    | - Mencerminkan fleksibilitas bahasa Gayo dalam mengekspresikan subjek dalam kalimat.        | - Penggunaan **ng** bergantung pada dialek dan generasi pembicara (misalnya, hanya generasi tua di Gayo Lues). |
+
+
+---
+
+**Perbandingan: _[aku](./Aku#aku)_, _[ku](./Ku#ku)_, _[nòng](./Nong#nong)_**
+
+| Aspek | **aku** | **ku** | **nòng** |
+|-------|---------|--------|----------|
+| **Jenis** | Pronomina dasar | Awalan/sufiks pronominal | Pronomina alternatif/keterlibatan |
+| **Makna Umum** | Saya (sebagai subjek) | Milik saya / Tindakan oleh saya | Milik saya / tentang saya |
+| **Fungsi** | Subjek utama | Pembentuk verba aktif dan kepemilikan | Kepemilikan intensif atau emosional |
+| **Contoh** | *Aku malé numen ume* = Saya akan mengerjakan ladang | *K'osah* = Saya memberi; *umahku* = rumah saya | *Nòng kōrōngku ara sěpuluh* = Saya punya sepuluh kerbau |
+| **Sinonim** | ku, nòng | – | aku, kĕn nòng |
+| **Variasi Fonologis** | – | k’ sebelum vokal | nènòng, kĕn nòng |
+| **Nuansa Budaya** | Netral dan universal | Formal dalam struktur kalimat | Lebih personal, tradisional, atau dialektal |
+
+
+Kata **_[aku](./Aku#aku)_** merupakan pronomina inti dalam bahasa Gayo yang mencerminkan identitas diri penutur. Selain itu, bentuk turunan seperti _[ku](./Ku#ku)_ dan _[nòng](./Nong)_ memperkaya sistem kepemilikan, aksi, dan ekspresi emosional dalam bahasa ini. 

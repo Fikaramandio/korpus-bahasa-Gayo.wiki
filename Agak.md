@@ -16,7 +16,7 @@
 - Digunakan dalam percakapan sehari-hari, rencana perjalanan, maupun dalam transaksi ekonomi lokal.
 
 **Contoh Penggunaan**:
-- ***Agakku gere uren sĕrĕlō ini*** → Saya kira hari ini tidak akan hujan.
+- ***Agak-[ku](./Ku#2) [gere](./Gere#gere) [uren](./Uren#uren) sĕrĕlō ini*** → Saya kira hari ini tidak akan hujan.
 - ***Nti agaki bariksana pĕrbueten*** → Jangan menduga-duga suatu urusan. (menghindari prasangka) 
 - ***Iagaken padihé mi, gere dalih timbang*** → Taksirlah saja, tidak perlu ditimbang.
 - ***Bersiagaken nĕmbah*** → Menaksir berat barang dagangan secara timbal balik tanpa timbangan, umum dalam pertukaran barang antara pedagang Aceh dan Gayo.

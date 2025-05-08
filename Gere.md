@@ -16,7 +16,7 @@
     - Frasa seperti *gere běta* ("bukan begitu") sering digunakan sebagai pembuka diskusi atau pengusulan ide alternatif.  *gere beta* termasuk kelas kata idiomatik/ungkapan negasi
 
 
-## *Gere běta*  
+### *Gere běta*  
 - **Salabisasi**: ge-re be-ta  
 - **Kelas kata**: Frasa (partikel + adjektiva) - idiomatik/ungkapan negasi)  
 - **Makna**: "Bukan begitu" atau "saya punya rencana lain."  
@@ -30,7 +30,7 @@
 
 ---
 
-## *Geren*  
+### *Geren*  
 - **Salabisasi**: ge-ren  
 - **Kelas kata**: Verba (intransitif)  
 - **Makna**: Menyangkal atau menyatakan sesuatu yang bertentangan dengan kenyataan.  
@@ -44,12 +44,12 @@
 
 ---
 
-##  **Perbandingan *[Lěgih](./Legih#Legih)* dan *Gere***  
+**Perbandingan *[Lěgih](./Legih#Legih)* dan *Gere***  
 
 Kata ***[lěgih](./Legih#Legih)*** dan ***gere*** dalam bahasa Gayo memiliki fungsi yang serupa sebagai partikel negatif, tetapi terdapat perbedaan signifikan dalam penggunaan, konteks, dan variasi maknanya. Berikut adalah analisis mendalam mengenai persamaan dan perbedaannya:
 
 
-### **Persamaan**  
+**Persamaan**  
 - **Fungsi Utama**:  
   - Keduanya digunakan untuk menegasi suatu pernyataan, kondisi, atau keberadaan sesuatu. Misalnya, keduanya dapat diterjemahkan sebagai "tidak" atau "tidak ada" dalam bahasa Indonesia.  
  
@@ -62,9 +62,9 @@ Kata ***[lěgih](./Legih#Legih)*** dan ***gere*** dalam bahasa Gayo memiliki fun
 
 ---
 
-### **2. Perbedaan**  
+**2. Perbedaan**  
 
-#### **A. Frekuensi Penggunaan**  
+- **a. Frekuensi Penggunaan**  
 - ***Gere***:  
   - Lebih umum digunakan dalam percakapan sehari-hari sebagai partikel negatif.  
   - Merupakan bentuk standar untuk menegasi sesuatu dalam bahasa Gayo.  
@@ -74,7 +74,7 @@ Kata ***[lěgih](./Legih#Legih)*** dan ***gere*** dalam bahasa Gayo memiliki fun
 - ***[Lěgih](./Legih#Legih)***:  
   - Lebih jarang digunakan sebagai negasi umum. Biasanya muncul dalam konteks formal, ritual, atau situasi spesifik seperti penyangkalan dalam diskusi adat.  
   
-#### **B. Nuansa Makna dan Konteks**  
+- **b. Nuansa Makna dan Konteks**  
 - ***Gere***:  
   - Cenderung netral dan lebih langsung dalam menegasi sesuatu.  
   - Digunakan secara luas untuk berbagai konteks, baik dalam kehidupan sehari-hari maupun dalam diskusi sosial.  
@@ -85,9 +85,8 @@ Kata ***[lěgih](./Legih#Legih)*** dan ***gere*** dalam bahasa Gayo memiliki fun
     - Contoh:  
       - ***Ilĕgihné pěnōsahte***: "Dia menyangkal bahwa kami telah memberinya sesuatu."  
 
----
 
-#### **C. Fungsi dalam Ritual Adat**  
+- **c. Fungsi dalam Ritual Adat**  
 - ***Gere***:  
   - Tidak memiliki fungsi khusus dalam ritual adat. Penggunaannya terbatas pada negasi umum dalam percakapan sehari-hari.  
 
@@ -96,9 +95,7 @@ Kata ***[lěgih](./Legih#Legih)*** dan ***gere*** dalam bahasa Gayo memiliki fun
     - Contoh:  
       - ***Glāh kite lěgihen rejete ini***: "Mari kita copot reje ini dari jabatannya karena perbuatannya yang buruk."  
 
----
-
-#### **D. Bentuk Turunan dan Variasi**  
+- **d. Bentuk Turunan dan Variasi**  
 - ***Gere***:  
   - Memiliki turunan seperti *geren* (menyangkal) dan variasi bentuk seperti *ger'* (sebelum vokal). Namun, turunan ini cenderung digunakan dalam konteks umum.  
 
@@ -109,9 +106,7 @@ Kata ***[lěgih](./Legih#Legih)*** dan ***gere*** dalam bahasa Gayo memiliki fun
     - ***Pulěgih-lěgih***: Terus-menerus menyangkal.  
     - ***Pělěgihen***: Barang simbolis untuk ritual pencopotan jabatan.  
 
----
-
-#### **E. Dialek dan Variasi Regional**  
+- **e. Dialek dan Variasi Regional**  
 - ***Gere***:  
   - Digunakan secara universal di seluruh wilayah berbahasa Gayo tanpa variasi signifikan.  
 
@@ -130,9 +125,8 @@ Kombinasi dengan kata lain | Geren (verba – menyangkal sesuatu)  Nge mugere b�
 Nuansa makna | Lebih umum untuk menyatakan ketidakhadiran atau ketiadaan sesuatu | Lebih cenderung digunakan dalam penolakan, menyangkal, atau membantah sesuatu
 
 
-<h3><strong>Kesimpulan:</strong></h3>
-<ul>
-<li><strong>Gere</strong> lebih sering digunakan dalam konteks umum untuk menunjukkan bahwa sesuatu "tidak ada" atau "tidak terjadi".</li>
-<li><strong>Lěgih</strong> lebih sering digunakan untuk menyangkal atau menolak sesuatu, dan dalam beberapa kasus dapat berdiri sendiri sebagai jawaban (misalnya "tidak" dalam percakapan).</li>
-<li><strong>Gere</strong> digunakan dalam bentuk lebih luas, sedangkan <strong>lěgih</strong> sering muncul dalam bentuk penyangkalan dan dalam beberapa ekspresi tertentu.</li>
-</ul>
+**Kesimpulan:**
+
+- ***Gere*** lebih sering digunakan dalam konteks umum untuk menunjukkan bahwa sesuatu "tidak ada" atau "tidak terjadi".
+- ***Lěgih*** lebih sering digunakan untuk menyangkal atau menolak sesuatu, dan dalam beberapa kasus dapat berdiri sendiri sebagai jawaban (misalnya "tidak" dalam percakapan).
+- ***Gere*** digunakan dalam bentuk lebih luas, sedangkan ***lěgih*** sering muncul dalam bentuk penyangkalan dan dalam beberapa ekspresi tertentu.
