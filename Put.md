@@ -36,5 +36,7 @@ Digunakan dalam:
 
 ---
 
-## 2 = [SIPUT](./Siput#siput)
+## 2
+
+Put = [SIPUT](./Siput#siput)
 
