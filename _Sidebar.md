@@ -840,6 +840,9 @@
     <li><a href="Kempong">Kempong</a></li>
   </ul>
   <ul>
+    <li><a href="Kene">Kene</a></li>
+  </ul>
+  <ul>
     <li><a href="Kepala">Kepala</a></li>
   </ul>
   <ul>
@@ -1027,6 +1030,9 @@
   </ul>
   <ul>
     <li><a href="Masam">Masam</a></li>
+  </ul>
+  <ul>
+    <li><a href="Masin">Masin</a></li>
   </ul>
   <ul>
     <li><a href="Mata">Mata</a></li>
@@ -1734,6 +1740,9 @@
     <li><a href="Tembege">Tembege</a></li>
   </ul>
   <ul>
+    <li><a href="Tembusu">Tembusu</a></li>
+  </ul>
+  <ul>
     <li><a href="Tĕmpaus">Tĕmpaus</a></li>
   </ul>
   <ul>
@@ -1804,6 +1813,9 @@
   </ul>
   <ul>
     <li><a href="Tue">Tue</a></li>
+  </ul>
+  <ul>
+    <li><a href="Tuke">Tuke</a></li>
   </ul>
   <ul>
     <li><a href="Tulu">Tulu</a></li>

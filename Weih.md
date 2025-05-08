@@ -33,23 +33,27 @@
      - ***Ume bĕrweih***: sawah yang sedang dialiri air  
   
 ---
-
-**Perbandingan antara kata "weih" dan "aèr"** 
-
-| Aspek | **[Weih](./Weih#weih)** | **[Aèr](./Aer#aèr)** |
-|-------|----------|---------|
-| **Salabisasi (pembagian suku kata)** | *wei-h* | *a-èr* |
-| **Kelas Kata** | Nomina / Verba (tergantung konteks) | Nomina (umumnya sebagai unsur dalam frasa atau kata majemuk) |
-| **Makna Dasar** | - Air secara umum<br>- Dalam dialek:<br> • Gayo Lues: *eih*<br> • Bebasan: *eis* | - Pinjaman dari bahasa Melayu (*air*)<br>- Digunakan dalam beberapa frasa seperti *aèr masin* ("air asin") |
-| **Fungsi Utama** | - Menyebut air dalam konteks sehari-hari, ritual, pertanian, dan simbolisme budaya<br>- Juga bisa berarti sungai, kali, atau cairan tertentu tergantung afiksasi | - Elemen leksikal dalam pembentukan frasa teknis atau geografis yang dipinjam dari Melayu atau bahasa asing lainnya<br>- Umumnya tidak muncul sendiri dalam percakapan sehari-hari |
-| **Bentuk Afiksasi / Turunan** | - *muweih/meih*: tergenang air<br>- *iweihi/naweihi*: mengairi/mengaliri<br>- *ume bĕrweih*: sawah yang dialiri air | - *aèr masin*: air laut<br>- *aèr tawoh*: air tawar *(hipotetis/modern)*<br>- *aèr mata*: air mata *(penggunaan modern)* |
-| **Variasi Dialek** | - Gayo Lues: *eih*<br>- Bebasan: *eis* | Tidak ada informasi variasi dialek eksplisit, tetapi lebih mirip dengan penggunaan bahasa Melayu |
-| **Sinonim** | *weih* = air secara umum; sinonim konsep dengan *aèr*, tetapi lebih alami dalam bahasa Gayo | *aèr* ≈ *weih* dalam makna dasar, tetapi lebih formal, literer, atau teknis |
-| **Antonim** | *kelet, garing* (kering) | *masin* (dalam konteks *aèr tawoh* vs *aèr masin*) |
-| **Nilai Budaya** | - Sangat penting dalam budaya dan adat Gayo, khususnya dalam ritual, pertanian sawah, dan penenunan kain tradisional<br>- Simbol kehidupan, kemakmuran, dan kesuburan | - Penting dalam terminologi geografis dan lingkungan<br>- Lebih terkait dengan sistem administratif, dokumen, atau bahasa akademis daripada praktik budaya langsung |
+  
+**Perbandingan leksikal dan semantik** antara kata-kata berikut dalam bahasa Gayo: **[Aer](./Aer#aèr), [Ayar](./Ayar#ayar), [Weih](./Weih#weih), [Menter](./Menter#menter),** dan **[Matayar](./Matayar#matayar)**
 
 
-**Catatan Tambahan**:
-- **Weih** adalah kosakata asli bahasa Gayo yang digunakan secara luas dalam percakapan dan narasi budaya.
-- **Aèr** merupakan bentuk pinjaman dari bahasa Melayu (*air*), jarang digunakan dalam percakapan harian, namun sering muncul dalam frasa-frasa teknis atau geografis.
-- Dengan memasukkan kedua istilah ini ke dalam korpus bahasa Gayo untuk model NLP/LLM, kita dapat meningkatkan kemampuan sistem dalam memahami variasi leksikon lokal dan hubungan dengan bahasa regional lainnya.
+**Tabel Perbandingan Kata dalam Bahasa Gayo**
+
+| No | Kata        | Salabisasi       | Kelas Kata | Makna / Arti                                                                 | Fungsi Utama                                                                 | Contoh Penggunaan (bahasa Gayo)                              | Terjemahan Indonesia                          | Catatan Tambahan |
+|----|-------------|------------------|------------|--------------------------------------------------------------------------------|-------------------------------------------------------------------------------|--------------------------------------------------------------|-----------------------------------------------|------------------|
+| 1  | **Aèr**     | a-èr             | Nomina     | Air (dalam konteks umum), air asin (*aèr masin*)                              | Merupakan bentuk serapan dari bahasa Melayu “air” atau “ajir”                | _aèr masin_                                                   | air asin                                        | Variasi pelafalan tergantung daerah; sinonim dengan *ayar* |
+| 2  | **Ayar**    | a-yar            | Nomina     | Air (serapan dari bahasa Melayu “air”), digunakan dalam beberapa dialek Gayo   | Sering muncul dalam nama tempat atau geografi                                 | _Weih ni Ajar Mamis_, _Ajar Tĕnang_                           | air                                           | Digunakan dalam toponimi dan memiliki variasi fonetik seperti "air" |
+| 3  | **Weih**    | we-ih            | Nomina     | Air (bentuk asli bahasa Gayo); bisa merujuk pada sungai, air tawar, atau cairan lain seperti susu atau air kelapa | Kata dasar untuk konsep air dalam kebudayaan lokal Gayo                      | _Weih n soesoe_, _Weih n toe_, _Weih n krō_                   | air, susu, air tebu, bubur                    | Lebih baku sebagai istilah lokal, tidak serapan dari Melayu |
+| 4  | **Menter**  | men-ter          | Nomina     | Mata air kecil, sumber air yang mengalir menjadi anak sungai                   | Merupakan satuan hidrologi mikro dalam sistem perairan alami di pegunungan    | _Mentèr ikuwén rayoh_                                         | mata air kecil                                | Dikenal juga dalam bentuk *mutèr*; sering ditemukan dalam jalur perjalanan atau nama tempat |
+| 5  | **Matayar** / **Mĕtayar** | ma-ta-yar / me-ta-yar | Nomina     | Sumber air, sumur alami                                                       | Mirip dengan *menter*, tetapi lebih spesifik sebagai tempat keluarnya air tanah | _Matayar_                                                      | sumber air, sumur                             | Dikenal juga dalam dialek Gayo Lues; sinonim dengan *menter* |
+
+**Analisis Komparatif dan Relasi Makna**
+
+| Aspek | Deskripsi |
+|-------|-----------|
+| **Kemiripan Fonologis** | *Aèr* dan *Ayar* sangat mirip secara fonetik karena sama-sama berasal dari kata Melayu “air”. *Menter* dan *Matayar* juga menunjukkan kesamaan struktur morfologis dan arti. |
+| **Perbedaan Semantik** | *Weih* merupakan kata dasar lokal yang mencakup semua jenis air (sungai, susu, air tebu, dll.), sedangkan *Aèr/Ayar* lebih terbatas pada air dalam konteks serapan Melayu. *Menter/Matayar* lebih spesifik pada sumber air alami. |
+| **Penggunaan Geografis** | *Weih* banyak dipakai dalam kosakata lokal dan frasa geografi (misalnya *Nanggō Weih*, *Weih Köl*). *Menter* dan *Matayar* biasanya ditemukan dalam toponimi pegunungan dan jalur tradisional. |
+| **Fungsi Idiomatik & Budaya** | *Weih* memiliki fungsi idiomatik kuat, seperti dalam ekspresi *muweih umeé* (sawah yang tergenang air), *muweih ròngôké* (berkeringat lehernya) |
+| **Variasi Dialek** | - *Weih* lebih umum digunakan di wilayah tengah dan selatan Gayo<br>- *Aèr/Ayar* lebih dominan di wilayah pesisir dekat Aceh<br>- *Menter* dan *Matayar* lebih dikenal di wilayah pegunungan dan Gayo Lues |
+
