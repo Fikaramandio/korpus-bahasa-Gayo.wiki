@@ -304,8 +304,11 @@
   </details>
 </ul>
 <ul>
+   <li><a href="Budak">Budak</a></li>
+</ul>
+<ul>
    <li><a href="Bulang">Bulang</a></li>
- </ul>
+</ul>
 <ul>
    <li><a href="Bumi">Bumi</a></li>
 </ul>
@@ -639,6 +642,9 @@
     <li><a href="Ikot">Ikot</a></li>
   </ul>
  <ul>
+    <li><a href="Ilang">Ilang</a></li>
+  </ul>
+ <ul>
     <li><a href="Inget">Inget</a></li>
   </ul>
  <ul>
@@ -961,6 +967,9 @@
   </ul>
   <ul>
     <li><a href="Lembem">Lembem</a></li>
+  </ul>
+  <ul>
+    <li><a href="Lo">Lo</a></li>
   </ul>
   <ul>
     <li><a href="Lompong">Lompong</a></li>
@@ -1627,6 +1636,9 @@
   </ul>
   <ul>
     <li><a href="Serbet">Serbet</a></li>
+  </ul>
+  <ul>
+    <li><a href="Serlo">Serlo</a></li>
   </ul>
   <ul>
     <li><a href="Serepih">Serepih</a></li>
