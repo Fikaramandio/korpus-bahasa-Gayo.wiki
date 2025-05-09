@@ -1638,7 +1638,7 @@
     <li><a href="Serbet">Serbet</a></li>
   </ul>
   <ul>
-    <li><a href="Serlo">Serlo</a></li>
+    <li><a href="Serelo">Serelo</a></li>
   </ul>
   <ul>
     <li><a href="Serepih">Serepih</a></li>
