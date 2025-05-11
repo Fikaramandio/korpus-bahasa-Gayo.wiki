@@ -549,7 +549,7 @@
 <ul></ul><li><a href="Kilang">Kilang</a></li></ul>
 <ul></ul><li><a href="King">King</a></li></ul>
 <ul></ul><li><a href="Klemeng">Klemeng</a></li></ul>
-<ul></ul><li><a href="Klenking">Klenking</a></li></ul>
+<ul></ul><li><a href="Klengking">Klengking</a></li></ul>
 <ul></ul><li><a href="Kleten">Kleten</a></li></ul>
 <ul></ul><li><a href="Kite">Kite</a></li></ul>
 <ul></ul><li><a href="Ko">Ko</a></li></ul>
