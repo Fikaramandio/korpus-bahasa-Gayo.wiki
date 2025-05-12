@@ -44,89 +44,21 @@
 
 ---
 
-**Perbandingan *[Lěgih](./Legih#Legih)* dan *Gere***  
+**Perbandingan antara  _[gere](./Gere#gere)_, _[lěgih](./Legih#lěgih)_, dan _[nti](./Nti#nti)_** 
 
-Kata ***[lěgih](./Legih#Legih)*** dan ***gere*** dalam bahasa Gayo memiliki fungsi yang serupa sebagai partikel negatif, tetapi terdapat perbedaan signifikan dalam penggunaan, konteks, dan variasi maknanya. Berikut adalah analisis mendalam mengenai persamaan dan perbedaannya:
-
-
-**Persamaan**  
-- **Fungsi Utama**:  
-  - Keduanya digunakan untuk menegasi suatu pernyataan, kondisi, atau keberadaan sesuatu. Misalnya, keduanya dapat diterjemahkan sebagai "tidak" atau "tidak ada" dalam bahasa Indonesia.  
- 
-
-- **Konteks Negasi Umum**:  
-  - *lěgih* digunakan untuk menyangkal ; *gere* digunakan untuk tidak/tidak ada/bukan.  
-
-- **Bentuk Variasi**:  
-  - Keduanya memiliki variasi bentuk dalam dialek tertentu. Misalnya, *lěgih* bisa berbentuk *nggih* atau *ngih* (di Bebesen), sementara *gere* sering muncul dalam bentuk *ger'* sebelum vokal.  
-
----
-
-**2. Perbedaan**  
-
-- **a. Frekuensi Penggunaan**  
-- ***Gere***:  
-  - Lebih umum digunakan dalam percakapan sehari-hari sebagai partikel negatif.  
-  - Merupakan bentuk standar untuk menegasi sesuatu dalam bahasa Gayo.  
-    - Contoh:  
-      - ***Gere ara anakmu i atas ini***: "Anakmu tidak ada di sini (di dalam rumah)."  
-
-- ***[Lěgih](./Legih#Legih)***:  
-  - Lebih jarang digunakan sebagai negasi umum. Biasanya muncul dalam konteks formal, ritual, atau situasi spesifik seperti penyangkalan dalam diskusi adat.  
-  
-- **b. Nuansa Makna dan Konteks**  
-- ***Gere***:  
-  - Cenderung netral dan lebih langsung dalam menegasi sesuatu.  
-  - Digunakan secara luas untuk berbagai konteks, baik dalam kehidupan sehari-hari maupun dalam diskusi sosial.  
-
-- ***[Lěgih](./Legih#Legih)***:  
-  - Memiliki nuansa yang lebih formal atau ritualistik. Dalam beberapa kasus, *lěgih* digunakan untuk menegaskan penolakan atau penyangkalan dengan nada yang lebih tegas.  
-  - Sering muncul dalam konteks adat, seperti pencopotan jabatan reje (*lěgihen*) atau penyangkalan klaim tertentu.  
-    - Contoh:  
-      - ***Ilĕgihné pěnōsahte***: "Dia menyangkal bahwa kami telah memberinya sesuatu."  
+| Unsur | Kelas Kata | Makna Utama | Fungsi Utama | Contoh Kalimat (Bahasa Gayo) | Terjemahan Indonesia | Catatan Budaya / Dialek |
+|-------|------------|-------------|--------------|------------------------------|------------------------|--------------------------|
+| **_gere_** | Partikel negatif | Tidak, bukan, tidak ada, belum | Negasi umum dalam percakapan sehari-hari; lebih produktif daripada _lěgih_. | _gere běta, blōh mi kite lang_ | Bukan begitu, ayo kita pergi besok | Lebih umum digunakan di semua wilayah Gayo, terutama dalam komunikasi lisan. Variasi fonetik: _ger' ara_, _ger’ ilòn_. |
+| **_lěgih_** | Partikel negatif / Adjektiva | Tidak, penolakan tegas, juga pemecatan/pencopotan jabatan | Digunakan untuk menyatakan negasi kuat, serta dalam konteks adat seperti pencopotan reje. | _Ara ke Ama n jata isisen? — Légih._ | Apakah Bapak Jata di sini? — Tidak. | Umum digunakan dalam konteks formal/adat dan narasi tradisional. Bentuk variasi: _nggih_, _ngih_, terutama di Bebesen dan Gayo Lues. |
+| **_nti_** | Partikel negatif / Penegas larangan | Jangan, agar tidak, biar tidak | Menyatakan larangan atau tujuan negatif (_supaya tidak_), sering muncul setelah _kati_: _kati nti_. | _nti mulō iunuhenkō_ | Jangan bunuh dia dulu | Sering bergabung dengan partikel lain seperti _mi_, _le_, _pé_, dll., untuk memperkuat larangan. |
 
 
-- **c. Fungsi dalam Ritual Adat**  
-- ***Gere***:  
-  - Tidak memiliki fungsi khusus dalam ritual adat. Penggunaannya terbatas pada negasi umum dalam percakapan sehari-hari.  
+**Penjelasan Tambahan tentang Penggunaan dan Nuansa Budaya**
 
-- ***[Lěgih](./Legih#Legih)***:  
-  - Memiliki peran penting dalam ritual adat, terutama terkait pencopotan jabatan reje (*lěgihen*). Kata ini sering digunakan dalam konteks simbolis untuk menandai pemecatan atau penolakan terhadap kepemimpinan yang dianggap gagal.  
-    - Contoh:  
-      - ***Glāh kite lěgihen rejete ini***: "Mari kita copot reje ini dari jabatannya karena perbuatannya yang buruk."  
+| Aspek | _[Gere](./Gere#gere)_ | _[Lěgih](./Legih#lěgih)_ | _[nti](./Nti#nti)_ |
+|-------|--------|---------|-------|
+| **Konteks Formal/Adat** | Jarang digunakan dalam konteks adat yang sangat resmi | Sering muncul dalam struktur adat seperti pemecatan reje (_mulĕgih_) | Digunakan dalam frasa adat seperti larangan keras atau hukuman simbolis |
+| **Intensitas Negasi** | Netral – cocok untuk situasi sehari-hari | Lebih tegas dan formal – cocok untuk penyangkalan atau konflik moral | Paling kuat – digunakan dalam larangan dan perintah yang harus dilaksanakan |
+| **Variasi Fonologis** | _ger' ara_, _ger’ ilòn_ | _nggih_, _ngih_, _lěgihen_, _pělěgihen_ | _nti le_, _nti mi_, _nti legih_ |
+| **Penggunaan dalam Kalimat** | Subordinatif dan utama | Subordinatif, imperatif, dan deskriptif moral | Imperatif dan subordinatif (_tujuan negatif_) |
 
-- **d. Bentuk Turunan dan Variasi**  
-- ***Gere***:  
-  - Memiliki turunan seperti *geren* (menyangkal) dan variasi bentuk seperti *ger'* (sebelum vokal). Namun, turunan ini cenderung digunakan dalam konteks umum.  
-
-- ***[Lěgih](./Legih#Legih)***:  
-  - Memiliki turunan yang lebih kompleks dan sering digunakan dalam konteks adat, seperti:  
-    - ***Lěgihen***: Menyangkal atau mencopot jabatan.  
-    - ***Mulěgih***: Status seseorang yang telah dicopot dari jabatan.  
-    - ***Pulěgih-lěgih***: Terus-menerus menyangkal.  
-    - ***Pělěgihen***: Barang simbolis untuk ritual pencopotan jabatan.  
-
-- **e. Dialek dan Variasi Regional**  
-- ***Gere***:  
-  - Digunakan secara universal di seluruh wilayah berbahasa Gayo tanpa variasi signifikan.  
-
-- ***[Lěgih](./Legih#Legih)***:  
-  - Memiliki variasi regional seperti *nggih* atau *ngih* (terutama di Bebesen). Penggunaan ini menunjukkan adaptasi lokal terhadap konteks budaya setempat.  
-
----
-
-Aspek | GERE | [LĚGIH](./Legih#Legih) / NGGIH
--- | -- | --
-Fungsi utama | Negasi umum (tidak, tidak ada, bukan) | Negasi, lebih sering dalam bentuk menyangkal atau menolak sesuatu
-Posisi dalam kalimat | Biasanya digunakan sebelum kata benda, kata kerja, atau kata sifat | Bisa berdiri sendiri sebagai jawaban, digunakan dalam penolakan atau menyangkal suatu fakta
-Contoh penggunaan umum | Ger' ara – "Tidak ada" / "Tidak terdapat"  Gör' anakmoe i atas ini – "Anakmu tidak ada di atas (rumah)" | Ara ke Ama n Jata isinen? — Lěgih. – "Apakah Ama n Jata ada di sini? — Tidak."  Aku nggih – "Aku tidak mau."
-Makna tambahan | Bisa digunakan untuk menyatakan sesuatu yang belum terjadi (ger' ilòn – "belum ada") | Bisa menunjukkan penolakan atau keberatan (ilěgihné pěnōsahte – "Dia menyangkal bahwa kita memberinya sesuatu.")
-Kombinasi dengan kata lain | Geren (verba – menyangkal sesuatu)  Nge mugere běsilō – "Sekarang dia mengatakan tidak ada." | Lěgihen (verba – menyangkal sesuatu)  Něgihen nahma le buetmu ini – "Perbuatanmu akan menyebabkan aku kehilangan jabatanku."
-Nuansa makna | Lebih umum untuk menyatakan ketidakhadiran atau ketiadaan sesuatu | Lebih cenderung digunakan dalam penolakan, menyangkal, atau membantah sesuatu
-
-
-**Kesimpulan:**
-
-- ***Gere*** lebih sering digunakan dalam konteks umum untuk menunjukkan bahwa sesuatu "tidak ada" atau "tidak terjadi".
-- ***Lěgih*** lebih sering digunakan untuk menyangkal atau menolak sesuatu, dan dalam beberapa kasus dapat berdiri sendiri sebagai jawaban (misalnya "tidak" dalam percakapan).
-- ***Gere*** digunakan dalam bentuk lebih luas, sedangkan ***lěgih*** sering muncul dalam bentuk penyangkalan dan dalam beberapa ekspresi tertentu.

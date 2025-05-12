@@ -64,39 +64,21 @@
 </details>
 <details>
   <summary>B</summary>
-  <ul>
-    <li><a href="Bacar">Bacar</a></li>
-  </ul>
-<ul>
-    <li><a href="Bagi">Bagi</a></li>
-  </ul>
-  <ul>
-    <li><a href="Balut">Balut</a></li>
-  </ul>
-  <ul>
-    <li><a href="Bang">Bang</a></li>
-  </ul>
-  <ul>
-    <li><a href="Batil">Batil</a></li>
-  </ul>
-  <ul>
-    <li><a href="Bebakon">Bebakon</a></li>
-  </ul>
-  <ul>
-    <li><a href="Bebalut">Bebalut</a></li>
-  </ul>
-  <ul>
-    <li><a href="Bedang">Bedang</a></li>
-  </ul>
-  <ul>
-    <li><a href="Bedari">Bedari</a></li>
-  </ul>
-  <ul>
-    <li><a href="Bede'ah">Bede'ah</a></li>
-  </ul>
-  <ul>
-    <li><a href="Bedil">Bedil</a></li>
-  </ul>
+<ul><li><a href="Bacar">Bacar</a></li></ul>
+<ul></ul><li><a href="Bagi">Bagi</a></li></ul>
+<ul></ul><li><a href="Balut">Balut</a></li></ul>
+<ul></ul><li><a href="Bang">Bang</a></li></ul>
+<ul></ul><li><a href="Batil">Batil</a></li></ul>
+<ul></ul><li><a href="Barang Karang">Barang Karang</a></li></ul>
+<ul></ul><li><a href="Barang">Barang</a></li></ul>
+<ul></ul><li><a href="Barik">Barik</a></li></ul>
+<ul></ul><li><a href="Baring">Baring</a></li></ul>
+<ul></ul><li><a href="Bebakon">Bebakon</a></li></ul>
+<ul></ul><li><a href="Bebalut">Bebalut</a></li></ul>
+<ul></ul><li><a href="Bedang">Bedang</a></li></ul>
+<ul></ul><li><a href="Bedari">Bedari</a></li></ul>
+<ul></ul><li><a href="Bede'ah">Bede'ah</a></li></ul>
+<ul></ul><li><a href="Bedil">Bedil</a></li></ul>
 <ul></ul><li><a href="Beh">Beh</a></li></ul>
 <ul></ul><li><a href="Bei">Bei</a></li></ul>
 <ul></ul><li><a href="Bekat">Bekat</a></li></ul>
@@ -465,45 +447,17 @@
 </details>
 <details>
   <summary>K</summary>
-  <ul>
-    <li><a href="Kacat">Kacat</a></li>
-  </ul>
-  <ul>
-    <li><a href="Kadu">Kadu</a></li>
-  </ul>
-  <ul>
-    <li><a href="Kala">Kala</a></li>
-  </ul>
-  <ul>
-    <li><a href="Kalang Bebet">Kalang Bebet</a></li>
-  </ul>
-  <ul>
-    <li><a href="Kalang memang">Kalang memang</a>
-  </li>
-  </ul>
-<ul>
-    <li><a href="Kalang Pepot">Kalang Pepot</a>
-  </li>
-  </ul>
-<ul>
-    <li><a href="Kalang Pines">Kalang Pines</a>
-  </li>
-  </ul>
- <ul>
-    <li><a href="Kalang">Kalang</a></li>
-  </ul>
- <ul>
-    <li><a href="Kalas">Kalas</a></li>
-  </ul>
- <ul>
-    <li><a href="Kalimah">Kalimah</a></li>
-  </ul>
-  <ul>
-    <li><a href="Kalul">Kalul</a></li>
-  </ul>
-  <ul>
-    <li><a href="Kalut">Kalut</a></li>
-  </ul>
+<ul></ul><li><a href="Kacat">Kacat</a></li></ul>
+<ul></ul><li><a href="Kadu">Kadu</a></li></ul>
+<ul></ul><li><a href="Kala">Kala</a></li></ul>
+<ul></ul><li><a href="Kalang Bebet">Kalang Bebet</a></li></ul>
+<ul></ul><li><a href="Kalang memang">Kalang memang</a></li></ul>
+<ul></ul><li><a href="Kalang Pepot">Kalang Pepot</a></li></ul>
+<ul></ul><li><a href="Kalang Pines">Kalang Pines</a></li></ul>
+<ul></ul><li><a href="Kalang">Kalang</a></li></ul>
+<ul></ul><li><a href="Kalas">Kalas</a></li></ul>
+<ul></ul><li><a href="Kalimah">Kalimah</a></li></ul>
+<ul></ul><li><a href="Kalul">Kalul</a></li></ul><ul></ul><li><a href="Kalut">Kalut</a></li></ul>
 <ul></ul><li><a href="Kam">Kam</a></li></ul>
 <ul></ul><li><a href="Kampil">Kampil</a></li></ul>
 <ul></ul><li><a href="Kande">Kande</a></li></ul>
@@ -512,6 +466,7 @@
 <ul></ul><li><a href="Karat">Karat</a></li></ul>
 <ul></ul><li><a href="Kare">Kare</a></li></ul>
 <ul></ul><li><a href="Kase">Kase</a></li></ul>
+<ul></ul><li><a href="Kati">Kati</a></li></ul>
 <ul></ul><li><a href="Kaul">Kaul</a></li></ul>
 <ul></ul><li><a href="Ke">Ke</a></li></ul>
 <ul></ul><li><a href="Kebel">Kebel</a></li></ul>
@@ -694,93 +649,36 @@
 </details>
 <details>
   <summary>N</summary>
-  <ul>
-    <li><a href="N">N</a></li>
-  </ul>
-<ul>
-    <li><a href="Na">Na</a></li>
-  </ul>
-  <ul>
-    <li><a href="Naan">Naan</a></li>
-  </ul>
-    <ul>
-    <li><a href="Nahma">Nahma</a></li>
-  </ul>
-    <ul>
-    <li><a href="Ncu">Ncu</a></li>
-  </ul>
-    <ul>
-    <li><a href="Ne">Ne</a></li>
-  </ul>
-    <ul>
-    <li><a href="Nejer">Nejer</a></li>
-  </ul>
-    <ul>
-    <li><a href="Nematen">Nematen</a></li>
-  </ul>
-    <ul>
-    <li><a href="Neniwer">Neniwer</a></li>
-  </ul>
-  <ul>
-    <li><a href="Nge">Nge</a></li>
-  </ul>
-  <ul>
-    <li><a href="Neraca">Neraca</a></li>
-  </ul>
-  <ul>
-    <li><a href="Ngga">Ngga</a></li>
-  </ul>
-  <ul>
-    <li><a href="Ngi">Ngi</a></li>
-  </ul>
-  <ul>
-    <li><a href="Ngkok">Ngkok</a></li>
-  </ul>
-  <ul>
-    <li><a href="Ngkong">Ngkong</a></li>
-  </ul>
-  <ul>
-    <li><a href="Ngkor">Ngkor</a></li>
-  </ul>
-  <ul>
-    <li><a href="Ning">Ning</a></li>
-  </ul>
-  <ul>
-    <li><a href="Nipis">Nipis</a></li>
-  </ul>
-  <ul>
-    <li><a href="Niri">Niri</a></li>
-  </ul>
-  <ul>
-    <li><a href="Niriraya">Niriraya</a></li>
-  </ul>
-  <ul>
-    <li><a href="Niru">Niru</a></li>
-  </ul>
-  <ul>
-    <li><a href="Nitis">Nitis</a></li>
-  </ul>
-  <ul>
-    <li><a href="Niwer">Niwer</a></li>
-  </ul>
-  <ul>
-    <li><a href="Noang">Noang</a></li>
-  </ul>
-  <ul>
-    <li><a href="No">No</a></li>
-  </ul>
-  <ul>
-    <li><a href="Nong">Nong</a></li>
-  </ul>
-  <ul>
-    <li><a href="Nuhur">Nuhur</a></li>
-  </ul>
-  <ul>
-    <li><a href="Nume">Nume</a></li>
-  </ul>
-  <ul>
-    <li><a href="Nyawa">Nyawa</a></li>
-  </ul>
+<ul></ul><li><a href="N">N</a></li></ul>
+<ul></ul><li><a href="Na">Na</a></li></ul>
+<ul></ul><li><a href="Naan">Naan</a></li></ul>
+<ul></ul><li><a href="Nahma">Nahma</a></li></ul>
+<ul></ul><li><a href="Ncu">Ncu</a></li></ul>
+<ul></ul><li><a href="Ne">Ne</a></li></ul>
+<ul></ul><li><a href="Nejer">Nejer</a></li></ul>
+<ul></ul><li><a href="Nematen">Nematen</a></li></ul>
+<ul></ul><li><a href="Neniwer">Neniwer</a></li></ul>
+<ul></ul><li><a href="Nge">Nge</a></li></ul>
+<ul></ul><li><a href="Neraca">Neraca</a></li></ul>
+<ul></ul><li><a href="Ngga">Ngga</a></li></ul>
+<ul></ul><li><a href="Ngi">Ngi</a></li></ul>
+<ul></ul><li><a href="Ngkok">Ngkok</a></li></ul>
+<ul></ul><li><a href="Ngkong">Ngkong</a></li></ul>
+<ul></ul><li><a href="Ngkor">Ngkor</a></li></ul>
+<ul></ul><li><a href="Ning">Ning</a></li></ul>
+<ul></ul><li><a href="Nipis">Nipis</a></li></ul>
+<ul></ul><li><a href="Niri">Niri</a></li></ul>
+<ul></ul><li><a href="Niriraya">Niriraya</a></li></ul>
+<ul></ul><li><a href="Niru">Niru</a></li></ul>
+<ul></ul><li><a href="Nitis">Nitis</a></li></ul>
+<ul></ul><li><a href="Niwer">Niwer</a></li></ul>
+<ul></ul><li><a href="Noang">Noang</a></li></ul>
+<ul></ul><li><a href="No">No</a></li></ul>
+<ul></ul><li><a href="Nong">Nong</a></li></ul>
+<ul></ul><li><a href="Nuhur">Nuhur</a></li></ul>
+<ul></ul><li><a href="Nti">Nti</a></li></ul>
+<ul></ul><li><a href="Nume">Nume</a></li></ul>
+<ul></ul><li><a href="Nyawa">Nyawa</a></li></ul>
 </details>
 <details>
   <summary>O</summary>

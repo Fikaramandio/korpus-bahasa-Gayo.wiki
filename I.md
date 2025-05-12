@@ -1,20 +1,21 @@
 ## i
 ### 1  
 
-1. **Kelas kata**: Preposisi (Kata Depan)  
-2. **Makna**: Kata depan yang menunjukkan tempat, posisi, atau keterkaitan dengan suatu hal tertentu. Dapat diterjemahkan sebagai "di," "pada," "ke," "tentang," atau "mengenai" tergantung konteksnya.  
-3. **Fungsi Utama**: Digunakan untuk menunjukkan lokasi fisik, hubungan logis, atau aspek kultural dalam kalimat.  
+**Kelas kata**: Preposisi (Kata Depan)  
 
-4. **Contoh**:  
-   - ***I [umah](./Umah#umah)*** → "Di (dalam) rumah."  
-   - ***I Gayo ara dĕpik, i nĕgĕri-nĕgĕri lèn Ger’ ara*** → "Di Gayo ada ikan depik, tetapi di tempat lain tidak ada"
+**Makna**: Kata depan yang menunjukkan tempat, posisi, atau keterkaitan dengan suatu hal tertentu. Dapat diterjemahkan sebagai "di," "pada," "ke," "tentang," atau "mengenai" tergantung konteksnya.  
+
+**Fungsi Utama**: Digunakan untuk menunjukkan lokasi fisik, hubungan logis, atau aspek kultural dalam kalimat.  
+**Contoh**:  
+- ***I [umah](./Umah#umah)*** → "Di (dalam) rumah."  
+- ***I Gayo ara dĕpik, i nĕgĕri-nĕgĕri lèn Ger’ ara*** → "Di Gayo ada ikan depik, tetapi di tempat lain tidak ada"
   
 5. **Catatan Tambahan**:  
    - Variasi penggunaan: Kata ini sangat fleksibel dan dapat digunakan dalam berbagai konteks, baik literal maupun abstrak.  
 
 **Analisis Berdasarkan Fungsi**
 
-#### Penunjuk Tempat (Lokasi Fisik)**  
+#### Penunjuk Tempat
 - **Makna**: Menunjukkan lokasi fisik atau posisi suatu objek atau orang.  
 - **Contoh Kalimat**:  
   - ***I atas, i tujuh*** → "Di atas, di bawah."  
@@ -23,25 +24,25 @@
   - ***I tujuh n umah*** → "Di bawah rumah."  
   - ***I deret n kampung*** → "Di luar desa."  
 
-#### Penunjuk Hubungan Logis (Abstrak)**  
+#### Penunjuk Hubungan Logis  
 - **Makna**: Menunjukkan hubungan logis, seperti topik pembicaraan, pendapat, atau pandangan tertentu.  
 - **Contoh Kalimat**:  
   - ***I aku ara dōa kĕbel sara*** → "Saya memiliki ilmu kekebalan."  
   - ***Ara kĕkeberen sara i aku*** → "Saya memiliki sebuah cerita."  
   - ***Ike i aku. jĕròhen blōh kō bĕsilō*** → "Menurut saya, lebih baik kamu pergi sekarang."  
 
-#### Penunjuk Norma atau Hukum**  
+#### Penunjuk Norma atau Hukum 
 - **Makna**: Menunjukkan keterkaitan dengan norma adat, hukum, atau agama.  
 - **Contoh Kalimat**:  
   - ***I edet ngōk, i hukum gere tĕrbōh*** → "Menurut adat diperbolehkan, tetapi menurut hukum Islam tidak boleh."  
   - ***I kami urang Gayō, gere ngōk bĕrsĕruel benen*** → "Bagi kami orang Gayo, tidak boleh memakai celana perempuan."  
 
-#### **4. I sebagai Penunjuk Pencarian atau Eksplorasi**  
+#### Penunjuk Pencarian  
 - **Makna**: Menunjukkan proses pencarian atau eksplorasi di berbagai tempat.  
 - **Contoh Kalimat**:  
   - ***i atas, i tujuh. i was. i deret, nge mbèh kupèrahi, gere mudĕmu*** → "Di atas, di bawah, di dalam, di luar, saya sudah mencarinya, tetapi tidak menemukannya."  
 
-#### **5. I sebagai Penunjuk Lokasi Relatif**  
+#### Penunjuk Lokasi Relatif
 - **Makna**: Menunjukkan lokasi relatif, seperti "sini," "sana," atau "mana."  
 - **Contoh Kalimat**:  
   - ***Isinen of sinen, isén of sén*** → "Di sini."  
@@ -62,22 +63,22 @@ Kata **"i"** dalam bahasa Gayo adalah **preposisi (kata depan)** yang sangat fle
 
 ## 2
 
-1. **Kelas kata**: Prefiks (Awalan)  
-2. **Makna**: Awalan yang digunakan sebelum bentuk kata kerja pasif yang telah dikonjugasikan, terutama pada orang kedua dan ketiga. Awalan ini dapat dihilangkan dalam beberapa konteks, seperti dalam bentuk imperatif.  
+**Kelas kata**: Prefiks (Awalan)  
+**Makna**: Awalan yang digunakan sebelum bentuk kata kerja pasif yang telah dikonjugasikan, terutama pada orang kedua dan ketiga. Awalan ini dapat dihilangkan dalam beberapa konteks, seperti dalam bentuk imperatif.  
 3. **Fungsi Utama**: Menandai subjek penerima tindakan dalam kalimat pasif atau menunjukkan bahwa suatu tindakan dilakukan kepada seseorang atau sesuatu.  
 
-4. **Contoh**:  
+**Contoh**:  
    - ***Italueé aku*** → "Dia memanggil saya."  
    - ***Iguesi ineé anak é*** → "Ibu memukul anaknya."  
    - ***(I)talu mien*** → "dipanggil kembali."
   
-5. **Catatan Tambahan**:  
+**Catatan Tambahan**:  
    - Variasi penggunaan: Awalan *I* sering kali dihilangkan dalam konteks imperatif atau percakapan sehari-hari.  
    - Konteks budaya: Penggunaan awalan ini mencerminkan struktur bahasa Gayo yang mengutamakan kejelasan tentang siapa yang menjadi penerima tindakan dalam sebuah kalimat.
 
 **Analisis Berdasarkan Fungsi**
 
-#### **1. I sebagai Penanda Subjek Penerima Tindakan**
+#### sebagai Penanda Subjek Penerima Tindakan
 - **Makna**: Menunjukkan bahwa subjek dalam kalimat adalah penerima tindakan dari suatu aktivitas.  
 - **Contoh Kalimat**:  
   - ***Italueé aku*** → "Dia memanggil saya."  
@@ -85,7 +86,7 @@ Kata **"i"** dalam bahasa Gayo adalah **preposisi (kata depan)** yang sangat fle
   - ***Iguesi ineé anak é*** → "Ibu memukul anaknya."  
     - **Penjelasan**: Kata *iguesi* menunjukkan bahwa subjek (*anak é*) adalah penerima tindakan "memukul."
 
-#### **2. I dalam Bentuk Pasif**
+#### Bentuk Pasif
 - **Makna**: Digunakan untuk membentuk kalimat pasif, di mana subjek tidak melakukan tindakan secara aktif tetapi menerima tindakan tersebut.  
 - **Contoh Kalimat**:  
   - ***(I)talu mien*** → "Dia dipanggil kembali."  
@@ -93,7 +94,7 @@ Kata **"i"** dalam bahasa Gayo adalah **preposisi (kata depan)** yang sangat fle
   - ***Nge ke ibèrikō utangmu těngah é a*** → "Apakah kamu sudah membayar utangmu?"  
     - **Penjelasan**: Kata *ibèrikō* menunjukkan bahwa subjek (*utangmu*) adalah penerima tindakan "dibayar."
 
-#### **3. I dalam Imperatif (Perintah)**
+#### Imperatif (Perintah)
 - **Makna**: Dalam konteks imperatif, awalan *I* sering kali dihilangkan untuk menyederhanakan bentuk perintah.  
 - **Contoh Kalimat**:  
   - ***Talu ku ini*** → "Panggil dia ke sini!"  
@@ -101,7 +102,7 @@ Kata **"i"** dalam bahasa Gayo adalah **preposisi (kata depan)** yang sangat fle
   - ***(I)talukō ku ini*** → "Panggil dia ke sini!"  
     - **Penjelasan**: Versi lengkap dengan awalan *I* tetap valid, namun versi tanpa awalan lebih umum dalam percakapan sehari-hari.
 
-#### **4. I dalam Konteks Permintaan atau Persetujuan**
+#### Permintaan atau Persetujuan
 - **Makna**: Digunakan untuk menunjukkan permintaan atau persetujuan dalam konteks sosial.  
 - **Contoh Kalimat**:  
   - ***(I)kèrjen ama aku uruni wé*** → "Ayah nikahkanlah saya dengannya."  
@@ -138,7 +139,8 @@ Prefiks ini sangat penting dalam struktur bahasa Gayo karena membantu menegaskan
 
 ### **Analisis Berdasarkan Fungsi**
 
-#### **1. -i sebagai Penanda Banyaknya Subjek, Objek, atau Tindakan**
+#### Penanda Banyaknya Subjek, Objek, atau Tindakan
+
 - **Makna**: Menunjukkan bahwa tindakan dilakukan secara berulang atau melibatkan banyak subjek/objek.  
 - **Contoh Kalimat**:  
   - ***Bédné bilik nge kuayōi*** → "Saya sudah masuk ke semua ruangan."  
@@ -146,7 +148,7 @@ Prefiks ini sangat penting dalam struktur bahasa Gayo karena membantu menegaskan
   - ***Wé ngònai manuk bueté*** → "Dia menangkap burung kerjanya"  
     - **Penjelasan**: Kata *ngònai* menunjukkan bahwa tindakan "menangkap burung" dilakukan secara berulang atau terus-menerus.  
 
-#### **2. -i sebagai Pengalih Tindakan ke Suatu Objek**
+#### Pengalih Tindakan ke Suatu Objek**
 - **Makna**: Mengarahkan tindakan kepada suatu objek tertentu, sering kali dengan konotasi bahwa tindakan tersebut "dituangkan" atau "dikonsentrasikan" pada objek tersebut.  
 - **Contoh Kalimat**:  
   - ***Luju ini bédné iayódnikō kuwan sarungé*** → "kamu masukkan semua pisau ini ke dalam sarungnya."  
@@ -154,7 +156,7 @@ Prefiks ini sangat penting dalam struktur bahasa Gayo karena membantu menegaskan
   - ***Gere těrayōi aku ku was n pranga*** → "Saya tidak bisa ikut serta dalam perang itu."  
     - **Penjelasan**: Kata *těrayōi* menunjukkan bahwa tindakan "ikut serta" dialihkan ke situasi perang (*pranga*).  
 
-#### **3. -i dalam Konteks Kultural atau Ritual**
+#### Konteks Kultural atau Ritual
 - **Makna**: Digunakan untuk mendeskripsikan tindakan dalam konteks ritual, adat, atau kebiasaan sosial.  
 - **Contoh Kalimat**:  
   - ***Jambur ini gere pěnah ku nóméi*** → "Saya belum pernah bermalam di jambur ini."  
@@ -162,7 +164,7 @@ Prefiks ini sangat penting dalam struktur bahasa Gayo karena membantu menegaskan
   - ***Kubur ini ipěnieti jěma*** → "Orang-orang biasa membuat janji di makam ini."  
     - **Penjelasan**: Kata *ipěnieti* menunjukkan bahwa tindakan "membuat janji" dialihkan ke objek (*kubur*).  
 
-#### **4. -i dalam Konteks Transitifitas**
+#### Konteks Transitifitas
 - **Makna**: Memungkinkan kata kerja menjadi transitif dengan menambahkan objek langsung.  
 - **Contoh Kalimat**:  
   - ***Ipětangasié*** → "Dia memberikan sirih kepada wanita itu."  
@@ -183,9 +185,9 @@ Sufiks **"-i"** dalam bahasa Gayo memiliki fungsi utama sebagai penanda banyakny
 Sufiks ini sangat penting dalam struktur bahasa Gayo karena membantu menegaskan hubungan antara tindakan, subjek, dan objek, serta mencerminkan nilai-nilai budaya yang terkait dengan interaksi sosial dan lingkungan. Fleksibilitas penggunaannya mencerminkan adaptabilitas bahasa Gayo terhadap berbagai konteks komunikasi.
 
 ---
-## Ringkasan
+**Ringkasan**
 
-### **Tabel Perbandingan Ketiga Jenis Kata "I"**
+**Tabel Perbandingan Ketiga Jenis Kata "I"**
 
 | **Aspek**                | **I (1): Preposisi (Kata Depan)**               | **I (2): Prefiks (Awalan)**                    | **I (3): Sufiks (Akhiran)**                   |
 |--------------------------|------------------------------------------------|-----------------------------------------------|-----------------------------------------------|
@@ -199,16 +201,14 @@ Sufiks ini sangat penting dalam struktur bahasa Gayo karena membantu menegaskan 
 | **Konteks Budaya**        | Mencerminkan pentingnya konsep ruang, hubungan, dan norma dalam masyarakat Gayo | Menunjukkan struktur bahasa yang adaptif terhadap situasi komunikasi | Mencerminkan detail dalam interaksi sosial dan ritual budaya |
 | **Catatan Penting**       | Fleksibel untuk konteks literal maupun abstrak | Penting dalam kalimat pasif                  | Sering digunakan dalam konteks kultural/ritual |
 
----
 
-### **Persamaan Ketiga Jenis "I"**
+**Persamaan Ketiga Jenis "I"**
 1. **Bentuk**: Ketiganya menggunakan bentuk dasar yang sama, yaitu **"i"**, meskipun fungsinya berbeda.
 2. **Bahasa Gayo**: Ketiganya merupakan bagian integral dari struktur bahasa Gayo dan mencerminkan nilai-nilai budaya lokal.
 3. **Fleksibilitas**: Ketiganya dapat digunakan dalam berbagai konteks, baik literal maupun abstrak, sesuai dengan kebutuhan komunikasi.
 
----
 
-### **Perbedaan Ketiga Jenis "I"**
+**Perbedaan Ketiga Jenis "I"**
 1. **Kelas Kata**:  
    - *I (1)* adalah **preposisi** (kata depan).  
    - *I (2)* adalah **prefiks** (awalan).  
@@ -229,6 +229,5 @@ Sufiks ini sangat penting dalam struktur bahasa Gayo karena membantu menegaskan 
    - *I (2)* digunakan untuk **kalimat pasif atau perintah**.  
    - *I (3)* digunakan untuk **menggambarkan banyaknya subjek/objek atau tindakan dalam konteks kultural/ritual**.  
 
----
 
 Ketiga jenis kata **"i"** dalam bahasa Gayo memiliki fungsi yang sangat berbeda meskipun bentuknya sama. **Preposisi "i"** digunakan untuk menunjukkan lokasi atau hubungan, **prefiks "i"** menandai subjek penerima tindakan dalam kalimat pasif, dan **sufiks "-i"** menunjukkan banyaknya subjek/objek atau pengalihan tindakan ke objek tertentu. Pemahaman tentang perbedaan ini penting untuk menghindari kesalahan interpretasi dalam analisis bahasa atau penerjemahan. 
