@@ -1,7 +1,8 @@
-**_MĔTA_** (atau **_mta_**, berasal dari **_mbĕta_**)  
+## MĔTA
+
+atau **_mta_**, berasal dari **_mbĕta_**  
 
 **Salabisasi** : mĕ-ta  
-
 **Kelas kata** : adverbia (kata keterangan)  
 
 **Makna** : Demikian, begitu, seperti itu.  
@@ -37,9 +38,6 @@ Awalan berbeda (*mĕ-* vs. *bĕ-*).                                             
 |                         | Antonim: Tidak ada catatan spesifik.                                                              | Antonim: *gere bĕta* ("bukan begitu").                                                            | **Perbedaan**: **Beta** memiliki antonim eksplisit (*gere bĕta*), sedangkan **Meta** tidak.      |
 | **Contoh Penggunaan Modern** | Jarang digunakan dalam bahasa modern; lebih sering muncul dalam literatur kuno.                   | Sering digunakan dalam percakapan sehari-hari, misalnya: *ike bĕrbĕta* ("jika begitu").           | **Perbedaan**: **Beta** lebih hidup dalam bahasa modern, sementara **Meta** lebih langka.         |
 
----
-
-### **Kesimpulan**
 1. **Persamaan Utama**:
    - Kedua kata memiliki makna yang hampir identik, yaitu merujuk pada sesuatu yang "demikian" atau "seperti itu."
    - Keduanya dapat digunakan dalam konteks narasi untuk menunjukkan urutan peristiwa (*nge mĕta* vs. *nge bĕta*).

@@ -17,8 +17,8 @@
 
 **Contoh Penggunaan**:
 - ***Agak-[ku](./Ku#2) [gere](./Gere#gere) [uren](./Uren#uren) [sĕrĕlō](./Serelo) [ini](./Ini#ini)*** → Saya kira hari ini tidak akan hujan.
-- ***[Nti](./Nti#nti) agak_[i](./I#3) [bariksana](./Barang#2) pĕrbueten*** → Jangan menduga-duga suatu urusan. (menghindari prasangka) 
-- ***Iagaken padihé mi, gere dalih timbang*** → Taksirlah saja, tidak perlu ditimbang.
+- ***[Nti](./Nti#nti) agak_[i](./I#3) [bariksana](./Barang#2) [pĕrbueten](./Buet#buet)*** → Jangan menduga-duga suatu urusan. (menghindari prasangka) 
+- ***[I](./I#2)_agak_[en](./En-#en-) [padihé](./Padi#1) mi, gere dalih timbang*** → Taksirlah saja, tidak perlu ditimbang.
 - ***Bersiagaken nĕmbah*** → Menaksir berat barang dagangan secara timbal balik tanpa timbangan, umum dalam pertukaran barang antara pedagang Aceh dan Gayo.
 
 **Catatan Tambahan**:
