@@ -63,7 +63,7 @@
 <ul></ul><li><a href="Ayo">Ayo</a></li></ul>
 </details>
 <details>
-  <summary>B</summary>
+<summary>B</summary>
 <ul><li><a href="Bacar">Bacar</a></li></ul>
 <ul></ul><li><a href="Bagi">Bagi</a></li></ul>
 <ul></ul><li><a href="Bako">Bako</a></li></ul>
