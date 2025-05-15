@@ -241,18 +241,10 @@
 </details>
 <details>
   <summary>E</summary>
-  <ul>
-    <li><a href="E">E</a></li>
-  </ul>
-  <ul>
-    <li><a href="Èa">Èa</a></li>
-  </ul>
-  <ul>
-    <li><a href="Eas">Eas</a></li>
-  </ul>
-  <ul>
-    <li><a href="Eat">Eat</a></li>
-  </ul>
+<ul></ul><li><a href="E">E</a></li></ul>
+<ul></ul><li><a href="Èa">Èa</a></li></ul>
+<ul></ul><li><a href="Eas">Eas</a></li></ul>
+<ul></ul><li><a href="Eat">Eat</a></li></ul>
 <ul></ul><li><a href="Eben">Eben</a></li></ul>
 <ul></ul><li><a href="Ebet">Ebet</a></li></ul>
 <ul></ul><li><a href="Edep">Edep</a></li></ul>
@@ -270,61 +262,24 @@
 </details>
 <details>
   <summary>G</summary>
-  <ul>
-    <li><a href="Gacip">Gacip</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gajah">Gajah</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gasing">Gasing</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gegayang">Gegayang</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gegerdip">Gegerdip</a></li>
-  </ul>
-<ul>
-    <li><a href="Geget">Geget</a></li>
-  </ul>
-<ul>
-    <li><a href="Gegiring">Gegiring</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gegoyong">Gegoyong</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gegrip">Gegrip</a></li>
-  </ul>
-  <ul>
-    <li><a href="Geguk">Geguk</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gegulungen">Gegulungen</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gegur">Gegur</a></li>
-  </ul>
- <ul>
-    <li><a href="Geh">Geh</a></li>
-  </ul>
-  <ul>
-    <li><a href="Geip">Geip</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gelam">Gelam</a></li>
-  </ul>
-  </ul>
-  <ul>
-    <li><a href="Gelap">Gelap</a></li>
-  </ul>
-  <ul>
-    <li><a href="Geldok">Geldok</a></li>
-  </ul>
-  <ul>
-    <li><a href="Gelduk">Gelduk</a></li>
-  </ul>
+<ul></ul><li><a href="Gacip">Gacip</a></li></ul>
+<ul></ul><li><a href="Gajah">Gajah</a></li></ul>
+<ul></ul><li><a href="Gasing">Gasing</a></li></ul>
+<ul></ul><li><a href="Gegayang">Gegayang</a></li></ul>
+<ul></ul><li><a href="Gegerdip">Gegerdip</a></li></ul>
+<ul></ul><li><a href="Geget">Geget</a></li></ul>
+<ul></ul><li><a href="Gegiring">Gegiring</a></li></ul>
+<ul></ul><li><a href="Gegoyong">Gegoyong</a></li></ul>
+<ul></ul><li><a href="Gegrip">Gegrip</a></li></ul>
+<ul></ul><li><a href="Geguk">Geguk</a></li></ul>
+<ul></ul><li><a href="Gegulungen">Gegulungen</a></li></ul>
+<ul></ul><li><a href="Gegur">Gegur</a></li></ul>
+<ul></ul><li><a href="Geh">Geh</a></li></ul>
+<ul></ul><li><a href="Geip">Geip</a></li></ul>
+<ul></ul><li><a href="Gelam">Gelam</a></li></ul>
+<ul></ul><li><a href="Gelap">Gelap</a></li></ul>
+<ul></ul><li><a href="Geldok">Geldok</a></li></ul>
+<ul></ul><li><a href="Gelduk">Gelduk</a></li></ul>
 <ul></ul><li><a href="Gele">Gele</a></li></ul>
 <ul></ul><li><a href="Geleng">Geleng</a></li></ul>
 <ul></ul><li><a href="Gende">Gende</a></li></ul>
@@ -673,7 +628,7 @@
 <ul></ul><li><a href="Pergayon">Pergayon</a></li></ul>
 <ul></ul><li><a href="Pergayon">Pergayon</a></li></ul>
 <ul></ul><li><a href="Perjak">Perjak</a></li></ul>
-<ul></ul><li><a href="Perulangan">Peerulangan</a></li></ul>
+<ul></ul><li><a href="Perulangan">Perulangan</a></li></ul>
 <ul></ul><li><a href="Pesam">Pesam</a></li></ul>
 <ul></ul><li><a href="Pinang">Pinang</a></li></ul>
 <ul></ul><li><a href="Pincung">Pincung</a></li></ul>
@@ -855,22 +810,22 @@
 <ul><li><a href="Tue">Tue</a></li></ul>
 <ul></ul><li><a href="Tuke">Tuke</a></li></ul>
 <ul></ul><li><a href="Tulak">Tulak</a></li></ul>
-<ul><li><a href="Tulu">Tulu</a></li></ul>
-<ul><li><a href="Tumpul">Tumpul</a></li></ul>
-<ul><ul><li><a href="Tulu">Tulu</a></li></ul>
+<ul></ul><li><a href="Tulu">Tulu</a></li></ul>
+<ul></ul><li><a href="Tumpul">Tumpul</a></li></ul>
+<ul></ul><li><a href="Tulu">Tulu</a></li></ul>
 <li><a href="Tungket">Tungket</a></li></ul>
-<ul><ul><li><a href="Tulu">Tulu</a></li></ul>
-<li><a href="Tuski">Tuski</a></li></ul>
-<ul><ul><li><a href="Tulu">Tulu</a></li></ul>
-<li><a href="Tutit">Tutit</a></li></ul>
-<ul><ul><li><a href="Tulu">Tulu</a></li></ul>
-<li><a href="Tutuh">Tutuh</a></li></ul>
-<ul><ul><li><a href="Tulu">Tulu</a></li></ul>
-<li><a href="Tutung">Tutung</a></li></ul>
-<ul><ul><li><a href="Tulu">Tulu</a></li></ul>
-<li><a href="Tutup">Tutup</a></li></ul>
-<ul><ul><li><a href="Tulu">Tulu</a></li></ul>
-<li><a href="Tutur">Tutur</a></li></ul>
+<ul></ul><li><a href="Tulu">Tulu</a></li>
+<ul></ul><li><a href="Tuski">Tuski</a></li></ul>
+<ul></ul><li><a href="Tulu">Tulu</a></li></ul>
+<ul></ul><li><a href="Tutit">Tutit</a></li></ul>
+<ul></ul><li><a href="Tulu">Tulu</a></li></ul>
+<ul></ul><li><a href="Tutuh">Tutuh</a></li></ul>
+<ul></ul><li><a href="Tulu">Tulu</a></li></ul>
+<ul></ul><li><a href="Tutung">Tutung</a></li></ul>
+<ul></ul><li><a href="Tulu">Tulu</a></li></ul>
+<ul></ul><li><a href="Tutup">Tutup</a></li></ul>
+<ul></ul><li><a href="Tulu">Tulu</a></li></ul>
+<ul></ul><li><a href="Tutur">Tutur</a></li></ul>
   </details>
 <details>
   <summary>U</summary>
