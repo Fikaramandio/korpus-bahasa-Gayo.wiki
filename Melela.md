@@ -21,7 +21,7 @@
 
 **Perbandingan: [Cantik](./Cantik#cantik), [Melela](./Melela#mĕlèla), dan [Rabuk](./Rabuk#rabuk)**
 
-| Aspek | **Cantik** | **[Melela](./Melela#mĕlèla)** | **[Rabuk](./Rabuk#rabuk)** |
+| Aspek | **[Cantik](./Cantik#cantik)** | **[Melela](./Melela#mĕlèla)** | **[Rabuk](./Rabuk#rabuk)** |
 |-------|------------|------------|-----------|
 | **Kelas Kata** | Nomina (kata benda) | Nomina (kata benda) | Nomina (kata benda) |
 | **Arti Harfiah** | Batu api; alat pembuat percikan api | Batu kuarsa atau silikat untuk menghasilkan percikan api | Jamur berpori; penyerap percikan api |
@@ -40,4 +40,4 @@ Ketiga kata ini memiliki **fungsi integral dalam proses pembuatan api secara tra
 3. **[Rabuk](./Rabuk#rabuk)** adalah jamur berpori yang menyerap percikan tersebut dan diubah menjadi bara melalui tiupan.
 
 Secara bersama-sama:
-> **Cantik + Melela → Percikan → [Rabuk](./Rabuk#rabuk) → Bara → Api**
+> **[Cantik](./Cantik#cantik) + [Melela](./Melela#mĕlèla) → Percikan → [Rabuk](./Rabuk#rabuk) → Bara → Api**
