@@ -3,7 +3,7 @@
   <summary>Tata bahasa</summary>
 <ul></ul><li><a href="Penjelasan">penjelasan</a></li></ul>
 <ul></ul><li><a href="Bunyi">bunyi</a></li></ul>
-
+<ul></ul><li><a href="kata">kata</a></li></ul>
 </details>
 <details>
   <summary>A</summary>
