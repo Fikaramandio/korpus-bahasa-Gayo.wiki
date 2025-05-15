@@ -51,3 +51,27 @@
 **Fungsi Utama**:
 - Menyimpan alat-alat pembuat api agar tetap kering dan siap pakai.
 
+---
+
+**Perbandingan: [Cantik](./Cantik#cantik), [Melela](./Melela#mĕlèla), dan [Rabuk](./Rabuk#rabuk)**
+
+| Aspek | **Cantik** | **[Melela](./Melela#mĕlèla)** | **[Rabuk](./Rabuk#rabuk)** |
+|-------|------------|------------|-----------|
+| **Kelas Kata** | Nomina (kata benda) | Nomina (kata benda) | Nomina (kata benda) |
+| **Arti Harfiah** | Batu api; alat pembuat percikan api | Batu kuarsa atau silikat untuk menghasilkan percikan api | Jamur berpori; penyerap percikan api |
+| **Fungsi Utama** | Sumber batu untuk memicu percikan api | Alat pemukul/penghasil percikan api saat dipukulkan ke cantik | Penyerap percikan api, menjadi awal bara |
+| **Komponen dalam Pembuatan Api Tradisional** | Komponen 1: sumber percikan | Komponen 2: alat pemukul | Komponen 3: bahan penyerap percikan |
+| **Proses Penggunaan** | Dipukulkan dengan melela | Dipukulkan pada cantik untuk menghasilkan percikan | Ditiup setelah tertimpa percikan dari cantik & melela |
+| **Simbol Budaya** | Simbol teknologi tradisional dan kemandirian | Simbol ketahanan dan kekuatan material | Simbol daya serap dan transformasi energi |
+| **Konteks Lain / Kiasan** | Nyantik = menyalakan api atau semangat<br>Belem cantik = wadah penyimpan alat api | — | Mĕrabuk = emosi yang mulai membara dari dalam<br>Nge mĕrabuk = sedang marah |
+
+
+**Hubungan Ketiga Kata Ini**
+Ketiga kata ini memiliki **fungsi integral dalam proses pembuatan api secara tradisional** di masyarakat Gayo:
+
+1. **[Cantik](./Cantik#cantik)** adalah batu api yang menjadi sumber percikan.
+2. **[Melela](./Melela#mĕlèla)** adalah logam atau batu keras yang digunakan untuk memukul **cantik** agar menghasilkan percikan.
+3. **[Rabuk](./Rabuk#rabuk)** adalah jamur berpori yang menyerap percikan tersebut dan diubah menjadi bara melalui tiupan.
+
+Secara bersama-sama:
+> **Cantik + Melela → Percikan → [Rabuk](./Rabuk#rabuk) → Bara → Api**
