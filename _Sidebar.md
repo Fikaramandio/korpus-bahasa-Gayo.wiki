@@ -1,5 +1,10 @@
 # [Home](Home)
+<details>
+  <summary>Tata bahasa</summary>
+<ul></ul><li><a href="Penjelasan">penjelasan</a></li></ul>
+<ul></ul><li><a href="Bunyi">bunyi</a></li></ul>
 
+</details>
 <details>
   <summary>A</summary>
 <ul></ul><li><a href="A">A</a></li></ul>
@@ -111,6 +116,8 @@
 <ul></ul><li><a href="Bloh">Bloh</a></li></ul>
 <ul></ul><li><a href="Blum">Blum</a></li></ul>
 <ul></ul><li><a href="Boh">Boh</a></li></ul>
+</ul>
+<ul></ul><li><a href="Bu">Bu</a></li></ul>
 </ul>
 <ul></ul><li><a href="Budak">Budak</a></li></ul>
 <ul></ul><li><a href="Buet">Buet</a></li></ul>
@@ -425,6 +432,7 @@
 <ul></ul><li><a href="Kase">Kase</a></li></ul>
 <ul></ul><li><a href="Kati">Kati</a></li></ul>
 <ul></ul><li><a href="Kaul">Kaul</a></li></ul>
+<ul></ul><li><a href="Kawa">Kawa</a></li></ul>
 <ul></ul><li><a href="Ke">Ke</a></li></ul>
 <ul></ul><li><a href="Kebel">Kebel</a></li></ul>
 <ul></ul><li><a href="Keben">Keben</a></li></ul>
@@ -446,6 +454,7 @@
 <ul></ul><li><a href="Kemenyen">Kemenyen</a></li></ul>
 <ul></ul><li><a href="Kemili">Kemili</a></li></ul>
 <ul></ul><li><a href="Kempong">Kempong</a></li></ul>
+<ul></ul><li><a href="Kenduri">Kenduri</a></li></ul>
 <ul></ul><li><a href="Kene">Kene</a></li></ul>
 <ul></ul><li><a href="Kepala">Kepala</a></li></ul>
 <ul></ul><li><a href="Kepantang">Kepantang</a></li></ul>
@@ -539,6 +548,8 @@
 <ul></ul><li><a href="Mbacang">Mbacang</a></li></ul>
 <ul></ul><li><a href="Mbah">Mbah</a></li></ul>
 <ul></ul><li><a href="Mbeh">Mbeh</a></li></ul>
+<ul></ul><li><a href="Mbien">Mbien</a></li></ul>
+<ul></ul><li><a href="Mbi">Mbi</a></li></ul>
 <ul></ul><li><a href="Me">Me</a></li></ul>
 <ul></ul><li><a href="Medang">Medang</a></li></ul>
 <ul></ul><li><a href="Mei">Mei</a></li></ul>
@@ -556,6 +567,8 @@
 <ul></ul><li><a href="Mestul">Mestul</a></li></ul>
 <ul></ul><li><a href="Met">Met</a></li></ul>
 <ul></ul><li><a href="Meta">Meta</a></li></ul>
+<ul></ul><li><a href="Mi">Mi</a></li></ul>
+<ul></ul><li><a href="Mien">Mien</a></li></ul>
 <ul></ul><li><a href="Mpit">Mpit</a></li></ul>
 <ul></ul><li><a href="Mpu">Mpu</a></li></ul>
 <ul></ul><li><a href="Mu">Mu</a></li></ul>
@@ -660,10 +673,13 @@
 <ul></ul><li><a href="Pergayon">Pergayon</a></li></ul>
 <ul></ul><li><a href="Pergayon">Pergayon</a></li></ul>
 <ul></ul><li><a href="Perjak">Perjak</a></li></ul>
+<ul></ul><li><a href="Perulangan">Peerulangan</a></li></ul>
 <ul></ul><li><a href="Pesam">Pesam</a></li></ul>
 <ul></ul><li><a href="Pinang">Pinang</a></li></ul>
 <ul></ul><li><a href="Pincung">Pincung</a></li></ul>
 <ul></ul><li><a href="Pirak">Pirak</a></li></ul>
+<ul></ul><li><a href="Plien">Plien</a></li></ul>
+<ul></ul><li><a href="Plies">Plies</a></li></ul>
 <ul></ul><li><a href="Pluk">Pluk</a></li></ul>
 <ul></ul><li><a href="Pola">Pola</a></li></ul>
 <ul></ul><li><a href="Polok">Polok</a></li></ul>
@@ -756,6 +772,7 @@
 <ul></ul><li><a href="Sempur">Sempur</a></li></ul>
 <ul></ul><li><a href="Sena">Sena</a></li></ul>
 <ul></ul><li><a href="Senam">Senam</a></li></ul>
+<ul></ul><li><a href="Sengkawa">Sengkawa</a></li></ul>
 <ul></ul><li><a href="Sepit">Sepit</a></li></ul>
 <ul></ul><li><a href="Serapah">Serapah</a></li></ul>
 <ul></ul><li><a href="Serbejadi">Serbejadi</a></li></ul>
@@ -821,6 +838,7 @@
 <ul></ul><li><a href="Tere">Tere</a></li></ul>
 <ul></ul><li><a href="Terlis">Terlis</a></li></ul>
 <ul></ul><li><a href="Tertip">Tertip</a></li></ul>
+<ul></ul><li><a href="Tetap">Tetap</a></li></ul>
 <ul></ul><li><a href="Tetoh">Tetoh</a></li></ul>
 <ul></ul><li><a href="Tetulok">Tetulok</a></li></ul>
 <ul></ul><li><a href="Teturuh">Teturuh</a></li></ul>
@@ -836,6 +854,7 @@
 <ul></ul><li><a href="Tu">Tu</a></li></ul>
 <ul><li><a href="Tue">Tue</a></li></ul>
 <ul></ul><li><a href="Tuke">Tuke</a></li></ul>
+<ul></ul><li><a href="Tulak">Tulak</a></li></ul>
 <ul><li><a href="Tulu">Tulu</a></li></ul>
 <ul><li><a href="Tumpul">Tumpul</a></li></ul>
 <ul><ul><li><a href="Tulu">Tulu</a></li></ul>
@@ -855,83 +874,58 @@
   </details>
 <details>
   <summary>U</summary>
-  <ul>
-    <li><a href="Uken">Uken</a></li>
+<ul></ul><li><a href="Uken">Uken</a></li></ul>
+<ul></ul><li><a href="Uki">Uki</a></li></ul>
+<ul></ul><li><a href="Ulak">Ulak</a></li></ul>
+<ul></ul><li><a href="Ulama">Ulama</a></li></ul>
+<ul></ul><li><a href="Ulang">Ulang</a></li></ul>
+<ul></ul><li><a href="Ulen">Ulen</a></li>
   </ul>
-  <ul>
-    <li><a href="Uki">Uki</a></li>
+ <ul></ul><li><a href="Ules">Ules</a></li>
   </ul>
-  <ul>
-    <li><a href="Ulen">Ulen</a></li>
+ <ul></ul><li><a href="Ulu">Ulu</a></li>
   </ul>
- <ul>
-    <li><a href="Ules">Ules</a></li>
+ <ul></ul><li><a href="Umah">Umah</a></li>
   </ul>
- <ul>
-    <li><a href="Ulu">Ulu</a></li>
+ <ul></ul><li><a href="Ume">Ume</a></li>
   </ul>
- <ul>
-    <li><a href="Umah">Umah</a></li>
+<ul></ul><li><a href="Unen">Unen</a></li>
   </ul>
- <ul>
-    <li><a href="Ume">Ume</a></li>
+<ul></ul><li><a href="Unggel">Unggel</a></li>
   </ul>
-<ul>
-    <li><a href="Unen">Unen</a></li>
+ <ul></ul><li><a href="Ungger">Ungger</a></li>
   </ul>
-<ul>
-    <li><a href="Unggel">Unggel</a></li>
+ <ul></ul><li><a href="Ungus">Ungus</a></li>
   </ul>
- <ul>
-    <li><a href="Ungger">Ungger</a></li>
+ <ul></ul><li><a href="Unjuk">Unjuk</a></li>
   </ul>
- <ul>
-    <li><a href="Ungus">Ungus</a></li>
+ <ul></ul><li><a href="Unuh">Unuh</a></li>
   </ul>
- <ul>
-    <li><a href="Unjuk">Unjuk</a></li>
+ <ul></ul><li><a href="Unusen">Unusen</a></li>
   </ul>
- <ul>
-    <li><a href="Unuh">Unuh</a></li>
+<ul></ul><li><a href="Upet">Upet</a></li>
   </ul>
- <ul>
-    <li><a href="Unusen">Unusen</a></li>
+<ul></ul><li><a href="Upuh">Upuh</a></li>
   </ul>
-<ul>
-    <li><a href="Upet">Upet</a></li>
+<ul></ul><li><a href="Urel">Urel</a></li>
   </ul>
-<ul>
-    <li><a href="Upuh">Upuh</a></li>
+<ul></ul><li><a href="Urem-urem">Urem-urem</a></li>
   </ul>
-<ul>
-    <li><a href="Urel">Urel</a></li>
+<ul></ul><li><a href="Uren">Uren</a></li>
   </ul>
-<ul>
-    <li><a href="Urem-urem">Urem-urem</a></li>
+<ul></ul><li><a href="Uret">Uret</a></li>
   </ul>
-<ul>
-    <li><a href="Uren">Uren</a></li>
+<ul></ul><li><a href="Urup">Urup</a></li>
   </ul>
-<ul>
-    <li><a href="Uret">Uret</a></li>
+<ul></ul><li><a href="Urut">Urut</a></li>
   </ul>
-<ul>
-    <li><a href="Urup">Urup</a></li>
+<ul></ul><li><a href="Us">Us</a></li>
   </ul>
-<ul>
-    <li><a href="Urut">Urut</a></li>
+<ul></ul><li><a href="Usaha">Usaha</a></li>
   </ul>
-<ul>
-    <li><a href="Us">Us</a></li>
+ <ul></ul><li><a href="Usur">Usur</a></li>
   </ul>
-<ul>
-    <li><a href="Usaha">Usaha</a></li>
-  </ul>
- <ul>
-    <li><a href="Usur">Usur</a></li>
-  </ul>
- <ul>
-    <li><a href="Uyem">Uyem</a></li>
+ <ul></ul><li><a href="Uyem">Uyem</a></li>
   </ul>
  </details>
 <details>
