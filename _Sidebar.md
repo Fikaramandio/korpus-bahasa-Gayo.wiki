@@ -148,96 +148,36 @@
 </details>
 <details>
   <summary>D</summary>
- <ul>
-    <li><a href="Daling">Daling</a></li>
-  </ul>
- <ul>
-    <li><a href="Datu">Datu</a></li>
-  </ul>
- <ul>
-    <li><a href="Dedayang">Dedayang</a></li>
-  </ul>
- <ul>
-    <li><a href="Dem">Dem</a></li>
-  </ul>
- <ul>
-    <li><a href="Dembemir">Dembemir</a></li>
-  </ul>
-  <ul>
-    <li><a href="Demem">Demem</a></li>
-  </ul>
-  <ul>
-    <li><a href="Dena">Dena</a></li>
-  </ul>
-  <ul>
-    <li><a href="Denak">Denak</a></li>
-  </ul>
-  <ul>
-    <li><a href="Dedayang">Dedayang</a></li>
-  </ul>
-  <ul>
-    <li><a href="Dendang">Dendang</a></li>
-  </ul>
-  <ul>
-    <li><a href="Dendung">Dendung</a></li>
-  </ul>
-  <ul>
-    <li><a href="Dendem">Dendem</a></li>
-  </ul>
-  <ul>
-    <li><a href="Denden">Denden</a></li>
-  </ul>
-  <ul>
-    <li><a href="Demu">Demu</a></li>
-  </ul>
-  <ul>
-    <li><a href="Dep">Dep</a></li>
-  </ul>
-  <ul>
-    <li><a href="Depet">Depet</a></li>
-  </ul>
-   <ul>
-    <li><a href="Deras">Deras</a></li>
-  </ul>
-   <ul>
-    <li><a href="Dere">Dere</a></li>
-  </ul>
-   <ul>
-    <li><a href="Deret">Deret</a></li>
-  </ul>
-   <ul>
-    <li><a href="Des">Des</a></li>
-  </ul>
-  <ul>
-    <li><a href="Diang">Diang</a></li>
-  </ul>
-   <ul>
-    <li><a href="Ding">Ding</a></li>
-  </ul>
-   <ul>
-    <li><a href="Dondang">Dondang</a></li>
-  </ul>
-   <ul>
-    <li><a href="Dong">Dong</a></li>
-  </ul>
-   <ul>
-    <li><a href="Dongra">Dongra</a></li>
-  </ul>
-   <ul>
-    <li><a href="Dora">Dora</a></li>
-  </ul>
-   <ul>
-    <li><a href="Doran">Doran</a></li>
-  </ul>
-   <ul>
-    <li><a href="Duduk">Duduk</a></li>
-  </ul>
-   <ul>
-    <li><a href="Due">Due</a></li>
-  </ul>
-   <ul>
-    <li><a href="Duru">Duru</a></li>
-  </ul>
+<ul></ul><li><a href="Dalih">Dalih</a></li></ul><ul></ul><li><a href="Daling">Daling</a></li></ul>
+<ul></ul><li><a href="Datu">Datu</a></li></ul>
+<ul></ul><li><a href="Dedayang">Dedayang</a></li></ul>
+<ul></ul><li><a href="Dem">Dem</a></li></ul>
+<ul></ul><li><a href="Dembemir">Dembemir</a></li></ul>
+<ul></ul><li><a href="Demem">Demem</a></li></ul>
+<ul></ul><li><a href="Dena">Dena</a></li></ul>
+<ul></ul><li><a href="Denak">Denak</a></li></ul>
+<ul></ul><li><a href="Dedayang">Dedayang</a></li></ul>
+<ul></ul><li><a href="Dendang">Dendang</a></li></ul>
+<ul></ul><li><a href="Dendung">Dendung</a></li></ul>
+<ul></ul><li><a href="Dendem">Dendem</a></li></ul>
+<ul></ul><li><a href="Denden">Denden</a></li></ul>
+<ul></ul><li><a href="Demu">Demu</a></li></ul>
+<ul></ul><li><a href="Dep">Dep</a></li></ul>
+<ul></ul><li><a href="Depet">Depet</a></li></ul>
+<ul></ul><li><a href="Deras">Deras</a></li></ul>
+<ul></ul><li><a href="Dere">Dere</a></li></ul>
+<ul></ul><li><a href="Deret">Deret</a></li></ul>
+<ul></ul><li><a href="Des">Des</a></li></ul>
+<ul></ul><li><a href="Diang">Diang</a></li></ul>
+<ul></ul><li><a href="Ding">Ding</a></li></ul>
+<ul></ul><li><a href="Dondang">Dondang</a></li></ul>
+<ul></ul><li><a href="Dong">Dong</a></li></ul>
+<ul></ul><li><a href="Dongra">Dongra</a></li></ul>
+<ul></ul><li><a href="Dora">Dora</a></li></ul>
+<ul></ul><li><a href="Doran">Doran</a></li></ul>
+<ul></ul><li><a href="Duduk">Duduk</a></li></ul>
+<ul></ul><li><a href="Due">Due</a></li></ul>
+<ul></ul><li><a href="Duru">Duru</a></li></ul>
 </details>
 <details>
   <summary>E</summary>

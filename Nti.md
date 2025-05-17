@@ -31,20 +31,28 @@
 
 ---
 
-**Perbandingan antara  _[gere](./Gere#gere)_, _[lěgih](./Legih#lěgih)_, dan _[nti](./Nti#nti)_** 
+ **perbandingan** antara [Dalih](./Dalih#dalih), [Gere](./Gere#gere), [Lěgih](./Legih#lěgih), dan [Nti](./nti#nti)**
 
-| Unsur | Kelas Kata | Makna Utama | Fungsi Utama | Contoh Kalimat (Bahasa Gayo) | Terjemahan Indonesia | Catatan Budaya / Dialek |
-|-------|------------|-------------|--------------|------------------------------|------------------------|--------------------------|
-| **_gere_** | Partikel negatif | Tidak, bukan, tidak ada, belum | Negasi umum dalam percakapan sehari-hari; lebih produktif daripada _lěgih_. | _gere běta, blōh mi kite lang_ | Bukan begitu, ayo kita pergi besok | Lebih umum digunakan di semua wilayah Gayo, terutama dalam komunikasi lisan. Variasi fonetik: _ger' ara_, _ger’ ilòn_. |
-| **_lěgih_** | Partikel negatif / Adjektiva | Tidak, penolakan tegas, juga pemecatan/pencopotan jabatan | Digunakan untuk menyatakan negasi kuat, serta dalam konteks adat seperti pencopotan reje. | _Ara ke Ama n jata isisen? — Légih._ | Apakah Bapak Jata di sini? — Tidak. | Umum digunakan dalam konteks formal/adat dan narasi tradisional. Bentuk variasi: _nggih_, _ngih_, terutama di Bebesen dan Gayo Lues. |
-| **_nti_** | Partikel negatif / Penegas larangan | Jangan, agar tidak, biar tidak | Menyatakan larangan atau tujuan negatif (_supaya tidak_), sering muncul setelah _kati_: _kati nti_. | _nti mulō iunuhenkō_ | Jangan bunuh dia dulu | Sering bergabung dengan partikel lain seperti _mi_, _le_, _pé_, dll., untuk memperkuat larangan. |
+| Aspek | **[Dalih](./Dalih#dalih)** | **[Gere](./Gere#gere)** | **[Lěgih](./Legih#lěgih)** | **[Nti](./nti#nti)** |
+|-------|-----------|----------|------------|---------|
+| Kelas Kata | Nomina / Verba | Partikel negatif | Partikel negatif / Adjektiva | Partikel (negatif) / Penegas larangan |
+| Makna Utama | Alasan palsu, helah, kelit | Tidak, belum, tidak ada | Tidak, penolakan tegas, pencopotan jabatan | Jangan, agar tidak, biar tidak |
+| Fungsi Utama | Menyatakan alasan palsu untuk menghindar | Negasi umum dalam percakapan sehari-hari | Menyatakan negasi kuat atau penolakan tegas; digunakan dalam adat | Menyatakan larangan atau tujuan negatif (_supaya tidak_) |
+| Contoh Kalimat | - _Dělé pědih dalihé_ → Ia punya banyak alasan palsu<br>- _Mudalih suntuk umen ni blōh_ → Selalu membuat alasan setiap kali akan pergi | - _Gere běta_ → Bukan begitu<br>- _Ger’ ara_ → Tidak ada | - _Ara ke Ama n jata isinen? — Légih_ → Apakah Ama dan Jata di sini? — Tidak | - _nti le luahan kōrōngku_ → Jangan sampai kerbau saya lepas!<br>- _kati nti_ → Agar tidak |
+| Intensitas Negasi | Rendah (lebih pada alasan daripada negasi langsung) | Netral – cocok untuk situasi sehari-hari | Sedang–tinggi – penolakan tegas atau formal | Tinggi – menyatakan larangan keras atau tujuan negatif |
+| Penggunaan dalam Kalimat | Subordinatif dan deskriptif (narasi) | Subordinatif dan utama | Subordinatif, imperatif, dan deskriptif moral | Imperatif dan subordinatif (_tujuan negatif_) |
+
+| Unsur | Paling Cocok Untuk |
+|-------|--------------------|
+| **[Dalih](./Dalih#dalih)** | Menyampaikan alasan palsu atau menghindar secara halus |
+| **[Gere](./Gere#gere)** | Negasi sehari-hari, terutama dalam percakapan informal |
+| **[Lěgih](./Legih#lěgih)** | Penolakan tegas atau negasi dalam konteks adat/formal |
+| **[Nti](./nti#nti)** | Larangan kuat atau menyatakan "jangan supaya tidak" |
 
 
-**Penjelasan Tambahan tentang Penggunaan dan Nuansa Budaya**
+Meskipun keempat kata ini sama-sama berhubungan dengan **negasi atau penolakan**, mereka **tidak bisa saling dipertukarkan** karena:
+- Berbeda kelas kata
+- Berbeda intensitas negasi
+- Berbeda konteks penggunaan (formal, informal, adat)
+- Berbeda nuansa budaya dan sosial
 
-| Aspek | _[Gere](./Gere#gere)_ | _[Lěgih](./Legih#lěgih)_ | _[nti](./Nti#nti)_ |
-|-------|--------|---------|-------|
-| **Konteks Formal/Adat** | Jarang digunakan dalam konteks adat yang sangat resmi | Sering muncul dalam struktur adat seperti pemecatan reje (_mulĕgih_) | Digunakan dalam frasa adat seperti larangan keras atau hukuman simbolis |
-| **Intensitas Negasi** | Netral – cocok untuk situasi sehari-hari | Lebih tegas dan formal – cocok untuk penyangkalan atau konflik moral | Paling kuat – digunakan dalam larangan dan perintah yang harus dilaksanakan |
-| **Variasi Fonologis** | _ger' ara_, _ger’ ilòn_ | _nggih_, _ngih_, _lěgihen_, _pělěgihen_ | _nti le_, _nti mi_, _nti legih_ |
-| **Penggunaan dalam Kalimat** | Subordinatif dan utama | Subordinatif, imperatif, dan deskriptif moral | Imperatif dan subordinatif (_tujuan negatif_) |
