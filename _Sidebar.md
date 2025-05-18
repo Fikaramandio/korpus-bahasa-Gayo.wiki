@@ -353,6 +353,7 @@
 <ul></ul><li><a href="Kol">Kol</a></li></ul>
 <ul></ul><li><a href="Kolak">Kolak</a></li></ul>
 <ul></ul><li><a href="Koro">Koro</a></li></ul>
+<ul></ul><li><a href="Korong">Korong</a></li></ul>
 <ul></ul><li><a href="Kri">Kri</a></li></ul>
 <ul></ul><li><a href="Ku">Ku</a></li></ul>
 <ul></ul><li><a href="Kude">Kude</a></li></ul>
@@ -370,7 +371,8 @@
 <details>
   <summary>L</summary>
 <ul></ul><li><a href="Lah">Lah</a></li></ul>
-<ul></ul><li><a href="Lambe">Lambe</a></li></ul>
+<ul></ul><li><ahref="Lambe">Lambe</a></li></ul>
+<ul></ul><li><a href="Lape">Lape</a></li></ul>
 <ul></ul><li><a href="Laut">Laut</a></li></ul>
 <ul></ul><li><a href="Lawi">Lawi</a></li></ul>
 <ul></ul><li><a href="Lawit">Lawit</a></li></ul>

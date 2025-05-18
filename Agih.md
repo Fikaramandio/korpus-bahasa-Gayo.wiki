@@ -9,8 +9,8 @@
 
 - **Contoh Penggunaan**:  
    - ***Agih [le](./Le#le) [òya](./Oya#òya)***, "itu sudah cukup"  
-   - ***Agih [naè](./Nae#naè) [ine](./Ine#1-ine) kòròng aku*** "saya sudah, saya sudah kenyang"  
-   - ***Agih le kite prang, bĕtĕduh mi*** "kita sudah cukup berperang, berhenti saja"  
+   - ***Agih [naè](./Nae#naè) [ine](./Ine#1-ine) [kòròng](./Korong#kòròng) [aku](./Aku#aku)*** "saya sudah, saya sudah kenyang"  
+   - ***Agih [le](./Le#le) [kite](./Kite#kité) [prang](./Prang#prang), bĕ_[tĕduh](./Teduh#tĕduh) [mi](./Mi#mi)*** "kita sudah cukup berperang, berhenti saja"  
    - ***Agi(h)-agihé bĕru urum beié, dis kōlé dis mudeé,*** "pengantin pria dan wanita cocok, sama tingginya dan sama-sama muda"  
    - ***Ah, agi(h)agihé we, gere atas, gere kònòt,*** "ah, dia biasa saja, tidak tinggi juga tidak pendek"  
 

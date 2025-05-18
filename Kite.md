@@ -1,4 +1,4 @@
-KITÉ
+## KITÉ
 
 **Salabisasi**: *KI-TÉ*  
 **Kelas kata**: Nomina  
