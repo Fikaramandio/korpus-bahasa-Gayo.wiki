@@ -18,8 +18,8 @@
 **Contoh Penggunaan**:
 - ***Agak-[ku](./Ku#2) [gere](./Gere#gere) [uren](./Uren#uren) [sĕrĕlō](./Serelo) [ini](./Ini#ini)*** → Saya kira hari ini tidak akan hujan.
 - ***[Nti](./Nti#nti) agak_[i](./I#3) [bariksana](./Barang#2) [pĕrbueten](./Buet#buet)*** → Jangan menduga-duga suatu urusan. (menghindari prasangka) 
-- ***[I](./I#2)_agak_[en](./En-#en-) [padihé](./Padi#1) [mi](./Mi#1), [gere](./Gere#gere) dalih timbang*** → Taksirlah saja, tidak perlu ditimbang.
-- ***Bersiagaken nĕmbah*** → Menaksir berat barang dagangan secara timbal balik tanpa timbangan, umum dalam pertukaran barang antara pedagang Aceh dan Gayo.
+- ***[I](./I#2)_agak_[en](./En-#en-) [padihé](./Padi#1) [mi](./Mi#1), [gere](./Gere#gere) [dalih](./Dalih#dalih) [timbang](./Timbang#timbang)*** → Taksirlah saja, tidak perlu ditimbang.
+- ***[Bersi](./Ber#bĕrsi-en)_agak_[en](./Ber#bĕrsi-en) [nĕmbah](./Mah#mah)*** → Menaksir berat barang dagangan secara timbal balik tanpa timbangan, umum dalam pertukaran barang antara pedagang Aceh dan Gayo.
 
 **Catatan Tambahan**:
 - Bentuk turunan:

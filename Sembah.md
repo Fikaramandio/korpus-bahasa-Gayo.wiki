@@ -4,8 +4,8 @@
   
 **Salabisasi**: sĕm-bah  
 **Kelas kata**: Nomina  
-**Makna**: 
 
+**Makna**: 
 1. Tindakan penghormatan dan kesetiaan, dilakukan dengan cara tertentu sesuai adat.
 2. Bentuk penghormatan dalam upacara atau acara keagamaan, seperti setelah bulan puasa (niriraya).
 3. Tanda tunduk atau pengakuan atas kekuasaan seseorang (raja, guru agama, orang tua, atau pihak yang dihormati).

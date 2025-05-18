@@ -8,8 +8,8 @@
 - **Fungsi Utama**: digunakan untuk menyatakan jumlah atau tingkat yang tidak berlebihan, tetapi sudah memadai atau seharusnya dihentikan  
 
 - **Contoh Penggunaan**:  
-   - ***Agih le òya***, "itu sudah cukup"  
-   - ***Agih naè ine krōngku*** "saya sudah, saya sudah kenyang"  
+   - ***Agih [le](./Le#le) [òya](./Oya#òya)***, "itu sudah cukup"  
+   - ***Agih [naè](./Nae#naè) [ine](./Ine#1-ine) kòròng aku*** "saya sudah, saya sudah kenyang"  
    - ***Agih le kite prang, bĕtĕduh mi*** "kita sudah cukup berperang, berhenti saja"  
    - ***Agi(h)-agihé bĕru urum beié, dis kōlé dis mudeé,*** "pengantin pria dan wanita cocok, sama tingginya dan sama-sama muda"  
    - ***Ah, agi(h)agihé we, gere atas, gere kònòt,*** "ah, dia biasa saja, tidak tinggi juga tidak pendek"  

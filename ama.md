@@ -1,8 +1,8 @@
 ## Ama
 
-***A-ma***  
 **Salabisasi**: a-ma  
 **Kelas kata**: Nomina  
+
 **Makna**: Ayah, bukan hanya ayah kandung (*ama pĕdih*), tetapi juga : 
 
 a) Semua kerabat laki-laki seseorang yang berada pada garis keturunan patriarkal yang sama dengan ayahnya, yaitu sejauh ayahnya dari leluhur bersama mereka.  
@@ -183,3 +183,38 @@ Penggunaan gelar ini juga menunjukkan fleksibilitas budaya Gayo dalam menghormat
 **Contoh Penggunaan**:  
 1. **_Puama-uma anak ‘ni wadni pĕnomèdné, mungkiren bang kĕn amaé_**  : Anak ini mengucapkan "ayah, ayah" dalam tidurnya, mungkin karena rindu pada ayahnya.
 
+---
+
+**Variasi Makna "ama" Berdasarkan Konteks Kekerabatan**
+| Jenis | Makna | Penjelasan |
+|-------|--------|-------------|
+| **Ama pĕdih** | Ayah kandung | Ayah biologis, disebut juga sebagai *amaé pĕdih*. |
+| **Ama tutur** | Ayah secara adat atau simbolis | Bukan ayah kandung, tetapi dipanggil sebagai "ama" karena alasan tertentu (misalnya mengadopsi anak). |
+| **Ama kile** | Menantu laki-laki | Termasuk menantu dari keponakan, cucu, dsb. |
+| **Ama lah / amangah** | Saudara tengah ayah | Saudara laki-laki ayah yang bukan yang termuda atau tertua. |
+| **Ama we** | Saudara tertua ayah | Disebut juga *ama we* atau hanya *we* jika belum menikah. |
+| **Ama ncu / amabangsu** | Saudara termuda ayah | Disebut juga *ncu* atau *bangsu* jika belum menikah. |
+| **Ama unggel** | Saudara satu-satunya dari ayah | Tidak memiliki saudara laki-laki lain. |
+| **Ama ujang** | Saudara laki-laki dari ayah yang belum menikah | Umum di Gayo Lues. |
+| **Ama mude / amaudé** | Tiri | Suami dari ibu, dipanggil sebagai *ama* meski bukan ayah kandung. |
+
+**Penggunaan dalam Konteks Sosial**
+- **Sebagai Panggilan Hormat**: Orang laki-laki yang lebih tua sering dipanggil *"ama"* meskipun tidak ada hubungan keluarga langsung.
+- **Dalam Adat Perkawinan**: *Ama kile* digunakan untuk menyebut menantu laki-laki dari keponakan atau keluarga dekat.
+- **Dalam Pernyataan Identitas**: Nama *pĕraman* ("nama ayah") bisa menjadi identitas seorang laki-laki, misalnya *Ama n Sabah* = "ayah dari Sabah".
+
+**Pĕraman (Nama Ayah)**
+- Setelah seorang laki-laki memiliki anak pertama, ia mendapat nama baru sesuai dengan nama anak tersebut: *Ama n [Nama Anak]*.
+- Misalnya:
+  - Anak pertama bernama **Sabah**, maka ia menjadi **Ama n Sabah**.
+  - Anak pertama bernama **Umar**, maka ia menjadi **Ama n Umar**.
+- Nama ini bisa bersifat **simbolis atau metaforis**, bahkan bisa merujuk pada hal-hal seperti tempat tinggal pasangan, kebiasaan, atau kejadian penting.
+  - Contoh: *Ama n Ratus* (karena membayar mahar 100 dolar), *Ama n Pĕnósan* (karena istrinya dari desa Pĕnósan), *Ama n Naru* (karena tubuhnya panjang).
+
+**Variasi Panggilan Berdasarkan Status Nikah**
+| Status | Panggilan | Keterangan |
+|--------|-----------|------------|
+| Belum menikah | *ujang* / *ncu* / *we* | Terutama di Gayo Lues. |
+| Baru menikah belum punya anak | *ama n mayak* | Artinya “calon ayah”. |
+| Sudah punya anak laki-laki | *ama n win* | Win = anak laki-laki. |
+| Sudah punya anak perempuan | *ama n ipak* | Ipak = anak perempuan. |

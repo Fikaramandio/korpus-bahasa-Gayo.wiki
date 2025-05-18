@@ -1,4 +1,4 @@
-## **DALIH**  
+## DALIH  
 
 - **Salabisasi**: da-lih  
 - **Kelas Kata**: Nomina (kata benda) / Verba (kata kerja)  
@@ -8,7 +8,7 @@
 
   - **Verba**: Bertindak dengan menggunakan alasan palsu; berpura-pura melakukan sesuatu sebagai alasan untuk menghindar dari tanggung jawab.
 
-** Contoh**
+**Contoh**
 
  Sebagai **Nomina (Noun)**
 - **_Dělé pědih dalihé_** : Ia punya banyak alasan.
