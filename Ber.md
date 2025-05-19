@@ -130,10 +130,6 @@ Dalam ritual adat, awalan ini sering digunakan untuk mendeskripsikan atribut ata
 - ***Bĕrundeun*** (melakukan ritual pembersihan) mencerminkan pentingnya ritual dalam menjaga harmoni sosial.  
 - ***Bĕrpaut*** (menggunakan kata-kata manis untuk meyakinkan) mencerminkan nilai diplomasi dan komunikasi halus dalam masyarakat.  
 
----
-Berikut adalah terjemahan dan penjelasan mendalam dalam bahasa Indonesia mengenai **prefiks BĔR-**, yang digunakan dalam bahasa Gayo dan juga memiliki kemiripan dengan bahasa Melayu:
-
----
 
 **Contoh :**
 
@@ -173,7 +169,7 @@ Berikut adalah terjemahan dan penjelasan mendalam dalam bahasa Indonesia mengena
 - **Si [pé](./Pe#pé) [ringgit](./Ringgit#ringgit)-[mu](./Mu#mu) bĕrsĕpuluh e**  
   *Berikan aku kira-kira sepuluh ringgit.*
 
----
+
 
 ### Bĕrsi-en
 
@@ -278,8 +274,7 @@ Awalan yang digunakan untuk membentuk kata kerja atau predikat yang menunjukkan 
 - Menyatakan **aksi dua arah**, seperti “saling mencintai”, “saling bantu”, “saling serang”, dll.
 - Banyak digunakan dalam konteks sosial dan adat.
 
----
-#### **Perbandingan**
+**Perbandingan**
 
 | **Aspek**               | **bĕr-**                       | **bĕr-en**                    | **bĕr-si-en**                | **bĕr-an**                   |
 |--------------------------|--------------------------------|-------------------------------|------------------------------|------------------------------|

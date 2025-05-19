@@ -15,3 +15,9 @@
 - Digunakan untuk menyatakan sistem keyakinan spiritual yang meliputi ajaran, ritual, dan norma moral.
 - Juga digunakan secara lebih spesifik untuk menyebut agama resmi atau agama mayoritas dalam komunitas tertentu.
 
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (5)
+
+---

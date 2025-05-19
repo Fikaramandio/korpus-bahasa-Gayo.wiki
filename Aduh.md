@@ -19,3 +19,11 @@
 **Catatan Tambahan**:
 - Termasuk dalam kategori interjeksi universal yang juga ditemukan dalam banyak bahasa daerah dan nasional di Nusantara.
 - Fungsinya mirip dengan kata *"owh"* atau *"aah"* dalam bahasa Indonesia, bergantung pada konteks intonasi dan situasi penggunaannya.
+
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (4)
+
+---

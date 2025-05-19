@@ -47,3 +47,9 @@
 | **Fungsi Idiomatik & Budaya** | *Weih* memiliki fungsi idiomatik kuat, seperti dalam ekspresi *muweih umeé* (sawah yang tergenang air), *muweih ròngôké* (berkeringat lehernya) |
 | **Variasi Dialek** | - *Weih* lebih umum digunakan di wilayah tengah dan selatan Gayo<br>- *Aèr/Ayar* lebih dominan di wilayah pesisir dekat Aceh<br>- *Menter* dan *Matayar* lebih dikenal di wilayah pegunungan dan Gayo Lues |
 
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (4)
+
+---

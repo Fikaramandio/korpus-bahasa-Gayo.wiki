@@ -16,3 +16,10 @@
 - Dalam sejarah kolonial Belanda, lokasi seperti ini sering menjadi titik pengawasan militer atau administratif, karena berada di jalur strategis.
 - Tidak ada bentuk singkat atau variasi dialek yang diketahui dalam penggunaannya di wilayah Gayo, meskipun ejaan bisa sedikit berbeda tergantung pada lisan lokal.
 - Pohon *abang-abang* kemungkinan merujuk pada spesies yang sama dengan *Barringtonia asiatica* atau jenis mangrove lainnya, yang umum ditemukan di daerah pesisir Sumatra dan kaya akan serat kayu keras.
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (3)
+
+---

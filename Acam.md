@@ -22,3 +22,10 @@
   - Kata ini bersifat sinonim dengan *asam* dalam konteks tertentu, tetapi terbatas pada dialek Bebasan.  
 - **Referensi silang**:  
   - Lihat entri *[asam](./Asam#asam)* (buah/jenis bahan) dan *[masam](./Masam#masam)* (rasa/ekspresi) untuk pemahaman holistik tentang terminologi rasa asam dalam bahasa Gayo.  
+
+  ---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (53)
+
+---

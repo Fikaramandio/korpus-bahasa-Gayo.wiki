@@ -15,3 +15,10 @@
 **Catatan Tambahan**:  
 - *Kĕjurun Abuk* adalah bentuk lebih lengkap dari penggunaan kata ini, merujuk pada garis keturunan yang memegang gelar kepemimpinan tersebut.
 - *[Sĕrbejadi](./Serbejadi#serbejadi)* adalah komunitas masyarakat Gayo yang berdomisili di Lokop, saat ini masuk dalam wilayah Aceh Timur.
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (3)
+
+---

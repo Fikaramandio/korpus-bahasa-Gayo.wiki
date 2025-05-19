@@ -27,3 +27,10 @@
   - *iagaké* / *iagaken* — memperkirakan, menduga
 - Terdapat hubungan makna dengan frasa seperti *"kĕmali"* dan *"padi(h)"*, yang juga berkaitan dengan keragu-raguan dan kemungkinan.
 - Termasuk dalam sistem pemikiran praktis dan nilai-nilai lokal masyarakat Gayo tentang kepastian, antisipasi, dan kesepakatan sosial transaksional.
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (4)
+
+---

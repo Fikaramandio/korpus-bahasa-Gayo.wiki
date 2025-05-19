@@ -3,7 +3,7 @@
 2. sebutan kekerabatan 
 3. sebutan penghormatan.
 
-### Arti Dasar
+**Arti Dasar**
 
 * _abang_: saudara laki-laki yang lebih tua
 * _abang [sara](./Sara#sara) [ama](./ama#a-ma-pĕdih)_: abang se-ayah, kadang-kadang juga disebut dengan **_abang [pedih](./Pedih#1)_** 
@@ -15,7 +15,7 @@ Digunakan juga dalam orang kedua untuk menghormati: **_[ari](./Ari#1) [si](./si#
 
 _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak langsung meski belum tentu lebih tua, atau kadang-kadang bahkan tidak memiliki hubungan kekerabatan.
 
-### Variasi dan Istilah Khusus
+**Variasi dan Istilah Khusus**
 
 - _Abang [kōl](./Kol#kol)_ atau abang si ulubere: abang tertua (sulung) dalam hirarki keluarga inti.
 
@@ -35,7 +35,7 @@ _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak l
 
 -  _abang [ungel](./Unggel#unggel)_: abang tunggal
 
-### Penggunaan sebagai Kata Kerja
+**Penggunaan sebagai Kata Kerja**
 
 - *_Abangi_ (_nabangi_)*: memanggil seseorang dengan sebutan abang; 
 - *_pěrabang [pědih](./Pedih#1) [we](./We#1), [bédné](./Beh#bèdné) [jěma](./Jema#jěma) [si](./si#3)ara [ni](./Ini#ini) iabangié_*: dia sangat suka memanggil abang, semua orang di panggilnya abang.
@@ -45,3 +45,10 @@ _abang [tutur](./Tutur#tutur)_: sebutan abang untuk sepupu langsung atau tidak l
 - *Pěrabangen atau tutur*: orang yang dipanggil (disebut) abang.
 
 Dengan demikian, "***Abang***" dalam bahasa Gayo memiliki makna yang kaya dan mencakup berbagai hubungan kekerabatan, serta digunakan dalam berbagai konteks sapaan dan percakapan.
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (2)
+
+---

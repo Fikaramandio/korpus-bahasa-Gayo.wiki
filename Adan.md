@@ -13,3 +13,11 @@
 **Catatan Tambahan**:  
 - Dinyatakan dalam teks bahwa *adan* memiliki makna yang sama dengan *[bang](./Bang#2)*, yaitu "panggilan untuk melaksanakan salat".  
 - Merupakan resapan  dari bahasa Arab *"adhan"* (أذان) yang mengalami adaptasi dalam pengucapan lokal.
+
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (3)
+
+---

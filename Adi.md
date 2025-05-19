@@ -58,3 +58,12 @@
 | **Fungsi Utama** | Digunakan untuk mengurangi tuntutan atau menawarkan alternatif yang bisa diterima secara halus | Membandingkan dua objek/kondisi untuk menunjukkan mana yang lebih besar, lebih baik, dll. | Sama dengan *padi (2)*: digunakan untuk membandingkan dua hal | Digunakan untuk menyampaikan sikap rela, pengurangan tuntutan, atau alternatif |
 | **Contoh Penggunaan** | *Aku padi nòsé umah 'ni* → Saya saja bangun rumah ini. | *Padi(h) aku kōlen kō* → Kamu lebih besar daripada saya. | *Adih aku kōlen kō* → Kamu lebih besar daripada saya. | *Rōa ringgit padih osahkam upahé* → Beri saya saja dua ringgit sebagai upahnya. |
 | **Catatan Tambahan** | - Variasi bentuk tergantung dialek<br>- Fungsi mirip dengan *"saja"* atau *"cuma"* dalam bahasa Indonesia | - Muncul dalam struktur komparatif<br>- Mirip dengan konjungsi *"daripada"* dalam bahasa Indonesia | - Makna identik dengan *padi (2)*<br>- Bentuk *ari* juga digunakan dalam konteks ini | - Makna sama dengan *padi (1)*<br>- Dipakai bergantian dalam percakapan |
+
+
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (3)
+
+---

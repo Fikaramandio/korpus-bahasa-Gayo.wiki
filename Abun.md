@@ -31,3 +31,10 @@
 | **Contoh Penggunaan dalam Bahasa Gayo** |- Terdapat frasa: *bĕrpri bĕrabun, rĕmalan bĕrtungket* → berbicara dengan syarat-syarat (tidak pasti), seperti berjalan dengan tongkat | - *Ntah ara bangé* → Mungkin memang begitu.<br>- *Uren bangé ini kasé* → Kami mungkin akan kehujanan nanti.<br>- *Ah, mĕgile bang jĕma òya* → Ah, tampaknya orang itu tidak waras. |
 | **Konteks Penggunaan** | Formal maupun informal, sering dalam konteks perjanjian, komitmen, atau rencana yang bersyarat | Informal, digunakan dalam percakapan sehari-hari untuk menyampaikan dugaan atau ketidakpastian |
 | **Keterangan Tambahan** | Termasuk dalam sistem ekspresi adat dan percakapan yang menunjukkan sikap hati-hati atau waspada dalam membuat pernyataan | Berfungsi sebagai partikula modus, menunjukkan sikap penutur terhadap isi ujaran |
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (3)
+
+---

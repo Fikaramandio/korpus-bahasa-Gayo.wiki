@@ -3,7 +3,8 @@
 ### A sebagai kata seru
 
 "A" atau kadang-kadang "e" berfungsi sebagai kata seru (interjeksi) yang digunakan untuk menyatakan persetujuan, kesepakatan, atau penegasan. Penggunaannya mirip dengan kata-kata seperti "e", "bòh", "nòh", dan "nō" dalam percakapan sehari-hari.
-        contoh:
+
+contoh:
 [Betsi](./Besi#betsi)
 - _[beta](./Beta#beta) [ke](./Ke#Ke)? — A, beta le_: "Bukankah begitu? — Ya, benar begitu."
 - _[ku](./Ku#2) [ini](./INI#INI) [ke](./Ke#1) [kam](./Kam#Kam)? — A (atau ee)_: "Apakah kamu datang ke sini? — Ya."
@@ -70,3 +71,12 @@ Bunyi **e** dalam bahasa Gayo berada di antara **a** dan **e** bahasa Indonesia,
 **Aturan Perubahan**
 
 * Tidak ada aturan pasti, tetapi **e** tidak muncul sebelum **p** dan **k**.
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (1 - 2)
+
+---
+
+
