@@ -115,6 +115,7 @@
 <ul></ul><li><a href="Bet">Bet</a></li></ul>
 <ul></ul><li><a href="Beta">Beta</a></li></ul>
 <ul></ul><li><a href="Betiken">Betiken</a></li></ul>
+<ul></ul><li><a href="Betul">Betul</a></li></ul>
 <ul></ul><li><a href="Bimer">Bimer</a></li></ul>
 <ul></ul><li><a href="Blah">Blah</a></li></ul>
 <ul></ul><li><a href="Blenye">Blenye</a></li></ul>
@@ -693,7 +694,7 @@
 <ul></ul><li><a href="si">si</a></li></ul>
 <ul></ul><li><a href="Siah">Siah</a></li></ul>
 <ul></ul><li><a href="Sibur">Sibur</a></li></ul>
-<ul><li><a href="Siel">Siel</a></li></ul>
+<ul></ul><li><a href="Siel">Siel</a></li></ul>
 <ul></ul><li><a href="Siput">Siput</a></li></ul>
 <ul></ul><li><a href="Sirung">Sirung</a></li></ul>
 <ul></ul><li><a href="Slamat">Slamat</a></li></ul>
