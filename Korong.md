@@ -1,4 +1,4 @@
-## **KÒRÒNG**
+## KÒRÒNG
 
 **Salabisasi**: ko-rong  
 **Kelas kata**: adjektiva 
