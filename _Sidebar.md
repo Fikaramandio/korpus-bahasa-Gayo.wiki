@@ -117,7 +117,7 @@
 <ul></ul><li><a href="Beta">Beta</a></li></ul>
 <ul></ul><li><a href="Betiken">Betiken</a></li></ul>
 <ul></ul><li><a href="Betul">Betul</a></li></ul>
-<ul></ul><li><a href="Bimer">Bimer</a></li></ul>
+<ul></ul><li><a href="Biak">Biak</a></li></ul><ul></ul><li><a href="Bimer">Bimer</a></li></ul>
 <ul></ul><li><a href="Blah">Blah</a></li></ul>
 <ul></ul><li><a href="Blenye">Blenye</a></li></ul>
 <ul></ul><li><a href="Blo">Blo</a></li></ul>
@@ -303,6 +303,7 @@
 <ul></ul><li><a href="Jeret">Jeret</a></li></ul>
 <ul></ul><li><a href="Jik">Jik</a></li></ul>
 <ul></ul><li><a href="Jogo">Jogo</a></li></ul>
+<ul></ul><li><a href="Juel">Juel</a></li></ul>
 <ul></ul><li><a href="Jule">Jule</a></li></ul>
 <ul></ul><li><a href="Juluk">juluk</a></li></ul>
 </details>
@@ -358,6 +359,7 @@
 <ul></ul><li><a href="Kepantang">Kepantang</a></li></ul>
 <ul></ul><li><a href="Kepiah">Kepiah</a></li></ul>
 <ul></ul><li><a href="Kerepe">Kerepe</a></li></ul>
+<ul></ul><li><a href="Kerje">Kerje</a></li></ul>
 <ul></ul><li><a href="Ketape">Ketape</a></li></ul>
 <ul></ul><li><a href="Ketaring">Ketaring</a></li></ul>
 <ul></ul><li><a href="Keting">Keting</a></li></ul>

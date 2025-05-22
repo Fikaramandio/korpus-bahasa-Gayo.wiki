@@ -9,9 +9,9 @@
 - **Fungsi Utama**: digunakan untuk memberikan saran atau anjuran dalam bentuk pemilihan antara dua hal  
 
 - **Contoh Penggunaan**:  
-   - ***Agén [nti](./Nti#nti) [mi](./Mi#1) [kō](./Ko#ko) kĕrje,*** "lebih baik kamu tidak menikah"  
-   - ***Agén pé gere bĕsé,*** "lebih baik jangan begitu"  
-   - ***Ike iðsah upuh, glah si ayué, ike gere si ayué, agén nti mi osah,*** "kalau kamu mau kasih kain, kasih yang baru (bagus); kalau tidak bagus, lebih baik jangan kasih apa-apa"  
+   - ***Agén [nti](./Nti#nti) [mi](./Mi#1) [kō](./Ko#ko) [kĕrje](./Kerje#kĕrje),*** "lebih baik kamu tidak menikah"  
+   - ***Agén [pé](./Pe#pé) [gere](./Gere#gere) [bĕsé](./Bese#běsě),*** "lebih baik jangan begitu"  
+   - ***[Ike](./Ike#ike) [i](./I#2)_[ðsah](./Osah#òsah) upuh, glah si ayué, ike gere si ayué, agén nti mi osah,*** "kalau kamu mau kasih kain, kasih yang baru (bagus); kalau tidak bagus, lebih baik jangan kasih apa-apa"  
    - ***Ike ikĕrjen ama aku urum benen òya, agén blōh mi aku ari nĕgĕri ini,*** "kalau ayah memaksa saya menikahi dia, lebih baik saya pergi dari negeri ini"
 
 - **Catatan Tambahan**:  
