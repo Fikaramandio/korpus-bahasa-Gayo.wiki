@@ -3,6 +3,7 @@
 ### 1  
 
 **Salabisasi**: a-yu
+
 **Kelas Kata**: Adjektiva / Adverbia
 
 **Makna**:

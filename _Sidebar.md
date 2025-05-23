@@ -79,12 +79,14 @@
 <ul></ul><li><a href="Bagi">Bagi</a></li></ul>
 <ul></ul><li><a href="Bako">Bako</a></li></ul>
 <ul></ul><li><a href="Balut">Balut</a></li></ul>
+<ul></ul><li><a href="Banan">Banan</a></li></ul>
 <ul></ul><li><a href="Bang">Bang</a></li></ul>
-<ul></ul><li><a href="Batil">Batil</a></li></ul>
 <ul></ul><li><a href="Barang Karang">Barang Karang</a></li></ul>
 <ul></ul><li><a href="Barang">Barang</a></li></ul>
 <ul></ul><li><a href="Barik">Barik</a></li></ul>
 <ul></ul><li><a href="Baring">Baring</a></li></ul>
+<ul></ul><li><a href="Batil">Batil</a></li></ul>
+<ul></ul><li><a href="Be">Be</a></li></ul>
 <ul></ul><li><a href="Bebakon">Bebakon</a></li></ul>
 <ul></ul><li><a href="Bebalut">Bebalut</a></li></ul>
 <ul></ul><li><a href="Bebesi">Bebesi</a></li></ul>
@@ -101,6 +103,7 @@
 <ul></ul><li><a href="Belbuk">Belbuk</a></li></ul>
 <ul></ul><li><a href="Beltek">Beltek</a></li></ul>
 <ul></ul><li><a href="Ben">Ben</a></li></ul>
+<ul></ul><li><a href="Benen">Benen</a></li></ul>
 <ul></ul><li><a href="Bengkelang">Bengkelang</a></li></ul>
 <ul></ul><li><a href="Bengkuk">Bengkuk</a></li></ul>
 <ul></ul><li><a href="Bentor">Bentor</a></li></ul>
@@ -249,6 +252,7 @@
 <ul></ul><li><a href="Gere">Gere</a></li></ul>
 <ul></ul><li><a href="Gergah">Gergah</a></li></ul>
 <ul></ul><li><a href="Getah">Getah</a></li></ul>
+<ul></ul><li><a href="Glah">Glah</a></li></ul>
 <ul></ul><li><a href="Glam">Glam</a></li></ul>
 <ul></ul><li><a href="Gompol">Gompol</a></li></ul>
 <ul></ul><li><a href="Gong">Gong</a></li></ul>
@@ -501,6 +505,8 @@
 <ul></ul><li><a href="Ncu">Ncu</a></li></ul>
 <ul></ul><li><a href="Ne">Ne</a></li></ul>
 <ul></ul><li><a href="Nejer">Nejer</a></li></ul>
+<ul></ul><li><a href="Negeri">Negeri</a></li></ul>
+<ul></ul><li><a href="Negri">Negri</a></li></ul>
 <ul></ul><li><a href="Nematen">Nematen</a></li></ul>
 <ul></ul><li><a href="Neniwer">Neniwer</a></li></ul>
 <ul></ul><li><a href="Nge">Nge</a></li></ul>
@@ -704,6 +710,8 @@
 <ul></ul><li><a href="Siah">Siah</a></li></ul>
 <ul></ul><li><a href="Sibur">Sibur</a></li></ul>
 <ul></ul><li><a href="Siel">Siel</a></li></ul>
+<ul></ul><li><a href="Sih">Sih</a></li></ul>
+<ul></ul><li><a href="Sihen">Sihen</a></li></ul>
 <ul></ul><li><a href="Siput">Siput</a></li></ul>
 <ul></ul><li><a href="Sirung">Sirung</a></li></ul>
 <ul></ul><li><a href="Slamat">Slamat</a></li></ul>

@@ -16,7 +16,7 @@ b) Suami dari semua perempuan yang berada pada garis keturunan patriarkal yang s
 
 **Fungsi Utama**: Digunakan untuk merujuk secara spesifik pada ayah kandung dalam konteks kekerabatan dan percakapan sehari-hari.  
 
-### ***A-ma lah / A-ma ngah***  
+### ***A-ma lah/A-ma ngah***  
 
 **Makna**: Saudara laki-laki ayah yang lebih tua (*ama lah*) atau lebih muda (*ama ngah*), kecuali saudara tertua atau termuda. Secara luas, istilah ini juga mencakup semua kerabat laki-laki dalam garis keturunan ayah yang bukan anak sulung atau bungsu.  
 
@@ -32,7 +32,7 @@ b) Suami dari semua perempuan yang berada pada garis keturunan patriarkal yang s
 
 **Fungsi Utama**: Istilah ini digunakan untuk merujuk pada status sosial paman muda yang baru memasuki fase perkawinan.  
 
-### ***A-ma ncu / A-ma bangsu***  
+### ***A-ma ncu/A-ma bangsu***  
 
 **Makna**: Saudara laki-laki ayah yang paling muda (*ama ncu*) atau paman termuda dari sisi ayah. Secara luas, istilah ini juga mencakup semua kerabat laki-laki dalam garis keturunan ayah yang merupakan anak bungsu.  
 
@@ -165,7 +165,7 @@ b) Suami dari semua perempuan yang berada pada garis keturunan patriarkal yang s
 **Fungsi Utama**: Digunakan sebagai gelar resmi setelah kelahiran anak pertama, baik laki-laki maupun perempuan.  
 
 
-### **Relevansi Budaya**  
+**Relevansi Budaya**  
 Istilah *pĕraman* dan variasinya mencerminkan betapa kompleksnya sistem kekerabatan dalam budaya Gayo. Pemberian gelar ini bukan hanya sekadar identitas, tetapi juga simbol tanggung jawab sosial, status, dan kontribusi individu terhadap keluarga dan komunitas.  
 
 Dalam konteks modern, istilah-istilah ini tetap relevan untuk memahami dinamika sosial masyarakat Gayo, terutama dalam acara adat, musyawarah, dan interaksi sehari-hari. Selain itu, variasi gelar seperti *Ama n Ratus* atau *Ama n Pěnósan* menunjukkan bagaimana nilai-nilai ekonomi, budaya, dan spiritual diintegrasikan ke dalam sistem penamaan.  
