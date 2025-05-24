@@ -15,7 +15,7 @@ atau [Kadu](./kadu#kadu)
 - Bentuk turunan digunakan dalam konteks hukum adat atau konflik sosial.
 
 **Contoh Penggunaan**:
-- ***[Nge](./Nge#nge) [ku](./Ku#a-sebagai-awalan-prefix)_[kadón](./kadu#kadu) [ku](./Ku#1) [reje](./Reje#reje) [pri](./Pri#pri) [manè](./Mane#1) (atau pĕrbuetenku atau halku)*** → Saya telah mengadukan perkara saya kemarin kepada *reje*.
+- ***[Nge](./Nge#nge) [ku](./Ku#a-sebagai-awalan-prefix)_[kadón](./kadu#kadu) [ku](./Ku#1) [reje](./Reje#reje) [pri](./Pri#pri) [manè](./Mane#1) (atau [pĕr](./per#substantif-hasil-tindakan-pĕr----en)_buetenku atau halku)*** → Saya telah mengadukan perkara saya kemarin kepada *reje*.
 - ***Bĕrsikadon*** → Masing-masing pihak saling mengadukan satu sama lain kepada *reje*.
 - ***Mukadu* **→ Telah diajukan atau dilaporkan (kepada *reje*).
 - ***Pĕrkadu*** → Orang yang sering mengadu/mengeluh; suka mengajukan gugatan.

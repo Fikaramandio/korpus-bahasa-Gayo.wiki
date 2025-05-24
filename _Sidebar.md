@@ -378,6 +378,7 @@
 <ul></ul><li><a href="Kikir">Kikir</a></li></ul>
 <ul></ul><li><a href="Kilang">Kilang</a></li></ul>
 <ul></ul><li><a href="King">King</a></li></ul>
+<ul></ul><li><a href="Kirih">Kirih</a></li></ul>
 <ul></ul><li><a href="Kite">Kite</a></li></ul>
 <ul></ul><li><a href="Klah">Klah</a></li></ul>
 <ul></ul><li><a href="Klemeng">Klemeng</a></li></ul>
@@ -792,7 +793,7 @@
 <ul></ul><li><a href="Topong">Topong</a></li></ul>
 <ul></ul><li><a href="Tu">Tu</a></li></ul>
 <ul></ul><li><a href="Tudung">Tudung</a></li></ul>
-<ul></ul></li><a href="Tue">Tue</a></li></ul>
+<ul></ul><li><a href="Tue">Tue</a></li></ul>
 <ul></ul><li><a href="Tuke">Tuke</a></li></ul>
 <ul></ul><li><a href="Tulak">Tulak</a></li></ul>
 <ul></ul><li><a href="Tulu">Tulu</a></li></ul>
