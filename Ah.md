@@ -10,8 +10,8 @@
 
 **Contoh Penggunaan:**  
 - ***Ah [tĕmasé](./Temas#tĕmas)!*** : Wah, betapa menyenangkannya!  
-- ***Ah sĕdepé!*** : Wah, betapa lezatnya!  
-- ***Ah, nti bĕta!*** : Aduh, jangan lakukan itu!  
+- ***Ah [sĕdepé](./Sedep#2-sĕdep)!*** : Wah, betapa lezatnya!  
+- ***Ah, [nti](./Nti#nti) [bĕta](./Beta#běta)!*** : Aduh, jangan lakukan itu!  
 
 **Catatan Tambahan:**  
 - **Konteks budaya**:  

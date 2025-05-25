@@ -10,7 +10,7 @@
 - Menegaskan kebenaran atau kepastian suatu pernyataan.  
 
 **Contoh Penggunaan:**  
-- ***Ngi mu ahal.*** : Itu benar-benar saudaramu.  
+- ***[Ngi](./Ngi#ngi) [mu](./Mu#mu) ahal.*** : Itu benar-benar saudaramu.  
 - ***Jĕroh ahal si bébĕru òya.*** : Gadis itu memang cantik.  
 - ***Ahal bĕta.*** : Ini sungguh-sungguh terjadi.  
 
