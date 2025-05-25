@@ -9,7 +9,7 @@
 - Menyatakan ekspresi emosional atau reaksi terhadap situasi tertentu.  
 
 **Contoh Penggunaan:**  
-- ***Ah tĕmasé!*** : Wah, betapa menyenangkannya!  
+- ***Ah [tĕmasé](./Temas#tĕmas)!*** : Wah, betapa menyenangkannya!  
 - ***Ah sĕdepé!*** : Wah, betapa lezatnya!  
 - ***Ah, nti bĕta!*** : Aduh, jangan lakukan itu!  
 

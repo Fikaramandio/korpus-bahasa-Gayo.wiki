@@ -5,8 +5,8 @@
 
 **Makna:**  
 1. **Nomina**:  
-   - Nama gunung (*Bur*) yang menjadi bagian dari batas wilayah antara Gayo Lues dan Negeri Alas. (pada masa lalu)  
-   - Nama desa (*jambur*) yang terletak di jalur perjalanan dari Gayo Lues ke Negeri Alas.  
+   - Nama gunung (*[Bur](./Bur#bur)*) yang menjadi bagian dari batas wilayah antara Gayo Lues dan Negeri Alas. (pada masa lalu)  
+   - Nama desa (*[jambur](./Jambur#jambur)*) yang terletak di jalur perjalanan dari Gayo Lues ke Negeri Alas.  
 
 **Fungsi Utama:**  
 - Merujuk pada lokasi geografis (gunung/desa) yang memiliki peran historis dan administratif dalam hubungan antar wilayah.  

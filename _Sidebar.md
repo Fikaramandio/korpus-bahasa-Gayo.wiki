@@ -34,6 +34,8 @@
 <ul></ul><li><a href="Ahal">Ahal</a></li></ul>
 <ul></ul><li><a href="Aing">Aing</a></li></ul>
 <ul></ul><li><a href="Aji">Aji</a></li></ul>
+<ul></ul><li><a href="Aka">Aka</a></li></ul>
+<ul></ul><li><a href="Akal">Akal</a></li></ul>
 <ul></ul><li><a href="Aku">Aku</a></li></ul>
 <ul></ul><li><a href="Akut">Akut</a></li></ul>
 <ul></ul><li><a href="Alak">Alak</a></li></ul>
@@ -73,6 +75,7 @@
 <ul></ul><li><a href="Ayar">Ayar</a></li></ul>
 <ul></ul><li><a href="Ayo">Ayo</a></li></ul>
 <ul></ul><li><a href="Ayu">Ayu</a></li></ul>
+<ul></ul><li><a href="Ayunen">Ayunen</a></li></ul>
 </details>
 <details>
 <summary>B</summary>
@@ -138,6 +141,7 @@
 </ul>
 <ul></ul><li><a href="Bungkus">Bukus</a></li></ul>
 <ul></ul><li><a href="Busuk">Busuk</a></li></ul>
+<ul></ul><li><a href="Bur">Bur</a></li></ul>
  </details>
 <details>
   <summary>C</summary>
