@@ -36,6 +36,7 @@
 <ul></ul><li><a href="Aji">Aji</a></li></ul>
 <ul></ul><li><a href="Aka">Aka</a></li></ul>
 <ul></ul><li><a href="Akal">Akal</a></li></ul>
+<ul></ul><li><a href="Akang">Akang</a></li></ul>
 <ul></ul><li><a href="Aku">Aku</a></li></ul>
 <ul></ul><li><a href="Akut">Akut</a></li></ul>
 <ul></ul><li><a href="Alak">Alak</a></li></ul>
@@ -313,6 +314,7 @@
 <ul></ul><li><a href="Jemet">Jemet</a></li></ul>
 <ul></ul><li><a href="Jemur">Jemur</a></li></ul>
 <ul></ul><li><a href="Jeret">Jeret</a></li></ul>
+<ul></ul><li><a href="Jeroh">Jeroh</a></li></ul>
 <ul></ul><li><a href="Jik">Jik</a></li></ul>
 <ul></ul><li><a href="Jogo">Jogo</a></li></ul>
 <ul></ul><li><a href="Juel">Juel</a></li></ul>
@@ -340,6 +342,7 @@
 <ul></ul><li><a href="Kangkung">Kangkung</a></li></ul>
 <ul></ul><li><a href="Karat">Karat</a></li></ul>
 <ul></ul><li><a href="Kare">Kare</a></li></ul>
+<ul></ul><li><a href="Karo">Karo</a></li></ul>
 <ul></ul><li><a href="Kase">Kase</a></li></ul>
 <ul></ul><li><a href="Kati">Kati</a></li></ul>
 <ul></ul><li><a href="Kaul">Kaul</a></li></ul>
@@ -432,6 +435,7 @@
 <ul></ul><li><a href="Lie">Lie</a></li></ul>
 <ul></ul><li><a href="Lo">Lo</a></li></ul>
 <ul></ul><li><a href="Lompong">Lompong</a></li></ul>
+<ul></ul><li><a href="Lopah">Lopah</a></li></ul>
 <ul></ul><li><a href="Loyang">Loyang</a></li></ul>
 <ul></ul><li><a href="Luang">Luang</a></li></ul>
 <ul></ul><li><a href="Lues">Lues</a></li></ul>
@@ -494,8 +498,9 @@
 <ul></ul><li><a href="Mu">Mu</a></li></ul>
 <ul></ul><li><a href="Mude">Mude</a></li></ul>
 <ul></ul><li><a href="Mungge">Mungge</a></li></ul>
-<ul></ul><li><a href="Mungkir">Mungkir</a></li></ul>
-<ul></ul><li><a href="Murum">Murum</a></li></ul>
+<ul></ul><li><a href="Munut">Munut</a></li></ul>
+<<ul></ul><li><a href="Murum">Murum</a></li></ul>ul></ul><li><a href="Mungkir">Mungkir</a></li></ul>
+
 <ul></ul><li><a href="Musim">Musim</a></li></ul>
 <ul></ul><li><a href="Mustahil">Mustahil</a></li></ul>
 <ul></ul><li><a href="Mustejeb">Mustejeb</a></li></ul>
@@ -579,6 +584,7 @@
 <ul></ul><li><a href="Parik">Parik</a></li></ul>
 <ul></ul><li><a href="Pat">Pat</a></li></ul>
 <ul></ul><li><a href="Patok">Patok</a></li></ul>
+<ul></ul><li><a href="Pawang">Pawang</a></li></ul>
 <ul></ul><li><a href="Pe">Pe</a></li></ul>
 <ul></ul><li><a href="Pédang">Pédang</a></li></ul>
 <ul></ul><li><a href="Pédemun">Pédemun</a></li></ul>
