@@ -1,4 +1,6 @@
-## BÈLA
+## Bela 
+
+### 1. BÈLA
 
 ***Salabisasi:*** : bè-la  
 
@@ -31,7 +33,7 @@ Dalam hal ini:
 Bèla-nya hanyalah barang curian itu sendiri,
 artinya: keluarga korban cukup mengambil kembali barang curian itu; tidak boleh menuntut darah.
 
-### BÉLAI
+#### BÉLAI
 atau mĕmbèlai:
 
 Melakukan tindakan balas dendam terhadap seseorang.
@@ -78,3 +80,23 @@ Dalam budaya Gayo, konsep ***bèla*** adalah bagian integral dari sistem hukum a
 
 
 Secara keseluruhan, kata ***bèla*** tidak hanya sekadar deskriptif, tetapi juga sarat dengan makna budaya dan hukum adat yang mendalam, menjadikannya elemen penting dalam memahami identitas masyarakat Gayo.
+
+---
+
+### 2 Bĕla
+
+**Salabisasi**: bla / be-la  
+**Kelas Kata**: Nomina  
+
+**Makna**: Ruang terbuka; tempat yang tidak tertutup atau belum digunakan, khususnya dalam konteks pertanian seperti bagian tanah di sawah yang tidak terkena bajak (antara dua alur bajak).  
+
+**Fungsi Utama**: Digunakan untuk menyebut area kosong atau terbuka baik dalam arti harfiah maupun kiasan.  
+
+**Contoh Penggunaan**:  
+- _**Bla pĕdih nòr wé (atau pĕnòrné)**_: Dia membajak sawah secara tidak rata, ada bagian yang tidak terbajak.  
+- _**Jĕma nombang bla**_ : Orang menanam padi dengan tidak rapi, meninggalkan banyak celah kosong.  
+- _**Parut n riru gere sapat bla i salaké**_ : Tidak ada satu titik pun di wajahnya yang tidak tersentuh cacar.  
+- _**Uten sō gere nè sapat bla si gere kuarung**_: Tidak ada satupun sudut di hutan itu yang belum saya kunjungi
+
+**Catatan Tambahan**:  
+Termasuk dalam kosakata agraris dan deskriptif yang digunakan dalam aktivitas pertanian dan penjelasan visual/situasional.  
