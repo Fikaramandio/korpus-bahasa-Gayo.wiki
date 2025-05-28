@@ -11,8 +11,8 @@
 
 **Contoh Penggunaan:**  
 - ***[Ngi](./Ngi#ngi) [mu](./Mu#mu) ahal.*** : Itu benar-benar saudaramu.  
-- ***Jĕroh ahal si bébĕru òya.*** : Gadis itu memang cantik.  
-- ***Ahal bĕta.*** : Ini sungguh-sungguh terjadi.  
+- ***[Jĕroh](./Jeroh#jĕròh) ahal [si bébĕru](./Beru#bĕru) [òya](./Oya#òya).*** : Gadis itu memang cantik.  
+- ***Ahal [bĕta](./Beta#běta).*** : Ini sungguh-sungguh terjadi.  
 
 **Catatan Tambahan:**  
 - **Konteks budaya**:  

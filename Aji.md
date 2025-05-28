@@ -8,7 +8,7 @@
 2. Dalam konteks lokal sering disebut sebagai *tengku aji*, yaitu gelar bagi seseorang yang telah melaksanakan ibadah haji dan mendapat penghormatan khusus dalam masyarakat.
 3. Juga merujuk pada praktik atau tindakan berkunjung untuk memohon maaf dan memberi penghormatan, baik saat selesai menunaikan haji maupun pada hari raya Idul Fitri (terutama pada tanggal 1 dan 2 Syawwal).
 4. Terdapat dalam frasa:
-   - ***blōh ku (h)aji / neik aji / aji***: pergi menunaikan ibadah haji.
+   - ***[blōh](./Bloh#bloh) [ku](./Ku#1) (h)aji / neik aji / aji***: pergi menunaikan ibadah haji.
    - ***ulen aji***: bulan Dzulhijjah, bulan ke-12 dalam kalender Hijriyah, dikenal juga sebagai bulan haji.
    - ***ariraja aji***: hari ke-10 bulan Dzulhijjah, tidak dirayakan secara khusus seperti di daerah lain.
 
