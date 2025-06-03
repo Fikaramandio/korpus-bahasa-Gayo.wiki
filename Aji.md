@@ -10,7 +10,7 @@
 4. Terdapat dalam frasa:
    - ***[blōh](./Bloh#bloh) [ku](./Ku#1) (h)aji / neik aji / aji***: pergi menunaikan ibadah haji.
    - ***ulen aji***: bulan Dzulhijjah, bulan ke-12 dalam kalender Hijriyah, dikenal juga sebagai bulan haji.
-   - ***ariraja aji***: hari ke-10 bulan Dzulhijjah, tidak dirayakan secara khusus seperti di daerah lain.
+   - ***[ariraya](./Ariraya#ariraya) aji***: hari ke-10 bulan Dzulhijjah, tidak dirayakan secara khusus seperti di daerah lain.
 
 **Fungsi Utama**:
 - Merujuk pada individu yang telah melaksanakan ibadah haji.
