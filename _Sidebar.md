@@ -70,6 +70,8 @@
 <ul></ul><li><a href="Arih">Arin</a></li></ul>
 <ul></ul><li><a href="Arijeki">Arijeki</a></li></ul>
 <ul></ul><li><a href="Ariraya">Ariraya</a></li></ul>
+<ul></ul><li><a href="Aruah">Aruah</a></li></ul>
+<ul></ul><li><a href="Aruk">Aruk</a></li></ul>
 <ul></ul><li><a href="Asal">Asal</a></li></ul>
 <ul></ul><li><a href="Asaliah">Asaliah</a></li></ul>
 <ul></ul><li><a href="Asam">Asam</a></li></ul>
@@ -151,16 +153,17 @@
 </ul>
 <ul></ul><li><a href="Budak">Budak</a></li></ul>
 <ul></ul><li><a href="Buet">Buet</a></li></ul>
-<ul></ul><li><a href="Bujang">Bujang</a></li></ul><ul></ul><li><a href="Bulang">Bulang</a></li></ul>
-<ul></ul><li><a href="Bumi">Bumi</a></li>
-</ul>
+<ul></ul><li><a href="Bujang">Bujang</a></li></ul>
+<ul></ul><li><a href="Bulang">Bulang</a></li></ul>
+<ul></ul><li><a href="Bulen">Bulen</a></li></ul>
+<ul></ul><li><a href="Bumi">Bumi</a></li></ul>
 <ul></ul><li><a href="Bungkus">Bukus</a></li></ul>
-<ul></ul><li><a href="Busuk">Busuk</a></li></ul>
-<ul></ul><li><a href="Bur">Bur</a></li></ul>
+<ul></ul><li><a href="Bur">Bur</a></li></ul><ul></ul><li><a href="Busuk">Busuk</a></li></ul>
+
  </details>
 <details>
   <summary>C</summary>
-<ul></ul><li><a href="Calus">Calus</a></li></ul>
+<ul></ul><li><a href="Cakap">Cakap</a></li></ul><ul></ul><li><a href="Calus">Calus</a></li></ul>
 <ul></ul><li><a href="Cantik">Cantik</a></li></ul>
 <ul></ul><li><a href="Cat">Cat</a></li></ul>
 <ul></ul><li><a href="Catur">Catur</a></li></ul>
@@ -176,6 +179,7 @@
 <ul></ul><li><a href="Cemperle">Cemperle</a></li></ul>
 <ul></ul><li><a href="Cemucut">Cemucut</a></li></ul>
 <ul></ul><li><a href="Cemul">Cemul</a></li></ul>
+<ul></ul><li><a href="Cerak">Cerak</a></li></ul>
 <ul></ul><li><a href="Cicok">Cicok</a></li></ul>
 <ul></ul><li><a href="Cogah">Cogah</a></li></ul>
 <ul></ul><li><a href="Cucur">Cucur</a></li></ul>
@@ -289,6 +293,7 @@
 <ul></ul><li><a href="Habib">Habib</a></li></ul>
 <ul></ul><li><a href="Hal">Hal</a></li></ul>
 <ul></ul><li><a href="Hareta">Hareta</a></li></ul>
+<ul></ul><li><a href="Hel">Hel</a></li></ul>
 <ul></ul><li><a href="Hukum">Hukum</a></li></ul>
 </details>
 <details>
@@ -433,6 +438,7 @@
 <ul></ul><li><a href="Kunyur">Kunyur</a></li></ul>
 <ul></ul><li><a href="Kupang">Kupang</a></li></ul>
 <ul></ul><li><a href="Kuren">Kuren</a></li></ul>
+<ul></ul><li><a href="Kuweih">Kuweih</a></li></ul>
 </details>
 <details>
   <summary>L</summary>
@@ -471,6 +477,7 @@
 <ul></ul><li><a href="Mah">Mah</a></li></ul>
 <ul></ul><li><a href="Majelis">Majelis</a></li></ul>
 <ul></ul><li><a href="Male">Male</a></li></ul>
+<ul></ul><li><a href="Malekat">Malekat</a></li></ul>
 <ul></ul><li><a href="Mana">Mana</a></li></ul>
 <ul></ul><li><a href="Mandah">Mandah</a></li></ul>
 <ul></ul><li><a href="Mandi">Mandi</a></li></ul>
@@ -501,6 +508,7 @@
 <ul></ul><li><a href="Medang">Medang</a></li></ul>
 <ul></ul><li><a href="Mei">Mei</a></li></ul>
 <ul></ul><li><a href="Mekat">Mekat</a></li></ul>
+<ul></ul><li><a href="Melekat">Melekat</a></li></ul>
 <ul></ul><li><a href="Melela">Melela</a></li></ul><ul></ul><li><a href="Melengkan">Melengkan</a></li>
 </ul>
 <ul></ul><li><a href="Membar">Membar</a></li></ul>
@@ -578,6 +586,7 @@
 <ul></ul><li><a href="O">O</a></li></ul>
 <ul></ul><li><a href="Obeh">Obeh</a></li></ul>
 <ul></ul><li><a href="Obem">Obem</a></li></ul>
+<ul></ul><li><a href="Olok">Olok</a></li></ul>
 <ul></ul><li><a href="Oncos">Oncos</a></li></ul>
 <ul></ul><li><a href="Orot">Orot</a></li></ul>
 <ul></ul><li><a href="Osah">Osah</a></li></ul>
@@ -643,6 +652,7 @@
 <ul></ul><li><a href="Perjak">Perjak</a></li></ul>
 <ul></ul><li><a href="Perulangan">Perulangan</a></li></ul>
 <ul></ul><li><a href="Pesam">Pesam</a></li></ul>
+<ul></ul><li><a href="Piesen">Piesen</a></li></ul>
 <ul></ul><li><a href="Pinang">Pinang</a></li></ul>
 <ul></ul><li><a href="Pincung">Pincung</a></li></ul>
 <ul></ul><li><a href="Pirak">Pirak</a></li></ul>
@@ -654,6 +664,7 @@
 <ul></ul><li><a href="Pon">Pon</a></li></ul>
 <ul></ul><li><a href="Pong">Pong</a></li></ul>
 <ul></ul><li><a href="Ponok">Ponok</a></li></ul>
+<ul></ul><li><a href="Pora">Pora</a></li></ul>
 <ul></ul><li><a href="Porak">Porak</a></li></ul>
 <ul></ul><li><a href="Porang">Porang</a></li></ul>
 <ul></ul><li><a href="Porol">Porol</a></li></ul>
@@ -731,6 +742,7 @@
 <ul></ul><li><a href="sedep">sedep</a></li></ul>
 <ul></ul><li><a href="sedepet">sedepet</a></li></ul>
 <ul></ul><li><a href="sejuk">sejuk</a></li></ul>
+<ul></ul><li><a href="selalu">selalu</a></li></ul>
 <ul></ul><li><a href="selambo">selambo</a></li></ul>
 <ul></ul><li><a href="Selap">Selap</a></li></ul>
 <ul></ul><li><a href="seluk">seluk</a></li></ul>
@@ -745,6 +757,7 @@
 <ul></ul><li><a href="Sena">Sena</a></li></ul>
 <ul></ul><li><a href="Senam">Senam</a></li></ul>
 <ul></ul><li><a href="Sengkawa">Sengkawa</a></li></ul>
+<ul></ul><li><a href="Sentabi">Sentabi</a></li></ul>
 <ul></ul><li><a href="Sepit">Sepit</a></li></ul>
 <ul></ul><li><a href="Sepuh">Sepuh</a></li></ul>
 <ul></ul><li><a href="Serapah">Serapah</a></li></ul>
@@ -890,6 +903,7 @@
 <ul></ul><li><a href="Us">Us</a></li></ul>
 <ul></ul><li><a href="Usaha">Usaha</a></li></ul>
 <ul></ul><li><a href="Use">Use</a></li></ul>
+<ul></ul><li><a href="Usuh">Usuh</a></li></ul>
 <ul></ul><li><a href="Usur">Usur</a></li></ul>
 <ul></ul><li><a href="Uyem">Uyem</a></li></ul>
 <ul></ul><li><a href="Uyet">Uyet</a></li></ul>
