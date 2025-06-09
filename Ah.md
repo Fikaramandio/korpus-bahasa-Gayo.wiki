@@ -19,3 +19,10 @@
 - **Aspek linguistik**:  
   - Kata ini bersifat universal dan tidak memiliki makna leksikal selain fungsi interjektifnya.  
 
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (6)
+
+---

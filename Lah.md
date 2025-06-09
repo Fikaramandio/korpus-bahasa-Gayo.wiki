@@ -3,6 +3,7 @@
 **_LAH_**  
 **Salabisasi**: LAH  
 **Kelas kata**: Nomina  
+
 **Makna**:  
 1. Tengah; bagian tengah atau pusat dari suatu objek, lokasi, atau kelompok.  
 2. Yang berada di posisi tengah (orang atau benda).  

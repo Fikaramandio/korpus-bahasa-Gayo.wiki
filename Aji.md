@@ -22,3 +22,11 @@
 - Kata ini berasal dari bahasa Arab *"hajj"* (حج), yang berarti ibadah haji, tetapi dalam konteks lokal Gayo dipakai pula untuk menyebut orangnya (*haji*).
 - Ibadah setelah hari raya Idul Fitri pada tanggal 1 dan 2 Syawwal disebut juga *neik aji*, menyerupai sikap taqarrub (mendekatkan diri) kepada Allah dilakukan oleh jemaah haji di Mekkah.
 - Dalam konteks sosial, *aji* memiliki kedudukan tinggi, terutama dalam struktur kepemimpinan dan kemasyarakatan Gayo.
+
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (4)
+
+---

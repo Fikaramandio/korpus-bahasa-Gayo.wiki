@@ -24,21 +24,21 @@ Dalam percakapan sehari-hari, kata ***èra*** **tidak digunakan** untuk menyapa,
 
 
 
-## BĔRÈRA  
+### BĔRÈRA  
 *Salabisasi*: Bĕ-rè-ra  
 *Kelas kata*: Verba  
 *Makna*: Menyebut atau berbicara tentang seseorang sebagai *èra*.  
 *Fungsi Utama*: Digunakan untuk menjelaskan tindakan menyebut atau merujuk kepada seseorang dengan hubungan kekerabatan *èra*.  
 
 
-## TĔMOEDE  
+### TĔMUDE  
 *Salabisasi*: Tĕ-moe-de  
 *Kelas kata*: Nomina  
 *Makna*: Sebutan untuk kakak laki-laki dari suami (di wilayah Laut).  
 *Fungsi Utama*: Digunakan sebagai panggilan hormat dalam hubungan kekerabatan.  
 
 
-## WIN
+### WIN
   
 *Salabisasi*: Win  
 *Kelas kata*: Nomina  
@@ -47,7 +47,7 @@ Dalam percakapan sehari-hari, kata ***èra*** **tidak digunakan** untuk menyapa,
 
 *Fungsi Utama*: Digunakan sebagai panggilan informal atau semi-formal dalam hubungan kekerabatan.  
 
-## NGI
+### NGI
   
 *Salabisasi*: Ngi  
 *Kelas kata*: Nomina  
@@ -56,7 +56,7 @@ Dalam percakapan sehari-hari, kata ***èra*** **tidak digunakan** untuk menyapa,
 
 *Fungsi Utama*: Digunakan sebagai panggilan informal dalam hubungan kekerabatan.  
 
-## AKA
+### AKA
   
 *Salabisasi*: A-ka  
 *Kelas kata*: Nomina  
@@ -65,7 +65,7 @@ Dalam percakapan sehari-hari, kata ***èra*** **tidak digunakan** untuk menyapa,
 
 *Fungsi Utama*: Digunakan sebagai panggilan hormat dalam hubungan kekerabatan.  
 
-## IPAK / ÈTÈK
+### IPAK / ÈTÈK
   
 *Salabisasi*: I-pak / È-tèk  
 *Kelas kata*: Nomina  

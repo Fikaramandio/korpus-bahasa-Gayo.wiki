@@ -8,8 +8,8 @@
 - Dalam arti sempit: saudara perempuan yang lebih tua (*kaka [pĕdih](./Pedih#1-hubungan-kekerabatan)* atau *aka [pĕdih](./Pedih#1-hubungan-kekerabatan)*).
 - Dalam arti luas:
   - Semua kerabat perempuan dari garis keturunan ayah yang sejajar dengan posisi ibu dalam silsilah keluarga.
-  - Istri dari saudara laki-laki (*aka [èra](./Era#aka*)*).
-  - Wanita yang dihormati dan dipanggil sebagai "aka" meskipun tidak memiliki hubungan darah langsung (*aka tutur*).
+  - Istri dari saudara laki-laki (*aka [èra](./Era#èra)*).
+  - Wanita yang dihormati dan dipanggil sebagai "aka" meskipun tidak memiliki hubungan darah langsung (*aka [tutur](./Tutur#tutur)*).
 
 **Fungsi Utama:**
 - Sebagai istilah kekerabatan untuk menyebut saudara perempuan yang lebih tua atau kerabat perempuan dari pihak ayah.
@@ -17,15 +17,15 @@
 
 **Variasi**
 
-1. ***aka pĕdih*** : Saudara perempuan kandung.
+1. ***aka [pĕdih](./Pedih#1-hubungan-kekerabatan)*** : Saudara perempuan kandung.
 
-2. ***aka tutur*** : Panggilan kepada wanita yang tidak punya hubungan darah tetapi dipanggil sebagai "aka", baik karena status adat maupun penghormatan.
+2. ***aka [tutur](./Tutur#tutur)*** : Panggilan kepada wanita yang tidak punya hubungan darah tetapi dipanggil sebagai "aka", baik karena status adat maupun penghormatan.
 
-3. ***aka sara mpu*** : Anak perempuan dari saudara laki-laki ayah (sepupu dari garis ayah).
+3. ***aka [sara mpu](./mpu#2-hubungan-keluarga)*** : Anak perempuan dari saudara laki-laki ayah (sepupu dari garis ayah).
 
-4. ***aka èra*** : Istri dari saudara laki-laki. (Ipar)
+4. ***aka [èra](./Era#èra)*** : Istri dari saudara laki-laki. (Ipar)
 
-5. ***aka lah / aka ngah***: Saudara perempuan dari ayah yang bukan tertua atau termuda.
+5. ***aka [lah](./lah#1) / aka ngah***: Saudara perempuan dari ayah yang bukan tertua atau termuda.
 
 6. ***aka ncu / aka bangsu*** : Saudara perempuan termuda dari ayah.
 

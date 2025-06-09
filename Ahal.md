@@ -20,3 +20,10 @@
 - **Aspek linguistik**:  
   - Sinonim dengan kata *asal* dalam konteks penegasan.  
 
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (6)
+
+---
