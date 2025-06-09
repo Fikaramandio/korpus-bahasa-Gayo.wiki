@@ -69,7 +69,11 @@
 <ul></ul><li><a href="Ari">Ari</a></li></ul>
 <ul></ul><li><a href="Arih">Arin</a></li></ul>
 <ul></ul><li><a href="Arijeki">Arijeki</a></li></ul>
+<ul></ul><li><a href="Aril">Aril</a></li></ul>
+<ul></ul><li><a href="Aring">Aring</a></li></ul>
+<ul></ul><li><a href="Arip">Arip</a></li></ul>
 <ul></ul><li><a href="Ariraya">Ariraya</a></li></ul>
+<ul></ul><li><a href="Aris">Aris</a></li></ul>
 <ul></ul><li><a href="Aruah">Aruah</a></li></ul>
 <ul></ul><li><a href="Aruk">Aruk</a></li></ul>
 <ul></ul><li><a href="Asal">Asal</a></li></ul>
@@ -293,6 +297,7 @@
 <ul></ul><li><a href="Habib">Habib</a></li></ul>
 <ul></ul><li><a href="Hal">Hal</a></li></ul>
 <ul></ul><li><a href="Hareta">Hareta</a></li></ul>
+<ul></ul><li><a href="Haril">Haril</a></li></ul>
 <ul></ul><li><a href="Hel">Hel</a></li></ul>
 <ul></ul><li><a href="Hukum">Hukum</a></li></ul>
 </details>
@@ -697,8 +702,10 @@
 </details>
 <details>
   <summary>R</summary>
-<ul></ul><li><a href="Rabuk">Rabuk</a></li></ul><ul></ul><li><a href="Ragi">Ragi</a></li></ul>
+<ul></ul><li><a href="Rabuk">Rabuk</a></li></ul>
+<ul></ul><li><a href="Ragi">Ragi</a></li></ul>
 <ul></ul><li><a href="Ralan">Ralan</a></li></ul> 
+<ul></ul><li><a href="Rayoh">Rayoh</a></li></ul> 
 <ul></ul><li><a href="Rebah">Rebah</a></li></ul> 
 <ul></ul><li><a href="Rebeb">Rebeb</a></li></ul> 
 <ul></ul><li><a href="Rebek">Rebek</a></li></ul> 
@@ -729,8 +736,10 @@
   <summary>S</summary>
 <ul></ul><li><a href="S">S</a></li></ul>
 <ul></ul><li><a href="Sa">Sa</a></li></ul>
+<ul></ul><li><a href="Sabe">Sabe</a></li></ul>
 <ul></ul><li><a href="Sangle">Sangle</a></li></ul>
 <ul></ul><li><a href="sakit">sakit</a></li></ul>
+<ul></ul><li><a href="santir">santir</a></li></ul>
 <ul></ul><li><a href="sara">sara</a></li></ul>
 <ul></ul><li><a href="sarahkata">sarahkata</a></li></ul>
 <ul></ul><li><a href="sarung">sarung</a></li></ul>
@@ -893,6 +902,7 @@
 <ul></ul><li><a href="Unusen">Unusen</a></li></ul>
 <ul></ul><li><a href="Upet">Upet</a></li></ul>
 <ul></ul><li><a href="Upuh">Upuh</a></li></ul>
+<ul></ul><li><a href="Urang">Urang</a></li></ul>
 <ul></ul><li><a href="Urel">Urel</a></li></ul>
 <ul></ul><li><a href="Urem-urem">Urem-urem</a></li></ul>
 <ul></ul><li><a href="Uren">Uren</a></li></ul>

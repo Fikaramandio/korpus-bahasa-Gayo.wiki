@@ -5,10 +5,10 @@
 **Kelas Kata:** Nomina (kata benda)
 
 **Makna:**
-- Dalam arti sempit: saudara perempuan yang lebih tua (*kaka [pĕdih](./Pedih#1-hubungan-kekerabatan)* atau *aka pĕdih*).
+- Dalam arti sempit: saudara perempuan yang lebih tua (*kaka [pĕdih](./Pedih#1-hubungan-kekerabatan)* atau *aka [pĕdih](./Pedih#1-hubungan-kekerabatan)*).
 - Dalam arti luas:
   - Semua kerabat perempuan dari garis keturunan ayah yang sejajar dengan posisi ibu dalam silsilah keluarga.
-  - Istri dari saudara laki-laki (*aka èra*).
+  - Istri dari saudara laki-laki (*aka [èra](./Era#aka*)*).
   - Wanita yang dihormati dan dipanggil sebagai "aka" meskipun tidak memiliki hubungan darah langsung (*aka tutur*).
 
 **Fungsi Utama:**
