@@ -1,5 +1,5 @@
 
-### _Dede_**
+### _Dede_
 
 - **Salabisasi**: de-de  
 - **Kelas kata**: Nomina (kata benda)  
