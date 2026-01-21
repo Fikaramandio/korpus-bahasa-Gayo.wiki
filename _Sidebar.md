@@ -118,6 +118,7 @@
 <ul></ul><li><a href="Bedari">Bedari</a></li></ul>
 <ul></ul><li><a href="Bede'ah">Bede'ah</a></li></ul>
 <ul></ul><li><a href="Bedil">Bedil</a></li></ul>
+<ul></ul><li><a href="Bedne">Bedne</a></li></ul>
 <ul></ul><li><a href="Beh">Beh</a></li></ul>
 <ul></ul><li><a href="Bei">Bei</a></li></ul>
 <ul></ul><li><a href="Bekat">Bekat</a></li></ul>
@@ -143,6 +144,7 @@
 <ul></ul><li><a href="Bet">Bet</a></li></ul>
 <ul></ul><li><a href="Beta">Beta</a></li></ul>
 <ul></ul><li><a href="Betiken">Betiken</a></li></ul>
+<ul></ul><li><a href="Bewedne">Bewedne</a></li></ul>
 <ul></ul><li><a href="Betul">Betul</a></li></ul>
 <ul></ul><li><a href="Biak">Biak</a></li></ul>
 <ul></ul><li><a href="Bimer">Bimer</a></li></ul>
