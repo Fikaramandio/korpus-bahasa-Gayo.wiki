@@ -83,6 +83,7 @@
 <ul></ul><li><a href="Atas">Atas</a></li></ul>
 <ul></ul><li><a href="Atawa">Atawa</a></li></ul>
 <ul></ul><li><a href="Ate">Ate</a></li></ul>
+<ul></ul><li><a href="Atra">Atra</a></li></ul>
 <ul></ul><li><a href="Atu">Atu</a></li></ul>
 <ul></ul><li><a href="Atuk">Atuk</a></li></ul>
 <ul></ul><li><a href="Atur">Atur</a></li></ul>
@@ -565,8 +566,10 @@
 <ul></ul><li><a href="Negri">Negri</a></li></ul>
 <ul></ul><li><a href="Nematen">Nematen</a></li></ul>
 <ul></ul><li><a href="Neniwer">Neniwer</a></li></ul>
-<ul></ul><li><a href="Nge">Nge</a></li></ul>
 <ul></ul><li><a href="Neraca">Neraca</a></li></ul>
+<ul></ul><li><a href="Ngah">Ngah</a></li></ul>
+<ul></ul><li><a href="Nge">Nge</a></li></ul>
+<ul></ul><li><a href="Ngengah">Ngengah</a></li></ul>
 <ul></ul><li><a href="Ngga">Ngga</a></li></ul>
 <ul></ul><li><a href="Ngi">Ngi</a></li></ul>
 <ul></ul><li><a href="Ngkok">Ngkok</a></li></ul>
@@ -657,6 +660,8 @@
 <ul></ul><li><a href="Pergayon">Pergayon</a></li></ul>
 <ul></ul><li><a href="Pergayon">Pergayon</a></li></ul>
 <ul></ul><li><a href="Perjak">Perjak</a></li></ul>
+<ul></ul><li><a href="Pernahma">Pernahma</a></li></ul>
+<ul></ul><li><a href="Perngah">Perngah</a></li></ul>
 <ul></ul><li><a href="Perulangan">Perulangan</a></li></ul>
 <ul></ul><li><a href="Pesam">Pesam</a></li></ul>
 <ul></ul><li><a href="Piesen">Piesen</a></li></ul>
@@ -723,6 +728,7 @@
 <ul></ul><li><a href="Rentang">Rentang</a></li></ul> 
 <ul></ul> <li><a href="Rering">Rering</a></li></ul> 
 <ul></ul> <li><a href="Resek">Resek</a></li></ul>
+<ul></ul> <li><a href="Reta">Reta</a></li></ul>
 <ul></ul> <li><a href="Ringgit">Ringgit</a></li></ul>
 <ul></ul><li><a href="Riru">Riru</a></li></ul>
 <ul></ul><li><a href="Rom">Rom</a></li></ul> 
@@ -831,8 +837,10 @@
 <ul></ul><li><a href="Tembusu">Tembusu</a></li></ul>
 <ul></ul><li><a href="Tempapak">Tempapak</a></li></ul>
 <ul></ul><li><a href="Tĕmpaus">Tĕmpaus</a></li></ul>
-<ul></ul><li><a href="Tengkam">Tengkam</a></li></ul>
 <ul></ul><li><a href="Tempeh">Tempeh</a></li></ul>
+<ul></ul><li><a href="Tende">Tende</a></li></ul>
+<ul></ul><li><a href="Tengah">Tengah</a></li></ul>
+<ul></ul><li><a href="Tengkam">Tengkam</a></li></ul>
 <ul></ul><li><a href="Tentan">Tentan</a></li></ul>
 <ul></ul><li><a href="Tepat">Tepat</a></li></ul>
 <ul></ul><li><a href="Tepok">Tepok</a></li></ul>

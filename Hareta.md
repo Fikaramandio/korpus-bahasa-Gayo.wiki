@@ -1,4 +1,5 @@
-## Harĕta  
+## Harĕta 
+atau ***Rĕta*** 
 
 **Salabisasi:** ha-rĕ-ta  
 **Kelas Kata:** Nomina  
