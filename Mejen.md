@@ -1,7 +1,7 @@
 ## **mĕjen** 
 
 ### (1)  
-*(lihat***[jen](./Jen.md)***
+(lihat ***[jen](./Jen.md)***)
 
 **Salabisasi**: mĕ-jen  
 

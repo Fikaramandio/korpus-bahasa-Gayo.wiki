@@ -25,9 +25,9 @@
 
 4. ***aka [èra](./Era#èra)*** : Istri dari saudara laki-laki. (Ipar)
 
-5. ***aka [lah](./lah#1) / aka ngah***: Saudara perempuan dari ayah yang bukan tertua atau termuda.
+5. ***aka [lah](./lah#1) / aka [ngah](./Ngah.md)***: Saudara perempuan dari ayah yang bukan tertua atau termuda.
 
-6. ***aka ncu / aka bangsu*** : Saudara perempuan termuda dari ayah.
+6. ***aka [ncu](./Ncu.md) / aka bangsu*** : Saudara perempuan termuda dari ayah.
 
 7. ***aka we*** : Saudara perempuan tertua dari ayah.
 
