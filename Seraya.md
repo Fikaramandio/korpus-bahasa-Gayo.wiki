@@ -40,9 +40,6 @@
 - Berbeda dari *upah* (upah kerja harian), *pĕnyĕraya* bersifat **sosial-relasional**, sering berupa makanan, sirih, atau sejumlah kecil uang sebagai tanda terima kasih.  
 - Penting dalam dokumentasi **ekonomi moral tradisional** masyarakat Gayo.
 
----
-
-### **Catatan Umum untuk Korpus NLP/LLM**
 - Kata **sĕraya** memiliki **dua register penggunaan**:  
   1. **Ritual/spiritual**: permohonan kepada kekuatan gaib.  
   2. **Sosial-ekonomi**: permintaan bantuan dalam kerja komunal.  
