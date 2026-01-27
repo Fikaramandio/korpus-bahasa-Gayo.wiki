@@ -27,25 +27,25 @@
 
 5. ***aka [lah](./lah#1) / aka [ngah](./Ngah.md)***: Saudara perempuan dari ayah yang bukan tertua atau termuda.
 
-6. ***aka [ncu](./Ncu.md) / aka bangsu*** : Saudara perempuan termuda dari ayah.
+6. ***aka [ncu](./Ncu.md) / aka [bangsu](./Bangsu.md)*** : Saudara perempuan termuda dari ayah.
 
-7. ***aka we*** : Saudara perempuan tertua dari ayah.
+7. ***aka [we](./We.md)*** : Saudara perempuan tertua dari ayah.
 
-8. ***aka unggel*** : Saudara perempuan dari ayah yang tidak memiliki saudara sendiri (tunggal).
+8. ***aka [unggel](./Unggel.md)*** : Saudara perempuan dari ayah yang tidak memiliki saudara sendiri (tunggal).
 
-9. ***aka mayak*** : Saudara perempuan yang sudah menikah tetapi belum memiliki anak.
+9. ***aka [mayak](./Mayak.md)*** : Saudara perempuan yang sudah menikah tetapi belum memiliki anak.
 
 10. ***kaka ere*** : Saudara perempuan tertua dari ayah; setara dengan *kaka we*, (Digunakan terutama di Gayo Lues)
 
  **Catatan Tambahan:**
 
 **Penggunaan Berbeda antara Gayo Laut dan Gayo Lues:**
-- Di **Gayo Laut**, *aka* dianggap lebih halus dan sopan dibanding *kaka*. Biasanya digunakan untuk saudara perempuan kandung, sementara *kaka* digunakan untuk istri pamannya.
-- Di **Gayo Lues**, *kaka* lebih umum digunakan oleh orang tua, sementara *aka* lebih sering digunakan oleh anak-anak dan generasi muda.
+- Di **Gayo Laut**, *aka* dianggap lebih halus dan sopan dibanding *[kaka](./Kaka.md)*. Biasanya digunakan untuk saudara perempuan kandung, sementara *[kaka](./Kaka.md)* digunakan untuk istri pamannya.
+- Di **Gayo Lues**, *[kaka](./Kaka.md)* lebih umum digunakan oleh orang tua, sementara *aka* lebih sering digunakan oleh anak-anak dan generasi muda.
 
 **Penggunaan dalam Kalimat Lisan:**
-- Bentuk seperti *aka*, *kaka ncu*, atau *aka lah* sering digunakan dalam percakapan sehari-hari tanpa menghilangkan makna utamanya.
-- Di Gayo Lues, bentuk *era* dapat digunakan dalam konteks panggilan langsung kepada *aka we* atau *aka ere*.
+- Bentuk seperti *aka*, *kaka [ncu](./Ncu.md)*, atau *aka [lah](./Lah.md)* sering digunakan dalam percakapan sehari-hari tanpa menghilangkan makna utamanya.
+- Di Gayo Lues, bentuk *[era](./Era.md)* dapat digunakan dalam konteks panggilan langsung kepada *aka [we](./we#2)* atau *aka ere*.
 
 **Aspek Budaya:**
 - Istilah *kaka/aka* mencerminkan nilai-nilai adat yang kuat, yaitu rasa hormat terhadap senioritas, baik secara usia, derajat, atau kedudukan dalam keluarga besar.
@@ -63,3 +63,11 @@
 1. **akai / mengakai** : Memanggil seseorang dengan sebutan "kaka" atau "aka".
 2. **bĕrsiakan**  : Saling memanggil sebagai kaka/aka (biasanya saat dua wanita bertemu dan tidak tahu usia masing-masing).
 3. **beraka ku wé**: Menggunakan sebutan "kaka" kepada seseorang.
+
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (9)
+
+---

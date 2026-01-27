@@ -1,12 +1,33 @@
-## Slamat  
+## ***Slamat***  
 
-*sla-mat*  
-**Kelas kata**: Adjektiva (kata sifat)  
-**Makna**: Kata yang menggambarkan keadaan sejahtera, selamat, atau beruntung. Dapat juga digunakan untuk menyatakan harapan keselamatan atau kemakmuran dalam situasi tertentu.  
+**Salabisasi**: sla·mat  
 
-**Fungsi Utama**: *Slamat* digunakan untuk menggambarkan kondisi seseorang atau sesuatu yang berada dalam keadaan baik, aman, atau berhasil tanpa hambatan. Kata ini sering muncul dalam konteks doa, ucapan selamat, atau ungkapan harapan positif.  
+**Kelas kata**: adjektiva / nomina (dalam frasa)  
 
-**Contoh**:  
-*Niro doa slamat.*  
-"memohon doa selamat"  
-**Konteks**: Ungkapan ini digunakan dalam situasi ritual atau doa bersama untuk memohon keselamatan bagi seseorang atau kelompok.  
+**Makna**:  
+1. Selamat, sejahtera, dalam keadaan aman dan terhindar dari bahaya.  
+2. Berhasil dengan baik, lancar, atau berakhir dengan sukses (khususnya dalam konteks acara, upacara, atau usaha).  
+3. Keberuntungan, kesejahteraan, atau berkah.  
+
+**Fungsi Utama**:  
+- Menyatakan **keadaan keselamatan fisik atau spiritual**.  
+
+- Menilai **hasil suatu peristiwa** sebagai positif dan bebas dari gangguan.  
+
+- Berfungsi sebagai **objek doa atau harapan kolektif** dalam interaksi sosial dan ritual.  
+
+**Contoh Penggunaan**:  
+- ***Nirō dõa slamat*** → Memohon doa agar seseorang diberi keselamatan/keberkahan.  
+
+**Catatan Tambahan**:  
+- Kata ini merupakan **serapan dari bahasa Arab *salāmah* (سلامة)** melalui pengaruh Islam, sejalan dengan bentuk Melayu *selamat*.  
+
+- Dalam konteks adat Gayo, frasa seperti *kerja slamat* atau *pesta slamat* menyiratkan bahwa acara tersebut **berlangsung tanpa insiden**, **diterima oleh masyarakat**, dan **diridhai secara spiritual**.  
+
+- Konsep *slamat* tidak hanya bersifat duniawi, tetapi juga mencakup **dimensi religius**: keberhasilan suatu acara dianggap sebagai tanda restu Tuhan dan harmoni dengan alam serta masyarakat.  
+
+- Frasa *nirō dõa slamat* menunjukkan bahwa *slamat* sering menjadi **fokus doa kolektif**, terutama dalam transisi kehidupan (pernikahan, sunatan, panen, perjalanan).  
+
+  - *Slamat* sering muncul dalam **frasa ritual** (*dõa slamat*, *kerja slamat*) atau sebagai **predikat penilaian akhir** (*prang slamat*, *ngĕrje slamat*).  
+
+  - Harus dibedakan dari makna “selamat” dalam konteks modern (misalnya “selamat pagi”), karena dalam Gayo tradisional, *slamat* lebih menekankan pada **hasil proses sosial-adat yang utuh dan harmonis**.  

@@ -14,7 +14,7 @@
 - Digunakan dalam ungkapan dan peribahasa untuk menggambarkan kecerdikan atau penipuan.
 
 **Contoh Penggunaan:**
-1. ***Ara akal i aku nunuhné***:Aku punya akal untuk membunuhnya.
+1. ***[Ara](./Ara.md) akal [i](./i#1) [aku](./Aku.md) [n](./n#a-penggunaan-n-dalam-pembentukan-kata-kerja-aktif)-[unuh](./Unuh.md)-[né](./n#4)***: Aku punya akal untuk membunuhnya.
 2. ***Nós akal***:Gunakan akalmu.
 3. ***Urang Gayo dĕlé akalé***:Orang Gayo sangat cerdik.
 4. ***Reje Lingge muakal pedih***:Reje Lingge sangat cerdik.
