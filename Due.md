@@ -27,6 +27,19 @@
 7. **_Nòn pitu_** → Empat belas (14) [harfiah: "dua kali tujuh", cara hitung tradisional].  
 8. **_Due bulen_** → Dua bulan.  
 
+---
+---
+
+### **Perbandingan dengan *[roa](./Roa.md)***:
+
+| Aspek               | **[roa](./Roa.md)**                                  | **[due](./Due.md)**                                  |
+|---------------------|------------------------------------------|------------------------------------------|
+| **Fungsi**          | Kata benda bebas, frasa sederhana        | Angka majemuk, derivasi teknis           |
+| **Komposisi**       | Tidak digunakan dalam *bĕlas*, *puluh*   | Digunakan dalam *due bĕlas*, *due puluh* |
+| **Konteks**         | Naratif, percakapan, ritual              | Numerik, teknis, administratif           |
+| **Contoh**          | *rōa jĕma*, *roanku*                    | *due bĕlas*, *mĕndue*                   |
+
+
 **Catatan Tambahan**:  
 - **Variasi Bentuk**:  
   - **Numeralia**: *due* (dasar), *due puluh/due ratus* (majemuk).  

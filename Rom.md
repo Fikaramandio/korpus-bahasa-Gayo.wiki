@@ -1,40 +1,73 @@
-## Ròm  
+## ***Ròm*** 
+
 **Salabisasi**: ròm  
-**Kelas kata**: Nomina  
-**Makna**: Padi, yaitu biji-bijian padi yang masih dalam kulit gabah, baik yang masih berada di sawah maupun yang sudah dipanen tetapi masih melekat pada tangkainya.  
 
-**Fungsi Utama**: Digunakan untuk menyebut tanaman padi secara umum atau dalam berbagai tahap pertumbuhannya.  
+**Kelas kata**: nomina  
 
-**Contoh**:  
-- ***Ròm pědih***: "Padi biasa" 
-  - ***Aku gere mĕròm nè***: "Aku tidak memiliki sebutir padi pun (tidak ada apa-apa) lagi  (Metafora untuk kemiskinan atau kekurangan sumber daya)  
- 
-- **Jenis-jenis Padi**:  
-- ***Ròm bahru***
-- ***ròm dělu***
-- ***ròm jire bénang***
-- ***Ròm jire gading***
-- ***Ròm item***
-- ***Ròm kěpal***  (varietas yang paling umum pada masa itu)
-- ***Ròm kuning/using*** (Varietas umum bersama ròm kěpal)
-- ***Ròm pandak*** (Padi pendek)
-- ***Ròm runtik*** (Padi yang butirannya kecil-kecil)
-- ***Ròm cicim*** (Varietas lain dari padi)
-- ***Ròm pulut*** (Ketan, atau padi yang menghasilkan beras ketan),  sering digunakan dalam acara adat dan ritual.  
+**Makna**: padi—baik dalam bentuk tanaman di sawah, gabah yang belum dirontokkan dari malainya, maupun gabah utuh setelah panen.  
 
-- **Tahapan Pertumbuhan Padi**:  
-  - ***Ròm těngah dere***: Fase awal pertumbuhan padi.  
-  - ***Ròm běranak nangkat***: Fase pembentukan anakan.  
-  - ***Ròm sròh***: Fase pematangan bulir.  
-  - ***Ròm ampar*** :Malai mulai berkembang
-  - ***Ròm tungkuk*** : Malai semakin berat dan mulai membungkuk
-   - ***Ròm gěgaluhen*** : Hampir matang
-   - ***Ròm pěrěmpingen*** : Sudah bisa mulai dipanen
-   - ***Ròm trang ulen*** : Warna bulir mulai menguning
-   - ***Ròm kuning / usingen*** : Padi siap panen
-   - ***Ròm ilang*** : Masa setelah padi dipanen
+**Fungsi Utama**: Menyebut **bentuk awal beras** sebelum diproses menjadi *òròs* (beras) atau *krō* (nasi), sekaligus sebagai dasar klasifikasi varietas dan tahapan pertumbuhan.
 
 
-- **Konteks Budaya**:  
-  - Padi (*ròm*) memiliki makna spiritual dalam masyarakat Gayo. Misalnya, ***sěmangat ni róm*** ("roh padi") diyakini bersemayam dalam bagian tertentu dari tanaman padi, seperti *pěpěltik* (bagian daun atau batang).  
-  - Padi juga menjadi simbol kemakmuran dan kesejahteraan, sering dikaitkan dengan ritual adat seperti syukuran panen.  
+**Jenis-Jenis Ròm (Padi)**:
+
+### **1. Padi Biasa (*Ròm pĕdih*)**  
+- ***Ròm bahru***  
+- ***Ròm [dĕlu](./Delu.md)***  
+- ***Ròm [jire bénang](./Jire.md)***   
+- ***Ròm item*** → padi hitam  
+- ***Ròm kĕpal*** → padi kepala (varietas utama)  
+- ***Ròm kuning / using*** → padi kuning (varietas utama)  
+- ***Ròm pandak*** → padi pendek  
+- ***Ròm runtik***  
+- ***Ròm cicim***  
+
+> **Catatan**: *Ròm kĕpal* dan *ròm kuning/using* adalah **varietas paling umum** dalam pertanian Gayo dimasa lalu.
+
+### **2. Padi Ketan (*Ròm [pulut](./Pulut.md)***)  
+- Lihat entri **[pulut](./Pulut.md)** untuk daftar varietas ketan (misalnya *pulut item*, *pulut kemenyan*, dll).
+
+
+#### **Tahapan Pertumbuhan Padi**:
+Urutan perkembangan padi di sawah dikenal secara presisi:  
+1. ***Ròm tĕngah dere*** → padi muda  
+2. ***Bĕranak nangkat*** → mulai beranak (bercabang)  
+3. ***Sròh*** → batang menguat  
+4. ***Ampar*** → daun melebar  
+5. ***Tungkuk*** → malai mulai terbentuk  
+6. ***Gĕgaluhen*** → malai keluar  
+7. ***Pĕrĕmpingen*** → butir padi mengeras  
+8. ***Trang ulen*** → padi menguning  
+9. ***Kuning / usingen*** → matang sempurna  
+10. ***Ilang*** → siap panen  
+
+> **Catatan Budaya**: Pengetahuan ini menunjukkan **pengamatan agraris yang sangat rinci**, penting untuk menentukan waktu tanam, panen, dan ritual.
+
+
+#### **Aspek Spiritual & Ekspresi Idiomatik**:
+
+- ***Sĕmangat ni róm*** → “Roh padi”—dipercaya tinggal dalam ***pĕpĕltik*** (bagian paling halus dari butir padi).  
+  - Mencerminkan **kepercayaan animis** bahwa padi memiliki jiwa yang harus dihormati.  
+- ***Aku gere mĕròm nè*** → “Aku tidak punya sebutir padi pun lagi” = **tidak memiliki apa-apa**.  
+  - Frasa ini menunjukkan bahwa **padi = kekayaan dasar** dalam ekonomi subsisten Gayo.
+
+
+#### **Hubungan [Ròm](./rom), [Òròs](./Oros.md) dan [Krō](./kro)**:
+
+| Istilah      | Tahap Proses               | Hubungan dengan *Ròm*                     |
+|--------------|----------------------------|-------------------------------------------|
+| **[Ròm](./rom)**      | Padi (gabah utuh)          | Bahan mentah                              |
+| **[Òròs](./Oros.md)**     | Beras (gabah dikupas)      | Hasil pengolahan *ròm*                    |
+| **[Krō](./kro)**      | Nasi (beras dimasak)       | Produk akhir konsumsi                     |
+
+> **Rantai Produksi Pangan**:  
+> *[Ròm](./rom)* → (*dirontokkan, ditumbuk*) → *[Òròs](./Oros.md)* → (*dimasak*) → *[Krō](./kro)*
+
+
+- **Disambiguasi Kontekstual**:  
+  - Jika muncul bersama *bahru*, *item*, *kuning* → makna **varietas padi**.  
+  - Jika dalam frasa *tĕngah dere*, *trang ulen* → makna **tahap pertumbuhan**.  
+  - Jika dalam frasa *gere mĕròm* → makna **idiomatik (kemiskinan)**.  
+- **Entitas Budaya**: Frasa *sĕmangat ni róm* harus dikenali sebagai **konsep kosmologi agraris**.  
+- **Normalisasi Taksonomi**: Varietas seperti *ròm jire bénang* perlu dikaitkan dengan entri *jire gading* untuk konsistensi korpus.  
+- **Integrasi Pengetahuan**: Entri ini merupakan **inti sistem pangan tradisional**—harus dikaitkan erat dengan *[Òròs](./Oros.md)*, *[Krō](./kro)*, *[pulut](./Pulut.md)*, dan *[jantar](./Jantar.md)*.
