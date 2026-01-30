@@ -666,6 +666,7 @@
 <ul></ul><li><a href="Parang">Parang</a></li></ul>
 <ul></ul><li><a href="Pari">Pari</a></li></ul>
 <ul></ul><li><a href="Parik">Parik</a></li></ul>
+<ul></ul><li><a href="Pasir">Pasir</a></li></ul>
 <ul></ul><li><a href="Pat">Pat</a></li></ul>
 <ul></ul><li><a href="Patok">Patok</a></li></ul>
 <ul></ul><li><a href="Pawang">Pawang</a></li></ul>

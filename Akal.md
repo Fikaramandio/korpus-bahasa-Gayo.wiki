@@ -15,9 +15,9 @@
 
 **Contoh Penggunaan:**
 1. ***[Ara](./Ara.md) akal [i](./i#1) [aku](./Aku.md) [n](./n#a-penggunaan-n-dalam-pembentukan-kata-kerja-aktif)-[unuh](./Unuh.md)-[né](./n#4)***: Aku punya akal untuk membunuhnya.
-2. ***[Nós](./Tos#makna-2-verba) akal***:Gunakan akalmu.
-3. ***[Urang](./Urang.md) Gayo dĕlé akalé***:Orang Gayo sangat cerdik.
-4. ***Reje Lingge muakal pedih***:Reje Lingge sangat cerdik.
+2. ***[Nós](./Tos#makna-2-verba) akal***: Gunakan akalmu.
+3. ***[Urang](./Urang.md) Gayo [dĕlé](./Dele.md) akalé***: Orang Gayo sangat cerdik.
+4. ***[Reje](./Reje.md) Lingge muakal [pedih](./Pedih#3-intensitas-tinggi-adverbia)***: Reje Lingge sangat cerdik.
 
 **Variasi Makna & Penggunaan:**
 
@@ -44,3 +44,10 @@
 3. **muakal**:Adjektiva; bersifat cerdik, pandai, atau licik.
 4. **pĕlakal**:Nomina; gelar adat bagi pemimpin yang dianggap cerdik dan bijaksana.
 5. **akalan**:Rencana, tipu daya, atau strategi.
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (9)
+
+---
