@@ -15,6 +15,15 @@
 2. **_Bĕrtih isanglé mubĕltĕk_** → Beras setengah matang (tidak dikupas) meletus saat dipanggang. - semacam popcorn berbahan baku beras 
 3. **_Ibĕltĕki rara upuhku_** → terkena percikan bara pakaian ku  
 
+**Perbandingan dengan *[Bĕltak](./Beltak.md)***:  
+| Aspek          | **[Bĕltak](./Beltak.md)**                          | **[Bĕltĕk](./Beltek.md)**                        |
+|----------------|-------------------------------------|-----------------------------------|
+| **Ukuran Objek** | Benda **besar** (batu, senapan, periuk) | Benda **kecil** (kulit buah, butiran padi) |
+| **Intensitas**   | Kerusakan **dramatis/meledak**       | Pecah **halus/terbuka perlahan**  |
+| **Konteks**      | Tekanan ekstrem, kegagalan struktural | Pematangan alami, transformasi kuliner |
+
+> **Catatan Semantis**: *Bĕltak* menggambarkan **titik patah kritis**, sedangkan *bĕltĕk* menggambarkan **proses alami yang terkendali**.
+
 **Catatan Tambahan**:  
 - **Variasi Bentuk**:  
   - **mubĕltĕk** (pasif): keadaan terbelah.  
