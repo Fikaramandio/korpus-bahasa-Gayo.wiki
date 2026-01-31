@@ -49,6 +49,7 @@
 <ul></ul><li><a href="Alak">Alak</a></li></ul>
 <ul></ul><li><a href="Alam">Alam</a></li></ul>
 <ul></ul><li><a href="Alas">Alas</a></li></ul>
+<ul></ul><li><a href="Aleh">Aleh</a></li></ul>
 <ul></ul><li><a href="Allah">Alah</a></li></ul>
 <ul></ul><li><a href="Ama">Ama</a></li></ul>
 <ul></ul><li><a href="Amanremu">Amanremu</a></li></ul>
@@ -57,6 +58,7 @@
 <ul></ul><li><a href="Anan">Anan</a></li></ul>
 <ul></ul><li><a href="Ancak">Ancak</a></li></ul>
 <ul></ul><li><a href="Angas">Angas</a></li></ul>
+<ul></ul><li><a href="Angik">Angik </a></li></ul>
 <ul></ul><li><a href="Angir">Angir </a></li></ul>
 <ul></ul><li><a href="Angkam">Angkam </a></li></ul>  
 <ul></ul><li><a href="Angkan">Angkan </a></li></ul>
@@ -90,6 +92,7 @@
 <ul></ul><li><a href="Atuk">Atuk</a></li></ul>
 <ul></ul><li><a href="Atur">Atur</a></li></ul>
 <ul></ul><li><a href="Awal">Awal</a></li></ul>
+<ul></ul><li><a href="Awas-Awas">Awas-Awas</a></li></ul>
 <ul></ul><li><a href="Awas">Awas</a></li></ul>
 <ul></ul><li><a href="Ayak">Ayak</a></li></ul>
 <ul></ul><li><a href="Ayang">Ayang</a></li></ul>
@@ -775,6 +778,8 @@
 <ul></ul><li><a href="Ragi">Ragi</a></li></ul>
 <ul></ul><li><a href="Ralan">Ralan</a></li></ul>
 <ul></ul><li><a href="Randal">Randal</a></li></ul> 
+<ul></ul><li><a href="Rangas">Rangas</a></li></ul> 
+<ul></ul><li><a href="Ranjo">Ranjo</a></li></ul> 
 <ul></ul><li><a href="Rapuh">Rapuh</a></li></ul> 
 <ul></ul><li><a href="Rayoh">Rayoh</a></li></ul> 
 <ul></ul><li><a href="Rebah">Rebah</a></li></ul> 
@@ -801,6 +806,7 @@
 <ul></ul> <li><a href="Reta">Reta</a></li></ul>
 <ul></ul> <li><a href="Ringgit">Ringgit</a></li></ul>
 <ul></ul><li><a href="Riru">Riru</a></li></ul>
+<ul></ul><li><a href="Roa">Roa</a></li></ul>
 <ul></ul><li><a href="Rokok">Rokok</a></li></ul>
 <ul></ul><li><a href="Rolat">Rolat</a></li></ul>
 <ul></ul><li><a href="Rolok">Rolok</a></li></ul>
@@ -819,6 +825,7 @@
 <ul></ul><li><a href="Sa">Sa</a></li></ul>
 <ul></ul><li><a href="Sabe">Sabe</a></li></ul>
 <ul></ul><li><a href="Sangle">Sangle</a></li></ul>
+<ul></ul><li><a href="sakiren">sakiren</a></li></ul>
 <ul></ul><li><a href="sakit">sakit</a></li></ul>
 <ul></ul><li><a href="sangkal">sangkal</a></li></ul>
 <ul></ul><li><a href="santir">santir</a></li></ul>
@@ -879,6 +886,7 @@
 <ul></ul><li><a href="Sirung">Sirung</a></li></ul>
 <ul></ul><li><a href="Slamat">Slamat</a></li></ul>
 <ul></ul><li><a href="So">So</a></li></ul>
+<ul></ul><li><a href="Sude">Sude</a></li></ul>
 <ul></ul><li><a href="Suket">Suket</a></li></ul>
 <ul></ul><li><a href="Sukut">Sukut</a></li></ul>
 <ul></ul><li><a href="Sulang">Sulang</a></li></ul>
@@ -895,6 +903,7 @@
 <ul></ul><li><a href="Tabak">Tabak</a></li></ul>
 <ul></ul><li><a href="Tabi">Tabi</a></li></ul>
 <ul></ul><li><a href="Taka">Taka</a></li></ul>
+<ul></ul><li><a href="Tambengen">Tambengen</a></li></ul>
 <ul></ul><li><a href="Talu">Talu</a></li></ul>
 <ul></ul><li><a href="Tampas">Tampas</a></li></ul>
 <ul></ul><li><a href="Tampuk">Tampuk</a></li></ul>
@@ -924,6 +933,7 @@
 <ul></ul><li><a href="Tende">Tende</a></li></ul>
 <ul></ul><li><a href="Tengah">Tengah</a></li></ul>
 <ul></ul><li><a href="Tengkam">Tengkam</a></li></ul>
+<ul></ul><li><a href="Tenik">Tenik</a></li></ul>
 <ul></ul><li><a href="Tentan">Tentan</a></li></ul>
 <ul></ul><li><a href="Tepat">Tepat</a></li></ul>
 <ul></ul><li><a href="Tepok">Tepok</a></li></ul>
@@ -950,6 +960,7 @@
 <ul></ul><li><a href="Tipak">Tipak</a></li></ul>
 <ul></ul><li><a href="Tipu">Tipu</a></li></ul>
 <ul></ul><li><a href="Tir">Tir</a></li></ul>
+<ul></ul><li><a href="Tiruk">Tiruk</a></li></ul>
 <ul></ul><li><a href="Titok">Titok</a></li></ul>
 <ul></ul><li><a href="Topong">Topong</a></li></ul>
 <ul></ul><li><a href="Tos">Tos</a></li></ul>
@@ -993,9 +1004,11 @@
 <ul></ul><li><a href="Umah">Umah</a></li></ul>
 <ul></ul><li><a href="Ume">Ume</a></li></ul>
 <ul></ul><li><a href="Unen">Unen</a></li></ul>
+<ul></ul><li><a href="Ungak">Ungak</a></li></ul>
 <ul></ul><li><a href="Unggel">Unggel</a></li></ul>
 <ul></ul><li><a href="Ungger">Ungger</a></li></ul>
 <ul></ul><li><a href="Ungus">Ungus</a></li></ul>
+<ul></ul><li><a href="Ungi">Ungi</a></li></ul>
 <ul></ul><li><a href="Unjuk">Unjuk</a></li></ul>
 <ul></ul><li><a href="Unuh">Unuh</a></li></ul>
 <ul></ul><li><a href="Unusen">Unusen</a></li></ul>
