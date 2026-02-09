@@ -969,7 +969,7 @@
 <ul></ul><li><a href="Teik">Teik</a></li></ul>
 <ul></ul><li><a href="Teil">Teil</a></li></ul>
 <ul></ul><li><a href="Tejem">Tejem</a></li></ul>
-<ul></ul><li><a href="Teping">Telping</a></li></ul>
+<ul></ul><li><a href="Telping">Telping</a></li></ul>
 <ul></ul><li><a href="Temas">Temas</a></li></ul>
 <ul></ul><li><a href="Tembege">Tembege</a></li></ul>
 <ul></ul><li><a href="Tembusu">Tembusu</a></li></ul>
