@@ -10,7 +10,7 @@ Atau ***Akir***
 **Fungsi Utama**: Digunakan dalam konteks waktu untuk menyatakan akhir periode, keterlambatan, atau kejadian yang terjadi setelah suatu peristiwa penting.  
 
 **Contoh Penggunaan**:  
-- _**Akir tu taun kite bĕrume**_ : Kami mulai membajak sawah sedikit terlambat di akhir tahun.  
+- _**Akir [tu](./tu#2) taun kite bĕrume**_ : Kami mulai membajak sawah sedikit terlambat di akhir tahun.  
 - _**Ulakku manè bĕtsi akir pòra waktu luhur, tapé ger’ ilon akir bes, ngōk ilon sĕmbayang**_: Saya pulang kemarin agak terlambat sudah di ujung waktu dzuhur, tapi masih sempat salat.  
 
 **Catatan Tambahan**:  
