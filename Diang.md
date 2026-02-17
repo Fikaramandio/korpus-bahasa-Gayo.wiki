@@ -31,96 +31,70 @@
 - Catat perbedaan nuansa makna antara *diang* (netral) dan *bĕrbuet mude* (lebih sopan).
 
 ---
+Perbandingan antara **_[Tau](./tau)_**, **_[Diang](./Diang.md)_**, dan **_[Eje](./eje)_** dalam konteks budaya dan bahasa Gayo, khususnya terkait relasi sosial, perkawinan, dan etika berbahasa:
 
-### **Perbandingan _[Eje](./Eje#Eje)_ dan _Diang_**
+### 1. **_[Tau](./tau)_** (atau **_tō_**)
+- **Makna**: Bentuk eufemistik dan halus untuk menyebut **istri**.
+- **Konteks Penggunaan**:  
+  - Digunakan oleh **suami** saat berbicara kepada **pihak ketiga** (orang luar).  
+  - Contoh: *“[Tau](./tau) n umahku”* = “Istriku” (lebih sopan daripada *benenku*).  
+- **Fungsi Sosial**:  
+  - Menjaga kesopanan linguistik.  
+  - Menghindari istilah langsung (*benen*) yang dianggap terlalu eksplisit atau kasar dalam percakapan publik.  
+- **Status Relasional**:  
+  - Hubungan **sudah sah secara adat/pernikahan**.  
+  - Menunjukkan **ikatan resmi** dan tanggung jawab sosial.
 
-| **Aspek**                | ***Eje***                                      | ***Diang***                                   |
-|--------------------------|------------------------------------------------|-----------------------------------------------|
-| **Salabisasi**           | *E-je*                                        | *Di-ang*                                     |
-| **Kelas Kata**           | Interjeksi / Kata Sapaan                      | Nomina                                       |
-| **Makna Umum**           | Kata sapaan kasih sayang atau humoris         | Pasangan romantis dalam hubungan cinta       |
-| **Fungsi Utama**          | Menyapa dengan nada lembut atau humoris       | Menggambarkan hubungan asmara atau status pasangan |
-| **Konteks Penggunaan**    | Digunakan untuk anak-anak atau calon pengantin | Digunakan untuk merujuk pada pasangan romantis |
-| **Hubungan dengan Pasangan** | Tidak secara langsung merujuk pada pasangan   | Secara eksplisit merujuk pada pasangan       |
-| **Nuansa Emosional**      | Kasih sayang, humor, atau kelembutan          | Romantis, intim, atau rahasia                |
-| **Contoh Kalimat**        | - ***Eje, anakku tĕngah jĕròh***              | - ***Òya diangku***                          |
-
----
-
-### **Persamaan**
-1. **Bahasa Gayo**: Keduanya merupakan bagian dari kosakata bahasa Gayo dan digunakan dalam interaksi sosial.  
-2. **Konteks Relasional**: Baik *eje* maupun *diang* mencerminkan nilai-nilai hubungan interpersonal, baik itu kasih sayang (*eje*) atau cinta romantis (*diang*).  
+> 🔹 **Inti**: _[Tau](./tau)_ = **istri yang sah**, disebut dengan **sopan**.
 
 ---
 
-### **Perbedaan**
-1. **Kelas Kata**:  
-   - *Eje* adalah **interjeksi/kata sapaan**, digunakan untuk menyapa seseorang dengan nada kasih sayang atau humoris.  
-   - *Diang* adalah **nomina**, digunakan untuk merujuk pada pasangan romantis dalam hubungan cinta.  
+### 2. **_[Diang](./Diang.md)_**
+- **Makna**: Pacar, kekasih, atau calon pasangan dalam hubungan **pra-nikah**.
+- **Konteks Penggunaan**:  
+  - Mengacu pada hubungan antara pemuda dan pemudi dari **blah** atau desa berbeda.  
+  - Hubungan ini bersifat **semi-rahasia**, didukung diam-diam oleh kerabat perempuan, tetapi biasanya **tanpa sepengetahuan orang tua** atau saudara laki-laki si gadis (**_dĕngan_**).  
+- **Fungsi Sosial**:  
+  - Tahap **inisiasi sosial** menuju pernikahan.  
+  - Melibatkan pertukaran hadiah (*pĕngòna*, *ringgit pĕnĕngkam*) dan pertemuan di tempat terpencil.  
+- **Status Relasional**:  
+  - **Belum menikah**, tetapi sedang dalam proses uji kompatibilitas sosial dan emosional.  
+  - Jika hamil, diselesaikan melalui **_neik_** (pernikahan darurat) atau **_pĕnyangkan_**.
 
-2. **Hubungan dengan Pasangan**:  
-   - *Eje* tidak secara langsung merujuk pada pasangan, melainkan digunakan sebagai bentuk sapaan umum.  
-   - *Diang* secara eksplisit merujuk pada pasangan dalam konteks hubungan cinta.  
-
-3. **Nuansa Emosional**:  
-   - *Eje* lebih bersifat umum, bisa menunjukkan kasih sayang, humor, atau kelembutan.  
-   - *Diang* lebih spesifik, mencerminkan nuansa romantis, intim, atau rahasia dalam hubungan.  
-
-4. **Konteks Budaya**:  
-   - *Eje* mencerminkan nilai kelembutan dan humor dalam interaksi sehari-hari.  
-   - *Diang* mencerminkan tradisi budaya masyarakat Gayo terkait hubungan cinta rahasia antara pemuda dan pemudi.  
+> 🔹 **Inti**: _[Diang](./Diang.md)_ = **pacar dalam proses adat pra-nikah**, bersifat **transisional dan potensial**.
 
 ---
 
-Kata **"eje"** dan **"diang"** memiliki fungsi yang sangat berbeda dalam bahasa Gayo:  
-- **"Eje"** digunakan sebagai **kata sapaan kasih sayang atau humoris**, terutama untuk anak-anak atau calon pengantin laki-laki.  
-- **"Diang"** digunakan untuk merujuk pada **pasangan romantis** dalam hubungan cinta, sering kali bersifat rahasia tetapi mendalam.  
+### 3. **_[Eje](./eje)_**
+- **Makna**: Bentuk singkat dari **_reje_** (pemimpin/orang terhormat), digunakan sebagai **sapaan afektif atau bercanda**.
+- **Konteks Penggunaan**:  
+  - Oleh **orang tua (terutama perempuan)** kepada **anak-anak** → nada penuh kasih sayang.  
+  - Oleh **gadis-gadis** kepada **calon suami** yang sedang tinggal di rumah mertua → nada gurauan, meniru cara orang tua memanggil anak.  
+- **Fungsi Sosial**:  
+  - Membangun **keakraban** melalui bahasa.  
+  - Dalam konteks pertunangan, menandai bahwa calon suami **“diturunkan statusnya”** sementara menjadi seperti “anak” di rumah mertua—sebagai bagian dari ujian kerendahan hati.  
+- **Status Relasional**:  
+  - Bukan istilah untuk pasangan, melainkan **sapaan situasional** yang mencerminkan **posisi sosial sementara**.
 
-Meskipun keduanya mencerminkan nilai-nilai hubungan interpersonal, *eje* lebih umum dan fleksibel, sementara *diang* lebih spesifik dan terkait dengan konteks budaya hubungan asmara. Format ini juga mendukung kebutuhan korpus untuk pelatihan model NLP dan LLM, serta memberikan wawasan tentang nilai-nilai budaya yang terkandung dalam kosakata tersebut.
-
-
-### **Perbandingan _eje_ dan _[Diang](./Diang#Diang)_**
-
-| **Aspek**                | ***Eje***                                      | ***Diang***                                   |
-|--------------------------|------------------------------------------------|-----------------------------------------------|
-| **Salabisasi**           | *E-je*                                        | *Di-ang*                                     |
-| **Kelas Kata**           | Interjeksi / Kata Sapaan                      | Nomina                                       |
-| **Makna Umum**           | Kata sapaan kasih sayang atau humoris         | Pasangan romantis dalam hubungan cinta       |
-| **Fungsi Utama**          | Menyapa dengan nada lembut atau humoris       | Menggambarkan hubungan asmara atau status pasangan |
-| **Konteks Penggunaan**    | Digunakan untuk anak-anak atau calon pengantin | Digunakan untuk merujuk pada pasangan romantis |
-| **Hubungan dengan Pasangan** | Tidak secara langsung merujuk pada pasangan   | Secara eksplisit merujuk pada pasangan       |
-| **Nuansa Emosional**      | Kasih sayang, humor, atau kelembutan          | Romantis, intim, atau rahasia                |
-| **Contoh Kalimat**        | - ***Eje, anakku tĕngah jĕròh***              | - ***Òya diangku***                          |
+> 🔹 **Inti**: _[Eje](./eje)_ = **sapaan kasih atau gurauan**, bukan istilah hubungan, tapi **cermin dinamika sosial**.
 
 ---
 
-### **Persamaan**
-1. **Bahasa Gayo**: Keduanya merupakan bagian dari kosakata bahasa Gayo dan digunakan dalam interaksi sosial.  
-2. **Konteks Relasional**: Baik *eje* maupun *diang* mencerminkan nilai-nilai hubungan interpersonal, baik itu kasih sayang (*eje*) atau cinta romantis (*diang*).  
+**Ringkasan Perbandingan:**
+
+| Aspek | **_[Tau](./tau)_** | **_[Diang](./Diang.md)_** | **_[Eje](./eje)_** |
+|------|-----------|-------------|----------|
+| **Status Hubungan** | Istri sah (nikah) | Pacar (pra-nikah) | Bukan pasangan — sapaan |
+| **Konteks Utama** | Percakapan publik/sopan | Proses pertunangan adat | Interaksi afektif/bercanda |
+| **Penutur** | Suami → orang lain | Pasangan muda | Orang tua → anak; Gadis → calon suami |
+| **Fungsi Budaya** | Menjaga kesopanan | Menjajaki pernikahan | Menguji/menunjukkan integrasi sosial |
+| **Sifat** | Resmi, stabil | Transisional, potensial | Situasional, humoris |
 
 ---
 
-### **Perbedaan**
-1. **Kelas Kata**:  
-   - *Eje* adalah **interjeksi/kata sapaan**, digunakan untuk menyapa seseorang dengan nada kasih sayang atau humoris.  
-   - *Diang* adalah **nomina**, digunakan untuk merujuk pada pasangan romantis dalam hubungan cinta.  
+Kesimpulan:
+- **_[Tau](./tau)_** menandai **akhir** dari proses sosial (pernikahan sah).  
+- **_[Diang](./Diang.md)_** adalah **proses** itu sendiri—masa uji coba sosial dan emosional.  
+- **_[Eje](./eje)_** adalah **alat linguistik** yang merefleksikan **relasi kuasa dan keakraban** dalam momen-momen kunci (seperti masa tinggal calon suami di rumah mertua).
 
-2. **Hubungan dengan Pasangan**:  
-   - *Eje* tidak secara langsung merujuk pada pasangan, melainkan digunakan sebagai bentuk sapaan umum.  
-   - *Diang* secara eksplisit merujuk pada pasangan dalam konteks hubungan cinta.  
-
-3. **Nuansa Emosional**:  
-   - *Eje* lebih bersifat umum, bisa menunjukkan kasih sayang, humor, atau kelembutan.  
-   - *Diang* lebih spesifik, mencerminkan nuansa romantis, intim, atau rahasia dalam hubungan.  
-
-4. **Konteks Budaya**:  
-   - *Eje* mencerminkan nilai kelembutan dan humor dalam interaksi sehari-hari.  
-   - *Diang* mencerminkan tradisi budaya masyarakat Gayo terkait hubungan cinta rahasia antara pemuda dan pemudi.  
-
----
-
-Kata **"eje"** dan **"diang"** memiliki fungsi yang sangat berbeda dalam bahasa Gayo:  
-- **"Eje"** digunakan sebagai **kata sapaan kasih sayang atau humoris**, terutama untuk anak-anak atau calon pengantin laki-laki.  
-- **"Diang"** digunakan untuk merujuk pada **pasangan romantis** dalam hubungan cinta, sering kali bersifat rahasia tetapi mendalam.  
-
-Meskipun keduanya mencerminkan nilai-nilai hubungan interpersonal, *eje* lebih umum dan fleksibel, sementara *diang* lebih spesifik dan terkait dengan konteks budaya hubungan asmara. Format ini juga mendukung kebutuhan korpus untuk pelatihan model NLP dan LLM, serta memberikan wawasan tentang nilai-nilai budaya yang terkandung dalam kosakata tersebut.
+Ketiganya bersama-sama menggambarkan **spektrum hubungan intim** dalam budaya Gayo: dari tahap eksplorasi (**_[Diang](./Diang.md)_**), integrasi sosial (**_[Eje](./eje)_**), hingga pengesahan formal (**_[tau](./tau)_**).
