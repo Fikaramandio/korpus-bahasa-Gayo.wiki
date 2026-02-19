@@ -744,7 +744,7 @@
 <ul></ul><li><a href="Pancalogam">Pancalogam</a></li></ul>
 <ul></ul><li><a href="Pancerona">Pancerona</a></li></ul>
 <ul></ul><li><a href="Padi">Padi</a></li></ul>
-<ul></ul><li><a href="Pamah">Pamah</a></li><ul>
+<ul></ul><li><a href="Pamah">Pamah</a></li></ul>
 <ul></ul><li><a href="Pancung">Pancung</a></li></ul>
 <ul></ul><li><a href="Pandak">Pandak</a></li></ul>
 <ul></ul><li><a href="Pande">Pande</a></li></ul>
