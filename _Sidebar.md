@@ -239,6 +239,7 @@
 <ul></ul><li><a href="Datu">Datu</a></li></ul>
 <ul></ul><li><a href="Dedayang">Dedayang</a></li></ul>
 <ul></ul><li><a href="Dede">Dede</a></li></ul>
+<ul></ul><li><a href="Dekar">Dekar</a></li></ul>
 <ul></ul><li><a href="Dekat">Dekat</a></li></ul>
 <ul></ul><li><a href="Dele">Dele</a></li></ul>
 <ul></ul><li><a href="Deli">Deli</a></li></ul>
@@ -569,7 +570,7 @@
 <ul></ul><li><a href="Lengkek">Lengkek</a></li></ul>
 <ul></ul><li><a href="Lenjer">Lenjer</a></li></ul>
 <ul></ul><li><a href="Letot">Letot</a></li></ul>
-<ul></ul><li><a href="Lewem">Lewen</a></li></ul>
+<ul></ul><li><a href="Lewen">Lewen</a></li></ul>
 <ul></ul><li><a href="Lie">Lie</a></li></ul>
 <ul></ul><li><a href="Liet">Liet</a></li></ul>
 <ul></ul><li><a href="Lilit">Lilit</a></li></ul>
@@ -742,8 +743,9 @@
 <ul></ul><li><a href="Panca">Panca</a></li></ul>
 <ul></ul><li><a href="Pancalogam">Pancalogam</a></li></ul>
 <ul></ul><li><a href="Pancerona">Pancerona</a></li></ul>
-<ul></ul><li><a href="Padi">Padi</a></li></ul><ul>
-<ul></ul><li><a href="Pamah">Pamah</a></li></ul><ul></</ul><li><a href="Pancung">Pancung</a></li></ul>
+<ul></ul><li><a href="Padi">Padi</a></li></ul>
+<ul></ul><li><a href="Pamah">Pamah</a></li><ul>
+<ul></ul><li><a href="Pancung">Pancung</a></li></ul>
 <ul></ul><li><a href="Pandak">Pandak</a></li></ul>
 <ul></ul><li><a href="Pande">Pande</a></li></ul>
 <ul></ul><li><a href="Pangan">Pangan</a></li></ul>
@@ -973,6 +975,7 @@
 <ul></ul><li><a href="Sentabi">Sentabi</a></li></ul>
 <ul></ul><li><a href="Sepit">Sepit</a></li></ul>
 <ul></ul><li><a href="Sepuh">Sepuh</a></li></ul>
+<ul></ul><li><a href="Serapa">Serapa</a></li></ul>
 <ul></ul><li><a href="Serapah">Serapah</a></li></ul>
 <ul></ul><li><a href="Seraya">Seraya</a></li></ul>
 <ul></ul><li><a href="Serbejadi">Serbejadi</a></li></ul>

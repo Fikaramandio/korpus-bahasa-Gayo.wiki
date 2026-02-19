@@ -1,4 +1,4 @@
-## ***LAMBUNG 
+## ***LAMBUNG***
 ### 1
 
 **Salabisasi**: lam·bung
