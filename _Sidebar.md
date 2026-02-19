@@ -961,7 +961,9 @@
 <ul></ul><li><a href="semangat">semangat</a></li></ul>
 <ul></ul><li><a href="Selang">Selang</a></li></ul>
 <ul></ul><li><a href="Sembah">Sembah</a></li></ul>
+<ul></ul><li><a href="Sembahyang">Sembahyang</a></li></ul>
 <ul></ul><li><a href="Sembilu">Sembilu</a></li></ul>
+<ul></ul><li><a href="Semiang">Semiang</a></li></ul>
 <ul></ul><li><a href="Sempit">Sempit</a></li></ul>
 <ul></ul><li><a href="Sempol">Sempol</a></li></ul>
 <ul></ul><li><a href="Sempul">Sempul</a></li></ul>
@@ -1199,6 +1201,11 @@
 <ul>
     <li><a href="Walah">Walah</a></li>
   </ul> 
+
+<ul>
+    <li><a href="Walan">Walan</a></li>
+  </ul> 
+
     <ul>
     <li><a href="Wali">Wali</a></li>
   </ul> 

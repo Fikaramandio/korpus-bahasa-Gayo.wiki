@@ -11,7 +11,7 @@ Atau ***Akir***
 
 **Contoh Penggunaan**:  
 - _**Akir [tu](./tu#2) [taun](./Taun.md) [kite](./Kite.md) [bĕr](./ber#bĕr-)[ume](./Ume.md)**_ : Kami mulai membajak sawah sedikit terlambat di akhir tahun.  
-- _**[Ulak](./Ulak.md)[ku](./Ku.md) [manè](./Mane.md) [bĕtsi](./besi#betsi) [akir](./Akir.md) [pòra](./Pora.md) [waktu](./Waktu.md) [luhur](./Ruhul.md), [tapé](./Tape.md) [ger’](./Ger.md) [ilòn](./Ilon.md) akir [bes](./Bes.md), [ngōk](./ngok.md) [ilòn](./Ilon.md) sĕmbayang**_: Saya pulang kemarin agak terlambat sudah di ujung waktu dzuhur, tapi masih sempat salat.  
+- _**[Ulak](./Ulak.md)[ku](./Ku.md) [manè](./Mane.md) [bĕtsi](./besi#betsi) [akir](./Akir.md) [pòra](./Pora.md) [waktu](./Waktu.md) [luhur](./Ruhul.md), [tapé](./Tape.md) [ger’](./Ger.md) [ilòn](./Ilon.md) akir [bes](./Bes.md), [ngōk](./ngok.md) [ilòn](./Ilon.md) [sĕmbayang](./Sembahyang.md)**_: Saya pulang kemarin agak terlambat sudah di ujung waktu dzuhur, tapi masih sempat salat.  
 
 **Catatan Tambahan**:  
 - Termasuk dalam kosakata temporal dan normatif yang digunakan baik dalam percakapan sehari-hari maupun dalam narasi adat dan keagamaan.  
