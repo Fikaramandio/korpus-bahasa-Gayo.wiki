@@ -8,8 +8,8 @@
 **Fungsi Utama**: Merujuk pada keyakinan spiritual dan religius tentang kehidupan pasca kematian, yang sering digunakan dalam nasihat moral, atau doktrin keagamaan tradisional.
 
 **Contoh Penggunaan**:  
-- _**Nge i(pĕng)edepé akèrat** : orang itu telah meninggal dunia.*  
-- _**I akèrat mbèh nyanyaé lang sō kō** : di akèrat nanti kamu akan mendapat kesulitan - jika tidak menjalankan kewajiban agama sekarang.
+- _**[Nge](./Nge.md) [i](./I#2)([pĕng](./Pe#f))[edepé](./Edep#2) akèrat**_ : orang itu telah meninggal dunia.*  
+- _**[I](./i#1) akèrat [mbèh](./Mbeh.md) nyanyaé [lang](./Lang.md) [sō](./so#sō) [kō](./Ko.md)** : di akèrat nanti kamu akan mendapat kesulitan - jika tidak menjalankan kewajiban agama sekarang.
 
 **Catatan Tambahan**:  
 - Kata ini erat kaitannya dengan sistem kepercayaan masyarakat Gayo  yang dipengaruhi oleh ajaran Islam.  
