@@ -16,7 +16,7 @@ Atau ***Akir***
 **Catatan Tambahan**:  
 - Termasuk dalam kosakata temporal dan normatif yang digunakan baik dalam percakapan sehari-hari maupun dalam narasi adat dan keagamaan.  
 - Dalam konteks budaya Gayo, kata ini sering muncul dalam pepatah atau nasehat tentang waktu, seperti:  
- _**[Pede](./Pede.md) akiré [lang](./Lang.md) [sō](./so#sō) [nĕgĕri](./Negeri.md) Gayo [sĕpĕrti](./Seperti.md) [Pĕtawi](./Petawi.md**_ (Di akhir zaman nanti, negeri Gayo akan tampak seperti Betawi (Jakarta))
+ _**[Pede](./Pede.md) akiré [lang](./Lang.md) [sō](./so#sō) [nĕgĕri](./Negeri.md) Gayo [sĕpĕrti](./Seperti.md) [Pĕtawi](./Petawi.md)**_ (Di akhir zaman nanti, negeri Gayo akan tampak seperti Betawi (Jakarta))
 
 ---
 

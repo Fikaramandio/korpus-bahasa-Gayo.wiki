@@ -11,3 +11,10 @@
 **Catatan Tambahan**:  
 Kata ini berasal dari bahasa Arab **"‘āqil"**, yang berarti berakal atau cerdas.  
 - Dalam literasi tradisional masyarakat Gayo, istilah _akil balèh_ menjadi penting dalam penentuan usia pernikahan, kewajiban ibadah, dan partisipasi dalam kehidupan sosial-adat.  
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (9)
+
+---

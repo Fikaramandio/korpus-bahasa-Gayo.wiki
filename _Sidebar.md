@@ -157,6 +157,7 @@
 <ul></ul><li><a href="Beola">Beola</a></li></ul>
 <ul></ul><li><a href="Bep">Bep</a></li></ul>
 <ul></ul><li><a href="Ber">Ber</a></li></ul>
+<ul></ul><li><a href="Berat">Berat</a></li></ul>
 <ul></ul><li><a href="Beru">Beru</a></li></ul>
 <ul></ul><li><a href="Bes">Bes</a></li></ul>
 <ul></ul><li><a href="Bese">Bese</a></li></ul>
@@ -181,6 +182,8 @@
 <ul></ul><li><a href="Boh">Boh</a></li></ul>
 </ul>
 <ul></ul><li><a href="Bolosan">Bolosan</a></li></ul>
+</ul>
+<ul></ul><li><a href="Bret">Bret</a></li></ul>
 </ul>
 <ul></ul><li><a href="Bu">Bu</a></li></ul>
 </ul>
@@ -728,6 +731,7 @@
 <ul></ul><li><a href="Nuhur">Nuhur</a></li></ul>
 <ul></ul><li><a href="Nti">Nti</a></li></ul>
 <ul></ul><li><a href="Nume">Nume</a></li></ul>
+<ul></ul><li><a href="Nyanya">Nyanya</a></li></ul>
 <ul></ul><li><a href="Nyawa">Nyawa</a></li></ul>
 </details>
 <details>
@@ -778,7 +782,7 @@
 <ul></ul><li><a href="Pawang">Pawang</a></li></ul>
 <ul></ul><li><a href="Pe">Pe</a></li></ul>
 <ul></ul><li><a href="Pédang">Pédang</a></li></ul>
-<ul></ul><li><a href="Péde">Péde</a></li></ul>
+<ul></ul><li><a href="Pede">Pede</a></li></ul>
 <ul></ul><li><a href="Pédemun">Pédemun</a></li></ul>
 <ul></ul><li><a href="Pèdèr">Pèdèr</a></li></ul>
 <ul></ul><li><a href="pedet">pedet</a></li></ul>
@@ -914,10 +918,12 @@
 <ul></ul> <li><a href="Repet">Repet</a></li></ul> 
 <ul></ul> <li><a href="Repuk">Repuk</a></li></ul> 
 <ul></ul> <li><a href="Rering">Rering</a></li></ul> 
+<ul></ul> <li><a href="Reringen">Reringen</a></li></ul> 
 <ul></ul> <li><a href="Reros">Reros</a></li></ul> 
 <ul></ul><li><a href="Resam">Resam</a></li></ul>
 <ul></ul> <li><a href="Resek">Resek</a></li></ul>
 <ul></ul> <li><a href="Reta">Reta</a></li></ul>
+<ul></ul> <li><a href="Ringen">Ringen</a></li></ul>
 <ul></ul> <li><a href="Ringgit">Ringgit</a></li></ul>
 <ul></ul><li><a href="Riru">Riru</a></li></ul>
 <ul></ul><li><a href="Roa">Roa</a></li></ul>
