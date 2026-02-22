@@ -120,6 +120,7 @@
 <ul></ul><li><a href="Barik">Barik</a></li></ul>
 <ul></ul><li><a href="Baring">Baring</a></li></ul>
 <ul></ul><li><a href="Batil">Batil</a></li></ul>
+<ul></ul><li><a href="Bawar">Bawar</a></li></ul>
 <ul></ul><li><a href="Be">Be</a></li></ul>
 <ul></ul><li><a href="Bebakon">Bebakon</a></li></ul>
 <ul></ul><li><a href="Bebalut">Bebalut</a></li></ul>
@@ -275,6 +276,7 @@
 <ul></ul><li><a href="Derong">Derong</a></li></ul>
 <ul></ul><li><a href="Des">Des</a></li></ul>
 <ul></ul><li><a href="Deso">Deso</a></li></ul>
+<ul></ul><li><a href="Dewal">Dewal</a></li></ul>
 <ul></ul><li><a href="Diang">Diang</a></li></ul>
 <ul></ul><li><a href="Ding">Ding</a></li></ul>
 <ul></ul><li><a href="Dis">Dis</a></li></ul>
@@ -483,6 +485,7 @@
 <ul></ul><li><a href="Kedidi">Kedidi</a></li></ul>
 <ul></ul><li><a href="Kedut">Kedut</a></li></ul>
 <ul></ul><li><a href="Keis">Keis</a></li></ul>
+<ul></ul><li><a href="Kejurun">Kejurun</a></li></ul>
 <ul></ul><li><a href="Kekadang">Kekadang</a></li></ul>
 <ul></ul><li><a href="Kekap">Kekap</a></li></ul>
 <ul></ul><li><a href="Kekelang">Kekelang</a></li></ul>
@@ -664,6 +667,7 @@
 <ul></ul><li><a href="Mi">Mi</a></li></ul>
 <ul></ul><li><a href="Mien">Mien</a></li></ul>
 <ul></ul><li><a href="Minyak">Minyak</a></li></ul>
+<ul></ul><li><a href="Mpat">Mpat</a></li></ul>
 <ul></ul><li><a href="Mpit">Mpit</a></li></ul>
 <ul></ul><li><a href="Mpu">Mpu</a></li></ul>
 <ul></ul><li><a href="Mpurah">Mpurah</a></li></ul>
@@ -694,6 +698,7 @@
 <ul></ul><li><a href="Nahma">Nahma</a></li></ul>
 <ul></ul><li><a href="Nanga">Nanga</a></li></ul>
 <ul></ul><li><a href="Naru">Naru</a></li></ul>
+<ul></ul><li><a href="Nasir">Nasir</a></li></ul>
 <ul></ul><li><a href="Ncara">Ncara</a></li></ul>
 <ul></ul><li><a href="Ncu">Ncu</a></li></ul>
 <ul></ul><li><a href="Ne">Ne</a></li></ul>
@@ -741,6 +746,7 @@
 <ul></ul><li><a href="Obem">Obem</a></li></ul>
 <ul></ul><li><a href="Olok">Olok</a></li></ul>
 <ul></ul><li><a href="Oncos">Oncos</a></li></ul>
+<ul></ul><li><a href="Opat">Opat</a></li></ul>
 <ul></ul><li><a href="Oros">Oros</a></li></ul>
 <ul></ul><li><a href="Orot">Orot</a></li></ul>
 <ul></ul><li><a href="Osah">Osah</a></li></ul>
@@ -948,17 +954,19 @@
 <ul></ul><li><a href="Sa">Sa</a></li></ul>
 <ul></ul><li><a href="Sabe">Sabe</a></li></ul>
 <ul></ul><li><a href="Sadue">Sadue</a></li></ul>
-<ul></ul><li><a href="Sangle">Sangle</a></li></ul>
+<ul></ul><li><a href="Sagi">Sagi</a></li></ul>
 <ul></ul><li><a href="sakiren">sakiren</a></li></ul>
-<ul></ul><li><a href="samarata">samarata</a></li></ul>
 <ul></ul><li><a href="sakit">sakit</a></li></ul>
+<ul></ul><li><a href="samarata">samarata</a></li></ul>
 <ul></ul><li><a href="sangkal">sangkal</a></li></ul>
+<ul></ul><li><a href="Sangle">Sangle</a></li></ul>
 <ul></ul><li><a href="santir">santir</a></li></ul>
 <ul></ul><li><a href="santon">santon</a></li></ul>
 <ul></ul><li><a href="sara">sara</a></li></ul>
 <ul></ul><li><a href="sarahkata">sarahkata</a></li></ul>
 <ul></ul><li><a href="sarang">sarang</a></li></ul>
 <ul></ul><li><a href="sarung">sarung</a></li></ul>
+<ul></ul><li><a href="saudere">saudere</a></li></ul>
 <ul></ul><li><a href="saut">saut</a></li></ul>
 <ul></ul><li><a href="sayam">sayam</a></li></ul>
 <ul></ul><li><a href="sawah">sawah</a></li></ul>
