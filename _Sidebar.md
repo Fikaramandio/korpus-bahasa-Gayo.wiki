@@ -1259,35 +1259,16 @@
     <li><a href="Wal-wil">Wal-wil</a></li>
   </ul> 
 
-<ul>
-    <li><a href="Walah">Walah</a></li>
-  </ul> 
-
-<ul>
-    <li><a href="Walan">Walan</a></li>
-  </ul> 
-
-    <ul>
-    <li><a href="Wali">Wali</a></li>
-  </ul> 
- <ul>
-    <li><a href="Was">Was</a></li>
-  </ul> 
- <ul>
-    <li><a href="Wasil">Wasil</a></li>
-  </ul> 
-  <ul>
-    <li><a href="We">We</a></li>
-  </ul>
-  <ul>
-    <li><a href="Weih">Weih</a></li>
-  </ul>
-  <ul>
-    <li><a href="Wet">Wet</a></li>
-  </ul>
-  <ul>
-    <li><a href="Wing">Wing</a></li>
-  </ul>
+<ul><li><a href="Walah">Walah</a></li></ul> 
+<ul><li><a href="Walan">Walan</a></li></ul>
+<ul><li><a href="Wali">Wali</a></li></ul> 
+<ul><li><a href="Wan">Wan</a></li></ul> 
+<ul><li><a href="Was">Was</a></li></ul> 
+<ul><li><a href="Wasil">Wasil</a></li></ul> 
+<ul><li><a href="We">We</a></li></ul>
+<ul><li><a href="Weih">Weih</a></li></ul>
+<ul><li><a href="Wet">Wet</a></li></ul>
+<ul><li><a href="Wing">Wing</a></li></ul>
 </details>
 <details>
   <summary>X</summary>
