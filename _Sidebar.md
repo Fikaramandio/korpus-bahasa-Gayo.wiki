@@ -838,6 +838,7 @@
 <ul></ul><li><a href="Pengulu">Pengulu</a></li></ul><ul></ul><li><a href="Penimbun">Penimbun</a></li></ul>
 <ul></ul><li><a href="Peninyon">Peninyon</a></li></ul>
 <ul></ul><li><a href="Pentas">Pentas</a></li></ul>
+<ul></ul><li><a href="Penosan">Penosan</a></li></ul>
 <ul></ul><li><a href="Penumpon">Penumpon</a></li></ul>
 <ul></ul><li><a href="Penungguren">Penungguren</a></li></ul>
 <ul></ul><li><a href="Peparik">Peparik</a></li></ul>
@@ -1037,6 +1038,7 @@
 <ul></ul><li><a href="Seperti">Seperti</a></li></ul>
 <ul></ul><li><a href="Sepit">Sepit</a></li></ul>
 <ul></ul><li><a href="Sepuh">Sepuh</a></li></ul>
+<ul></ul><li><a href="Sepuluh">Sepuluh</a></li></ul>
 <ul></ul><li><a href="Serapa">Serapa</a></li></ul>
 <ul></ul><li><a href="Serapah">Serapah</a></li></ul>
 <ul></ul><li><a href="Seraya">Seraya</a></li></ul>

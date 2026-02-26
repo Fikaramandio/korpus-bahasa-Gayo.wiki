@@ -45,7 +45,7 @@
 | **Jenis** | Pronomina dasar | Awalan/sufiks pronominal | Pronomina alternatif/keterlibatan |
 | **Makna Umum** | Saya (sebagai subjek) | Milik saya / Tindakan oleh saya | Milik saya / tentang saya |
 | **Fungsi** | Subjek utama | Pembentuk verba aktif dan kepemilikan | Kepemilikan intensif atau emosional |
-| **Contoh** | *Aku [malé](./Male.md) n[ume](./Ume.md)n [ume](./Ume.md)* = Saya akan mengerjakan ladang | *K'[osah](./Osah.md)* = Saya memberi; *[umah](./Umah.md)ku* = rumah saya | *[Nòng](./Nong.md) [kōrō](./Koro.md)ngku [ara](./Ara.md) sěpuluh* = Saya punya sepuluh kerbau |
+| **Contoh** | *Aku [malé](./Male.md) n[ume](./Ume.md)n [ume](./Ume.md)* = Saya akan mengerjakan ladang | *K'[osah](./Osah.md)* = Saya memberi; *[umah](./Umah.md)ku* = rumah saya | *[Nòng](./Nong.md) [kōrō](./Koro.md)ngku [ara](./Ara.md) [sěpuluh](./Sepuluh.md)* = Saya punya sepuluh kerbau |
 | **Sinonim** | ku, nòng | – | aku, kĕn nòng |
 | **Variasi Fonologis** | – | k’ sebelum vokal | nènòng, kĕn nòng |
 | **Nuansa Budaya** | Netral dan universal | Formal dalam struktur kalimat | Lebih personal, tradisional, atau dialektal |
