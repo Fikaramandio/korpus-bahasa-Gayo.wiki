@@ -12,3 +12,9 @@
  
 - ***[Ini](./Ini#ini) [ròm](./Rom#ròm) [pĕn](./Pe#e)-akuten-[ku](./Ku#b-sebagai-akhiran-suffix) [ari](./Ari#1) [wan](./Was#1) [kěben](./Keben#kĕben) [manè](./Mane#1)*** → Ini adalah padi yang saya ambil dari lumbung kemarin.  
  
+ ---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (10)
+
+---

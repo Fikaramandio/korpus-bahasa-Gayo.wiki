@@ -13,10 +13,17 @@
 **Contoh Penggunaan:**  
 - ***[Musèmpur](./Sempur#sempur) alak-[ku](./Ku#2)*** → bercucuran keringat ku"  
 - ***[Kuderet](./Deret#kuderet) alak-alak [kuning](./Kuning#kuning)-[ku](./Ku#2)*** → Saya berkeringat sangat banyak (keringat kuning). : 
-_kata ***"kuderet"*** adalah satu kata, *"ku"* bukan awalan_ 
+_kata ***"[Kuderet](./Deret#kuderet)"*** adalah satu kata, *"ku"* bukan awalan_ 
  
  - ***[Sěger malak](./Ger#sĕger)*** → Sekali berkeringat, biasanya digunakan untuk menyatakan tanggung, seperti melanjutkan perjalanan, melanjutkan pekerjaan
  
 
 **Catatan Tambahan:**  
-- Frasa *alak-alak kuning* adalah ekspresi budaya lokal yang menunjukkan kondisi fisik ekstrem, sering digunakan untuk menggambarkan situasi di mana seseorang bekerja keras atau berada dalam kondisi cuaca panas yang luar biasa.  
+- Frasa *alak-alak [kuning](./Kuning.md)* adalah ekspresi budaya lokal yang menunjukkan kondisi fisik ekstrem, sering digunakan untuk menggambarkan situasi di mana seseorang bekerja keras atau berada dalam kondisi cuaca panas yang luar biasa.  
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (10)
+
+---

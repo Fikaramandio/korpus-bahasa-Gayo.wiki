@@ -329,8 +329,8 @@
 <ul></ul><li><a href="Gacip">Gacip</a></li></ul>
 <ul></ul><li><a href="Gah">Gah</a></li></ul>
 <ul></ul><li><a href="Gajah">Gajah</a></li></ul>
-<ul></ul><li><a href="Gandil">Gadil</a></li></ul>
-<ul></ul><li><a href="Ganjil">Gajil</a></li></ul>
+<ul></ul><li><a href="Gandil">Gandil</a></li></ul>
+<ul></ul><li><a href="Ganjil">Ganjil</a></li></ul>
 <ul></ul><li><a href="Gasal">Gasal</a></li></ul>
 <ul></ul><li><a href="Gasing">Gasing</a></li></ul>
 <ul></ul><li><a href="Gati">Gati</a></li></ul>
@@ -624,6 +624,7 @@
 <ul></ul><li><a href="Mah">Mah</a></li></ul>
 <ul></ul><li><a href="Majelis">Majelis</a></li></ul>
 <ul></ul><li><a href="Maji">Maji</a></li></ul>
+<ul></ul><li><a href="Maju">Maju</a></li></ul>
 <ul></ul><li><a href="Male">Male</a></li></ul>
 <ul></ul><li><a href="Malekat">Malekat</a></li></ul>
 <ul></ul><li><a href="Mana">Mana</a></li></ul>
@@ -649,6 +650,7 @@
 <ul></ul><li><a href="Matan">Matan</a></li></ul>
 <ul></ul><li><a href="Matayar">Matayar</a></li></ul>
 <ul></ul><li><a href="Mayak">Mayak</a></li></ul>
+<ul></ul><li><a href="Mayo">Mayo</a></li></ul>
 <ul></ul><li><a href="Mbacang">Mbacang</a></li></ul>
 <ul></ul><li><a href="Mbah">Mbah</a></li></ul>
 <ul></ul><li><a href="Mbeh">Mbeh</a></li></ul>
@@ -724,6 +726,7 @@
 <ul></ul><li><a href="Nayo">Nayo</a></li></ul>
 <ul></ul><li><a href="Ncara">Ncara</a></li></ul>
 <ul></ul><li><a href="Ncu">Ncu</a></li></ul>
+<ul></ul><li><a href="Ndue">Ndue</a></li></ul>
 <ul></ul><li><a href="Ne">Ne</a></li></ul>
 <ul></ul><li><a href="Nejer">Nejer</a></li></ul>
 <ul></ul><li><a href="Negeri">Negeri</a></li></ul>
@@ -981,6 +984,8 @@
 <ul></ul><li><a href="S">S</a></li></ul>
 <ul></ul><li><a href="Sa">Sa</a></li></ul>
 <ul></ul><li><a href="Sabe">Sabe</a></li></ul>
+<ul></ul><li><a href="Sabi">Sabi</a></li></ul>
+<ul></ul><li><a href="Sabil">Sabil</a></li></ul>
 <ul></ul><li><a href="Sadue">Sadue</a></li></ul>
 <ul></ul><li><a href="Sagi">Sagi</a></li></ul>
 <ul></ul><li><a href="sakiren">sakiren</a></li></ul>
@@ -993,6 +998,7 @@
 <ul></ul><li><a href="sara">sara</a></li></ul>
 <ul></ul><li><a href="sarahkata">sarahkata</a></li></ul>
 <ul></ul><li><a href="sarang">sarang</a></li></ul>
+<ul></ul><li><a href="sari">sari</a></li></ul>
 <ul></ul><li><a href="sarung">sarung</a></li></ul>
 <ul></ul><li><a href="saudere">saudere</a></li></ul>
 <ul></ul><li><a href="saut">saut</a></li></ul>
@@ -1213,7 +1219,7 @@
 <ul></ul><li><a href="Ungak">Ungak</a></li></ul>
 <ul></ul><li><a href="Unggel">Unggel</a></li></ul>
 <ul></ul><li><a href="Ungger">Ungger</a></li></ul>
-<ul></ul><li><a href="Ungus">Ungus</a></li></ul>
+<ul></ul><li><a href="Unggus">Unggus</a></li></ul>
 <ul></ul><li><a href="Ungi">Ungi</a></li></ul>
 <ul></ul><li><a href="Ungke">Ungke</a></li></ul>
 <ul></ul><li><a href="Unjuk">Unjuk</a></li></ul>

@@ -36,3 +36,9 @@
 - Digunakan untuk menyebut dunia atau alam semesta dalam konteks kosmologi atau penciptaan.  
 - Dalam penggunaan kiasan, kata ini dapat merujuk pada pusat atau inti dari suatu hal, seperti pusar dalam tubuh manusia.  
 
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (10)
+
+---
