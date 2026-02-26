@@ -12,16 +12,16 @@ atau [KUCAK](./Kucak#kucak)
 
 **Contoh Kalimat**
 
--  **_Anak kucak** : anak kecil/usia muda.
+-  ***Anak kucak*** : anak kecil/usia muda.
 
-- **_Anaké si kucak** : anaknya yang paling muda.
+- ***Anaké si kucak*** : anaknya yang paling muda.
 
 - **_Umah kucak_** : rumah kecil (*misalnya hanya terdiri dari dua ruangan*).
 
 - **_Kucaki (ngucaki)_** dikecilkan  
     - ***ikucakie ulu n luju*** : ia memperkecil gagang pisau dengan cara mengikis/memotong sisinya.
 
-- **_Ikucakné dòlòté** : ia mengurangi dosis candunya.
+- ***Ikucakné dòlòté*** : ia mengurangi dosis candunya.
 
 - **_Ikucakné umahé_** : ia membuat rumahnya lebih kecil (mengurangi jumlah ruangan atau luas bangunan).
 

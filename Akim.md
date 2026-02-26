@@ -12,4 +12,11 @@
 
 **Catatan Tambahan**:  
 - _Akim_ merupakan bentuk alternatif dari kata _[hakim](./Hakim#hakim)_, dengan makna dan fungsi yang sama sebagai jabatan adat-agama.  
-- Termasuk dalam struktur otoritas tradisional Gayo yang disebut _[dewal](./Dewal.md) [mpat](./Mpat.md) [sagi](./Sagi.md)_, yaitu empat lembaga kekuasaan utama: _[reje](./Reje.md)_, _[imem](./Imem.md)_, _[tue](./Tue.md)_, dan _saudere'_.  
+- Termasuk dalam struktur otoritas tradisional Gayo yang disebut _[dewal](./Dewal.md) [mpat](./Mpat.md) [sagi](./Sagi.md)_, yaitu empat lembaga kekuasaan utama: _[reje](./Reje.md)_, _[imem](./Imem.md)_, _[tue](./Tue.md)_, dan _[saudere](./Saudere.md)'_.
+
+---
+
+>Sumber :
+>1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (9)
+
+---

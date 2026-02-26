@@ -18,15 +18,15 @@
 |---------------------------|------------|
 | ***[Těr](./Ter#1)aku [pědih](./Pedih#1)*** | Orang yang sangat dekat dengan saya (kerabat) |
 | ***[Ini](./Ini#ini) ni aku*** atau ***naku, [òya](./Oya#òya) [ni](./Ini#ini)-ng[kam](./Kam#kam)*** | Ini adalah milik saya, Itu punyamu |
-| ***Aku nakudné utang n abangku*** | Saya menanggung hutang kakak saya |
-| ***[Nahma](./Nahma#nahma) tĕraku*** | Gelar (kewibawaan) yang diklaim oleh seseorang |
+| ***Aku nakudné utang [n](./n#3) [abang](./Abang.md)[ku](./ku#2)*** | Saya menanggung hutang kakak saya |
+| ***[Nahma tĕraku](./Nahma#nahma)*** | Gelar (kewibawaan) yang diklaim oleh seseorang |
 | ***Bĕrsiakōn*** | Saling mengklaim (misalnya tanah, kerbau) |
-| ***[blō](./Blo#blo) [tĕr](./Ter#2)_[ayò](./Ayo#ayo)__n aku [ku](./Ku#1) [wan](./Was#1) [bungkus](./Bungkus#bungkus) mu*** | Saya secara tidak sengaja memasukkan sirih saya ke dalam wadah sirihmu |
-| ***[luju](./Luju#luju) [ini](./Ini#ini) [gere](./Gere#gere) [tĕr](./Ter#2)[ayò](./Ayo#ayo)n aku ku [wan](./Was#1) [sarung](./Sarung#sa-rung)é*** | Saya tidak bisa memasukkan pisau ini ke dalam sarungnya |
-| ***Nge bĕrayò ku wan kampung ini bĕsilō musuhè*** | Musuh telah masuk ke desa dan tidak mau keluar lagi |
-| ***Mayò ku wan weih, ku wan umah*** | Masuk ke air, ke rumah |
+| ***[blō](./Blo#blo) [tĕr](./Ter#2)[ayò](./Ayo#ayo)[n](./n#3) aku [ku](./Ku#1) [wan](./Was#1) [bungkus](./Bungkus#bungkus) [mu](./Mu.md)*** | Saya secara tidak sengaja memasukkan sirih saya ke dalam wadah sirihmu |
+| ***[luju](./Luju#luju) [ini](./Ini#ini) [gere](./Gere#gere) [tĕr](./Ter#2)[ayò](./Ayo#ayo)[n](./n#3) aku [ku](./ku#1) wan [sarung](./Sarung#sa-rung)é*** | Saya tidak bisa memasukkan pisau ini ke dalam sarungnya |
+| ***[Nge](./Nge.md) [bĕr](./ber#bĕr-)[ayò](./Ayo.md) [ku](./ku#1) wan kampung [ini](./Ini.md) [bĕsilō](./Besilo.md) musuhè*** | Musuh telah masuk ke desa dan tidak mau keluar lagi |
+| ***Mayò ku wan [weih](./Weih.md), [ku](./ku#1) wan [umah](./Umah.md)*** | Masuk ke air, ke rumah |
 | ***Payò-ayò buet n pòng*** | Ikut campur urusan orang lain, selalu ingin ikut bekerja |
-| ***Pĕrayò pĕdih kōrōmu ku wan ròm sabi*** | Kerbau Anda suka masuk ke sawah karena sudah ketagihan |
+| ***Pĕrayò [pĕdih](./Pedih.md) [kōrō](./Koro.md)[mu](./Mu.md) [ku](./ku#1) wan [ròm](./Rom.md) sabi*** | Kerbau Anda suka masuk ke sawah karena sudah ketagihan |
 | ***Ini ròm pĕnayònku manè*** | Ini adalah padi yang saya angin-anginkan kemarin |
 
 **Catatan**:  
