@@ -13,25 +13,26 @@
 **Contoh Penggunaan**
 
 **1. Terhalang Secara Fisik**
-- ***[Aku](./Aku.md) alap [i](./i#2)[bōh](./boh#1) kayu***:  
+- ***[Aku](./Aku.md) alap [i](./i#2)[bōh](./boh#1) [kayu](./Kayu.md)***:  
   “Aku tidak terlihat karena terhalang pohon (yang berada di antara aku dan orang lain).”  
-- ***Alap [Aku](./Aku.md) [i](./i#2)[bōh](./boh#1) [jĕma](./Jema.md) [dĕlé](./Dele.md). [Gere](./Gere.md) [ku](./Ku.md)èngòn [guru](./Guru.md)-didòng***:  
+
+- ***Alap [Aku](./Aku.md) [i](./i#2)[bōh](./boh#1) [jĕma](./Jema.md) [dĕlé](./Dele.md). [Gere](./Gere.md) [ku](./Ku.md)[èngòn](./Engon.md) [guru](./Guru.md)-[didòng](./Didong.md)***:  
   “Aku tak bisa melihat *guru-didòng* karena orang-orang di depanku menghalangi pandangan.”
 
 **2. Verba Turunan: _Alapi_ / _Nalapi_**
-- ***[Ulen](./Ulen.md) [i](./i#2)alap[i](./i#3) mbōn***:  
+- ***[Ulen](./Ulen.md) [i](./i#2)alap[i](./i#3) [mbun](./Mbun.md)***:  
   “Bulan tertutup awan (tersembunyi dari pandangan).”  
-- ***[i](./i#2)alapi[kō](./Ko.md) pé [aku](./Aku.md) [malé](./Male.md) [ku](./ku#1) [weih](./Weih.md)***:  
+- ***[i](./i#2)alapi[kō](./Ko.md) [pé](./pe#pé) [aku](./Aku.md) [malé](./Male.md) [ku](./ku#1) [weih](./Weih.md)***:  
   “Berdirilah sebentar di depanku—aku ingin buang air kecil.”  
   → Permintaan sopan agar seseorang menjadi **penghalang visual** saat melakukan kebutuhan pribadi.
 
 **3. Konteks Ritual & Etika Sosial**
-- ***[Si](./si#2) bĕbĕru nalap[né](./ne#nĕ--prefiks) [bei](./Bei.md) [tĕngah](./Tengah.md) [niri](./Niri.md)***:  
-  “Gadis-gadis menutupi mempelai pria saat ia mandi (dengan kain atau tikar yang direntangkan di depannya) agar **mertuanya tidak melihatnya**—karena ia merasa malu (*kĕmèl*) di hadapan mertua.”  
+- ***[Si](./si#2) [bĕbĕru](./Beberu.md) nalap[né](./ne#nĕ--prefiks) [bei](./Bei.md) [tĕngah](./Tengah.md) [niri](./Niri.md)***:  
+  “Gadis-gadis menutupi mempelai pria saat ia mandi (dengan kain atau tikar yang direntangkan di depannya) agar **mertuanya tidak melihatnya**—karena ia merasa malu (*[kĕmèl](./Kemel.md)*) di hadapan mertua.”  
   → Menunjukkan bahwa **melihat tubuh mempelai pria oleh mertua dianggap melanggar batas etika**.
 
 **4. Metafora Sosial: Menutup Perkara**
-- ***[I](./i#2)[ósah](./Osah.md)[é](./e#é) [pèng](./Peng#1) [ku](./ku#1) [reje](./Reje.md) kĕn [pén](./Pe.md)alap***:  
+- ***[I](./i#2)[ósah](./Osah.md)[é](./e#é) [pèng](./Peng#1) [ku](./ku#1) [reje](./Reje.md) [kĕn](./ken#ken-1) [pén](./Pe.md)alap***:  
   “Ia memberi uang kepada *reje* untuk ‘menutup’ perkara.”  
   → Di sini, *pénalap* berarti **menyembunyikan atau mengubur masalah**, bukan menyelesaikannya secara adil—mengisyaratkan praktik **penyelesaian informal melalui suap**.
 

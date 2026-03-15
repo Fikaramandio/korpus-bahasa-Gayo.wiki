@@ -176,7 +176,7 @@ Partikel ***pé*** mencerminkan integrasi antara fungsi linguistik dan nilai-nil
 Lihat juga: ***kějep*** (untuk referensi lebih lanjut tentang adverbia pelunak), ***sanah*** (untuk referensi tentang ketiadaan atau kehampaan).
 
 
-### **Tabel Ringkasan**
+**Tabel Ringkasan**
 
 | **Kategori** | **Prefiks**         | **Fungsi Utama**                           | **Makna Umum**                                                                                     | **Contoh**                                                                                   |
 |--------------|---------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
@@ -190,7 +190,7 @@ Lihat juga: ***kějep*** (untuk referensi lebih lanjut tentang adverbia pelunak)
 
 ---
 
-### **A**
+**A**
 
 **1. Definisi dan Karakteristik**
 Prefiks *Pě-* atau *Pu-* (**tidak pernah** *Pěr-*) digunakan untuk membentuk **kata sifat keadaan (*toestandswoorden*)** atau **partisip (*deelwoorden*)**. Kata-kata ini memiliki makna yang menunjukkan **keadaan terus-menerus**, **berkelanjutan**, atau **sudah lama berlangsung** sesuai dengan kondisi yang diungkapkan oleh kata dasar.
@@ -224,7 +224,7 @@ Kata-kata yang dibentuk dengan *Pě-* atau *Pu-* menunjukkan:
 
 ---
 
-### **B**
+ **B**
 
 **1. Definisi dan Karakteristik**
 Prefiks *Pě-* atau *Pu-* yang digabungkan dengan **pengulangan kata dasar** digunakan untuk membentuk **frequentatif**, yaitu kata-kata yang menunjukkan tindakan berulang, terus-menerus, atau dilakukan secara intensif.
@@ -260,7 +260,7 @@ Kata-kata yang dibentuk dengan pola ini memiliki makna:
 
 ---
 
-### **C**
+**C**
 
 **1. Definisi dan Karakteristik**
 Prefiks *Pě-* atau *Pu-* digunakan untuk membentuk **kata kerja transitif**, yaitu kata kerja yang memerlukan objek langsung. Kata-kata ini sering kali menunjukkan tindakan yang dilakukan secara **terus-menerus**, **berkelanjutan**, atau **sudah lama berlangsung** terhadap suatu objek.
@@ -294,7 +294,7 @@ Kata-kata yang dibentuk dengan *Pě-* atau *Pu-* memiliki makna:
 
 ---
 
-### **D**
+**D**
 
 **1. Definisi dan Karakteristik**
 Prefiks *Pěr-*, *Pě-*, atau *Pu-* digunakan untuk membentuk **kata sifat** dengan makna intensitas tinggi, superlatif, atau komparatif. Kata-kata ini sering kali menunjukkan sifat yang sangat menonjol, keahlian tertentu, atau kondisi ekstrem dari kata dasar.
@@ -354,9 +354,9 @@ Selain membentuk kata sifat dengan intensitas tinggi, prefiks ini juga dapat dig
 
 ---
 
-### **E**
+**E**
 
-### **1. Definisi dan Karakteristik**
+ **1. Definisi dan Karakteristik**
 Prefiks *Pě-* (dan jarang *Pěr-*) digunakan untuk membentuk **nomina actionis**, yaitu kata benda (*substantief*) yang menunjukkan:
 - **Tindakan atau keadaan itu sendiri**,
 - **Alat atau sarana** yang digunakan untuk melakukan tindakan tersebut,
@@ -364,14 +364,14 @@ Prefiks *Pě-* (dan jarang *Pěr-*) digunakan untuk membentuk **nomina actionis*
 
 Nasalasi hampir tidak pernah muncul setelah *Pě-*, meskipun ada beberapa pengecualian. Dalam beberapa kasus, bentuk ini dapat bergantian dengan *Pě-en* (lihat subkategori *g*).
 
-### **2. Makna Umum**
+**2. Makna Umum**
 Kata-kata yang dibentuk dengan *Pě-* memiliki makna:
 - **Tindakan atau keadaan itu sendiri:** Menunjukkan aktivitas atau kondisi yang disebutkan oleh kata dasar.
 - **Alat atau sarana:** Menunjukkan alat, instrumen, atau cara yang digunakan untuk melakukan tindakan tersebut.
 - **Pelaku:** Menunjukkan orang yang melakukan tindakan tertentu sebagai pekerjaannya.
 
 
-### **3. Contoh**
+**3. Contoh**
 
 | **Kata**                  | **Arti**                                      | **Deskripsi**                                                                                   |
 |---------------------------|-----------------------------------------------|-------------------------------------------------------------------------------------------------|
@@ -390,14 +390,14 @@ Kata-kata yang dibentuk dengan *Pě-* memiliki makna:
 
 
 
-#### **4 Fungsi Gramatikal**
+ **4 Fungsi Gramatikal**
 - **Nomina Actionis:**  
   Kata-kata ini berfungsi sebagai kata benda yang menunjukkan tindakan, alat, atau pelaku. Misalnya, *pěnggues* adalah alat untuk memukul, sementara *pěnayo* adalah pelaku yang memasukan misalnya padi.
 
 - **Hubungan dengan Konteks Budaya:**  
   Beberapa kata seperti *pěngangku* (penjamin) dan *pěnéwé* (penjaga) mencerminkan nilai-nilai sosial dalam masyarakat, seperti tanggung jawab dan peran individu dalam komunitas.
 
-#### **B. Makna Budaya**
+**B. Makna Budaya**
 - **Nilai Spesifik dalam Kosakata:**  
   Kata-kata seperti *pěnawar* (pendingin) dan *pěněrang* (cara menjelaskan) mencerminkan praktik budaya atau teknologi lokal yang digunakan untuk mencapai tujuan tertentu.
 
@@ -406,9 +406,9 @@ Kata-kata yang dibentuk dengan *Pě-* memiliki makna:
 
 ---
 
-### **F**
+ **F**
 
-### **1. Definisi dan Karakteristik**
+**1. Definisi dan Karakteristik**
 Prefiks *Pě-* (dan jarang *Pěr-*) digunakan untuk membentuk **kata kerja transitif**, yaitu kata kerja yang memerlukan objek langsung. Kata-kata ini sering kali memiliki makna:
 - **Kausatif:** Menyebabkan sesuatu terjadi pada objek.
 - **Faktitif:** Melakukan tindakan untuk mencapai tujuan tertentu.
@@ -416,7 +416,7 @@ Prefiks *Pě-* (dan jarang *Pěr-*) digunakan untuk membentuk **kata kerja trans
 
 Dalam beberapa kasus, sufiks tambahan seperti *-i* atau *-en* dapat digunakan untuk memperkuat makna. Nasalasi jarang terjadi, tetapi ada beberapa pengecualian.
 
-### **2. Makna Umum**
+**2. Makna Umum**
 Kata-kata yang dibentuk dengan *Pě-* memiliki makna:
 - **Kausatif:** Menyebabkan sesuatu terjadi pada objek. Contoh: *pěkěmèl* ("membuat malu").
 - **Faktitif:** Melakukan tindakan untuk menciptakan hasil tertentu. Contoh: *pě(r)kotèk* ("mengotorkan - misal nama seseorang").
@@ -424,7 +424,7 @@ Kata-kata yang dibentuk dengan *Pě-* memiliki makna:
 
 Beberapa kata kerja yang dibentuk dengan *Pě-* memiliki makna yang praktis tidak berbeda dengan kata kerja yang menggunakan sufiks *-en*.
 
-### **3. Contoh**
+**3. Contoh**
 
 | **Kata**                      | **Arti**                                      | **Deskripsi**                                                                                   |
 |--------------------------------|-----------------------------------------------|-------------------------------------------------------------------------------------------------|
@@ -435,7 +435,7 @@ Beberapa kata kerja yang dibentuk dengan *Pě-* memiliki makna yang praktis tida
 | *Pěsangkan / Pěnyangkan (= sangkan)* | "Menculik, membawa lari."                   | Menunjukkan tindakan membawa seseorang atau sesuatu dengan cara melarikan diri.                 |
 | *Pěkěkarón / Pěngěngaron*     | "Terus-menerus membuat keributan" | Menggambarkan tindakan yang dilakukan dengan intensitas tinggi atau berulang.                 |
 
-#### **4. Fungsi Gramatikal**
+**4. Fungsi Gramatikal**
 - **Kata Kerja Transitif:**  
   Kata-kata ini memerlukan objek langsung karena tindakan tersebut dilakukan terhadap sesuatu atau seseorang. Misalnya, *pěkěmèl* memiliki objek "seseorang" yang menjadi malu.
 
@@ -450,10 +450,10 @@ Beberapa kata kerja yang dibentuk dengan *Pě-* memiliki makna yang praktis tida
 
 ---
 
-### **G**
+**G**
 
 
-### **1. Definisi dan Karakteristik**
+**1. Definisi dan Karakteristik**
 Prefiks *Pě-* (atau jarang *Pěr-*) yang diikuti oleh sufiks *-en* digunakan untuk membentuk **kata benda** dalam bahasa Gayo. Kata-kata ini memiliki makna yang beragam, termasuk:
 - **Objek atau hasil dari tindakan** yang disebutkan oleh kata dasar,
 - **Tempat di mana tindakan dilakukan** atau tempat di mana sekelompok objek terkait dengan tindakan tersebut,
@@ -462,14 +462,14 @@ Prefiks *Pě-* (atau jarang *Pěr-*) yang diikuti oleh sufiks *-en* digunakan un
 Nasalasi dapat muncul, tetapi tidak selalu wajib. Dalam beberapa kasus, bentuk tanpa sufiks *-en* memiliki makna serupa dengan bentuk yang menggunakan sufiks *-en*.
 
 
-### **2. Makna Umum**
+**2. Makna Umum**
 Kata-kata yang dibentuk dengan *Pě-* memiliki makna:
 - **Objek atau hasil:** Menunjukkan sesuatu yang menjadi target tindakan tertentu atau hasil dari tindakan tersebut.
 - **Tempat:** Menunjukkan lokasi atau tempat di mana tindakan tertentu biasanya dilakukan.
 - **Konsep abstrak:** Mengacu pada konsep abstrak yang terkait dengan tindakan atau keadaan tertentu.
 
 
-### **3. Contoh**
+**3. Contoh**
 
 | **Kata**                  | **Arti**                                      | **Deskripsi**                                                                                   |
 |---------------------------|-----------------------------------------------|-------------------------------------------------------------------------------------------------|
@@ -485,11 +485,11 @@ Kata-kata yang dibentuk dengan *Pě-* memiliki makna:
 | *Pěndepeten*             | "Pendapat atau penilaian."                   | Menunjukkan konsep abstrak yang terkait dengan tindakan menilai.                               |
 | *Pěruntungen*             | "Nasib atau takdir."                         | Mengacu pada konsep abstrak yang terkait dengan keadaan hidup seseorang.                       |
 
-#### **4. Fungsi Gramatikal**
+**4. Fungsi Gramatikal**
 - **Kata Benda (*Substantieven*):**  
   Kata-kata ini berfungsi sebagai alat derivasi untuk membentuk kata benda yang menunjukkan objek, hasil, tempat, atau konsep abstrak terkait tindakan atau keadaan.
 
-#### **B. Makna Budaya**
+**B. Makna Budaya**
 - **Nilai Spesifik dalam Kosakata:**  
   Kata-kata seperti *pěrutangen* (kreditur) dan *pěridon* (debitur) mencerminkan sistem keuangan tradisional dalam masyarakat.
 ---
