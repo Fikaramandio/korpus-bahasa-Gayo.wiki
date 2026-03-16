@@ -11,7 +11,7 @@
 - Sebagai interjeksi, kata ini digunakan untuk mengekspresikan emosi kuat seperti kekaguman, ketakjuban, atau keheranan terhadap sesuatu.  
 
 **Contoh Penggunaan:**  
-1. ***Allah sara we*** → Hanya ada satu Tuhan, yaitu Allah.  
+1. ***Allah [sara](./Sara.md) [we](./we#2)*** → Hanya ada satu Tuhan, yaitu Allah.  
 
 2. ***Galak n até ninee kĕn anaké, Allah!*** → Betapa besar kasih sayang seorang ibu kepada anaknya, ya Allah!  
  

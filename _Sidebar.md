@@ -179,6 +179,7 @@
 <ul></ul><li><a href="Biak">Biak</a></li></ul>
 <ul></ul><li><a href="Bilik">Bilik</a></li></ul>
 <ul></ul><li><a href="Bimer">Bimer</a></li></ul>
+<ul></ul><li><a href="Bines">Bines</a></li></ul>
 <ul></ul><li><a href="Birah">Birah</a></li></ul>
 <ul></ul><li><a href="Bla">Bla</a></li></ul>
 <ul></ul><li><a href="Blah">Blah</a></li></ul>
@@ -433,6 +434,7 @@
 <ul></ul><li><a href="Jakat">Jakat</a></li></ul>
 <ul></ul><li><a href="Jalu">Jalu</a></li></ul>
 <ul></ul><li><a href="Jambur">Jambur</a></li></ul>
+<ul></ul><li><a href="Jangkang">Jangkang</a></li></ul>
 <ul></ul><li><a href="Jantar">Jantar</a></li></ul>
 <ul></ul><li><a href="Jarang">Jarang</a></li></ul>
 <ul></ul><li><a href="Jari">Jari</a></li></ul>
@@ -933,6 +935,7 @@
 <ul></ul><li><a href="Randal">Randal</a></li></ul> 
 <ul></ul><li><a href="Rangas">Rangas</a></li></ul> 
 <ul></ul><li><a href="Ranjo">Ranjo</a></li></ul> 
+<ul></ul><li><a href="Rantol">Rantol</a></li></ul> 
 <ul></ul><li><a href="Rapat">Rapat</a></li></ul> 
 <ul></ul><li><a href="Rapit">Rapit</a></li></ul> 
 <ul></ul><li><a href="Rapuh">Rapuh</a></li></ul> 
@@ -1036,6 +1039,7 @@
 <ul></ul><li><a href="selalu">selalu</a></li></ul>
 <ul></ul><li><a href="selambo">selambo</a></li></ul>
 <ul></ul><li><a href="Selap">Selap</a></li></ul>
+<ul></ul><li><a href="Selput">Selput</a></li></ul>
 <ul></ul><li><a href="seluk">seluk</a></li></ul>
 <ul></ul><li><a href="semangat">semangat</a></li></ul>
 <ul></ul><li><a href="Selang">Selang</a></li></ul>
@@ -1080,6 +1084,7 @@
 <ul></ul><li><a href="Sihen">Sihen</a></li></ul>
 <ul></ul><li><a href="Simben">Simben</a></li></ul>
 <ul></ul><li><a href="Sinding">Sinding</a></li></ul>
+<ul></ul><li><a href="Singket">Singket</a></li></ul>
 <ul></ul><li><a href="Sinte">Sinte</a></li></ul>
 <ul></ul><li><a href="Sipet">Sipet</a></li></ul>
 <ul></ul><li><a href="Siput">Siput</a></li></ul>

@@ -1,5 +1,7 @@
 ## Timbang
  
+> dalam pengucapan akan terdengar ***Timang*** dengan bunyi huruf "b" yang samar atau sama sekali tidak terdengar
+
 **Salabisasi**: *tim-bang*  
 **Kelas Kata**: Adjektiva, Verba  
 

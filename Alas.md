@@ -58,3 +58,10 @@
 - **_Aku malé blōh ku Alas nanggō lue_** : saya pergi ke Alas untuk membeli madu.
 
 - **_Urang Alas_** : penduduk daerah Alas.
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (13)
+
+---
