@@ -26,21 +26,19 @@ kata ini bersifat **sekunder atau arkaik**, dan penggunaan utamanya dalam kontek
 
 **Persamaan dan Perbedaan** antara kata-kata **[tĕngah](./Tengah.md)**, **[pĕrngah](./Perngah.md)**, **[ngĕngah](./Ngengah.md)**, dan **[ngah](./Ngah.md)** dalam bahasa Gayo, berdasarkan data leksikal
 
-### **[tĕngah](./Tengah.md)**, **[pĕrngah](./Perngah.md)**, **[ngĕngah](./Ngengah.md)**, dan **[ngah](./Ngah.md)**, 
+**[tĕngah](./Tengah.md)**, **[pĕrngah](./Perngah.md)**, **[ngĕngah](./Ngengah.md)**, dan **[ngah](./Ngah.md)**, 
 
 | Kata | Persamaan |
 |------|-----------|
 | **[pĕrngah](./Perngah.md)**, **[ngĕngah](./Ngengah.md)**, **[ngah](./Ngah.md)** | Ketiganya memiliki **makna dasar terkait “keterbukaan”** — baik secara fisik (mulut, pintu, wadah) maupun metaforis (terkejut, lupa menutup). Sumber Belanda secara eksplisit menyatakan: *“[ngah](./Ngah.md) = [ngĕngah](./Ngengah.md) = [pĕrngah](./Perngah.md)”*. |
 | **[tĕngah](./Tengah.md)** vs **[ngah](./Ngah.md)** | Dalam satu catatan khusus, *ngah* disebut dapat dibandingkan dengan *[tĕngah](./Tengah.md)*, tetapi **hanya dalam konteks frasa kekerabatan** (misalnya *abang ngah* ↔ *abang lah*), bukan dalam makna “setengah” atau “sedang”. Jadi persamaan ini **sangat terbatas dan kontekstual**. |
 
-> ⚠️ **Catatan penting**:  
+> **Catatan penting**:  
 > - *[tĕngah](./Tengah.md)* **tidak berarti “terbuka”**.  
 > - *[pĕrngah](./Perngah.md)/[ngĕngah](./Ngengah.md)/ngah* **tidak berarti “setengah” atau “sedang”**.  
 > Maka, **tidak ada tumpang tindih semantis utama** antara *[tĕngah](./Tengah.md)* dan ketiga kata lainnya — kecuali dalam satu fungsi gramatikal sempit (*[ngah](./Ngah.md)* dalam kekerabatan).
 
----
-
-### **Perbedaan Makna dan Fungsi**
+**Perbedaan Makna dan Fungsi**
 
 | Kata | Makna Utama | Kelas Kata | Konteks Penggunaan | Catatan Khusus |
 |------|-------------|-----------|---------------------|----------------|
@@ -51,18 +49,18 @@ kata ini bersifat **sekunder atau arkaik**, dan penggunaan utamanya dalam kontek
 
 ---
 
-### **3. Ringkasan Perbandingan**
+**3. Ringkasan Perbandingan**
 
 | Aspek | **[tĕngah](./Tengah.md)** | **[pĕrngah](./Perngah.md)** | **[ngĕngah](./Ngengah.md)** | **[ngah](./Ngah.md)** |
 |------|------------|-------------|-------------|--------|
 | **Makna inti** | Waktu / kuantitas | Tindakan membuka | Keadaan terbuka | Kekerabatan (utama) / terbuka (sekunder) |
 | **Domain semantis** | Temporal-numerik | Fisik & afektif | Fisik & kondisional | Sosial-relasional |
-| **Apakah sinonim?** | ❌ Tidak dengan yang lain | ✅ Sinonim parsial dengan *ngĕngah* | ✅ Sinonim parsial dengan *[pĕrngah](./Perngah.md)* | ⚠️ Hanya dalam makna sekunder |
+| **Apakah sinonim?** | Tidak dengan yang lain |  Sinonim parsial dengan *ngĕngah* |  Sinonim parsial dengan *[pĕrngah](./Perngah.md)* |  Hanya dalam makna sekunder |
 | **Fungsi utama** | Menyatakan “sedang”, “setengah”, “waktu lalu” | Menggambarkan tindakan membuka atau keterkejutan | Menggambarkan objek yang terbuka terus-menerus | Menandai hubungan saudara kandung |
 
 ---
 
-### Kesimpulan
+Kesimpulan
 
 - **Persamaan nyata hanya antara *[pĕrngah](./Perngah.md)*, *[ngĕngah](./Ngengah.md)*, dan (sekunder) *ngah*** dalam makna “terbuka”.  
 - ***[tĕngah](./Tengah.md)* berada dalam domain semantis yang sama sekali berbeda** (waktu & bilangan).  

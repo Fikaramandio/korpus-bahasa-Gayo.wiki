@@ -1,6 +1,7 @@
 ## UDE
 
 **Salabisasi**: u-de
+
 **Kelas Kata**: Nomina (sebagai bentuk singkatan dari *mude*)
 
 **Makna**:

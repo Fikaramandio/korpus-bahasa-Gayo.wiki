@@ -1,6 +1,7 @@
 ## MUDE
 
 **Salabisasi**: mu-de
+
 **Kelas Kata**: Adjektiva / Nomina (tergantung konteks)
 
 **Makna**:

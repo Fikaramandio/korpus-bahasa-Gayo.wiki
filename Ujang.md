@@ -1,6 +1,7 @@
 ## UJANG
 
 **Salabisasi**: u-jang
+
 **Kelas Kata**: Nomina (sebutan)
 
 **Makna**:

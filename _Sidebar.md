@@ -89,6 +89,7 @@
 <ul></ul><li><a href="Asal">Asal</a></li></ul>
 <ul></ul><li><a href="Asaliah">Asaliah</a></li></ul>
 <ul></ul><li><a href="Asam">Asam</a></li></ul>
+<ul></ul><li><a href="Asu">Asu</a></li></ul>
 <ul></ul><li><a href="Atang">Atang</a></li></ul>
 <ul></ul><li><a href="Atas">Atas</a></li></ul>
 <ul></ul><li><a href="Atawa">Atawa</a></li></ul>
@@ -338,6 +339,7 @@
 <ul></ul><li><a href="Gacip">Gacip</a></li></ul>
 <ul></ul><li><a href="Gah">Gah</a></li></ul>
 <ul></ul><li><a href="Gajah">Gajah</a></li></ul>
+<ul></ul><li><a href="Galak">Galak</a></li></ul>
 <ul></ul><li><a href="Gandil">Gandil</a></li></ul>
 <ul></ul><li><a href="Ganjil">Ganjil</a></li></ul>
 <ul></ul><li><a href="Gasal">Gasal</a></li></ul>
@@ -850,6 +852,8 @@
 <ul></ul><li><a href="Pénge">Pénge</a></li></ul>
 <ul></ul><li><a href="Penimen">Penimen</a></li></ul>
 <ul></ul><li><a href="Penget">Penget</a></li></ul>
+<ul></ul><li><a href="Penggalak">Penggalak</a></li></ul>
+<ul></ul><li><a href="Penggalangan">Penggalangan</a></li></ul>
 <ul></ul><li><a href="Penggele">Penggele</a></li></ul>
 <ul></ul><li><a href="Penggong">Penggong</a></li></ul>
 <ul></ul><li><a href="Pengit">Pengit</a></li></ul>

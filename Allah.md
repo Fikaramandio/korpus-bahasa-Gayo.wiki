@@ -13,7 +13,7 @@
 **Contoh Penggunaan:**  
 1. ***Allah [sara](./Sara.md) [we](./we#2)*** → Hanya ada satu Tuhan, yaitu Allah.  
 
-2. ***Galak n até ninee kĕn anaké, Allah!*** → Betapa besar kasih sayang seorang ibu kepada anaknya, ya Allah!  
+2. ***[Galak](./Galak.md) [n](./n#3) [até](./Ate.md) [n](./n#3)[ine](./Ine.md)[e](./e#2) [kĕn](./ken#ken-1) [anak](./Anak.md)[é](./e#2), Allah!*** → Betapa besar kasih sayang seorang ibu kepada anaknya, ya Allah!  
  
 3. ***Tĕrallah-allah*** → Tanpa sadar mengucapkan "Allah! Allah!" [dalam situasi terkejut atau takjub]
 
@@ -21,3 +21,10 @@
 - Kata *Allah* memiliki dimensi religius yang sangat penting dalam budaya Gayo, yang mayoritas beragama Islam.  
 - Penggunaan sebagai interjeksi sering kali dilakukan secara refleksif dalam situasi emosional yang intens, seperti kekaguman, keheranan, atau bahkan kesedihan.  
 - Gerakan fisik seperti menepuk dada, paha, atau pinggul kanan adalah bagian dari ekspresi budaya yang melengkapi pengucapan kata ini.  
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (10)
+
+---
