@@ -148,6 +148,7 @@
 <ul></ul><li><a href="Belas">Belas</a></li></ul>
 <ul></ul><li><a href="Belang">Belang</a></li></ul>
 <ul></ul><li><a href="Belbuk">Belbuk</a></li></ul>
+<ul></ul><li><a href="Bele">Bele</a></li></ul>
 <ul></ul><li><a href="Belgong">Belgong</a></li></ul>
 <ul></ul><li><a href="Belek">Belek</a></li></ul>
 <ul></ul><li><a href="Beltak">Beltak</a></li></ul>
@@ -839,6 +840,7 @@
 <ul></ul><li><a href="Pancerona">Pancerona</a></li></ul>
 <ul></ul><li><a href="Padi">Padi</a></li></ul>
 <ul></ul><li><a href="Padok">Padok</a></li></ul>
+<ul></ul><li><a href="Paedah">Paedah</a></li></ul>
 <ul></ul><li><a href="Pakat">Pakat</a></li></ul>
 <ul></ul><li><a href="Pamah">Pamah</a></li></ul>
 <ul></ul><li><a href="Pancung">Pancung</a></li></ul>
@@ -865,10 +867,14 @@
 <ul></ul><li><a href="Patok">Patok</a></li></ul>
 <ul></ul><li><a href="Pawang">Pawang</a></li></ul>
 <ul></ul><li><a href="Pe">Pe</a></li></ul>
-<ul></ul><li><a href="Pédang">Pédang</a></li></ul>
+<ul></ul><li><a href="Peapap">Peapap</a></li></ul>
+<ul></ul><li><a href="Pebele">Pebele</a></li></ul>
+<ul></ul><li><a href="Pedah">Pedah</a></li></ul>
+<ul></ul><li><a href="Pedana">Pedana</a></li></ul>
+<ul></ul><li><a href="Pedang">Pedang</a></li></ul>
 <ul></ul><li><a href="Pede">Pede</a></li></ul>
-<ul></ul><li><a href="Pédemun">Pédemun</a></li></ul>
-<ul></ul><li><a href="Pèdèr">Pèdèr</a></li></ul>
+<ul></ul><li><a href="Pedemun">Pedemun</a></li></ul>
+<ul></ul><li><a href="Peder">Peder</a></li></ul>
 <ul></ul><li><a href="pedet">pedet</a></li></ul>
 <ul></ul><li><a href="pedi">pedi</a></li></ul>
 <ul></ul><li><a href="Pedih">Pedih</a></li></ul>
@@ -905,6 +911,7 @@
 <ul></ul><li><a href="Pepor">Pepor</a></li></ul>
 <ul></ul><li><a href="Per">Per</a></li></ul>
 <ul></ul><li><a href="Peragih">Peragih</a></li></ul>
+<ul></ul><li><a href="Perdana">Perdana</a></li></ul>
 <ul></ul><li><a href="Pergayon">Pergayon</a></li></ul>
 <ul></ul><li><a href="Pergayon">Pergayon</a></li></ul>
 <ul></ul><li><a href="Perjak">Perjak</a></li></ul>

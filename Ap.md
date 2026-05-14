@@ -18,9 +18,10 @@
 1. ***Wé maap sabi***: Dia menguap terus-menerus.
 
 2. ***jĕma mĕtunduh pĕap-ap***: Orang yang mengantuk pasti menguap.
+> kata *"mĕtunduh"* saat diucapkan terdengar "mĕtunuh" dengan bunyi huruf "d" yang sangat samar
 
-3. ***bangi ike pĕap-ap, mahat kĕtagén***
-   *Terjemahan*: Seperti seorang pecandu opium yang menguap, ia memiliki keinginan [untuk menghisap kembali].
+
+3. ***bangi ike pĕap-ap, mahat kĕtagén***: Seperti seorang pecandu opium yang menguap, ia ketagihan.
 
 **Catatan Tambahan**: 
 *   **Variasi Bentuk & Turunan Morfologis**: 
@@ -41,29 +42,12 @@
     *   Ini sejalan dengan entri ***wap 1*** yang mencatat fenomena *opium-gebrek* (kekurangan opium) di Tampur, di mana masyarakat "semua menguap" karena tidak memiliki akses terhadap komoditas tersebut.
     *   Dengan demikian, leksem ***ap*** dan variannya tidak hanya mendeskripsikan respons tubuh, tetapi juga merekam dinamika sosial-ekonomi dan kesehatan masyarakat dalam sejarah Gayo.
 
-*   **Pertimbangan Korpus NLP & LLM**: 
-    *   **Disambiguasi dalam Keluarga Leksikal**: ***Ap***, ***ōap***, dan ***wap 1*** memiliki makna inti yang tumpang tindih. Model NLP perlu mengandalkan metadata dialek, konteks kalimat, dan pola afiksasi untuk menentukan preferensi leksikal penutur. Dalam anotasi, sebaiknya dilabeli `lexical_variant_family: yawn_gape` dengan tag `base_form: ap/ōap/wap`.
-    *   **Pola Morfologis Produktif**: Prefiks ***mĕ-/ma-*** dan reduplikasi ***pĕap-ap*** menunjukkan produktivitas afiksasi Gayo untuk verba fisiologis. Dalam parsing, pola ini perlu dikenali sebagai `physiological_verb_active` dan `intensive_reduplication`.
-    *   **Metadata Konteks Historis**: Contoh yang merujuk pada ***opium*** dan ***kĕtagén*** (kebutuhan/keinginan) harus dianotasi dengan tag `historical_context: opium_consumption`, `semantic_extension: physiological_to_addiction_metaphor`.
-    *   **Terjemahan Mesin**: 
-        - ***ap / mĕap / maap***: "to yawn", "to gape", "to open one's mouth wide".
-        - ***pĕap-ap***: "yawning repeatedly", "gaping continuously".
-        - Dalam konteks ***mahat kĕtagén***: terjemahan dapat diperkaya dengan nuansa: "yawning from opium craving", "gaping due to withdrawal".
-    *   Metadata `cultural_context: physiological_fatigue_opium_craving`, `semantic_domain: facial_expression_yawning`, dan `lexical_network: ap_ōap_wap_family` penting untuk analisis wacana historis, generasi teks naratif Gayo, atau pemodelan semantik kognitif respons tubuh dalam bahasa Austronesia.
-
-*   **🔍 Catatan tentang Kata Serapan Arab**: 
-    ***Ap*** **bukan merupakan kata serapan dari bahasa Arab**, melainkan leksem asli Gayo atau serapan dari bahasa Austronesia regional. Oleh karena itu, tidak ada bentuk Arab asli yang disertakan.
-    
-    ✅ **Konfirmasi**: Saya akan terus menyertakan tulisan Arab asli (*original form*) untuk setiap kata serapan Arab yang muncul dalam entri kamus Gayo ini, sesuai permintaan Anda.
-
 ***
 
-## 📊 Ringkasan Keluarga Leksikal: *AP – ŌAP – WAP*
+#### Ringkasan Keluarga Leksikal: *AP – ŌAP – WAP*
 
 | Leksem | Penekanan | Varian Bentuk | Nuansa / Konteks Khas |
 |--------|-----------|---------------|----------------------|
 | ***ap*** | Netral | *mĕap, maap, map, pĕap-ap* | Bentuk dasar; konteks fisiologis & metafora opium |
 | ***ōap*** | Suku kata akhir (*o-ÁP*) | *mōap, pōap-ōap* | Varian dengan penekanan prosodis; paralel dengan *ap* |
 | ***wap 1*** | Netral | *mō(w)ap, pōwap-wap, bérwapan* | Varian lain; konteks kolektif/sosial (mis. *Tampur*) |
-
-> **Catatan untuk Pemrosesan Bahasa**: Ketiga leksem ini membentuk **jaringan varian leksikal** dengan makna inti yang sama namun diferensiasi fonologis dan kontekstual. Model LLM yang dilatih pada korpus Gayo harus mampu mengenali pola ini sebagai `lexical_variant_cluster` untuk akurasi terjemahan, ekstraksi makna, dan generasi teks yang sensitif terhadap variasi dialektal dan historis.
