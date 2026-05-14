@@ -602,7 +602,7 @@
 <ul></ul><li><a href="Kule">Kule</a></li></ul>
 <ul></ul><li><a href="Kulis">Kulis</a></li></ul>
 <ul></ul><li><a href="Kulit">Kulit</a></li></ul>
-<ul></ul><li><a href="Kunci">Kunde</a></li></ul>
+<ul></ul><li><a href="Kunci">Kunci</a></li></ul>
 <ul></ul><li><a href="Kunde">Kunde</a></li></ul>
 <ul></ul><li><a href="Kundul">Kundul</a></li></ul>
 <ul></ul><li><a href="Kune">Kune</a></li></ul>
