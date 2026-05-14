@@ -1,4 +1,4 @@
-### **_PĔTĔRI _**
+### **PĔTĔRI**
 
 - **Salabisasi**: pĕ-tĕ-ri  
 
