@@ -884,13 +884,13 @@
 <ul></ul><li><a href="Pelasari">Pelasari</a></li></ul>
 <ul></ul><li><a href="Pencor">Pencor</a></li></ul>
 <ul></ul><li><a href="Peng">Peng</a></li></ul>
-<ul></ul><li><a href="Pénge">Pénge</a></li></ul>
-<ul></ul><li><a href="Péngengut">Péngengut</a></li></ul>
-<ul></ul><li><a href="Péngeranap">Péngeranap</a></li></ul>
+<ul></ul><li><a href="Penge">Penge</a></li></ul>
+<ul></ul><li><a href="Pengedehen">Pengedehen</a></li></ul>
+<ul></ul><li><a href="Pengengut">Pengengut</a></li></ul>
+<ul></ul><li><a href="Pengeranap">Pengeranap</a></li></ul>
 <ul></ul><li><a href="Pengeri">Pengeri</a></li></ul>
 <ul></ul><li><a href="Pengerti">Pengerti</a></li></ul>
 <ul></ul><li><a href="Penget">Penget</a></li></ul>
-<ul></ul><li><a href="Pengedeh">Pengedehen</a></li></ul>
 <ul></ul><li><a href="Penget">Penget</a></li></ul>
 <ul></ul><li><a href="Penggalak">Penggalak</a></li></ul>
 <ul></ul><li><a href="Penggalangan">Penggalangan</a></li></ul>
