@@ -27,7 +27,7 @@ Kata ini memiliki dua makna yang berbeda secara semantis dan etimologis (homogra
 >Ritual *tulak bele* sering diwujudkan dalam bentuk *kĕnduri balik dulang* atau *kĕnduri tulak bele*.
 
 
-### 🔁 Proses Adaptasi Fonologis Arab → Gayo:
+### Proses Adaptasi Fonologis Arab → Gayo:
 
 | Tahap | Bentuk | Perubahan |
 |-------|--------|-----------|
@@ -60,7 +60,7 @@ Kata ini memiliki dua makna yang berbeda secara semantis dan etimologis (homogra
 
 ---
 
-## 📊 Ringkasan Homografi ***BELE***
+## Ringkasan Homografi ***BELE***
 
 | Entri | Makna | Asal | Register | Kata Kunci Konteks |
 |-------|-------|------|----------|-------------------|
