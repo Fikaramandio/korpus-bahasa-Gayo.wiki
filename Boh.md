@@ -1,171 +1,150 @@
-## Boh
-
+## **_BŌH_** 
 ### 1
+(atau **_BUH_**, **_BŌBŌH_**, **_BUBUH_**)
 
-**Salabisasi**: Boh 
-**Kelas Kata**: Kata kerja (verba).
+**Salabisasi:** bōh; buh; bō-bōh.
 
-**makna:**  
-- Meletakkan, menaruh, menempatkan, mengatur, menyebabkan, menciptakan sesuatu, melakukan sesuatu, memberikan, menggunakan, menetapkan, menyebabkan sesuatu terjadi.
+**Kelas kata:** Verba (Kata Kerja), Nomina (Kata Benda - pada bentuk turunan tertentu).
 
-1. **Tindakan Fisik**: Meletakkan, menaruh, mengambil.  
-2. **Penyebab atau Akibat**: Menyebabkan sesuatu terjadi.  
-3. **Memberikan atau Menyampaikan**: Memberikan sesuatu kepada orang lain.  
-4. **Ritual/Budaya**: Digunakan dalam konteks ritual atau budaya.  
-5. **Larangan/Ketidakmampuan**: Tidak bisa/tidak boleh.  
-6. **Kehidupan Sehari-hari**: Digunakan dalam konteks nasi/hidangan.  
-7. **Metaforis/Simbolis**: Digunakan secara metaforis atau simbolis.  
-8. **Sosial/Ekonomi**: Digunakan dalam konteks sosial atau ekonomi.
+**Makna:** 
+1. (Verba) Meletakkan, menempatkan, memasang, menyediakan.
+2. (Verba) Menyebabkan, mendatangkan, mengakibatkan, membuat, menghasilkan.
+3. (Verba) Mengambilkan/menyendokkan nasi (ke piring), menanak.
+4. (Verba) Mengucapkan (kata-kata), memberi (nama/luka).
 
-**Contoh Kalimat dalam Bahasa Gayo:**  
-1. **Mbōh krō ku wan pinggen**: Mengambil nasi dan meletakkannya di piring.  
-2. **Ibōhé gěral n anaké Amin**: Dia memberi nama anaknya Amin.  
-3. **Gere terbōh kō kĕn reje**: Tidak bisa (tidak boleh) kamu menjadi reje.  
-4. **Nge bĕrbōh krō bèsilō**: Nasinya sudah tersedia dalam piring sekarang.  
-5. **Nge mbèh pirak n nama pudah a ibōhkō**: Sudah habis perak (harta) ayah kamu yang lakukan.
+**Fungsi Utama:** Digunakan sebagai kata kerja transitif yang sangat produktif. Maknanya sangat luas, mulai dari tindakan fisik (meletakkan benda, menyajikan makanan) hingga tindakan abstrak (menyebabkan sesuatu terjadi, mengucapkan kata-kata, memberi nama).
 
-**Variasi dialek:**
-- **Boh**, **buh**, **bōbōh**, **bubuh** (dalam dialek Bebesen: **bòh**, **bòbòh**).  
-- Dalam bentuk kata kerja yang sudah dikonjugasi menjadi **mbōh**, **mbōbōh** (Bebesen: **mbòh**, **mbòbòh**).
+**Contoh Penggunaan:**
 
+**_A. Makna Meletakkan / Menyediakan / Menyajikan:_**
+* ***Mbōh krō ku wan pinggen***, menaruh nasi yang sudah dimasak ke dalam piring (mengambilkan nasi).
+* ***mbōh jantar ku wan cawan***, menaruh sayur ke dalam mangkuk.
+* ***Ròm bédné ibōhié ku wan kĕben***, ia mengumpulkan semua padi ke dalam lumbung.
+* ***ròm sara karung sine nge ibōdné ku wan kĕben***, satu karung beras itu sudah ia masukkan ke dalam lumbung.
+* ***Terbōh aku krō (atau krō tĕrbōh aku) ku wan cawan***, saya secara tidak sengaja menaruh nasi di mangkuk (bukan di piring).
+* ***Gere tĕrbon aku labu ini ku para sie, atas tu***, saya tidak bisa menempatkan kendi air minum ini di para sana, terlalu tinggi.
 
-**Pengelompokan Berdasarkan Konteks:**
+**_B. Makna Menyebabkan / Mengakibatkan / Membuat:_**
+* ***mbōh atau mboboh manaé***, menjelaskan maknanya, menebak maksudnya.
+* ***ibōhé gĕral n anaké Amin***, ia memberi nama anaknya Amin.
+* ***mbōh kĕkeberen***, bercerita (menyampaikan cerita).
+* ***mbōh sumpah***, bersumpah.
+* ***ibōhé pri si gere bĕtul ku kite***, ia mengucapkan kata-kata yang tidak pantas kepada kami.
+* ***wé ibōh kĕn reje***, ia diangkat/dijadikan ***reje***.
+* ***ibō(h)bōhé tajuk k' ulué mĕjenjen***, ia sesekali menaruh bunga di kepalanya.
+* ***manè aku pĕlōlō urum Panglime Tibang, ibōhé aku tĕrlambungku kĕn rincung***, kemarin saya bertempur dengan ***Panglime Tibang***, ia melukai sisi tubuh saya dengan rencong.
+* ***aku mbōhé mugah jĕma sō***, saya telah melukai orang di sana.
+* ***aku mugah ibōh luju manè***, saya secara tidak sengaja melukai diri saya sendiri dengan pisau kemarin.
+* ***murójók matangku ibōh kayu***, tertusuk mata saya dengan kayu.
+* ***nge mbèh pirak n ama pudah a ibōhkō***, uang (perak) peninggalan ayah dahulu sudah kamu habiskan.
+* ***gere bĕrgues, bĕrbarul ibōhé kōrōé***, tidak dengan cambuk, melainkan dengan tongkat ia memukul kerbaunya.
+* ***tikòn bĕsi kĕn pĕmbarulé kubōh***, saya menggunakan tongkat besi untuk memukulnya.
+* ***beingku mbōhé [anak ini]***, suamiku yang telah membuat (menghamili/mengandung) [anak ini].
+* ***sahan mbōh kō? _ Beingku mbōh aku***, siapa yang membuatmu hamil? — Suamiku yang menghamiliku.
+* ***sana (si) mbōhé maté? _ Maté sakit***, apa penyebab kematiannya? — Ia mati karena sakit.
+* ***sana mbōhé kati ……***, bagaimana bisa terjadi bahwa……, apa penyebab……
+* ***jĕma maté ibōh bĕdil déba, maté ibōh luju déba***, ada yang gugur karena tembakan senapan, ada yang gugur karena senjata tajam.
 
-#### Tindakan Fisik 
-(Meletakkan, Menaruh, Mengambil):
+**_C. Bentuk Turunan dan Penggunaannya:_**
+* ***ibōn kĕn reje***, diangkat menjadi ***reje***.
+* ***nge kupĕtibōhen (atau nge kukèdni ipĕtibōhen) krōmĕ ku aka sō kasé***, saya sudah memerintahkan kakak perempuan untuk mengambilkan nasi untuk Anda nanti.
+* ***gere tĕrbōh kō kĕn reje***, kamu tidak bisa (tidak boleh) diangkat menjadi ***reje*** (misalnya karena terlalu bodoh).
+* ***gere tĕrbōhkō mana é***, kamu tidak bisa menjelaskan maksudnya (misalnya menebak teka-teki).
+* ***gere tĕrbōh***, tidak boleh, tidak bisa (lawan dari ***ngōk*** / boleh).
+* ***gere tĕrbōh kō blōh sĕrĕlō 'ni***, kamu tidak boleh pergi hari ini.
+* ***gere tĕrbōh gere (atau lĕgih) kō gèh lang***, kamu pasti harus datang besok.
+* ***Bérbōh***, sudah diambilkan nasinya; dibuat, tidak asli, tiruan, pura-pura.
+  * ***nge bĕrboh krō bĕsilō***, nasi sekarang sudah diambilkan/disajikan.
+  * ***bunge bĕrbōh***, bunga tiruan/buatan.
+  * ***janggut bĕrbōh***, janggut palsu (seperti yang dipakai panglima perang agar terlihat menakutkan).
+  * ***Nge bĕrbōhen krōé, jamué ger' ilón gèh***, mereka sudah mengambilkan nasi, tetapi para tamu belum datang.
+* ***Bĕrsibōhen [krō]***, saling mengambilkan nasi [untuk dimakan]; (kiasan) saling menyerang dengan senjata.
+* ***Pubĕbōh atau pubō(h)-bōh [krō]***, terus-menerus mengambilkan nasi.
+* ***Pĕrbōh atau pĕrbōhbōh [krō]***, dengan senang hati dan rajin mengambilkan nasi.
+  * ***sĕnta gèh jamu, nge ibōhé krō, pĕrbōh pĕdih wé***, begitu ada tamu datang, ia langsung mengambilkan nasi, ia sangat rajin dalam melayani tamu makan.
+* ***Sĕnuk pĕmbōh n krō***, sendok untuk mengambilkan nasi.
+* ***Pembōbōh***, porsi nasi tambahan (bahasa Melayu: *nasi tambah*).
+  * ***nti mi naè ibōhkō pĕmbōbōh, gĕnap batang èdangen ini pé***, jangan ambilkan saya nasi tambah lagi, porsi pertama ini sudah cukup.
 
-- **_Mbōh krō ku wan pinggen_**: Mengambil nasi dan meletakkannya di piring.  
-- **_Mbōh jantar ku wan cawan_**: Mengambil sayur dan meletakkannya di mangkuk.  
-- **_Rom bédné ibōhié ku wan kĕben_**: Padi semuanya dimasukkan ke dalam lumbung.  
-- **_Terbōh aku krō ku wan cawan_**: Tanpa sengaja saya menuangkan nasi ke dalam mangkuk (padahal seharusnya ke piring).  
-- **_Gere tĕrbōh aku labu ini ku para sie, atas tu_**: Aku tidak bisa meletakkan kendi air minum ini di para (rak tinggi), terlalu tinggi.
-
-#### Penyebab atau Akibat 
-(Menyebabkan Sesuatu Terjadi):
-
-- **_Aku mbōhe mugah jěma sō_**: Aku yang menyebabkan orang itu terluka.  
-- **_Murójók matangku ibōh kayu_**: Mataku tertusuk kayu.  
-- **_Jěma maté ibōh bedil déba, maté ibōhi luju déba_**: Sebagian meninggal karena ditembak, sebagian karena pisau.  
-- **_Sana (si)mbōhé maté?_**: Apa penyebab kematiannya?  
-  - **_Maté sakit_** : Dia meninggal karena sakit.
-
-#### Memberikan atau Menyampaikan Sesuatu:
-
-- **_Ibōhé gěral n anaké Amin_**: Dia memberi nama anaknya Amin.  
-- **_Nge kupetibōhen krōme ku aka sō kasé_**: Aku sudah menyuruh kakakku menyiapkan nasi untukmu nanti.  
-- **_Ibōdné roa pèng kèn óròs_**: Dia memberikan dua pèng untuk beras.  
-- **_Beingku mbōh aku_**: Suamiku yang membuatku hamil.  
-
-#### Penggunaan dalam Ritual atau Budaya:**
-- **_Mbōh kěkeberen_**: Menyampaikan dogeng (bercerita).  
-- **_Mbōh sumpah_**: Memberikan sumpah (bersumpah).  
-- **_We ibōn kèn reje_**: Dia diangkat menjadi reje (pemimpin atau raja).  
-- **_Ibō(h)bōhé tajuk k' ulué mějenjen_**: Ditancapkan dan ditatanya bunga di kepalanya sesekali.  
-
-#### Larangan atau Ketidakmampuan 
-(Tidak Bisa/Tidak Boleh):**
-- **_Gere terbōh_**: Tidak boleh atau tidak bisa.  
-- **_Gere terbōh kō blōh serelō ‘ni_**: Kamu tidak boleh pergi hari ini atau kamu tidak akan mampu pergi hari ini.  
-- **_Gere terbōhkō mane é_**: Tidak bisa kulakukan kemarin.  
-- **_Gere tĕrbōh kō kĕn reje_**: Tidak bisa (tidak boleh) kamu menjadi reje (misalnya karena tidak cakap atau tidak memenuhi syarat).
-
-#### Penggunaan dalam Kehidupan Sehari-hari 
-
-- **Nge bĕrbōh krō bèsilō**: Nasinya sudah tersedia dalam piring sekarang - bukan diambil sendiri.  
-- **Sĕnta geh jamu, nge ibōhé krō, pĕrbōh pĕdih we**: Begitu tamu datang, dia segera mengambil nasi, sangat suka mengambil dia.  
-- **Sĕnuk pĕmbōh n krō**: Sendok untuk mengambil nasi.  
-- **Pembōbōh**: Nasi tambah.  
-- **Nti mi naè ibōhkō pĕmbōbōh, gënap batang èdangen ini pé**: Tidak perlu lagi disiapkan nasi tambah, jumlah hidangan ini sudah cukup.
-
-#### Penggunaan Metaforis atau Simbolis:
-- **Boenge bĕrbōh**: Bunga tiruan (bunga buatan).  
-- **Janggut bĕrbōh**: Janggut palsu (seperti yang dipakai panglima perang untuk tampak lebih menakutkan).  
-- **Nge berbōhen krōé. jamué gör' ilón gèh**: Semua sudah mengambil nasi, padahal tamunya belum datang - kebiasaan di Gayo mestinya tamu undangan didahulukan makan, bukan tuan rumah.
-
-#### Penggunaan dalam Konteks Sosial atau Ekonomi:
-- **Nge mbèh pirak n nama pudah a ibōhkō**: Sudah habis perak (harta) ayah kamu yang lakukan, gara-gara kamu harta Ayah sampai habis.  
-- **Nti běrtirō ibōh kō, běrběli, kati dělé**: Jangan meminta, belilah agar bisa mendapatkan lebih banyak.  
-- **Lang kěkaburné a iosahé mien aku maan, tapé gere nè bèrglih kurik ibōhé**: Keesokan paginya dia memberiku makan lagi, tetapi kali ini tidak dengan ayam.
+**Catatan:**
+* **Variasi Dialek dan Morfologis**: Dalam dialek Bebesen disebut ***bòh*** atau ***bò bòh***. Bentuk terinfleksinya adalah ***mbōh***, ***mbōbōh*** (Bebesen: ***mbòh, mbòbòh***). Bentuk pasif/terikatnya adalah ***bōhen*** atau ***bon***.
+* **Konteks Budaya (Tata Krama Makan)**: Frasa ***mbōh krō*** (mengambilkan nasi) sangat sentral dalam budaya Gayo. Tuan rumah (khususnya perempuan) bertugas melayani tamu dengan mengambilkan nasi ke piring. Kata ***pĕrbōh*** (rajin mengambilkan nasi) adalah pujian tinggi bagi seorang perempuan atas keramahannya.
+* **Makna Kiasan (Perang)**: Frasa ***bĕrsibōhen [krō]*** secara harfiah berarti "saling menghidangkan nasi", tetapi dalam konteks konflik bermakna "saling menyerang dengan senjata" (saling "menghidangkan" luka/pukulan satu sama lain).
 
 ---
 
 ### 2
+(atau **_BUH_**, **_BŌ_**)
 
-**Kelas Kata**: Partikel anjuran/dorongan.
+**Salabisasi:** bōh; buh; bō.
 
-**Makna:**  
-- Partikel untuk mendorong tindakan, mengekspresikan keputusan, atau memberikan alternatif.  
-  - Terjemahan: "Ayo!", "Baiklah!", "Kalau begitu!", "Entah ini, entah itu."
+**Kelas kata:** Partikel, Interjeksi (Kata Seru), Konjungsi Korelatif.
 
-**Fungsi:**
--**partikel anjuran atau dorongan**, yang digunakan untuk mendorong seseorang melakukan sesuatu, memberikan motivasi, atau mengekspresikan keputusan dalam situasi tertentu.
+**Makna:** Ayo, marilah, baiklah, entah... entah... (baik... maupun...).
 
-**Subkategori:**  
-1. **Anjuran/Dorongan untuk Bertindak**: Digunakan untuk mendorong seseorang melakukan sesuatu.  
-2. **Ekspresi Keputusan/Kesepakatan**: Menunjukkan persetujuan atau keputusan dalam situasi tertentu.  
-3. **Permintaan Pendapat/Pertimbangan**: Digunakan untuk meminta pendapat atau pertimbangan dari orang lain.  
-4. **Ekspresi Alternatif**: Digunakan untuk menyatakan dua kemungkinan atau pilihan.
+**Fungsi Utama:** Digunakan sebagai partikel penyemangat, ajakan, atau kata seru untuk menyatakan kepasrahan, ketidakpastian, atau persetujuan dalam berdiskusi.
 
-**Contoh Kalimat dalam Bahasa Gayo:**  
-1. **Bōh kō bědidóng bĕsilō**: Ayo, kamu sekarang pergi bermain didòng!  
-2. **Bōh kite blōh ku Acéh**: Ayo kita pergi ke Aceh!  
-3. **Ike bèta we turah, bětangguh aku ku kam bōh umur sěpuluh ari 'ni**: Jika sudah begitu, saya minta penundaan selama sepuluh hari.  
-4. **Bōh lang, bōh gere, aku blōh we lang**: Apakah hujan atau tidak, saya tetap akan pergi besok.  
-5. **Bōh ningkam kune**: Baiklah, coba katakan, apa pendapatmu tentang ini?
+**Contoh Penggunaan:**
+* ***bōh kō bĕdidòng bĕsilō***, ayo, kamu main ***didòng*** sekarang.
+* ***bōh kite blōh ku Acéh. _ Bōh mi, kĕné***, ayo kita pergi ke Aceh. — baiklah, katanya.
+* ***ike bĕta we turah, bĕtangguh aku ku kam bōh umur sĕpuluh ari 'ni***, jika memang harus begitu, saya minta penangguhan, mari kita tentukan sepuluh hari dari sekarang.
+* ***bōh lang, bōh suei kubèri***, entah besok, entah lusa saya akan membayarnya, (tapi saya belum bisa menentukan kapan).
+* ***bōh lang, bōh suei, nti nè bĕta lagumu***, entah besok entah lusa, jangan lakukan itu lagi.
+* ***bōh uren, bōh gere, aku blōh we lang***, entah hujan entah tidak, saya pasti pergi besok.
+* ***Bōh ningkam kune***, ayo, katakan, bagaimana menurutmu?
 
-
-
-**Catatan Budaya:**
-- Penggunaan **bōh** sebagai partikel anjuran mencerminkan nilai-nilai keramahan dan kolaborasi dalam budaya Gayo. Kata ini sering digunakan untuk memotivasi orang lain, mengambil keputusan bersama, atau mengekspresikan fleksibilitas dalam situasi tertentu.  
-- Dalam konteks sosial, **bōh** juga menunjukkan sikap terbuka terhadap berbagai kemungkinan atau solusi, seperti dalam frasa **"bōh lang, bōh gere"** (baik hujan, baik tidak hujan).
-
-
-**Pengelompokan Berdasarkan Konteks:**
-
-#### Anjuran atau Dorongan untuk Bertindak:
-- **_Bōh kō bědidóng bĕsilō_**: Ayo, kamu sekarang yang berdidòng!  
-- **_Bōh kite blōh ku Acéh_**: Ayo kita pergi ke Aceh!  
-- **_Bōh mi, kĕné_ **: baiklah, katanya  
-- **_Bōh uren, bōh gere, aku blōh we lang_**: mau hujan atau tidak, saya tetap akan pergi besok.  
-
-#### Ekspresi Keputusan atau Kesepakatan:
-- **_Ike bèta we turah, bětangguh aku ku kam bōh, umur sěpuluh ari 'ni_**: Kalau memeng harus begitu, saya minta penundaan ya, selama sepuluh hari.  
-- **_Bōh lang, bōh suei kubèri_**: Entah besok, entah lusa kuberi.  
-- **_Bōh lang, bōh suei, nti nè běta lagumu_**: entah besok, entah lusa, jangan lagi seperti itu kelakuan mu  
-
-#### Permintaan Pendapat atau Pertimbangan:
-- **_Bōh ningkam kune_**: Baiklah, bagaimana menurut anda atau apa pendapatmu tentang ini?  
-
-#### Ekspresi Alternatif:
-- **_Bōh ….. bōh ….._**: Iya...Iya, atau baiklah..... baiklah.... - persetujuan 
+**Catatan:**
+* **Konteks Pragmatik**: Partikel ini sangat sering muncul dalam percakapan persuasif, musyawarah, atau negosiasi (seperti dalam penangguhan pembayaran utang: ***bōh lang, bōh suei***).
 
 ---
 
-### 3 Bòh
+## **_BÒH 1_**
 
+**Salabisasi:** bòh.
 
-**Kelas Kata**: Partikel persetujuan.
+**Kelas kata:** Partikel, Interjeksi (Kata Seru).
 
-**Makna:**
-- Menunjukkan persetujuan atau kesepakatan terhadap perintah, permintaan, atau situasi tertentu.  
-  - Terjemahan: "Baiklah!", "Setuju!", "Ya!", "Oke!"
+**Makna:** Ya, baik, siap, setuju (terutama sebagai jawaban patuh atas perintah atau permintaan).
 
-**Fungsi:**
-Kata **bòh** dalam konteks ini berfungsi sebagai **partikel persetujuan**, yang digunakan untuk menunjukkan kesepakatan atau persetujuan terhadap suatu pernyataan, permintaan, atau perintah. Artinya dapat diterjemahkan sebagai:
-- **"Baiklah!", "Setuju!", "Ya!", "Oke!"**
+**Fungsi Utama:** Digunakan sebagai partikel persetujuan singkat, sopan, dan patuh. Sering kali diikuti oleh kata ***kĕné*** (katanya/ucapnya) dalam narasi.
 
-**Pengelompokan Berdasarkan Konteks:**
+**Contoh Penggunaan:**
+* ***blōh pé kō ku sō. _ Bòh, kĕné***, pergilah sebentar ke sana. — Baik, katanya.
+* ***nti kō pĕsĕsinggah i dĕné. _ Bòh, kĕné***, jangan singgah-sembarang di jalan. — Baik, katanya.
+* ***ulak mi aku. _ Bòh, kĕné***, izinkan saya pulang. — Baik, katanya. *(Ini adalah salah satu formula baku di mana tamu meminta izin pulang (lihat bĕrsinen), dan tuan rumah menjawab dengan bòh, atau lebih sopan dengan ngōk atau jĕròh).*
+* ***lang nti kō blōh-blōh win ari umah 'ni, boh? Bòh, kĕné***, besok jangan kamu pergi kemana-mana meningalkan rumah, ya nak — Baik, katanya.
 
-#### Persetujuan atas Perintah atau Permintaan:
-- **_Blōh pé kō ku sō. — Bòh, kěné_** : Pergilah kamu kesana — Baiklah, katanya.  
+**Catatan:**
+* **Konteks Budaya (Tata Krama)**: ***Bòh*** adalah bentuk persetujuan yang menunjukkan kepatuhan dan kesopanan tingkat tinggi, terutama dari orang yang lebih muda/rendah kedudukannya kepada yang lebih tua/berwibawa. Dalam ritual pamitan (***bĕrsinen***), ***bòh*** adalah jawaban standar tuan rumah untuk mengizinkan tamu pulang.
 
-- **_Nti kō pěsěsinggah iděné. — Bòh, kěné_** : Jangan kamu singah-singah lagi dijalan menuju kesana, — Baiklah, katanya.  
+---
 
-- **_Ulak mi aku. — Bòh, kené_** : Aku akan pulang  — Baiklah, katanya.  
+## **_BÒH 2_**
 
-#### Penggunaan dalam Ritual Sosial (Meminta Izin):
-- **_Lang nti kō blōh-blōh win ari umah 'ni, bòh?_**: Besok jangan kemana-mana dirumah saja, ya nak?
-  - **_Bóh, kěné_** :  Baikla  katanya.  
+**Salabisasi:** bòh.
 
-  **Catatan Budaya:**  
-  Ini adalah salah satu formula standar dalam budaya Gayo, di mana seseorang yang sedang berkunjung meminta izin kepada tuan rumah untuk pulang (**_běrsinen_**). Tuan rumah biasanya menjawab dengan **_bòh_**, atau lebih sopan dengan **_ngōk_** atau **_jěròh_**.
+**Kelas kata:** Partikel.
+
+**Makna:** (Lihat dialek Bebesen).
+
+**Catatan:**
+* **Entri Silang**: Materi hanya mencatat keberadaannya dalam dialek Bebesen sebagai ***bōh*** 
+---
+
+## **_BÒH 3_**
+
+**Salabisasi:** bòh.
+
+**Kelas kata:** Nomina (Kata Benda).
+
+**Makna:** Buah.
+
+**Fungsi Utama:** Digunakan sebagai kata benda untuk merujuk pada buah, khususnya dalam beberapa ungkapan atau istilah khusus.
+
+**Contoh Penggunaan:**
+* ***Bòh bĕrtuh*** atau ***bĕrtuh***, buah delima.
+* ***bòh gumbak***, perhiasan berbentuk buah yang terbuat dari perak atau suasa, yang dikaitkan dengan kait (***kawit***) di ikat kepala kebesaran (***bulang kōl***) pengantin pria.
+
+**Catatan:**
+* **Asal-usul**: Merupakan kata serapan dari bahasa Aceh (padanan dari kata Gayo asli ***wah***).
+* **Konteks Budaya (Busana Adat)**: ***Bòh gumbak*** adalah elemen penting dalam busana kebesaran pengantin pria Gayo. Bentuknya yang menyerupai buah melambangkan kesuburan, kemakmuran, dan harapan akan keturunan. Penempatannya di ***bulang kōl*** (ikat kepala) menunjukkan status dan kehormatan pengantin pria dalam upacara adat.

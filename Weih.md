@@ -53,6 +53,6 @@
 |-------|-----------|
 | **Kemiripan Fonologis** | *Aèr* dan *Ayar* sangat mirip secara fonetik karena sama-sama berasal dari kata Melayu “air”. *Menter* dan *Matayar* juga menunjukkan kesamaan struktur morfologis dan arti. |
 | **Perbedaan Semantik** | *Weih* merupakan kata dasar lokal yang mencakup semua jenis air (sungai, susu, air tebu, dll.), sedangkan *Aèr/Ayar* lebih terbatas pada air dalam konteks serapan Melayu. *Menter/Matayar* lebih spesifik pada sumber air alami. |
-| **Penggunaan Geografis** | *Weih* banyak dipakai dalam kosakata lokal dan frasa geografi (misalnya *Nanggō Weih*, *Weih Köl*). *Menter* dan *Matayar* biasanya ditemukan dalam toponimi pegunungan dan jalur tradisional. |
+| **Penggunaan Geografis** | *Weih* banyak dipakai dalam kosakata lokal dan frasa geografi (misalnya *Nanggō Weih*, *Weih Kōl*). *Menter* dan *Matayar* biasanya ditemukan dalam toponimi pegunungan dan jalur tradisional. |
 | **Fungsi Idiomatik & Budaya** | *Weih* memiliki fungsi idiomatik kuat, seperti dalam ekspresi *muweih umeé* (sawah yang tergenang air), *muweih ròngôké* (berkeringat lehernya) |
 | **Variasi Dialek** | - *Weih* lebih umum digunakan di wilayah tengah dan selatan Gayo<br>- *Aèr/Ayar* lebih dominan di wilayah pesisir dekat Aceh<br>- *Menter* dan *Matayar* lebih dikenal di wilayah pegunungan dan Gayo Lues |

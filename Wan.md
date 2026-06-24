@@ -1,5 +1,5 @@
 ## ***WAN***  
-*(lihat ***[was](./was#1)***)  
+(lihat ***[was](./was#1)***)  
 
 **Salabisasi**: wan  
 
@@ -7,7 +7,7 @@
 
 **Makna**: Bentuk varian fonologis dari ***[was](./was#1)***, dengan makna identik: **“di dalam”**, digunakan dalam konstruksi preposisional untuk menandai lokasi interior suatu wadah, bangunan, atau wilayah.  
 
-**Fungsi Utama**: Merupakan alomorf spasial dari partikel ***was*** yang muncul dalam kombinasi fonetik tertentu, khususnya sebelum kata benda, sebagai bagian dari sistem penanda lokatif bahasa Gayo.
+**Fungsi Utama**: Merupakan alomorf spasial dari partikel ***[was](./was#1)*** yang muncul dalam kombinasi fonetik tertentu, khususnya sebelum kata benda, sebagai bagian dari sistem penanda lokatif bahasa Gayo.
 
 ---
 
