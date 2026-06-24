@@ -13,4 +13,3 @@
 
 **Catatan:**
 * **Asal-usul dan Etimologi**: Kata ***wara*** ini kemungkinan besar merupakan bentuk arkais (kuno) atau varian sekunder dari kata dasar ***ara*** (yang bermakna "ada" atau "eksis"). 
-git 

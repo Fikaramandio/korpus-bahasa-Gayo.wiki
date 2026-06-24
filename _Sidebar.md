@@ -176,6 +176,7 @@
 <ul></ul><li><a href="Bep">Bep</a></li></ul>
 <ul></ul><li><a href="Ber">Ber</a></li></ul>
 <ul></ul><li><a href="Berat">Berat</a></li></ul>
+<ul></ul><li><a href="Berok">Berok</a></li></ul>
 <ul></ul><li><a href="Beru">Beru</a></li></ul>
 <ul></ul><li><a href="Bes">Bes</a></li></ul>
 <ul></ul><li><a href="Bese">Bese</a></li></ul>
@@ -393,6 +394,7 @@
 <ul></ul><li><a href="Gembulo">Gembulo</a></li></ul>
 <ul></ul><li><a href="Gembur">Gembur</a></li></ul>
 <ul></ul><li><a href="Genap">Genap</a></li></ul>
+<ul></ul><li><a href="Gempa">Gempa</a></li></ul>
 <ul></ul><li><a href="Gende">Gende</a></li></ul>
 <ul></ul><li><a href="Genggem">Genggem</a></li></ul>
 <ul></ul><li><a href="Genta">Genta</a></li></ul>
@@ -573,6 +575,7 @@
 <ul></ul><li><a href="Kepiah">Kepiah</a></li></ul>
 <ul></ul><li><a href="Kerepe">Kerepe</a></li></ul>
 <ul></ul><li><a href="Kerje">Kerje</a></li></ul>
+<ul></ul><li><a href="Kesek">Kesek</a></li></ul>
 <ul></ul><li><a href="Ket">Ket</a></li></ul>
 <ul></ul><li><a href="Ketam Dede">Ketam Dede</a></li></ul>
 <ul></ul><li><a href="Ketape">Ketape</a></li></ul>
@@ -683,6 +686,7 @@
 <ul></ul><li><a href="Luju">Luju</a></li></ul>
 <ul></ul><li><a href="Lumbu">Lumbu</a></li></ul>
 <ul></ul><li><a href="Lumet">Lumet</a></li></ul>
+<ul></ul><li><a href="Lundi">Lundi</a></li></ul>
 <ul></ul><li><a href="Lusung">Lusung</a></li></ul>
   </details>
 <details>
@@ -1202,6 +1206,7 @@
 <ul></ul><li><a href="Sulang">Sulang</a></li></ul>
 <ul></ul><li><a href="Sulih">Sulih</a></li></ul>
 <ul></ul><li><a href="Sumpah">Sumpah</a></li></ul>
+<ul></ul><li><a href="Sundi">Sundi</a></li></ul>
 <ul></ul><li><a href="Sungguh">Sungguh</a></li></ul>
 <ul></ul><li><a href="Supit">Supit</a></li></ul>
 <ul></ul><li><a href="Surak">Surak</a></li></ul>
@@ -1227,6 +1232,7 @@
 <ul></ul><li><a href="Tanom">Tanom</a></li></ul>
 <ul></ul><li><a href="Tapak">Tapak</a></li></ul>
 <ul></ul><li><a href="Tape">Tape</a></li></ul>
+<ul></ul><li><a href="Tapi">Tapi</a></li></ul>
 <ul></ul><li><a href="Tara">Tara</a></li></ul>
 <ul></ul><li><a href="Tari">Tari</a></li></ul>
 <ul></ul><li><a href="Taring">Taring</a></li></ul>
