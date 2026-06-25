@@ -257,6 +257,7 @@
 <ul></ul><li><a href="Cemucut">Cemucut</a></li></ul>
 <ul></ul><li><a href="Cemul">Cemul</a></li></ul>
 <ul></ul><li><a href="Cerak">Cerak</a></li></ul>
+<ul></ul><li><a href="Cere">Cere</a></li></ul>
 <ul></ul><li><a href="Cicak">Cicak</a></li></ul>
 <ul></ul><li><a href="Cicok">Cicok</a></li></ul>
 <ul></ul><li><a href="Cik">Cik</a></li></ul>
@@ -469,6 +470,7 @@
 <ul></ul><li><a href="Jantar">Jantar</a></li></ul>
 <ul></ul><li><a href="Jarang">Jarang</a></li></ul>
 <ul></ul><li><a href="Jari">Jari</a></li></ul>
+<ul></ul><li><a href="Jawe">Jawe</a></li></ul>
 <ul></ul><li><a href="Jege">Jege</a></li></ul>
 <ul></ul><li><a href="Jei">Jei</a></li></ul>
 <ul></ul><li><a href="Jejel">Jejel</a></li></ul>
@@ -498,6 +500,7 @@
 <ul></ul><li><a href="Jingki">Jingki</a></li></ul>
 <ul></ul><li><a href="Jire">Jire</a></li></ul>
 <ul></ul><li><a href="Jogo">Jogo</a></li></ul>
+<ul></ul><li><a href="Joyah">Joyah</a></li></ul>
 <ul></ul><li><a href="Juel">Juel</a></li></ul>
 <ul></ul><li><a href="Jule">Jule</a></li></ul>
 <ul></ul><li><a href="Juluk">juluk</a></li></ul>
@@ -597,6 +600,7 @@
 <ul></ul><li><a href="Kirih">Kirih</a></li></ul>
 <ul></ul><li><a href="Kite">Kite</a></li></ul>
 <ul></ul><li><a href="Klah">Klah</a></li></ul>
+<ul></ul><li><a href="Kleh">Kleh</a></li></ul>
 <ul></ul><li><a href="Klemeng">Klemeng</a></li></ul>
 <ul></ul><li><a href="Klengking">Klengking</a></li></ul>
 <ul></ul><li><a href="Kleten">Kleten</a></li></ul>
@@ -667,6 +671,10 @@
 <ul></ul><li><a href="Lempuk">Lempuk</a></li></ul>
 <ul></ul><li><a href="Len">Len</a></li></ul>
 <ul></ul><li><a href="Lenang">Lenang</a></li></ul>
+<ul></ul><li><a href="Leng">Leng</a></li></ul>
+<ul></ul><li><a href="Lenga">Lenga</a></li></ul>
+<ul></ul><li><a href="Lengam">Lengam</a></li></ul>
+<ul></ul><li><a href="Lenge">Lenge</a></li></ul>
 <ul></ul><li><a href="Lenggen">Lenggen</a></li></ul>
 <ul></ul><li><a href="Lengkek">Lengkek</a></li></ul>
 <ul></ul><li><a href="Lenjer">Lenjer</a></li></ul>
@@ -1222,8 +1230,10 @@
 <ul></ul><li><a href="Tabak">Tabak</a></li></ul>
 <ul></ul><li><a href="Tabi">Tabi</a></li></ul>
 <ul></ul><li><a href="Taka">Taka</a></li></ul>
+<ul></ul><li><a href="Talak">Talak</a></li></ul>
 <ul></ul><li><a href="Tali">Tali</a></li></ul>
 <ul></ul><li><a href="Tambengen">Tambengen</a></li></ul>
+<ul></ul><li><a href="Taling">Taling</a></li></ul>
 <ul></ul><li><a href="Talu">Talu</a></li></ul>
 <ul></ul><li><a href="Tampas">Tampas</a></li></ul>
 <ul></ul><li><a href="Tampuk">Tampuk</a></li></ul>
