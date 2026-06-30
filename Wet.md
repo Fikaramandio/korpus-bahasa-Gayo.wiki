@@ -1,4 +1,4 @@
-## Wet
+## Wet (1)
 
 - **Salabisasi**: wet  
 - **Kelas kata**: Verba (intranzitif)  
@@ -22,7 +22,7 @@
 
 ---
 
-### Nwet
+***Nwet***
 atau nuwet
 
 - **Salabisasi**: n-wet / nu-wet  
@@ -46,7 +46,7 @@ atau nuwet
 
 ---
 
-### **_Weti_**
+**_Weti_**
 
 - **Salabisasi**: we-ti  
 - **Kelas kata**: Verba (transitif, jamak objek)  
@@ -67,7 +67,7 @@ atau nuwet
 
 ---
 
-### **_Weten_**
+**_Weten_**
 
 - **Salabisasi**: we-ten  
 - **Kelas kata**: Verba  
@@ -205,3 +205,133 @@ atau nuwet
 - **Catatan Tambahan**:
   - Sinonim: _pĕnamaten_
   - Termasuk dalam kosakata budaya yang menggambarkan pembagian peran gender tradisional dalam masyarakat Gayo.
+
+---
+
+### **_WÈT (2)_**
+(atau **_WET_**)
+
+**Salabisasi:** wèt
+
+**Kelas kata:** Adjektiva (Kata Sifat), Verba (Kata Kerja Keadaan).
+
+**Makna:** 
+1. (Adjektiva) Sangat lemas, lemah tak berdaya, kehabisan tenaga.
+2. (Verba Keadaan) Sekarat, kehilangan kekuatan hidup, atau tidak bernapas lagi.
+
+**Fungsi Utama:** Digunakan untuk mendeskripsikan kondisi fisik seseorang yang berada pada titik terendah dari segi energi dan vitalitas, mulai dari perasaan lemas yang luar biasa hingga kondisi menjelang kematian.
+
+**Contoh Penggunaan:**
+* ***Aku bĕtsi gere nè wèt rasaé***, saya merasa seolah-olah tidak memiliki kekuatan lagi untuk melakukan apa pun, saya merasa sangat lemas/lemah tak berdaya.
+* ***gere wèté nè***, ia sedang sekarat, tidak memiliki kekuatan (napas) lagi.
+
+**Catatan:**
+* **Konteks Kondisi Fisik Ekstrem**: Kata ini merepresentasikan spektrum kelemahan fisik yang ekstrem. Pada tingkat yang lebih ringan, ia mendeskripsikan rasa lemas yang luar biasa (*bĕtsi gere nè wèt rasaé*). Pada tingkat yang paling parah, ia merujuk pada kondisi sekarat atau kehilangan napas (*gere wèté nè*), yang menandakan hilangnya vitalitas kehidupan.
+
+---
+
+**Perbandingan** antara **[WÈT](./wet#wèt-2)** dan **[WET](./wet#wet-1)** — dua kata yang merupakan **homograf/homofon** (ditulis dan diucapkan sama dalam teks tanpa diakritik) namun memiliki makna, kelas kata, dan konteks penggunaan yang **sama sekali berbeda** dan bahkan bertolak belakang.
+
+---
+
+**TABEL PERBANDINGAN SINGKAT**
+
+| Aspek | **[WÈT](./wet#wèt-2)** | **[WET](./wet#wet-1)** |
+| :--- | :--- | :--- |
+| **Makna Dasar** | Lemas, lemah tak berdaya, sekarat | Mengangkat, menyita, berangkat, mencabut, mendidih |
+| **Kelas Kata** | Adjektiva, Verba Keadaan | Verba Transitif/Intransitif, Nomina (turunan) |
+| **Sifat Semantik** | Kondisi pasif (state) | Tindakan aktif (action) atau perpindahan |
+| **Domain Utama** | Medis, fisiologis, kondisi ekstrem | Fisik, logistik, hukum adat, politik, kuliner |
+| **Pola Sintaksis** | Diikuti kata keadaan (*rasaé*, *nè*) | Diikuti objek (*kōrō*, *pĕkayan*) atau preposisi (*ari*, *ku*) |
+| **Produktivitas Morfologis** | Rendah (jarang berturutan) | Sangat tinggi (nuwet, weti, bĕruwet, muwet, dll.) |
+| **Konteks Emosional** | Negatif (penderitaan, kematian) | Netral hingga positif (tindakan, pencapaian) |
+| **Entri Silang** | *[éat](./eat)* (lemah/lesu) | *et* (varian Gayo Lues) |
+| **Contoh Khas** | *gere wèté nè* (ia sekarat) | *nuwet kōrō* (menyita kerbau) |
+
+---
+
+## **PENJELASAN PER ASPEK**
+
+**1. KELAS KATA DAN FUNGSI SINTAKSIS**
+
+**[WÈT](./wet#wèt-2) (Kondisi Pasif):**
+- Berfungsi sebagai **adjektiva** atau **verba keadaan** yang mendeskripsikan **status internal** seseorang.
+- Tidak memerlukan objek langsung karena tidak menyatakan tindakan terhadap sesuatu.
+- Biasanya muncul dalam konstruksi predikatif dengan kata keadaan:
+  - *Aku bĕtsi gere nè **wèt rasaé*** (saya merasa sangat lemas)
+  - *Gere **wèté nè*** (ia sedang sekarat)
+
+**[WET](./wet#wet-1) (Tindakan Aktif):**
+- Berfungsi sebagai **verba transitif** (memerlukan objek) atau **intransitif** (tidak memerlukan objek).
+- Sangat produktif secara morfologis, memiliki banyak bentuk turunan yang mengubah nuansa:
+  - *nuwet* (menyita secara paksa)
+  - *weti/weten* (mengangkat dengan objek jamak)
+  - *pĕtiweten* (menyuruh orang lain menyita)
+  - *tĕrwet* (menyita secara tidak sengaja)
+  - *bĕruwet/muwet* (telah disita/dicabut)
+  
+- Contoh: *Aku **nuwet** kōrō ari Pĕparik* (saya menyita kerbau dari orang Pĕparik)
+
+---
+
+**2. DOMAIN PENGGUNAAN**
+
+**[WÈT](./wet#wèt-2):**
+- **Medis/Fisiologis**: Mendeskripsikan kondisi tubuh yang sangat lemah.
+- **Eksistensial**: Mendekati kematian, kehilangan vitalitas.
+- **Domain Terbatas**: Hanya muncul dalam beberapa ungkapan spesifik (*bĕtsi gere nè wèt rasaé*, *gere wèté nè*).
+
+**[WET](./wet#wet-1):**
+- **Fisik Dasar**: Mengangkat benda (*iweté atang kōl* = mengangkat balok tebal).
+- **Logistik/Perjalanan**: Berangkat (*wet aku kĕkabur* = saya berangkat pagi).
+- **Hukum Adat**: Menyita harta karena utang (*nuwet kōrō* = menyita kerbau).
+- **Politik Adat**: Mencabut jabatan (*muwet reje* = mencabut jabatan kepala negeri).
+- **Ritual**: Menanggalkan pakaian (*iwetné upuh-pawaké* = menanggalkan kain pinggang).
+- **Kuliner**: Nasi mendidih (*muwet pĕdih òròs* = nasi mengembang saat dimasak).
+- **Domestik**: Mengambil uang (*kuweten ringgité* = mengambil uangnya).
+- **Sosial**: Mengadopsi anak (*wetné anak* = mengadopsi anak).
+
+---
+
+**3. KONTEKS EMOSIONAL DAN NILAI BUDAYA**
+
+**[WÈT](./wet#wèt-2):**
+- Memiliki konotasi **sangat negatif** karena berkaitan dengan penderitaan, kelemahan, dan kematian.
+- Dalam budaya Gayo yang menghargai kekuatan, kerja keras, dan vitalitas, kondisi *wèt* dianggap sebagai keadaan yang harus dihindari atau segera diatasi.
+- Frasa *gere wèté nè* (ia sekarat) adalah pernyataan yang sangat serius dan sering kali memicu respons komunal (doa, ritual, atau persiapan pemakaman).
+
+**[WET](./wet#wet-1):**
+- Memiliki konotasi **netral hingga positif** karena berkaitan dengan tindakan, pencapaian, dan otoritas.
+- Dalam konteks hukum adat, *nuwet* (menyita) adalah tindakan yang sah dan dilindungi untuk menegakkan keadilan ekonomi.
+- Dalam konteks politik, *muwet reje* adalah tindakan resmi yang menunjukkan otoritas kolektif untuk memberhentikan pemimpin yang tidak kompeten.
+- Dalam konteks kuliner, *muwet pĕdih òròs* adalah pujian terhadap kualitas beras dan keterampilan memasak.
+
+---
+
+**4. MORFOLOGI DAN PRODUKTIVITAS**
+
+**[WÈT](./wet#wèt-2):**
+- **Tidak produktif** secara morfologis. Tidak memiliki bentuk turunan yang kompleks.
+- Hanya muncul dalam bentuk dasar atau dengan sufiks keadaan (*wèté* = dalam keadaan lemas).
+
+**[WET](./wet#wet-1):**
+- **Sangat produktif** dengan sistem afiksasi Gayo yang kaya:
+  - **Prefiks**: *nuwet* (transitif kuat), *muwet* (pasif/keadaan), *tĕrwet* (aksidental).
+  - **Konfiks**: *pĕtiweten* (kausatif), *pĕruewet* (frequentatif/kleptoman), *pĕnwet* (instrumental).
+  - **Reduplikasi**: *puwet-wet* (terus-menerus mengambil).
+  - **Bentuk Resiprokal**: *bĕrsiweten* (saling menyita).
+- Produktivitas ini menunjukkan bahwa *[WET](./wet#wet-1)* adalah kata kerja inti (core verb) dalam bahasa Gayo yang memiliki banyak turunan untuk mengekspresikan nuansa tindakan yang sangat spesifik.
+
+---
+
+**KESIMPULAN**
+
+Perbedaan antara **[WÈT](./wet#wèt-2)** dan **[WET](./wet#wet-1)** mencerminkan dualitas fundamental dalam pengalaman manusia:
+
+1. **[WÈT](./wet#wèt-2)** merepresentasikan **kondisi pasif** — keadaan di mana seseorang kehilangan kendali atas tubuhnya, mendekati ketiadaan, dan bergantung pada orang lain. Ini adalah sisi rapuh dari eksistensi manusia.
+
+2. **[WET](./wet#wet-1)** merepresentasikan **tindakan aktif** — kemampuan manusia untuk mengangkat, memindahkan, menyita, mencabut, dan mengubah keadaan. Ini adalah sisi agensi dan kekuasaan manusia.
+
+Dalam kosmologi Gayo, kedua konsep ini saling melengkapi:
+- Seseorang yang *wèt* (lemas/sekarat) tidak bisa lagi melakukan *wet* (mengangkat/menyita/berangkat).
+- Seseorang yang terus-menerus melakukan *wet* (bekerja, menyita, berkuasa) mungkin suatu saat akan mencapai kondisi *wèt* (kelelahan ekstrem atau kematian).
