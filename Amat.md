@@ -11,51 +11,48 @@
 **Contoh Penggunaan**:  
 
    - **Kepemilikan & Kesiagaan**:  
-     - **_Namat luju (bĕdil)_**: Memegang pisau (senapan)—berarti bersenjata.  
+     - **_Namat [luju](./Luju.md) ([bĕdil](./Bedil.md))_**: Memegang pisau (senapan)—berarti bersenjata.  
 
    - **Transaksi Adat**:  
-     - **_Namat kōrō_**: Memegang kerbau (untuk dipelihara/dibudidayakan) —bagian dari ritual **_bĕrtangan_** bukan pemilik.  
+     - **_Namat [kōrō](./Koro.md)_**: Memegang kerbau (untuk dipelihara/dibudidayakan) —bagian dari ritual **_bĕr[tangan](./Tangan.md)_** bukan pemilik.  
 
    - **Resolusi Konflik**:  
-     - **_Namat pri_**: Menangani atau menyelesaikan suatu perkara.  
+     - **_Namat [pri](./Pri.md)_**: Menangani atau menyelesaikan suatu perkara.  
 
    - **Keterampilan Profesional**:  
-     - **_Utus a jĕròh pĕdih menamat_**: Tukang itu sangat terampil dalam menggunakan peralatannya untuk  membangun rumah.
+     - **_Utus [a](./A.md) [jĕròh](./Jeroh.md) [pĕdih](./Pedih.md) menamat_**: Tukang itu sangat terampil dalam menggunakan peralatannya untuk  membangun rumah.
 
    - **Peringatan Fisik**:  
-     - **_Nti amatiko kayu e, mugĕtah kasé kō_**: Jangan pegang kayu itu, nanti getahnya menempel di tanganmu.  
+     - **_[Nti](./Nti.md) amati[kō](./Ko.md) [kayu](./Kayu.md) e, mu[gĕtah](./Getah.md) [kasé](./Kase.md) [kō](./Ko.md)_**: Jangan pegang kayu itu, nanti getahnya menempel di tanganmu.  
 
    - **Penahanan Sementara**:  
-     - **_Amatenkō kude ni kĕjep_**: Pegang dulu kudanya sebentar.  
+     - **_Amaten[kō](./Ko.md) [kude](./Kude.md) [ni](./Ini.md) kĕjep_**: Pegang dulu kudanya sebentar.  
      - **_Namaten jamu_**: Menahan tamu agar tidak pergi (dalam konteks keramahan atau negosiasi).  
 
    - **Perlindungan Orang Tersayang**:  
-     - **_Ipamaté (ipuamaté) anaké, takut wé blōh_**: Ia terus-menerus memegang anaknya karena takut anaknya pergi.  
+     - **_Ipamaté (ipuamaté) [anak](./Anak.md)é, takut [wé](./We#1) [blōh](./Bloh.md)_**: Ia terus-menerus memegang anaknya karena takut anaknya pergi.  
 
    - **Ikatan Sosial & Loyalitas**:  
-     - **_Bĕramat upuh_**: Saling memegang ujung kain—simbol kesetiaan sampai mati.  
-     - **_Wé nge bĕramat upuh kuderet urum, malé prang_**: Mereka keluar bersama, saling berpegangan kain, untuk berperang—menunjukkan persatuan mutlak.  
+     - **_[Bĕr](./Ber#bĕr-)amat [upuh](./Upuh.md)_**: Saling memegang ujung kain—simbol kesetiaan sampai mati.  
+     - **_[wé](./We#1) [nge](./Nge.md) [bĕr](./Ber#bĕr-)amat [upuh](./Upuh.md) [ku](./Ku#1)[deret](./Deret.md) [urum](./Urum.md), [malé](./Male.md) [prang](./Prang.md)_**: Mereka keluar bersama, saling berpegangan kain, untuk berperang—menunjukkan persatuan mutlak.  
 
    - **Koordinasi Fisik**:  
-     - **_Bĕrsiamaten jĕma simĕlipé_**: Orang yang menyeberangi sungai saling berpegangan tangan untuk menjaga keseimbangan.  
+     - **_[Bĕr](./Ber#bĕr-)siamaten [jĕma](./Jema.md) [si](./si#2)mĕlipé_**: Orang yang menyeberangi sungai saling berpegangan tangan untuk menjaga keseimbangan.  
 
    - **Sifat Anak**:  
-     - **_Anak ini puamat pĕdih, malé blōh kite iamatné tĕrupuhte_**: Anak ini sangat lengket; saat kami ingin pergi, ia memegang erat pakaian kami.  
+     - **_[Anak](./Anak.md) [ini](./Ini.md) [pu](./Pu.md)amat [pĕdih](./Pedih#1), [malé](./Male.md) [blōh](./Bloh.md) [kite](./Kite.md) [i](./I#1)amat[né](./ne#2-ne) [tĕr](./ter#1)[upuh](./Upuh.md)te_**: Anak ini sangat lengket; saat kami ingin pergi, ia memegang erat pakaian kami.  
 
    - **Desain Fungsional**:  
-     - **_Lengge mupĕnamat, iamat tertalié_**: Bambu penampung air memiliki tali pegangan untuk memudahkan pengangkatan.  
-
-   - **Evakuasi Darurat**:  
-     - **_Gèh Blende, urang Gayō imeié pĕnamatedné (=debesé, rĕtaé) ku wan uten bédné_**: Saat Belanda datang, orang Gayo membawa serta seluruh harta bendanya ke hutan.  
+     - **_Lengge mu[pĕ](./pe#pě)namat, [i](./i#1)amat [ter](./Ter#1)[tali](./Tali.md)[é](./e#é)_**: Bambu penampung air memiliki tali pegangan untuk memudahkan pengangkatan.  
 
    - **Pembagian Gender dalam Kepemilikan**:  
-     - **_Kuren labu pĕnamaten ni benen_**: Perkakas dapur (periuk, dll.) adalah milik perempuan—“urusan perempuan”.  
+     - **_[Kuren](./Kuren.md) labu pĕnamaten ni [benen](./Benen.md)_**: Perkakas dapur (periuk, dll.) adalah milik perempuan—“urusan perempuan”.  
 
    - **Kepemilikan Karya**:  
-     - **_Umah ini penamaten (ni) utus Mejen_**: Rumah ini dibangun oleh tukang kayu Mejen (yang terkenal dari Pĕnarōn).  
+     - **_[Umah](./Umah.md) [ini](./Ini.md) penamaten (ni) utus Mejen_**: Rumah ini dibangun oleh tukang kayu Mejen (yang terkenal dari Pĕnarōn).  
 
    - **Objek Fisik Pendukung**:  
-     - **_Ama(t)-amaten_**: Pegangan atau sandaran—misalnya pada tangga (**_kité_**) atau jembatan (**_tòtòr_**).  
+     - **_Ama(t)-amaten_**: Pegangan atau sandaran—misalnya pada tangga (**_[kité](./Kite.md)_**) atau jembatan (**_[tòtòr](./Totor.md)_**).  
 
 **Nuansa Semantis & Perbandingan**:  
    - **_Amat_** vs. **_mat_**: **_Amat_** adalah bentuk dasar verba “memegang”, sedangkan **_mat_** adalah turunan yang khusus berarti “berjabat tangan” (lihat entri **_mat_**).  
@@ -63,11 +60,3 @@
 
 **Catatan**: Konsep **_amat_** menunjukkan bahwa dalam budaya Gayo, **kontrol fisik** atas objek atau orang sering kali setara dengan **otoritas sosial** atau **tanggung jawab adat**. Bahkan dalam evakuasi perang, “membawa harta” (**_pĕnamatedné_**) adalah tindakan kolektif yang terstruktur.  
 
-**Disambiguasi Kontekstual**:  
-   - Jika objeknya senjata (**_luju_**), maknanya kesiagaan.  
-   - Jika objeknya konflik (**_pri_**), maknanya resolusi.  
-   - Jika dalam frasa **_bĕramat upuh_**, maknanya loyalitas.  
-
-**Integrasi Pengetahuan**: Terkait erat dengan entri **_mat_**, **_kōrō_**, **_pri_**, **_upuh_**, **_utus_**, **_benen_**, dan sistem adat Gayo.  
-
-**Normalisasi Semantis**: Netral secara linguistik; bernilai positif dalam konteks loyalitas dan keterampilan, negatif jika dikaitkan dengan sifat “lengket” (**_puamat pĕdih_**).

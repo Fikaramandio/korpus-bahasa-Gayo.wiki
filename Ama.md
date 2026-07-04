@@ -77,22 +77,22 @@
 **Fungsi Utama**: Digunakan untuk menyebut "ayah" dalam arti luas, misalnya paman atau kerabat lainnya yang mendapat gelar hormat sebagai ayah.  
 
 **Contoh Penggunaan**:  
-1. *[Si](./si#2) Pòlan [nume](./Nume.md) ama [pedih](./Pedih.md) [e](./e#1), ***ama-[tutur](./Tutur.md)[é](./e#1)*** [plin](./Plin.md) we.* : Pòlan bukan ayah kandungnya, tapi disebut ayah karena kekerabatan saja
+1. *[Si](./si#2) [Pòlan](./polan.md) [nume](./Nume.md) ama [pedih](./Pedih.md) [e](./e#1), ***ama-[tutur](./Tutur.md)[é](./e#1)*** [plin](./Plin.md) [we](./We#we-5).* : Pòlan bukan ayah kandungnya, tapi disebut ayah karena kekerabatan saja
 
 **Catatan **:  
 - Istilah ini sering digunakan dalam konteks sosial di mana seseorang memperoleh status "ayah" tanpa hubungan darah langsung.  
 
 ---
 
-### ***Ama we (wo)***  
+### ***Ama [we (wo)](./we#we-5)***  
 
-**Makna**: Saudara laki-laki tertua dari ayah (*ama we*), atau secara luas mencakup semua kerabat laki-laki dalam garis keturunan ayah yang lebih tua dari ayah kandungnya.
+**Makna**: Saudara laki-laki tertua dari ayah (*ama [we](./we#5)*), atau secara luas mencakup semua kerabat laki-laki dalam garis keturunan ayah yang lebih tua dari ayah kandungnya.
 
 **Fungsi Utama**: Digunakan untuk menyebut paman tertua dari sisi ayah dalam sistem kekerabatan.  
 
 
 **Catatan**:  
-- Jika yang disapa sudah menikah, ia dipanggil dengan *ama* saja. Namun, jika belum menikah, ia dipanggil dengan *we* atau variasinya seperti *[ujang](./Ujang.md) we* di Gayo Lues.  
+- Jika yang disapa sudah menikah, ia dipanggil dengan *ama* saja. Namun, jika belum menikah, ia dipanggil dengan *[we](./we#we-5)* atau variasinya seperti *[ujang](./Ujang.md) [we](./we#we-5)* di Gayo Lues.  
 
 ---
 
@@ -154,12 +154,12 @@
 
 **Kelas kata**: Nomina  
 
-**Makna**: Gelar hormat yang diberikan kepada seseorang yang telah menjadi ayah (*ama*), baik secara biologis maupun fungsional. Dalam konteks tertentu, gelar ini juga mencakup mereka yang telah menikah tetapi belum memiliki anak (*ama [mayak](./Mayak.md)*) atau yang sudah memiliki anak perempuan tapi belum diberi nama atau nama anak perempuan tuidak diketahui (*ama ipak*).  
+**Makna**: Gelar hormat yang diberikan kepada seseorang yang telah menjadi ayah (*ama*), baik secara biologis maupun fungsional. Dalam konteks tertentu, gelar ini juga mencakup mereka yang telah menikah tetapi belum memiliki anak (*ama [mayak](./Mayak.md)*) atau yang sudah memiliki anak perempuan tapi belum diberi nama atau nama anak perempuan tuidak diketahui (*ama [ipak](./Ipak.md)*).  
 
 **Fungsi Utama**: Digunakan untuk menyebut seseorang yang telah mendapatkan status sosial sebagai ayah dalam masyarakat.  
 
 **Catatan**:  
-- Jika seseorang sudah menikah tetapi belum memiliki anak, ia dapat dipanggil *ama [mayak](./Mayak.md)*. Jika sudah memiliki anak, ia dipanggil *ama ipak* atau *ama win*.  
+- Jika seseorang sudah menikah tetapi belum memiliki anak, ia dapat dipanggil *ama [mayak](./Mayak.md)*. Jika sudah memiliki anak, ia dipanggil *ama [ipak](./Ipak.md)* atau *ama [win](./Win.md)*.  
 - Dalam budaya Gayo, gelar ini mencerminkan penghargaan terhadap peran ayah dalam struktur keluarga.  
 
 ---
@@ -183,7 +183,7 @@
 **Catatan**:  
 - Gelar *pĕraman* biasanya diberikan setelah kelahiran anak pertama, tetapi dalam kasus tertentu, gelar tidak resmi dapat diberikan segera setelah pernikahan.  
 - Contoh gelar tidak resmi:  
-  - *Ama n Naru* (karena tinggi badannya).  
+  - *Ama n [Naru](./Naru.md)* (karena tinggi badannya).  
   - *Ama n Lama* (karena bertunangan lama).  
   - *Ama n Ratus* (karena membayar mas kawin 100 ringgit).  
   - *Ama n Pěnósan* (karena mengambil istri dari desa Pěnósan).  
@@ -203,9 +203,11 @@
 
 ---
 
-### ***Ama n Win / Ama n Ipak***  
+### ***Ama n [Win](./Win.md) / Ama n [Ipak](./Ipak.md)***  
 **Salabisasi**: a-ma n win / a-ma n i-pak  
+
 **Kelas kata**: Nomina  
+
 **Makna**:  
 - *Ama n Win*: Ayah dari anak laki-laki  
 - *Ama n Ipak*: Ayah dari anak perempuan  
@@ -233,7 +235,7 @@ Penggunaan gelar ini juga menunjukkan fleksibilitas budaya Gayo dalam menghormat
 **Fungsi Utama**: Digunakan untuk menggambarkan ekspresi emosional anak terhadap ayahnya, terutama dalam situasi di mana sang ayah sedang jauh atau tidak ada di rumah.  
 
 **Contoh Penggunaan**:  
-1. **_Puama-uma [anak](./Anak.md) ‘[ni](./n#2) wadni pĕ[nomè](./Nome.md)dné, mungkiren [bang](./bang#1) [kĕn](./ken#ken-1) ama[é](./e#1)_**  : Anak ini mengucapkan "ayah, ayah" dalam tidurnya, mungkin karena rindu pada ayahnya.
+1. **_Puama-uma [anak](./Anak.md) ‘[ni](./n#2) [wadni](./Wand.md) pĕ[nomè](./Nome.md)dné, [mungkir](./Mungkir#2)en [bang](./bang#1) [kĕn](./ken#ken-1) ama[é](./e#1)_**  : Anak ini mengucapkan "ayah, ayah" dalam tidurnya, mungkin karena rindu pada ayahnya.
 
 ---
 
@@ -270,3 +272,10 @@ Penggunaan gelar ini juga menunjukkan fleksibilitas budaya Gayo dalam menghormat
 | Baru menikah belum punya anak | *ama n [mayak](./Mayak.md)* | Artinya “calon ayah”. |
 | Sudah punya anak laki-laki | *ama n [win](./Win.md)* | Win = anak laki-laki. |
 | Sudah punya anak perempuan | *ama n [ipak](./Ipak.md)* | Ipak = anak perempuan. |
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (16)
+
+---

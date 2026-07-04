@@ -22,12 +22,19 @@ Ciri-ciri fisik:
 
 - ***[Ger](./Ger#ger)*** : Terbuat dari kayu atau tanduk, sering dihias dengan besi atau logam pada bagian sampaknya (besi pelindung gagang).
 
-- ***Sarung***: Biasanya dililit atau dipasangi beberapa cincin logam (klah) di sekelilingnya untuk memperkuat atau menghias sarungnya.
+- ***[Sarung](./Sarung.md)***: Biasanya dililit atau dipasangi beberapa cincin logam ([klah](./Klah.md)) di sekelilingnya untuk memperkuat atau menghias sarungnya.
 
 Model terkenal:
 
-***Amanremu tĕpa Panggur***:
+***Amanremu [tĕpa](./Tepa.md) Panggur***:
 → Amanremu yang ditempa mengikuti model dari daerah Panggur.
 
 
 Amanremu adalah senjata tradisional Gayo yang khas, menggambarkan kearifan lokal dalam pertukangan logam dan seni bela diri. Meskipun penggunaannya berkurang di wilayah tertentu, di daerah asalnya seperti Gayo Lues, senjata ini masih dilestarikan sebagai bagian dari warisan budaya.
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (20)
+
+---
