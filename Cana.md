@@ -1,4 +1,5 @@
-## ***CANA 1***
+## ***CANA***
+### 1
 
 **Salabisasi**: ca·na  
 **Kelas kata**: nomina
@@ -61,7 +62,7 @@ Terkait implisit dengan entri:
 
 ---
 
-## ***CANA 2*** 
+### 2 
 (Gayo Lues)
 
 **Makna**: Bentuk dialektal dari ***cara*** (lihat entri **_cara_**).  
