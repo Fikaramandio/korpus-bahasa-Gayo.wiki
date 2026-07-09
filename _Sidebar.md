@@ -37,6 +37,7 @@
 <ul></ul><li><a href="Aka">Aka</a></li></ul>
 <ul></ul><li><a href="Akal">Akal</a></li></ul>
 <ul></ul><li><a href="Akang">Akang</a></li></ul>
+<ul></ul><li><a href="Akar">Akar</a></li></ul>
 <ul></ul><li><a href="Akek">Akek</a></li></ul>
 <ul></ul><li><a href="Aker">Aker</a></li></ul>
 <ul></ul><li><a href="Akerat">Akerat</a></li></ul>
@@ -89,6 +90,7 @@
 <ul></ul><li><a href="Aris">Aris</a></li></ul>
 <ul></ul><li><a href="Aruah">Aruah</a></li></ul>
 <ul></ul><li><a href="Aruk">Aruk</a></li></ul>
+<ul></ul><li><a href="Arus">Arus</a></li></ul>
 <ul></ul><li><a href="Asal">Asal</a></li></ul>
 <ul></ul><li><a href="Asaliah">Asaliah</a></li></ul>
 <ul></ul><li><a href="Asam">Asam</a></li></ul>
@@ -106,9 +108,10 @@
 <ul></ul><li><a href="Awang-Awang">Awang-awang</a></li></ul>
 <ul></ul><li><a href="Awar">Awar</a></li></ul>
 <ul></ul><li><a href="Awas-Awas">Awas-Awas</a></li></ul>
+<ul></ul><li><a href="Awas">Awas</a></li></ul>
 <ul></ul><li><a href="Awe">Awe</a></li></ul>
 <ul></ul><li><a href="Awin">Awin</a></li></ul>
-<ul></ul><li><a href="Awas">Awas</a></li></ul>
+<ul></ul><li><a href="Awis">Awis</a></li></ul>
 <ul></ul><li><a href="Ayak">Ayak</a></li></ul>
 <ul></ul><li><a href="Ayang">Ayang</a></li></ul>
 <ul></ul><li><a href="Ayar">Ayar</a></li></ul>
@@ -151,6 +154,7 @@
 <ul></ul><li><a href="Bedil">Bedil</a></li></ul>
 <ul></ul><li><a href="Bedne">Bedne</a></li></ul>
 <ul></ul><li><a href="Beh">Beh</a></li></ul>
+<ul></ul><li><a href="Behle">Behle</a></li></ul>
 <ul></ul><li><a href="Behre">Behre</a></li></ul>
 <ul></ul><li><a href="Bei">Bei</a></li></ul>
 <ul></ul><li><a href="Bekat">Bekat</a></li></ul>
@@ -423,6 +427,10 @@
 <ul></ul><li><a href="Gembur">Gembur</a></li></ul>
 <ul></ul><li><a href="Genap">Genap</a></li></ul>
 <ul></ul><li><a href="Gempa">Gempa</a></li></ul>
+<ul></ul><li><a href="Gempos">Gempos</a></li></ul>
+<ul></ul><li><a href="Gempuel">Gempuel</a></li></ul>
+<ul></ul><li><a href="Gempus">Gempus</a></li></ul>
+<ul></ul><li><a href="Genanten">Genanten</a></li></ul>
 <ul></ul><li><a href="Gende">Gende</a></li></ul>
 <ul></ul><li><a href="Genggem">Genggem</a></li></ul>
 <ul></ul><li><a href="Genta">Genta</a></li></ul>
@@ -457,6 +465,7 @@
 <ul></ul><li><a href="Halie">Halie</a></li></ul>
 <ul></ul><li><a href="Hareta">Hareta</a></li></ul>
 <ul></ul><li><a href="Haril">Haril</a></li></ul>
+<ul></ul><li><a href="Harus">Harus</a></li></ul>
 <ul></ul><li><a href="He">He</a></li></ul>
 <ul></ul><li><a href="Hel">Hel</a></li></ul>
 <ul></ul><li><a href="Hoy">Hoy</a></li></ul>
@@ -480,8 +489,10 @@
 <ul></ul><li><a href="Impel">Impel</a></li></ul>
 <ul></ul><li><a href="Inak">Inak</a></li></ul>
 <ul></ul><li><a href="Ine">Ine</a></li></ul>
+<ul></ul><li><a href="Inge">Inge</a></li></ul>
 <ul></ul><li><a href="Inget">Inget</a></li></ul>
-<ul></ul><li><a href="Inggo">Inggo</a></li></ul>
+<ul></ul><li><a href="Ingge">Ingge</a></li></ul><ul></ul><li><a href="Inggo">Inggo</a></li></ul>
+<ul></ul><li><a href="Ingker">Ingker</a></li></ul>
 <ul></ul><li><a href="Ini">Ini</a></li></ul>
 <ul></ul><li><a href="Inih">Inih</a></li></ul>
 <ul></ul><li><a href="Injon">Injon</a></li></ul>
@@ -603,6 +614,7 @@
 <ul></ul><li><a href="Kelas">Kelas</a></li></ul>
 <ul></ul><li><a href="Keliliken">Keliliken</a></li></ul>
 <ul></ul><li><a href="Kemali">Kemali</a></li></ul>
+<ul></ul><li><a href="Kelit">Kelit</a></li></ul>
 <ul></ul><li><a href="Kemel">Kemel</a></li></ul>
 <ul></ul><li><a href="Kemenyen">Kemenyen</a></li></ul>
 <ul></ul><li><a href="Kemili">Kemili</a></li></ul>
@@ -639,10 +651,12 @@
 <ul></ul><li><a href="Kirih">Kirih</a></li></ul>
 <ul></ul><li><a href="Kite">Kite</a></li></ul>
 <ul></ul><li><a href="Klah">Klah</a></li></ul>
+<ul></ul><li><a href="Klam">Klam</a></li></ul>
 <ul></ul><li><a href="Kleh">Kleh</a></li></ul>
 <ul></ul><li><a href="Klemeng">Klemeng</a></li></ul>
 <ul></ul><li><a href="Klengking">Klengking</a></li></ul>
 <ul></ul><li><a href="Kleten">Kleten</a></li></ul>
+<ul></ul><li><a href="Klit">Klit</a></li></ul>
 <ul></ul><li><a href="Ko">Ko</a></li></ul>
 <ul></ul><li><a href="Kol">Kol</a></li></ul>
 <ul></ul><li><a href="Kolak">Kolak</a></li></ul>
@@ -657,6 +671,7 @@
 <ul></ul><li><a href="Krang">Krang</a></li></ul>
 <ul></ul><li><a href="Kri">Kri</a></li></ul>
 <ul></ul><li><a href="Krikil">Krikil</a></li></ul>
+<ul></ul><li><a href="Kriko">Kriko</a></li></ul>
 <ul></ul><li><a href="Kring">Kring</a></li></ul>
 <ul></ul><li><a href="Kro">Kro</a></li></ul>
 <ul></ul><li><a href="Kroa">Kroa</a></li></ul>
@@ -727,6 +742,7 @@
 <ul></ul><li><a href="Lengkek">Lengkek</a></li></ul>
 <ul></ul><li><a href="Lenjer">Lenjer</a></li></ul>
 <ul></ul><li><a href="Lepo">Lepo</a></li></ul>
+<ul></ul><li><a href="Lete">Lete</a></li></ul>
 <ul></ul><li><a href="Letot">Letot</a></li></ul>
 <ul></ul><li><a href="Lewen">Lewen</a></li></ul>
 <ul></ul><li><a href="Lie">Lie</a></li></ul>
@@ -750,9 +766,11 @@
 <details>
   <summary>M</summary>
 <ul></ul><li><a href="Mah">Mah</a></li></ul>
+<ul></ul><li><a href="Maal">Maal</a></li></ul>
 <ul></ul><li><a href="Majelis">Majelis</a></li></ul>
 <ul></ul><li><a href="Maji">Maji</a></li></ul>
 <ul></ul><li><a href="Maju">Maju</a></li></ul>
+<ul></ul><li><a href="Mal">Mal</a></li></ul>
 <ul></ul><li><a href="Male">Male</a></li></ul>
 <ul></ul><li><a href="Malekat">Malekat</a></li></ul>
 <ul></ul><li><a href="Mana">Mana</a></li></ul>
@@ -784,6 +802,7 @@
 <ul></ul><li><a href="Mayo">Mayo</a></li></ul>
 <ul></ul><li><a href="Mbacang">Mbacang</a></li></ul>
 <ul></ul><li><a href="Mbah">Mbah</a></li></ul>
+<ul></ul><li><a href="Mbal">Mbal</a></li></ul>
 <ul></ul><li><a href="Mbeh">Mbeh</a></li></ul>
 <ul></ul><li><a href="Mbien">Mbien</a></li></ul>
 <ul></ul><li><a href="Mbun">Mbun</a></li></ul>
@@ -806,6 +825,9 @@
 <ul></ul><li><a href="Melela">Melela</a></li></ul><ul></ul><li><a href="Melengkan">Melengkan</a></li>
 </ul>
 <ul></ul><li><a href="Membar">Membar</a></li></ul>
+<ul></ul><li><a href="Meniege">Meniege</a></li></ul>
+<ul></ul><li><a href="Meniri">Meniri</a></li></ul>
+<ul></ul><li><a href="Mentari">Mentari</a></li></ul>
 <ul></ul><li><a href="Menter">Menter</a></li></ul>
 <ul></ul><li><a href="Menyo">Menyo</a></li></ul>
 <ul></ul><li><a href="Meong">Meong</a></li></ul>
@@ -827,11 +849,13 @@
 <ul></ul><li><a href="Mpu">Mpu</a></li></ul>
 <ul></ul><li><a href="Mpurah">Mpurah</a></li></ul>
 <ul></ul><li><a href="Mu">Mu</a></li></ul>
+<ul></ul><li><a href="Mudah">Mudah</a></li></ul>
 <ul></ul><li><a href="Mude">Mude</a></li></ul>
 <ul></ul><li><a href="Mudim">Mudim</a></li></ul>
 <ul></ul><li><a href="Mundut">Mundut</a></li></ul>
 <ul></ul><li><a href="Mungge">Mungge</a></li></ul>
 <ul></ul><li><a href="Munut">Munut</a></li></ul>
+<ul></ul><li><a href="Murah">Murah</a></li></ul>
 <ul></ul><li><a href="Murum">Murum</a></li></ul>
 <ul></ul><li><a href="Musang">Musang</a></li></ul>
 <ul></ul><li><a href="Mungkir">Mungkir</a></li></ul>
@@ -938,6 +962,7 @@
 <ul></ul><li><a href="Padok">Padok</a></li></ul>
 <ul></ul><li><a href="Paedah">Paedah</a></li></ul>
 <ul></ul><li><a href="Pakat">Pakat</a></li></ul>
+<ul></ul><li><a href="Palo">Palo</a></li></ul>
 <ul></ul><li><a href="Pamah">Pamah</a></li></ul>
 <ul></ul><li><a href="Pancung">Pancung</a></li></ul>
 <ul></ul><li><a href="Pandak">Pandak</a></li></ul>
@@ -1016,6 +1041,7 @@
 <ul></ul><li><a href="Pepilo">Pepilo</a></li></ul>
 <ul></ul><li><a href="Pepir">Pepir</a></li></ul>
 <ul></ul><li><a href="Pepor">Pepor</a></li></ul>
+<ul></ul><li><a href="Pepus">Pepus</a></li></ul>
 <ul></ul><li><a href="Per">Per</a></li></ul>
 <ul></ul><li><a href="Peragih">Peragih</a></li></ul>
 <ul></ul><li><a href="Perah">Perah</a></li></ul>
@@ -1086,7 +1112,10 @@
 <ul></ul><li><a href="Pri">Pri</a></li></ul>
 <ul></ul><li><a href="Pu">Pu</a></li></ul>
 <ul></ul><li><a href="Pucuk">Pucuk</a></li></ul>
+<ul></ul><li><a href="Pudah">Pudah</a></li></ul>
 <ul></ul><li><a href="Pudi">Pudi</a></li></ul>
+<ul></ul><li><a href="Puding">Puding</a></li></ul>
+<ul></ul><li><a href="Puje">Puje</a></li></ul>
 <ul></ul><li><a href="Puket">Puket</a></li></ul>
 <ul></ul><li><a href="Pulih">Pulih</a></li></ul>
 <ul></ul><li><a href="Pulo">Pulo</a></li></ul>
@@ -1286,8 +1315,10 @@
 <ul></ul><li><a href="Sihen">Sihen</a></li></ul>
 <ul></ul><li><a href="Simben">Simben</a></li></ul>
 <ul></ul><li><a href="Sinding">Sinding</a></li></ul>
+<ul></ul><li><a href="Sine">Sine</a></li></ul>
 <ul></ul><li><a href="Sinen">Sinen</a></li></ul>
 <ul></ul><li><a href="Singket">Singket</a></li></ul>
+<ul></ul><li><a href="Sino">Sino</a></li></ul>
 <ul></ul><li><a href="Sinte">Sinte</a></li></ul>
 <ul></ul><li><a href="Sipet">Sipet</a></li></ul>
 <ul></ul><li><a href="Siput">Siput</a></li></ul>
@@ -1526,13 +1557,12 @@
 </details>
 <details>
   <summary>W</summary>
- <ul><li><a href="Wak-waken">Wak-waken</a></li></ul> 
- <ul><li><a href="Wah">Wah</a></li></ul> 
+<ul><li><a href="Wak-waken">Wak-waken</a></li></ul> 
+<ul><li><a href="Wah">Wah</a></li></ul> 
+<ul><ul><li><a href="Wajib">Wajib</a></li></ul> 
  <ul>
-    <li><a href="Wak">Wak</a></li>
-  </ul> 
- <ul>
-    <li><a href="Waktu">Waktu</a></li>
+<li><a href="Wak">Wak</a></li></ul> 
+<ul><li><a href="Waktu">Waktu</a></li>
   </ul> 
 <ul>
     <li><a href="Wal-wil">Wal-wil</a></li>
@@ -1545,6 +1575,7 @@
 <ul><li><a href="Wand">Wand</a></li></ul> 
 <ul><li><a href="Wap">Wap</a></li></ul> 
 <ul><li><a href="Wara">Wara</a></li></ul> 
+<ul><li><a href="Warus">Warus</a></li></ul> 
 <ul><li><a href="Was">Was</a></li></ul> 
 <ul><li><a href="Wasil">Wasil</a></li></ul> 
 <ul><li><a href="Wat">Wat</a></li></ul>
