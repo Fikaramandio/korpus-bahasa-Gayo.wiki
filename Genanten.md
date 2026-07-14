@@ -1,55 +1,20 @@
-## **KURIK**
+## **GENANTEN** 
+(atau ***GĔNANTAN***)
 
-**Salabisasi**: ku-rik
+**Salabisasi**: ge-nan-ten (gĕ-nan-tan)
 
-**Kelas kata**: Nomina (kata benda)
+**Kelas kata**: Adjektiva (kata sifat) - Rujukan silang ke **[KURIK](./Kurik.md)**.
 
 **Makna**: 
-Ayam, unggas peliharaan (istilah umum yang mencakup ayam jantan maupun ayam betina).
+Berwarna putih (khususnya merujuk pada bulu ayam jantan). (Lihat entri **[KURIK](./Kurik.md)** untuk definisi lengkap, klasifikasi, dan contoh penggunaan.)
 
 **Fungsi Utama**: 
-Sebagai nomina yang merujuk pada spesies unggas peliharaan yang paling umum dipelihara oleh masyarakat Gayo. Kata ini berfungsi sebagai hiperonim (kata payung) yang memiliki banyak hiponim (kata khusus) berdasarkan jenis kelamin, warna bulu, pola bulu, dan habitatnya.
+Sebagai adjektiva yang memodifikasi kata ***kurik*** (ayam) untuk membentuk frasa ***kurik gĕnantan***, yang secara spesifik merujuk pada ayam jantan berwarna putih yang diklasifikasikan sebagai salah satu ayam terindah (*reje ni kurik*).
 
-**Bentuk Turunan, Frasa Komposita, dan Variasi**:
+**Bentuk Turunan dan Variasi**:
+- ***genanten*** / ***gĕnantan***: bentuk dasar (putih / berwarna putih pada ayam).
 
-**Berdasarkan Jenis Kelamin:**
-- ***kurik rawan***: ayam jantan.
-- ***kurik benen***: ayam betina.
+- **Hubungan Morfologis dengan [KURIK](./Kurik.md)**: Kata ***genanten*** secara eksplisit diidentifikasi sebagai bagian dari entri **[KURIK](./Kurik.md)**. Dalam bahasa Gayo, kata ini tidak berdiri sendiri sebagai nomina, melainkan berfungsi sebagai adjektiva deskriptif yang secara eksklusif atau paling umum digunakan dalam konteks klasifikasi warna bulu ayam jantan.
 
-**Berdasarkan Aktivitas dan Pemeliharaan:**
-- ***mĕnuripi kurik***: memelihara ayam.
-- ***tarak***: kandang ayam.
-- ***nyabung kurik***: mengadu ayam.
-
-**Klasifikasi Estetika Ayam Jantan (*kurik rawan*):**
-Masyarakat Gayo mengklasifikasikan ayam jantan berdasarkan tingkat keindahannya menjadi dua kategori utama:
-
-*1. Yang Paling Indah / Unggul (***reje ni kurik*** / "raja dari segala ayam"):*
-- ***kurik gĕnantan***: ayam jantan berwarna putih.
-- ***kurik biring***: ayam jantan berwarna kuning kecokelatan.
-- ***kurik jalak***: ayam jantan yang bulunya belang atau berbintik-bintik.
-- ***kurik bĕrurang***: ayam jantan berwarna merah dengan kaki putih.
-
-*2. Yang Kurang Indah / Kelas Dua (***tĕmuluk ni kurik***):*
-- ***kurik klabu***: ayam jantan berwarna abu-abu pudar.
-- ***kurik pèlèh***: ayam jantan berwarna biru kehitaman.
-- ***kurik sĕdung***: ayam jantan berwarna hitam pekat.
-
-**Klasifikasi Berdasarkan Pola Bulu dan Karakteristik Khusus:**
-- ***kurik bĕ(c)inō***: ayam jantan yang bentuk atau tingkah lakunya terlihat seperti ayam betina.
-- ***kurik jĕjarum***: jenis ayam dengan bulu bergaris-garis warna lain di atas latar belakang gelap, yang memberikan kesan visual seperti jarum-jarum.
-- ***kurik tabur bintang***: jenis ayam berwarna hitam dengan bintik-bintik putih atau berwarna lain, menyerupai taburan bintang di langit malam.
-- ***kurik uten***: ayam hutan (lihat juga entri ***uk*** dan ***lalat***).
-
-**Bentuk Verba / Permainan Tradisional:**
-- ***bĕrkékuriken***: bermain adu ayam-ayaman (permainan anak-anak menggunakan bola tanah liat bulat yang dibentuk menyerupai ayam).
-
-
-**Catatan**:
-
-- **Konteks Budaya (Peternakan dan Kehidupan Sosial)**: Ayam (***kurik***) merupakan hewan peliharaan yang hampir dimiliki oleh setiap rumah tangga Gayo. Pemeliharaan ini dilakukan secara terstruktur di dalam kandang (*tarak*). Selain sebagai sumber protein (daging dan telur), ayam juga menjadi pusat aktivitas sosial dan hiburan, terutama melalui tradisi adu ayam (*nyabung kurik*).
-
-- **Etnozoologi dan Apresiasi Estetika**: Entri ini mengungkapkan sistem klasifikasi etnozoologi yang sangat rinci dan puitis. Masyarakat Gayo tidak hanya membedakan ayam berdasarkan jenis kelamin (***rawan*** dan ***benen***), tetapi juga memiliki apresiasi estetika yang tinggi terhadap variasi warna dan pola bulu ayam jantan. Pembagian menjadi ***reje ni kurik*** (ayam jantan terindah/unggulan) dan ***tĕmuluk ni kurik*** (ayam jantan yang kurang indah) menunjukkan bahwa dalam budaya Gayo, ayam jantan tidak sekadar ternak, tetapi juga hewan hias atau hewan aduan yang dinilai berdasarkan standar kecantikan visual yang ketat (seperti putih, kuning kecokelatan, belang, atau merah berkaki putih).
-
-- **Konteks Budaya (Permainan Anak Tradisional)**: Frasa ***bĕrkékuriken*** sangat menarik karena menunjukkan bagaimana budaya dewasa (adu ayam sungguhan / ***nyabung kurik**) direproduksi ke dalam dunia anak-anak. Anak-anak Gayo bermain "adu ayam" menggunakan media tanah liat yang dibentuk bulat menyerupai ayam. Ini adalah bentuk transmisi budaya dan sosialisasi nilai secara tidak langsung kepada generasi muda.
+- **Konteks Budaya (Estetika Unggas)**: Penggunaan kata ***gĕnantan*** untuk menyebut warna putih pada ayam jantan menunjukkan bahwa masyarakat Gayo memiliki kosakata yang sangat spesifik untuk warna-warna tertentu pada hewan ternak. Ayam berwarna putih ini dikategorikan sebagai ***reje ni kurik*** (raja dari segala ayam / ayam yang paling indah), menunjukkan nilai estetika dan budaya yang tinggi yang dilekatkan pada warna ini dalam tradisi adu ayam atau pemeliharaan unggas.
 

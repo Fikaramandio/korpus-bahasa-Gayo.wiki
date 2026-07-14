@@ -78,7 +78,7 @@
 
 Sumber :
 1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (843)
-2. Hurgronjr, C. Snouck (1903) HET GAJOLAND AND
+2. Hurgronje, C. Snouck (1903) HET GAJOLAND AND
 ZIJNE BEWONERS, Batavia Landsrukkerij, halaman (362)
 
 ---

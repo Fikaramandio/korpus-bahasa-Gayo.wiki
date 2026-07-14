@@ -6,7 +6,7 @@
 
 **Makna**: 
 1. **Makna umum (bahasa Melayu)**: Akar, urat, atau tanaman merambat (padanan dengan kata Gayo ***[uyet](./Uyet.md)***).
-2. **Makna spesifik dalam frasa**: ***akar papan*** (atau ***uyet papan***), yaitu nama sejenis tanaman merambat dengan cabang-cabang yang pipih, yang digunakan untuk mengikat papan-papan pagar (***pĕgĕr***).
+2. **Makna spesifik dalam frasa**: ***akar papan*** (atau ***uyet papan***), yaitu nama sejenis tanaman merambat dengan cabang-cabang yang pipih, yang digunakan untuk mengikat papan-papan pagar (***[pĕgĕr](./Peger.md)***).
 
 **Fungsi Utama**: 
 Sebagai nomina yang merujuk pada konsep akar/urat dalam bahasa Melayu yang padanannya dalam bahasa Gayo adalah ***[uyet](./Uyet.md)***. Dalam konteks frasa ***akar papan***, merujuk pada spesies tanaman merambat spesifik yang berfungsi sebagai bahan pengikat dalam konstruksi pagar tradisional.
@@ -30,8 +30,8 @@ Sebagai nomina yang merujuk pada konsep akar/urat dalam bahasa Melayu yang padan
 
 - **Perbandingan dengan jenis UYET lainnya (Jaringan Semantik Botani)**:
   Dalam sistem klasifikasi ***uyet***, ***akar papan*** (***uyet papan***) memiliki fungsi yang mirip dengan beberapa jenis ***uyet*** lainnya, yaitu sebagai bahan pengikat:
-  - ***Lètè*** (*uyet lètè*): bahan pengikat untuk ***pĕrawisen*** (karung beban dalam sistem ***awis***)
-  - ***Pĕpus*** (*uyet pĕpus*): bahan pengikat DAN sumber air darurat
+  - ***[Lètè](./Lete.md)*** (*uyet lètè*): bahan pengikat untuk ***[pĕrawisen](./Awis.md)*** (karung beban dalam sistem ***[awis](./Awis.md)***)
+  - ***[Pĕpus](./Pepus.md)*** (*uyet pĕpus*): bahan pengikat dan sumber air darurat
   - ***Uyet darah***: bahan pengikat untuk tiang-tiang pagar
   - ***Akar papan*** (*uyet papan*): bahan pengikat untuk papan-papan pagar (***pĕgĕr***)
   

@@ -67,7 +67,7 @@ Menggunakan kata ganti *wé* untuk merujuk seseorang, baik secara langsung maupu
 
 **Catatan:**  
 - Dialek Gayo Laut menggunakan *wé* sebagai pengganti sufiks *-é* untuk menghindari pengulangan bunyi *é-é*, yang dianggap kurang estetis atau sulit dilafalkan.  
-- Di wilayah lain seperti Gayo Lues, variasi ini digantikan oleh sufiks *a* (lihat entri *[a](./A#a*).  
+- Di wilayah lain seperti Gayo Lues, variasi ini digantikan oleh sufiks *a* (lihat entri *[a](./A#a)*).  
 - Sinonim: *-é* (dalam konteks dialek lain).  
 - Konteks budaya: Penggunaan sufiks ini mencerminkan kekhasan dialek dalam bahasa Gayo, yang dipengaruhi oleh preferensi fonetik dan praktik komunikasi lokal.  
 
@@ -179,8 +179,6 @@ Catatan:
 * **Variasi Dialek**: Bentuk ***we*** pada entri ini adalah khas dialek Gayo Laut. Sebagai perbandingan, dalam dialek Gayo Lues, partikel penunjuk yang digunakan dalam konteks yang sama adalah ***e*** (contoh: ***bĕrlime e***). Aturan fonologis ini menunjukkan adanya penyesuaian bunyi (asimilasi/harmoni vokal) dalam bahasa Gayo untuk menghindari pengulangan bunyi vokal ***e*** yang berdekatan.
 
 ---
-Berikut adalah terjemahan dan penyusunan entri kamus dari bahasa Gayo-Belanda ke bahasa Gayo-Indonesia untuk kata **WÉ 7** sesuai dengan standar yang Anda minta:
-
 ## **WÉ 7**
 
 Salabisasi: wé (1 suku kata)

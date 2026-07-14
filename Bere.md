@@ -59,25 +59,6 @@ Varian ejaan atau bentuk dialektal yang merujuk pada lema ***[behre](./Behre.md)
 
 ---
 
-### **RINGKASAN KEBUTUHAN DISAMBIGUASI UNTUK NLP/LLM (SANGAT KRUSIAL)**
 
 Kata **BERE** adalah contoh klasik **homonimi total** dalam bahasa Gayo. Kesalahan dalam memproses kata ini akan menghasilkan terjemahan yang absurd. Model bahasa harus menerapkan aturan disambiguasi berbasis konteks yang ketat:
 
-```text
-IF kata == "bere" THEN
-    IF konteks IN ["umah", "bujur", "lintang", "naru", "singkih", "tōp", "wingen"] THEN
-        → Makna: BALOK KAYU / BALOK PENGIKAT (Arsitektur/Teknik).
-        → Sentimen: Netral (Objek fisik).
-        
-    ELSE IF konteks IN ["rara", "kayu", "api", "těmung", "panas", "membakar"] THEN
-        → Makna: BARA API / ARANG MEMBARA (Fisika/Kombusi).
-        → Sentimen: Netral hingga Positif (jika merujuk pada kualitas bara kayu těmung).
-        
-    ELSE IF konteks == "behre" THEN
-        → Makna: Rujukan silang (Lihat lema terkait).
-```
-
-**Peringatan *False Friends*:**
-- Jangan pernah menerjemahkan ***bere n rara*** sebagai "balok yang merah". Terjemahan yang benar adalah "bara api".
-- Jangan pernah menerjemahkan ***bere naru*** sebagai "bara yang utama". Terjemahan yang benar adalah "balok pengikat atas penopang rangka atap".
-- Jangan menerjemahkan ***kayu těmung jěròh bereé*** sebagai "kayu těmung menjadi balok". Terjemahan yang benar adalah "kayu těmung menjadi bara yang bagus".
