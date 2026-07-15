@@ -51,6 +51,7 @@
 <ul></ul><li><a href="Alam">Alam</a></li></ul>
 <ul></ul><li><a href="Alaman">Alaman</a></li></ul>
 <ul></ul><li><a href="Alamat">Alamat</a></li></ul>
+<ul></ul><li><a href="Alang">Alang</a></li></ul>
 <ul></ul><li><a href="Alap">Alap</a></li></ul>
 <ul></ul><li><a href="Alas">Alas</a></li></ul>
 <ul></ul><li><a href="Aleh">Aleh</a></li></ul>
@@ -516,14 +517,22 @@
 <ul></ul><li><a href="Jalu">Jalu</a></li></ul>
 <ul></ul><li><a href="Jambur">Jambur</a></li></ul>
 <ul></ul><li><a href="Jangkang">Jangkang</a></li></ul>
+<ul></ul><li><a href="Jangkit">Jangkit</a></li></ul>
+<ul></ul><li><a href="Jangko">Jangko</a></li></ul>
 <ul></ul><li><a href="Jantap">Jantap</a></li></ul>
 <ul></ul><li><a href="Jantar">Jantar</a></li></ul>
 <ul></ul><li><a href="Jarang">Jarang</a></li></ul>
 <ul></ul><li><a href="Jari">Jari</a></li></ul>
+<ul></ul><li><a href="Jaring">Jaring</a></li></ul>
+<ul></ul><li><a href="Jarul">Jarul</a></li></ul>
 <ul></ul><li><a href="Jawe">Jawe</a></li></ul>
 <ul></ul><li><a href="Jege">Jege</a></li></ul>
 <ul></ul><li><a href="Jei">Jei</a></li></ul>
 <ul></ul><li><a href="Jejel">Jejel</a></li></ul>
+<ul></ul><li><a href="Jejok">Jejok</a></li></ul>
+<ul></ul><li><a href="Jejuluk">Jejuluk</a></li></ul>
+<ul></ul><li><a href="Jelbang">Jelbang</a></li></ul>
+<ul></ul><li><a href="Jelgit">Jelgit</a></li></ul>
 <ul></ul><li><a href="Jem">Jem</a></li></ul>
 <ul></ul><li><a href="Jema">Jema</a></li></ul>
 <ul></ul><li><a href="Jemadil">Jemadil</a></li></ul>
@@ -621,6 +630,7 @@
 <ul></ul><li><a href="Keliliken">Keliliken</a></li></ul>
 <ul></ul><li><a href="Kemali">Kemali</a></li></ul>
 <ul></ul><li><a href="Kelit">Kelit</a></li></ul>
+<ul></ul><li><a href="Keltep">Keltep</a></li></ul>
 <ul></ul><li><a href="Kemel">Kemel</a></li></ul>
 <ul></ul><li><a href="Kemenyen">Kemenyen</a></li></ul>
 <ul></ul><li><a href="Kemili">Kemili</a></li></ul>
@@ -714,8 +724,13 @@
 <ul></ul><li><a href="Lagang">Lagang</a></li></ul>
 <ul></ul><li><a href="Lagu">Lagu</a></li></ul>
 <ul></ul><li><a href="Lah">Lah</a></li></ul>
+<ul></ul><li><a href="Lamas">Lamas</a></li></ul>
+<ul></ul><li><a href="Lamat">Lamat</a></li></ul>
+<ul></ul><li><a href="Lambak">Lambak</a></li></ul>
+<ul></ul><li><a href="Lambang">Lambang</a></li></ul>
 <ul></ul><li><a href="Lambe">Lambe</a></li></ul>
 <ul></ul><li><a href="Lambung">Lambung</a></li></ul>
+<ul></ul><li><a href="Lambut">Lambut</a></li></ul>
 <ul></ul><li><a href="Lang">Lang</a></li></ul>
 <ul></ul><li><a href="Langus">Langus</a></li></ul>
 <ul></ul><li><a href="Lape">Lape</a></li></ul>
@@ -732,6 +747,7 @@
 <ul></ul><li><a href="Legeh">Legeh</a></li></ul>
 <ul></ul><li><a href="Legih">Legih</a></li></ul>
 <ul></ul><li><a href="Lekat">Lekat</a></li></ul>
+<ul></ul><li><a href="Lelang">Lelang</a></li></ul>
 <ul></ul><li><a href="Lelawah">Lelawah</a></li></ul>
 <ul></ul><li><a href="Lelon">Lelon</a></li></ul>
 <ul></ul><li><a href="Lembang">Lembang</a></li></ul>
@@ -760,6 +776,7 @@
 <ul></ul><li><a href="Lo">Lo</a></li></ul>
 <ul></ul><li><a href="Lompong">Lompong</a></li></ul>
 <ul></ul><li><a href="Lojok">Lojok</a></li></ul>
+<ul></ul><li><a href="Lolo">Lolo</a></li></ul>
 <ul></ul><li><a href="Lopah">Lopah</a></li></ul>
 <ul></ul><li><a href="Loyang">Loyang</a></li></ul>
 <ul></ul><li><a href="Luah">Luah</a></li></ul>
@@ -963,6 +980,7 @@
 <ul></ul><li><a href="P">P</a></li></ul>
 <ul></ul><li><a href="Pa">Pa</a></li></ul>
 <ul></ul><li><a href="Paan">Paan</a></li></ul>
+<ul></ul><li><a href="Pacat">Pacat</a></li></ul>
 <ul></ul><li><a href="Padang">Padang</a></li></ul>
 <ul></ul><li><a href="Panca">Panca</a></li></ul>
 <ul></ul><li><a href="Pancalogam">Pancalogam</a></li></ul>
@@ -1224,6 +1242,7 @@
 <ul></ul><li><a href="Rongok">Rongok</a></li></ul>
 <ul></ul><li><a href="Ropa">Ropa</a></li></ul>
 <ul></ul><li><a href="Roroh">Roroh</a></li></ul>
+<ul></ul><li><a href="Rudang">Rudang</a></li></ul>
 <ul></ul><li><a href="Ruh">Ruh</a></li></ul>
 <ul></ul><li><a href="Ruhul">Ruhul</a></li></ul>
 <ul></ul><li><a href="Ruje">Ruje</a></li></ul>
@@ -1280,6 +1299,7 @@
 <ul></ul><li><a href="seluk">seluk</a></li></ul>
 <ul></ul><li><a href="semangat">semangat</a></li></ul>
 <ul></ul><li><a href="Selang">Selang</a></li></ul>
+<ul></ul><li><a href="Selangkan">Selangkan</a></li></ul>
 <ul></ul><li><a href="Sembah">Sembah</a></li></ul>
 <ul></ul><li><a href="Sembahyang">Sembahyang</a></li></ul>
 <ul></ul><li><a href="Sembilu">Sembilu</a></li></ul>
