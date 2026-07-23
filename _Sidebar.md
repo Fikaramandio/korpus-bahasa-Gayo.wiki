@@ -1692,9 +1692,11 @@
 <details>
   <summary>Y</summary>
 </details>
+<details>
 <ul>
   <li><a href="Yatim">Yatim</a></li>
 </ul>
+</details>
 <details>
   <summary>Z</summary>
  <ul>
