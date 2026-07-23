@@ -759,6 +759,7 @@
 <ul></ul><li><a href="Lagang">Lagang</a></li></ul>
 <ul></ul><li><a href="Lagu">Lagu</a></li></ul>
 <ul></ul><li><a href="Lah">Lah</a></li></ul>
+<ul></ul><li><a href="Laman">Lamav</a></li></ul>
 <ul></ul><li><a href="Lamas">Lamas</a></li></ul>
 <ul></ul><li><a href="Lamat">Lamat</a></li></ul>
 <ul></ul><li><a href="Lambak">Lambak</a></li></ul>
@@ -1689,14 +1690,10 @@
 </details>
 <details>
   <summary>X</summary>
-</details>
+  </details>
 <details>
   <summary>Y</summary>
-</details>
-<details>
-<ul>
-  <li><a href="Yatim">Yatim</a></li>
-</ul>
+<ul></ul><li><a href="Yatim">Yatim</a></li></ul>
 </details>
 <details>
   <summary>Z</summary>
