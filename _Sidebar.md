@@ -3,9 +3,6 @@
   <summary>Tata bahasa</summary>
 <ul></ul><li><a href="Penjelasan">penjelasan</a></li></ul>
 <ul></ul><li><a href="Bunyi">bunyi</a></li></ul>
-<ul></ul><li><a href="kata">kata</a></li></ul>
-<ul></ul><li><a href="katak">katak</a></li></ul>
-<ul></ul><li><a href="katap">katap</a></li></ul>
 </details>
 <details>
   <summary>A</summary>
@@ -630,6 +627,9 @@
 <ul></ul><li><a href="Kare">Kare</a></li></ul>
 <ul></ul><li><a href="Karo">Karo</a></li></ul>
 <ul></ul><li><a href="Kase">Kase</a></li></ul>
+<ul></ul><li><a href="kata">kata</a></li></ul>
+<ul></ul><li><a href="katak">katak</a></li></ul>
+<ul></ul><li><a href="katap">katap</a></li></ul>
 <ul></ul><li><a href="Kati">Kati</a></li></ul>
 <ul></ul><li><a href="Kaul">Kaul</a></li></ul>
 <ul></ul><li><a href="Kawa">Kawa</a></li></ul>
@@ -719,6 +719,7 @@
 <ul></ul><li><a href="Krale">Krale</a></li></ul>
 <ul></ul><li><a href="Krambil">Krambil</a></li></ul>
 <ul></ul><li><a href="Krang">Krang</a></li></ul>
+<ul></ul><li><a href="Krawang">Krawang</a></li></ul>
 <ul></ul><li><a href="Kri">Kri</a></li></ul>
 <ul></ul><li><a href="Krikil">Krikil</a></li></ul>
 <ul></ul><li><a href="Kriko">Kriko</a></li></ul>
@@ -788,7 +789,7 @@
 <ul></ul><li><a href="Lembe">Lembe</a></li></ul>
 <ul></ul><li><a href="Lembem">Lembem</a></li></ul>
 <ul></ul><li><a href="Lempuk">Lempuk</a></li></ul>
-<ul></ul><li><a href="Lemuduk">Lemudukk</a></li></ul>
+<ul></ul><li><a href="Lemuduk">Lemuduk</a></li></ul>
 <ul></ul><li><a href="Len">Len</a></li></ul>
 <ul></ul><li><a href="Lenang">Lenang</a></li></ul>
 <ul></ul><li><a href="Leng">Leng</a></li></ul>
@@ -1691,7 +1692,9 @@
 <details>
   <summary>Y</summary>
 </details>
-<ul><li><a href="Yatim">Yatim</a></li></ul>
+<ul>
+  <li><a href="Yatim">Yatim</a></li>
+</ul>
 <details>
   <summary>Z</summary>
  <ul>
