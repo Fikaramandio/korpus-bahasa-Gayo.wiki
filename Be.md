@@ -1,4 +1,5 @@
 ## BĔ
+### 1
 
 penggunaannya sama dengan [BĔR-](./Ber#bĕr-) 
 
@@ -64,3 +65,14 @@ Digunakan untuk membentuk kata kerja dan kata sifat dengan arti:
 ***Catatan Tambahan:***  
 - Awalan ***bĕr-*** sangat produktif dalam bahasa Gayo dan sering digunakan untuk membentuk kata-kata baru dengan variasi makna yang luas.  
 - Secara metaforis, awalan ini dapat digunakan untuk menggambarkan "keadaan" atau "status" tertentu, seperti dalam frasa ***bĕrguril*** (batu yang telah digulingkan).  
+
+---
+### 2 (BE)
+
+**Salabisasi**: be
+
+**Kelas kata**: Partikel (kata tugas).
+
+**Makna**: 
+Lihat entri ***[bu](./Bu.md)***
+
