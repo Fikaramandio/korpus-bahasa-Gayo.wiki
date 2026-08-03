@@ -1,4 +1,4 @@
-## ***Bĕnakuten**  
+## **Bĕnakuten**  
 *(lihat juga **bakut**)*  
 
 **Salabisasi**: bĕ·na·ku·ten  
