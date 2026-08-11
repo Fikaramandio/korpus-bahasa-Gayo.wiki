@@ -1,4 +1,4 @@
-## Lō*
+## Lō
 
 **Salabisasi**: lō
 **Kelas Kata**: Nomina
