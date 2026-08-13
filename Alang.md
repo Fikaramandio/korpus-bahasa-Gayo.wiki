@@ -13,11 +13,11 @@
 - ***[wé](./we#wé) [nge](./Nge.md) malang [bit](./Bit#2) [n](./N#2) [lō](./Lo.md)***, pada waktu siang hari ini dia sudah tidur (berbaring).
 - ***[tengah](./Tengah.md) malang [pĕruntungen](./Untung.md)ku***, nasibku sedang tidak beruntung (secara harfiah: keberuntunganku sedang "terbaring").
 - ***kualangi [alas](./Alas.md) pĕ[nòmèn](./Nome.md)ku [kĕjep](./Kejep.md)***, aku akan berbaring sebentar di tikar tidurku (untuk mencoba apakah cukup empuk).
-- ***[Anak](./Anak.md)é ialangné [ku](./ku) tanòh***, dia membaringkan anaknya di tanah untuk tidur.
-- ***ialangenkō dirimu***, berbaringlah terlentang di tanah.
-- ***Beralang-alangan [aku](./Aku.md) mulō [kĕjep](./Kejep.md), [sakit](./Sakit.md) [pĕdih](./Pedih.md) awakku***, aku berbaring sebentar saja dulu, pinggangku sangat sakit.
-- ***Ini [alas](./Alas.md) alangen [ni](./Ni.md) [ama](./Ama.md)ku, [gere](./Gere.md) tĕralangi [aku](./Aku.md)***, ini adalah tikar tidur ayahku, aku tidak boleh berbaring di sana.
-- ***Pĕnalangenku sat nini iòné***, di sanalah aku tadi berbaring sebentar.
+- ***[Anak](./Anak.md)é ialangné [ku](./ku) [tanòh](./Tanoh.md)***, dia membaringkan anaknya di tanah untuk tidur.
+- ***ialangenkō [dirimu](./Diri#2)***, berbaringlah terlentang di tanah.
+- ***Beralang-alangan [aku](./Aku.md) [mulō](./Mulo.md) [kĕjep](./Kejep.md), [sakit](./Sakit.md) [pĕdih](./Pedih.md) [awak](./Awak.md)ku***, aku berbaring sebentar saja dulu, pinggangku sangat sakit.
+- ***[Ini](./Ini.md) [alas](./Alas.md) alangen [ni](./Ni.md) [ama](./Ama.md)ku, [gere](./Gere.md) tĕralangi [aku](./Aku.md)***, ini adalah tikar tidur ayahku, aku tidak boleh berbaring di sana.
+- ***Pĕnalangenku [sat](./sat#2) [nini](./Ini.md) i[òné](./One#1)***, di sanalah aku tadi berbaring sebentar.
 
 **Catatan**: 
 - Bentuk turunan termasuk ***alangi*** (atau ***nalangi***) yang berarti pergi berbaring di atas sesuatu (juga dapat bermakna meniduri/mengawini seorang wanita), ***beralang-alangan*** (berbaring sebentar), dan ***pĕnalangenku*** (tempat aku berbaring).
@@ -37,14 +37,10 @@
 **Contoh Penggunaan**:
 - ***[Luju](./Luju.md) alang***, sejenis pisau pendek (sikin), sebagaimana yang sejak dahulu banyak digunakan di Gayo.
 - ***[tĕngah](./Tengah.md) alang [pedih](./Pedih.md) [anak](./Anak.md)é, [maté](./Mate.md) [ine](./Ine.md)é***, sementara anak belum sepenuhnya bisa mengurus dirinya sendiri, ibunya meninggal.
-- ***ah alang [pĕdih](./Pedih.md) [krō](./Kro.md) ['ni](./Ni.md) [taring](./Taring.md)en, kite mbèn mi [bĕsilō](./Besilo.md)***, ah, tangggung sekali nasi ini di sisakan, kita habiskan saja sekarang.
+- ***ah alang [pĕdih](./Pedih.md) [krō](./Kro.md) ['ni](./Ni.md) [taring](./Taring.md)en, [kite](./kite#kite) [mbèn](./mbeh#mbèhen--mbèn) [mi](./Mi.md) [bĕsilō](./Besilo.md)***, ah, tangggung sekali nasi ini di sisakan, kita habiskan saja sekarang.
 - ***[benedn](./Benen.md)é [tengah](./Tengah.md) alang***, istrinya sedang hamil.
-- ***alang brani [ke](./Ke.md) [kō](./Ko.md) sĕrèngmu [ku](./Ku.md) Gayō [blōh](./Bloh.md)***, masa kamu berani pergi sendirian [dari Laut Tawar] ke Gayo Lues.
+- ***alang [brani](./Brani.md) [ke](./Ke.md) [kō](./Ko.md) [sĕrèng](./Sereng.md)mu [ku](./Ku.md) Gayō [blōh](./Bloh.md)***, masa kamu berani pergi sendirian [dari Laut Tawar] ke Gayo Lues.
 - ***alang [gere](./Gere.md) [ke](./Ke.md) ku[pĕngè](./Penge.md)n [pri](./Pri.md) [mè](./Me.md)***, bagaimana mungkin aku tidak (pasti akan) mengikuti nasihatmu.
-
-
-**Catatan**: 
-- Makna "hamil" pada kata ini dianggap lebih halus dibandingkan dengan kata ***[dĕras](./Deras.md)***.
 
 ---
 
@@ -113,3 +109,10 @@ Salah satu aspek paling kritis dari keempat kata ini adalah adanya **homonimi to
 
 ### **Kesimpulan**
 Keempat kata ini menunjukkan kekayaan dan kompleksitas bahasa Gayo. ***[kangku](./Kangku.md)*** dan ***[tanggung](./Tanggung.md)*** membentuk poros semantik "tanggung jawab" (asli vs. serapan), sementara ***Alang***, ***[lĕlang](./Lelang.md)***, dan ***[tanggung](./Tanggung.md)*** membentuk poros semantik "ketidakcukupan" dengan pembagian tugas nuansa yang sangat presisi (eufemisme/retoris vs. kualitas/idiom vs. kuantitas sisa). 
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (11)
+
+---

@@ -53,18 +53,12 @@
 
 **Contoh Kalimat**
 
-- **_I Alas ara dĕlé urang Gayo,_** : di Alas banyak penduduk keturunan Gayo.
+- **_[I](./I.md) Alas [ara](./Ara.md) [dĕlé](./Dele.md) [urang](./Urang.md) Gayo,_** : di Alas banyak penduduk keturunan Gayo.
 
-- **_Aku malé blōh ku Alas nanggō lue_** : saya pergi ke Alas untuk membeli madu.
+- **_[Aku](./Aku.md) [malé](./Male.md) [blōh](./Bloh.md) [ku](./Ku.md) Alas nanggō lue_** : saya pergi ke Alas untuk membeli madu.
 
 - **_Urang Alas_** : penduduk daerah Alas.
 
----
-
-Sumber :
-1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (13)
-
----
 
 ---
 Perbandingan antara ***[Alas](./Alas.md)***, ***[Ampang](./Ampang.md)***, ***[Tapé](./Tape.md)***. ***[Bebalun](./Bebalun.md)***, ***[Kampil](./Kampil.md)***, ***[Bebakon](./Bebakon.md)***, dan ***[Belem](./Belem.md)***. Perbandingan ini menyoroti hierarki, material, fungsi, dan konteks budaya dari benda-benda anyaman dan wadah tradisional masyarakat Gayo.
@@ -115,3 +109,10 @@ Sementara keenam kata lainnya adalah produk anyaman tumbuhan (*bengkuang/ciké*)
 ---
 
 Ketujuh kata ini bukan sekadar daftar kosakata acak, melainkan sebuah **ekosistem leksikal yang kohesif**. Dari bahan baku dan produk dasar (***[alas](./Alas.md)***), naik ke produk prestisius (***[ampang](./Ampang.md)***), hingga ke sistem penyimpanan yang terorganisir dari yang terbesar (***[bebalun](./Bebalun.md)***) hingga yang terkecil dan spesifik (***[kampil](./Kampil.md)*** / ***[bebakon](./Bebakon.md)*** / ***[tapé](./Tape.md)***), dengan satu pengecualian material impor (***[belem](./Belem.md)***). 
+
+---
+
+Sumber :
+1. Hazeu, GAJ (1907) Gajosch - Nederlandsch Wordenboek, Batavia Landsrukkerij, halaman (13)
+
+---

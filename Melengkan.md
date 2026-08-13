@@ -1,4 +1,5 @@
-## *Mělèngkan atau malĕngkan* 
+## *Mělèngkan 
+atau malĕngkan* 
 
 *mě-lèng-kan* atau *ma-lĕng-kan*  
 **Kelas kata**: Konjungsi / Kata penghubung  
