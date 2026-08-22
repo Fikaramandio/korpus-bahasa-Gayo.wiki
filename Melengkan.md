@@ -1,4 +1,4 @@
-## *Mělèngkan 
+## Mělèngkan 
 atau malĕngkan* 
 
 *mě-lèng-kan* atau *ma-lĕng-kan*  
