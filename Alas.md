@@ -55,12 +55,15 @@
 
 - **_[I](./I.md) Alas [ara](./Ara.md) [dĕlé](./Dele.md) [urang](./Urang.md) Gayo,_** : di Alas banyak penduduk keturunan Gayo.
 
-- **_[Aku](./Aku.md) [malé](./Male.md) [blōh](./Bloh.md) [ku](./Ku.md) Alas nanggō lue_** : saya pergi ke Alas untuk membeli madu.
+- **_[Aku](./Aku.md) [malé](./Male.md) [blōh](./Bloh.md) [ku](./Ku.md) Alas [n](./N.md)[anggō](./Anggo.md) [lue](./Lue.md)_** : saya pergi ke Alas untuk membeli madu.
 
-- **_Urang Alas_** : penduduk daerah Alas.
+>Kata dasar "nanggo" adalah Anggo (Mengambil/membeli), awalan N digunakan sebagai alat morfologis untuk membentuk kata kerja aktif, lihat dalam entri N
 
+
+- **_[Urang](./Urang.md) Alas_** : penduduk daerah Alas.
 
 ---
+
 Perbandingan antara ***[Alas](./Alas.md)***, ***[Ampang](./Ampang.md)***, ***[Tapé](./Tape.md)***. ***[Bebalun](./Bebalun.md)***, ***[Kampil](./Kampil.md)***, ***[Bebakon](./Bebakon.md)***, dan ***[Belem](./Belem.md)***. Perbandingan ini menyoroti hierarki, material, fungsi, dan konteks budaya dari benda-benda anyaman dan wadah tradisional masyarakat Gayo.
 ---
 
@@ -91,12 +94,12 @@ Secara sederhana, ketujuh kata ini membentuk sebuah **sistem penyimpanan dan pen
 ### **3. Analisis Relasi dan Hierarki**
 
 #### **A. Relasi Material dan Peningkatan Nilai (*[Alas](./Alas.md)*** ➔ ***[Ampang](./Ampang.md)***)
-***[Alas](./Alas.md)*** adalah kata dasar untuk lembaran anyaman. Ketika lembaran anyaman (*bengkuang* dan *ciké*) tersebut diproses lebih lanjut dengan menambahkan lapisan belakang (*lapis*) yang lebih kasar dan dihiasi dengan jahitan tepi (seperti ***jeit krinci***), ia berubah status dan namanya menjadi ***[ampang](./Ampang.md)***. ***[Ampang](./Ampang.md)*** memiliki nilai sosial yang lebih tinggi karena dikhususkan untuk duduk tamu terhormat atau ditumpuk (*ampang tĕbel*) sebagai takhta simbolis bagi *reje* atau pengantin.
+***[Alas](./Alas.md)*** adalah kata dasar untuk lembaran anyaman. Ketika lembaran anyaman (*[bengkuang](./Bengkuang.md)* dan *[ciké](./Cike.md)*) tersebut diproses lebih lanjut dengan menambahkan lapisan belakang (*[lapis](./Lapis.md)*) yang lebih kasar dan dihiasi dengan jahitan tepi (seperti ***[jeit](./Jeit.md) [krinci](./Krinci.md)***), ia berubah status dan namanya menjadi ***[ampang](./Ampang.md)***. ***[Ampang](./Ampang.md)*** memiliki nilai sosial yang lebih tinggi karena dikhususkan untuk duduk tamu terhormat atau ditumpuk (*[ampang](./Ampang.md) [tĕbel](./Tebel.md)*) sebagai takhta simbolis bagi *reje* atau pengantin.
 
 **B. Relasi/Hierarki Penyimpanan (***[Bebalun](./Bebalun.md)* ➔ ***[Kampil](./Kampil.md)/[Bebakon](./Bebakon.md)/[Tapé](./Tape.md)***)
 Masyarakat Gayo memiliki sistem organisasi wadah yang sangat rapi:
 1. **Level Makro:** ***[Bebalun](./Bebalun.md)*** adalah tas besar yang berfungsi sebagai wadah penyimpanan statis atau portabel.
-2. **Level Mikro:** Di dalam ***[bebalun](./Bebalun.md)*** inilah disimpan tas-tas kecil yang lebih spesifik, yaitu ***bebokon*** (atau ***[kampil](./Kampil.md)*** di Gayo Lues) yang berisi perlengkapan sirih, serta berbagai jenis ***tapé*** (seperti *tapé ikòt* untuk obat-obatan). 
+2. **Level Mikro:** Di dalam ***[bebalun](./Bebalun.md)*** inilah disimpan tas-tas kecil yang lebih spesifik, yaitu ***[bebokon](./Bebakon.md)*** (atau ***[kampil](./Kampil.md)*** di Gayo Lues) yang berisi perlengkapan sirih, serta berbagai jenis ***[tapé](./Tape.md)*** (seperti *[tapé](./Tape.md) [ikòt](./Ikot.md)* untuk obat-obatan). 
 
 **C. Relasi Sinonim Regional (***[Kampil](./Kampil.md)* vs. ***[Bebakon](./Bebakon.md)***)**
 Kedua kata ini merujuk pada **objek fisik dan fungsi yang persis sama** (tas anyaman kecil untuk perlengkapan sirih). Perbedaannya murni sosiogeografis:
@@ -104,7 +107,7 @@ Kedua kata ini merujuk pada **objek fisik dan fungsi yang persis sama** (tas any
 *   Di **Gayo Lues**, disebut ***[kampil](./Kampil.md)***, dan penggunaannya lebih luas (pria dan wanita), meski pembuatannya tetap domain perempuan.
 
 **D. Pengecualian Material (***[Belem](./Belem.md)***)**
-Sementara keenam kata lainnya adalah produk anyaman tumbuhan (*bengkuang/ciké*), ***Belem*** adalah satu-satunya yang terbuat dari **kain Eropa**. Ini menandakan adanya adaptasi terhadap barang dagangan asing. Fungsinya sangat personal (tas selempang pria tua), dan fakta bahwa ukurannya yang besar (***belem kōl***) bisa menjadi ***cinō*** (titik sensitif/ejekan kolektif) menunjukkan betapa benda sehari-hari bisa melekat pada identitas dan aib suatu kelompok.
+Sementara keenam kata lainnya adalah produk anyaman tumbuhan (*[bengkuang](./Bengkuang.md)/[ciké](./Cike.md)*), ***[Belem](./Belem.md)*** adalah satu-satunya yang terbuat dari **kain Eropa**. Ini menandakan adanya adaptasi terhadap barang dagangan asing. Fungsinya sangat personal (tas selempang pria tua), dan fakta bahwa ukurannya yang besar (***[belem](./Belem.md) [kōl](./Kol.md)***) bisa menjadi ***[cinō](./Cino.md)*** (titik sensitif/ejekan kolektif) menunjukkan betapa benda sehari-hari bisa melekat pada identitas dan aib suatu kelompok.
 
 ---
 

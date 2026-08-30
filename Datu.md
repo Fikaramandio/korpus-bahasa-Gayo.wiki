@@ -22,7 +22,6 @@
 **Fungsi Utama:** Frasa ini digunakan untuk menghormati individu yang dianggap memiliki kontribusi besar terhadap masyarakat atau yang memiliki status spiritual tinggi.  Seperti *Datu Měrah Mege atau *Datu Pitů* (Tujuh kakek buyut," yaitu tokoh legendaris yang dianggap sebagai leluhur mitologis penduduk Isak, termasuk Měrah Mege)  
 
 
-### **Kesimpulan**
 Istilah ***datu*** dalam bahasa Gayo mencakup berbagai dimensi kehidupan sosial, spiritual, dan budaya:
 1. Sebagai penanda hubungan kekerabatan generasi tingkat tinggi (kakek/nenek buyut).  
 2. Sebagai gelar hormat untuk leluhur atau tokoh yang sangat dihormati.  
@@ -115,7 +114,6 @@ Kata ***datu*** dan ***mpu*** memiliki kesamaan dalam beberapa aspek, tetapi jug
   - Lebih terkait dengan leluhur dan tokoh spiritual yang dihormati
   - Misalnya: *Datu-nini* atau *datu-dèlam* digunakan dalam konteks penghormatan kepada nenek moyang.
 
-### **6. Kesimpulan**
 Hubungan antara ***datu*** dan ***mpu*** dapat dirangkum sebagai berikut:
 1. **Generasi**: *Mpu* adalah generasi kakek/nenek, sedangkan *datu* adalah generasi kakek buyut atau nenek buyut.
 2. **Penggunaan**: *Mpu* lebih sering digunakan dalam kehidupan praktis, sementara *datu* lebih berkaitan dengan leluhur, spiritualitas, dan narasi mitologis.
@@ -123,3 +121,5 @@ Hubungan antara ***datu*** dan ***mpu*** dapat dirangkum sebagai berikut:
 4. **Budaya**: *Mpu* mencerminkan hubungan manusia dengan alam dan kehidupan sehari-hari, sementara *datu* mencerminkan identitas budaya, asal-usul, dan penghormatan kepada leluhur.
 
 Dengan demikian, meskipun keduanya memiliki kesamaan dalam beberapa aspek, ***mpu*** dan ***datu*** memiliki peran dan konteks yang berbeda dalam struktur sosial, spiritual, dan budaya masyarakat Gayo.
+
+> Konteks budaya dan sejarah: Dalam tradisi lisan Gayo, terdapat kisah tentang Datu Pĕsĕki (yang dimakamkan di Bur ni Bebuli dekat Kĕbayakan) dan ketujuh putranya, termasuk Mĕrah Mege. Mĕrah Mege dikisahkan sebagai tokoh yang sukses dalam perburuan, sehingga membuat keenam saudaranya cemburu. Mereka kemudian menjebloskannya ke dalam gua di Weih Nangka dekat Dah, yang hingga kini disebut Lòyang Datu ("Gua Leluhur"). Kisah ini menunjukkan bagaimana istilah datu tidak hanya merujuk pada leluhur biologis, tetapi juga pada tokoh-tokoh legendaris yang menjadi bagian dari mitos asal-usul masyarakat Gayo.
