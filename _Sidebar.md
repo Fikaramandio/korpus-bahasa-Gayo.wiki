@@ -830,6 +830,7 @@
 <ul></ul><li><a href="Kilet">Kilet</a></li></ul>
 <ul></ul><li><a href="Kilih">Kilih</a></li></ul>
 <ul></ul><li><a href="Kilik">Kilik</a></li></ul>
+<ul></ul><li><a href="Kinayat">Kinayat</a></li></ul>
 <ul></ul><li><a href="Kilih">Kilih</a></li></ul>
 <ul></ul><li><a href="King">King</a></li></ul>
 <ul></ul><li><a href="Kintis">Kintis</a></li></ul>
@@ -1958,6 +1959,7 @@
 <details>
   <summary>Y</summary>
 <ul></ul><li><a href="Yatim">Yatim</a></li></ul>
+<ul></ul><li><a href="Yet">Yet</a></li></ul>
 </details>
 <details>
   <summary>Z</summary>

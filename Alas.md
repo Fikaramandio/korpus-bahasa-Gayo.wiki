@@ -57,7 +57,8 @@
 
 - **_[Aku](./Aku.md) [malé](./Male.md) [blōh](./Bloh.md) [ku](./Ku.md) Alas [n](./N.md)[anggō](./Anggo.md) [lue](./Lue.md)_** : saya pergi ke Alas untuk membeli madu.
 
->Kata dasar "nanggo" adalah Anggo (Mengambil/membeli), awalan N digunakan sebagai alat morfologis untuk membentuk kata kerja aktif, lihat dalam entri N
+>Kata dasar "nanggo" adalah Anggo (Mengambil/membeli), awalan N digunakan sebagai alat morfologis untuk membentuk kata kerja aktif.
+lihat dalam entri [N](./N.md)
 
 
 - **_[Urang](./Urang.md) Alas_** : penduduk daerah Alas.
