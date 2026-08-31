@@ -6,7 +6,7 @@
 **Kelas Kata**: Nomina
 
 **Makna**:
-- Tikar; anyaman yang dibuat oleh perempuan dari daun pandan (*bĕngkuang*) atau bahan sejenis, digunakan sebagai alas tidur, alas duduk, atau alat tradisional lainnya.
+- Tikar; anyaman yang dibuat oleh perempuan dari daun pandan (*[bĕngkuang](./Bengkuang.md)*) atau bahan sejenis, digunakan sebagai alas tidur, alas duduk, atau alat tradisional lainnya.
 - Ada berbagai jenis tikar dengan fungsi dan makna budaya yang berbeda-beda.
 *Alas*, di Gayo Lues disebut *alòs*
 
