@@ -14,7 +14,7 @@ Menamai berbagai jenis perkakas, peralatan, atau perlengkapan yang digunakan unt
 
 **Contoh Penggunaan** :
 
-1. ***Alat n [jĕma](./Jema.md) ber[ume](./Ume.md): [jĕlbang](./Jelbang.md), [pĕti](./pet), nenggel, cēras.***  
+1. ***Alat n [jĕma](./Jema.md) ber[ume](./Ume.md): [jĕlbang](./Jelbang.md), [pĕti](./peti#2), nenggel, cēras.***  
    *"Peralatan untuk bersawah: pacul, sekop/spade, bajak, dan garu."*
 
 2. ***Alat numah.***  

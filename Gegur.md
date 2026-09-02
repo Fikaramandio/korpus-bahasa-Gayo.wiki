@@ -22,3 +22,4 @@ Yang dimaksud dengan Datu Tinjo Langit adalah; Di daerah Nalon ada sebuah gunung
    - Istilah ini dapat digunakan secara literal untuk mendeskripsikan suara petir maupun secara metaforis untuk menggambarkan tanda-tanda alam atau spiritual.  
    - Frasa seperti *mugĕgur* (gemuruh) menunjukkan penggunaan kata ini dalam konteks aktivitas spiritual atau fenomena mistis.  
 - **Sinonim:** Dalam bahasa Indonesia, sinonimnya adalah "petir," "guntur," atau "gemuruh."  
+
