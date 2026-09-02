@@ -699,12 +699,14 @@
 <ul></ul><li><a href="Jongor">Jongor</a></li></ul>
 <ul></ul><li><a href="Jontor">Jontor</a></li></ul>
 <ul></ul><li><a href="Jorok">Jorok</a></li></ul>
+<ul></ul><li><a href="Joros">Joros</a></li></ul>
 <ul></ul><li><a href="Joyah">Joyah</a></li></ul>
 <ul></ul><li><a href="Juel">Juel</a></li></ul>
 <ul></ul><li><a href="Jule">Jule</a></li></ul>
 <ul></ul><li><a href="Juluk">juluk</a></li></ul>
-<ul></ul><li><a href="Jungket">jungket</a></li></ul></details>
-<ul></ul><li><a href="Jurus">jurus</a></li></ul></details>
+<ul></ul><li><a href="Jungket">jungket</a></li></ul>
+<ul></ul><li><a href="Jurus">jurus</a></li></ul>
+</details>
 <details>
   <summary>K</summary>
 <ul></ul><li><a href="Kabur">Kabur</a></li></ul>
